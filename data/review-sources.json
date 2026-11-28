@@ -2208,7 +2208,18 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T19:15:25.589Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://spaceflightnow.com/?p=75039",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "published_utc": "2026-11-28T19:17:04.000Z",
+      "text": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC). Northrop Grumman’s Cygnus XL cargo spacecraft as it was encapsulated in a SpaceX Falcon 9 payload fairing. Image: SpaceX SpaceX is preparing to launch a Falcon 9 rocket carrying a Northrop Grumman Cygnus cargo ship Sunday on a two-day flight to the International Space Station. The NG-25 mission is the 25th flight of a Cygnus cargo spacecraft to the ISS as part of NASA’s Commercial Resupply Services (CRS) contract. The vehicle is named the S.S. James ‘Jim’ A. Lovell, in honor of the legendary astronaut who flew four missions, including Apollo 8 and 13. Liftoff from Space Launch Complex 40 is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC), weather permitting. NASA said on Friday that there is a 60 percent chance for favorable conditions with concerns stemming from thick clouds expected to be in the area at launch time. Spaceflight Now will have live coverage beginning about an hour and a half prior to liftoff. <ifra",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T19:30:41.037Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T19:15:25.589Z"
+  "updated_at": "2026-11-28T19:30:41.037Z"
 }
