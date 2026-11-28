@@ -8,22 +8,22 @@
       "last_ok": "2026-11-28T19:15:19.313Z"
     },
     "check-road": {
-      "at": "2026-11-28T19:00:39.132Z",
-      "status": "failed",
-      "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\"",
-      "consecutive_failures": 3,
-      "last_ok": "2026-11-28T17:45:24.869Z"
+      "at": "2026-11-28T19:15:30.028Z",
+      "status": "ok",
+      "error": null,
+      "consecutive_failures": 0,
+      "last_ok": "2026-11-28T19:15:30.028Z"
     }
   },
-  "updated": "2026-11-28T19:15:19.313Z",
-  "status": "failed",
-  "consecutive_failures": 3,
-  "alert": true,
+  "updated": "2026-11-28T19:15:30.028Z",
+  "status": "ok",
+  "consecutive_failures": 0,
+  "alert": false,
   "last_error": {
     "at": "2026-11-28T19:00:39.132Z",
     "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\""
   },
-  "committed_at": "2026-11-28T19:15:19.313Z",
+  "committed_at": "2026-11-28T19:15:30.028Z",
   "render_check": {
     "at": "2026-11-28T06:01:12.936Z",
     "status": "failed",
@@ -42,9 +42,7 @@
     }
   },
   "missed_runs_24h": 0,
-  "alert_reasons": [
-    "3 failed runs in a row"
-  ],
+  "alert_reasons": [],
   "coverage": {
     "at": "2026-11-28T19:15:23.128Z",
     "ok": true,
