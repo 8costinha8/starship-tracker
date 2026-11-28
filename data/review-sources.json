@@ -2230,7 +2230,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-28T20:30:36.118Z",
       "flight": 16
+    },
+    {
+      "id": "2126783296373686739",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2126783296373686739",
+      "published_utc": "2026-11-28T21:00:26.000Z",
+      "text": "Our shortlist for SPACE AI BREAKTHROUGH at the 2026 Icon Awards includes Aethero, Alex Greenberg at Loft Orbital and Starcloud. Join us in D.C. on Tuesday when we announce all our winners: https://t.co/QJtlfx15zZ",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T21:01:02.979Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T20:30:36.118Z"
+  "updated_at": "2026-11-28T21:01:02.979Z"
 }
