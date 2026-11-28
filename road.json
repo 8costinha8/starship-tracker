@@ -724,19 +724,19 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "progress",
-      "latest": "Work continues on Pad 1.",
+      "latest": "Work continued on Pad 1.",
       "history": [
         {
           "id": "x-2126775393306968158",
           "date": "28 Nov",
           "log_date": "28 Nov",
           "at": "2026-11-28T20:29:01.000Z",
-          "text": "Work continues on Pad 1.",
-          "x_text": "Work continues on Pad 1.",
-          "push_text": "Work continues on Pad 1.",
+          "text": "Work continued on Pad 1.",
+          "x_text": "Work continued on Pad 1.",
+          "push_text": "Work continued on Pad 1.",
           "card_text": "Work continued on Pad 1.",
           "log_text": "Work continued on Pad 1.",
-          "status_line": "Pad 1 work ongoing.",
+          "status_line": "Pad 1 work in progress.",
           "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
@@ -747,7 +747,7 @@
             "post_id": "2126775393306968158",
             "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
             "created_at": "2026-11-28T20:29:01.000Z",
-            "text": "Work continues on Pad 1",
+            "text": "Work continues on Pad 1 https://t.co/BUDSkXjRKa",
             "author": {
               "name": "RGV Aerial Photography",
               "username": "RGVaerialphotos",
@@ -788,7 +788,9 @@
             "at": "2026-11-28T20:29:01.000Z"
           },
           "frameChecked": true,
-          "review_source": "@RGVaerialphotos"
+          "review_source": "@RGVaerialphotos",
+          "edited_from": "Work continues on Pad 1.",
+          "edited": true
         },
         {
           "id": "x-2123269690457780726",
