@@ -1,7 +1,11 @@
 #!/usr/bin/env node
 /* Default-on review layer: every checker run applies review unless REVIEW=off
    (or opts.review === false). Sources append/dedupe, idempotence, and no extra
-   push notifications. Isolated temp roads; never writes the repo road.json. */
+   push notifications. Isolated temp roads; never writes the repo road.json.
+   Exact-count assertions use the frozen fixture pack under tests/fixtures/f16-review/.
+   Live data/review-sources.json is checked only for invariants (schema, URL
+   dedupe, provenance, pruning cap) so the suite stays data-independent as
+   the checker appends newly read sources. */
 "use strict";
 const fs = require("fs");
 const { execSync } = require("child_process");
@@ -20,11 +24,31 @@ const savedReview = process.env.REVIEW;
 delete process.env.REVIEW;
 
 const live = JSON.parse(fs.readFileSync(path.join(ROOT, "road.json"), "utf8"));
-const seed = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "review-sources.json"), "utf8"));
-check(Array.isArray(seed.sources) && seed.sources.filter((s) => s.kind === "x_post").length === 95, "seed has 95 verbatim X posts");
-check(seed.sources.filter((s) => s.kind === "article").length === 10, "seed has 10 verbatim articles");
-const fixture = JSON.parse(fs.readFileSync(path.join(ROOT, "tests/fixtures/f16-review/f16-sources.json"), "utf8"));
-check(JSON.stringify(seed.sources) === JSON.stringify(fixture), "seed sources are byte-identical to the recorded fixture pack");
+const FIXTURE_PATH = path.join(ROOT, "tests/fixtures/f16-review/f16-sources.json");
+const fixture = JSON.parse(fs.readFileSync(FIXTURE_PATH, "utf8"));
+const fixtureSources = Array.isArray(fixture) ? fixture : ((fixture && fixture.sources) || []);
+check(Array.isArray(fixtureSources) && fixtureSources.filter((s) => s.kind === "x_post").length === 95, "fixture pack has 95 verbatim X posts");
+check(fixtureSources.filter((s) => s.kind === "article").length === 10, "fixture pack has 10 verbatim articles");
+
+// Live data/review-sources.json is allowed to grow as the checker appends already-read
+// items. Assert only invariants — not exact counts or byte-identity with the fixture.
+const liveStore = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "review-sources.json"), "utf8"));
+const liveSources = (liveStore && !Array.isArray(liveStore) && Array.isArray(liveStore.sources))
+  ? liveStore.sources
+  : (Array.isArray(liveStore) ? liveStore : null);
+check(liveSources && !Array.isArray(liveStore) && typeof liveStore === "object", "live review-sources.json is a store object with a sources array");
+const KINDS = new Set(["x_post", "article"]);
+check(liveSources.every((s) => s && typeof s === "object" && KINDS.has(s.kind) && typeof s.url === "string" && s.url.trim()), "live sources have a valid schema (kind, url)");
+const liveUrls = liveSources.map((s) => RS.normalizeUrl(s.url)).filter(Boolean);
+check(liveUrls.length === liveSources.length && new Set(liveUrls).size === liveUrls.length, "live sources are deduped by URL");
+function hasProvenance(s) {
+  // Provenance = id, url, outlet, tier, and either a retrieval timestamp or a fixture-pack pointer.
+  // A published date is not required: some recorded fixture articles (e.g. Next Spaceflight hardware pages) have none.
+  const origin = !!(s.retrieved_at || (Array.isArray(s.fixtures) && s.fixtures.length));
+  return !!(s && String(s.id || "").trim() && String(s.url || "").trim() && String(s.handle_or_outlet || "").trim() && s.tier != null && String(s.tier) !== "" && origin);
+}
+check(liveSources.every(hasProvenance), "every live source has provenance");
+check(liveSources.length <= RS.CAP, "live sources respect the pruning cap (" + liveSources.length + " ≤ " + RS.CAP + ")");
 
 // --- kill switch (pure) ---
 check(RS.reviewWanted({}) === true, "reviewWanted: default ON");
@@ -37,9 +61,9 @@ check(RS.reviewWanted({}, { REVIEW: "false" }) === false, "reviewWanted: REVIEW=
 check(RS.reviewWanted({ review: true }, { REVIEW: "off" }) === false, "reviewWanted: env REVIEW=off wins even if opts.review true");
 
 // --- append / dedupe / prune ---
-const seedPost = seed.sources.find((s) => s.kind === "x_post" && s.url);
+const seedPost = fixtureSources.find((s) => s.kind === "x_post" && s.url);
 const urlA = seedPost.url;
-const pack0 = { sources: seed.sources.slice() };
+const pack0 = { sources: fixtureSources.slice() };
 const dup = RS.appendAndPrune(pack0, [{ id: "dup", kind: "x_post", url: urlA, text: "dup", published_utc: seedPost.published_utc, flight: 16 }], { road: live, nowIso: "2026-11-28T17:00:00.000Z" });
 check(dup.added === 0 && dup.changed === false, "dedupe by URL: a recorded fixture post is not appended again (added=" + dup.added + ")");
 const twUrl = urlA.replace("https://x.com/", "https://twitter.com/");
@@ -63,9 +87,9 @@ check(incoming.length === 2 && incoming[0].kind === "x_post" && incoming[1].kind
 // --- applyToRoad idempotence ---
 function sha(s) { return crypto.createHash("sha256").update(s).digest("hex"); }
 const logs = [];
-const r1 = RR.applyToRoad(structuredClone(live), { sources: seed.sources, log: (s) => logs.push(s) });
+const r1 = RR.applyToRoad(structuredClone(live), { sources: fixtureSources, log: (s) => logs.push(s) });
 const j1 = JSON.stringify(r1.road.review);
-const r2 = RR.applyToRoad(structuredClone(r1.road), { sources: seed.sources, log: () => {} });
+const r2 = RR.applyToRoad(structuredClone(r1.road), { sources: fixtureSources, log: () => {} });
 const j2 = JSON.stringify(r2.road.review);
 check(j1 === j2 && r1.road.review && r1.road.review.pills.length === 22, "applyToRoad is idempotent: two passes produce identical road.review (" + r1.road.review.pills.length + " pills)");
 check(JSON.stringify(r1.road) === JSON.stringify(r2.road), "applyToRoad second pass is a no-op on the rest of the road as well");
@@ -84,7 +108,7 @@ function stageTree() {
   fs.mkdirSync(path.join(dir, "data"), { recursive: true });
   fs.writeFileSync(path.join(dir, "road.json"), unreviewedRoad());
   fs.copyFileSync(path.join(ROOT, "app.js"), path.join(dir, "app.js"));
-  fs.copyFileSync(path.join(ROOT, "data", "review-sources.json"), path.join(dir, "data", "review-sources.json"));
+  fs.copyFileSync(FIXTURE_PATH, path.join(dir, "data", "review-sources.json"));
   if (fs.existsSync(path.join(ROOT, "data", "vehicles.json"))) fs.copyFileSync(path.join(ROOT, "data", "vehicles.json"), path.join(dir, "data", "vehicles.json"));
   fs.writeFileSync(path.join(dir, "notifications.json"), JSON.stringify({ pushes: [] }) + "\n");
   return dir;
