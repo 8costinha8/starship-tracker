@@ -2197,7 +2197,18 @@
       "tier": "official",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://spaceflightnow.com/?p=75034",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+      "published_utc": "2026-11-28T19:11:47.000Z",
+      "text": "A Rocket Lab Electron rocket lifts off from Pad 2 at Launch Complex 1 in Mahia, New Zealand, on the ‘Night Owls Never Sleep’ mission for Synspective. Flying from pad 1B at its private launch complex in Mahia, New Zealand, the company launched the ‘Night Owls Never Sleep’ mission on behalf of Japanese Earth-imaging company, Synspective.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T19:15:25.589Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T18:15:29.467Z"
+  "updated_at": "2026-11-28T19:15:25.589Z"
 }
