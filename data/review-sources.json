@@ -2241,7 +2241,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-28T21:01:02.979Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116334",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+      "published_utc": "2026-11-28T21:44:33.000Z",
+      "text": "During the NG-25 press briefing, Northrop Grumman officials also noted that repairs are still underway on the Cygnus NG-22 PCM, which sustained damage in transit, with a new target launch date yet to be determined.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T21:45:25.810Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T21:01:02.979Z"
+  "updated_at": "2026-11-28T21:45:25.810Z"
 }
