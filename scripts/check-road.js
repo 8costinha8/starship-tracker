@@ -1252,13 +1252,34 @@ function addToReview(file, items, now = Date.now(), write = true) {
   return fresh.length;
 }
 
+// Stage only files that exist, then commit only when the index actually differs
+// from HEAD. A quiet re-run (same road.json / review-sources / needs-review) used
+// to call `git commit` with an empty index; git exits 1 ("nothing to commit" /
+// "no changes added to the commit") and the whole checker failed.
+function hasStagedChanges(root, exec = execSync) {
+  try {
+    exec("git diff --cached --quiet", { cwd: root, stdio: "pipe" });
+    return false; // exit 0: no staged diff
+  } catch (e) {
+    if (e && e.status === 1) return true; // exit 1: staged changes exist
+    throw e;
+  }
+}
+function commitIfChanged(root, file, message, { exec = execSync } = {}) {
+  const run = (cmd) => exec(cmd, { cwd: root, stdio: "pipe" });
+  const files = String(file || "").split(/\s+/).filter((f) => f && fs.existsSync(path.join(root, f)));
+  if (!files.length) return false;
+  run("git add -- " + files.map((f) => JSON.stringify(f)).join(" "));
+  if (!hasStagedChanges(root, exec)) return false;
+  run("git commit -m " + JSON.stringify(message));
+  return true;
+}
 function commitAndPush(file, message) {
   const run = (cmd) => execSync(cmd, { cwd: ROOT, stdio: "pipe" });
   require("./gate.js").assertClean({ root: ROOT, files: String(file).split(/\s+/).filter(Boolean) }); // deploy gate: a bad data write stops here
   run(`git config user.name "Starship Tracker Bot"`);
   run(`git config user.email "actions@github.com"`);
-  run(`git add ${file}`);
-  run(`git commit -m ${JSON.stringify(message)}`);
+  if (!commitIfChanged(ROOT, file, message)) return; // nothing staged — not a failure
   try { run("git push"); } catch { run("git pull --rebase"); run("git push"); }
 }
 
@@ -1989,7 +2010,7 @@ async function run(opts = {}) {
   return { road, changes, notifications, refreshed, state, scheduledSent, newsPushes, xFirst: xf, pushLog };
 }
 
-module.exports = { fcmMessage, rolloverRoad, X_SEARCH_HANDLES, firebaseDeps, pushGateFor, addToReview, dataVehicles, rolloverVehicles, setLastTerms, applyPrereqs, searchVehicleWords, archiveLaunched, milestones, statusRule, xStatus, applyMediaPicks, loadMediaPicks, pickImage, applyImageCheck, verifyImages, fcmMessage, notificationFor, judgeFeed, verifyFeed, entryDayMs, backfillX, xPostCard, xIdOf, readNextFlight, PREDICT_X_ACCOUNTS, run, parseFeed, applyUpdates, buildPrompt, trustForUrl, cleanLine, lastLoggedFlight, validateRoad, freshRoad, looksRelevant, stripBoilerplate, sortHistory, refreshCheckDates, notificationFor, nineAmLondonDayAfter, titleMatches, vehiclesIn, loggedFlightDate, fmtDay, CHECK_TEXT, LIMITS, SOURCES, X_ACCOUNTS };
+module.exports = { commitIfChanged, hasStagedChanges, fcmMessage, rolloverRoad, X_SEARCH_HANDLES, firebaseDeps, pushGateFor, addToReview, dataVehicles, rolloverVehicles, setLastTerms, applyPrereqs, searchVehicleWords, archiveLaunched, milestones, statusRule, xStatus, applyMediaPicks, loadMediaPicks, pickImage, applyImageCheck, verifyImages, fcmMessage, notificationFor, judgeFeed, verifyFeed, entryDayMs, backfillX, xPostCard, xIdOf, readNextFlight, PREDICT_X_ACCOUNTS, run, parseFeed, applyUpdates, buildPrompt, trustForUrl, cleanLine, lastLoggedFlight, validateRoad, freshRoad, looksRelevant, stripBoilerplate, sortHistory, refreshCheckDates, notificationFor, nineAmLondonDayAfter, titleMatches, vehiclesIn, loggedFlightDate, fmtDay, CHECK_TEXT, LIMITS, SOURCES, X_ACCOUNTS };
 
 if (require.main === module) {
   process.on("exit", () => { console.log(writer.grokCallsLine()); for (const l of writer.grokPurposeLines()) console.log(l); });
