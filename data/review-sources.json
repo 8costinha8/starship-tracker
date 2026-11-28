@@ -2219,7 +2219,18 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T19:30:41.037Z",
       "flight": 16
+    },
+    {
+      "id": "2126775393306968158",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+      "published_utc": "2026-11-28T20:29:01.000Z",
+      "text": "Work continues on Pad 1",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T20:30:36.118Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T19:30:41.037Z"
+  "updated_at": "2026-11-28T20:30:36.118Z"
 }

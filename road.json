@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "28 Nov",
-  "updatedAt": "2026-11-28T17:42:36.644Z",
+  "updatedAt": "2026-11-28T20:30:36.254Z",
   "categories": [
     {
       "id": "cryo",
@@ -122,7 +122,18 @@
             "keep_image": true,
             "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card."
           },
-          "review_source": "@TrackingTheSB"
+          "review_source": "@TrackingTheSB",
+          "cascade": {
+            "first_at": "2026-10-28T05:18:28.000Z",
+            "sources": [
+              {
+                "post_id": "2115312218590126505",
+                "author": "RGVaerialphotos",
+                "tier": 2,
+                "at": "2026-10-28T05:18:28.000Z"
+              }
+            ]
+          }
         },
         {
           "id": "f16-s43-2114757145245671915",
@@ -263,7 +274,18 @@
           },
           "time_known": false,
           "complete": true,
-          "review_source": "NASASpaceFlight.com"
+          "review_source": "NASASpaceFlight.com",
+          "cascade": {
+            "first_at": "2026-10-23T21:17:48.000Z",
+            "sources": [
+              {
+                "post_id": "2113741703119253806",
+                "author": "Blobifie",
+                "tier": 2,
+                "at": "2026-10-23T21:17:48.000Z"
+              }
+            ]
+          }
         },
         {
           "id": "review-2113152244635861491",
@@ -304,6 +326,17 @@
                 "type": "video",
                 "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
                 "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
+              }
+            ]
+          },
+          "cascade": {
+            "first_at": "2026-10-22T06:15:30.000Z",
+            "sources": [
+              {
+                "post_id": "2113350505065836569",
+                "author": "Flight2Starship",
+                "tier": 3,
+                "at": "2026-10-22T06:15:30.000Z"
               }
             ]
           }
@@ -691,8 +724,72 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "progress",
-      "latest": "Pad 2 work has resumed.",
+      "latest": "Work continues on Pad 1.",
       "history": [
+        {
+          "id": "x-2126775393306968158",
+          "date": "28 Nov",
+          "log_date": "28 Nov",
+          "at": "2026-11-28T20:29:01.000Z",
+          "text": "Work continues on Pad 1.",
+          "x_text": "Work continues on Pad 1.",
+          "push_text": "Work continues on Pad 1.",
+          "card_text": "Work continued on Pad 1.",
+          "log_text": "Work continued on Pad 1.",
+          "status_line": "Pad 1 work ongoing.",
+          "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+          "src": "@RGVaerialphotos",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 1",
+          "x_post": {
+            "post_id": "2126775393306968158",
+            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+            "created_at": "2026-11-28T20:29:01.000Z",
+            "text": "Work continues on Pad 1",
+            "author": {
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg",
+                "w": 4096,
+                "h": 2731
+              }
+            ]
+          },
+          "x_posts": [
+            "2126775393306968158"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+            "post_id": "2126775393306968158",
+            "author": "RGVaerialphotos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD1",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD1",
+            "phase": "progress"
+          },
+          "push": {
+            "title": "🏗️ Pad activity · Flight 16",
+            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+            "at": "2026-11-28T20:29:01.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@RGVaerialphotos"
+        },
         {
           "id": "x-2123269690457780726",
           "date": "19 Nov",
@@ -1052,7 +1149,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 2 work has resumed."
+      "log_latest": "Pad 1 work ongoing."
     },
     {
       "id": "faa",
@@ -3111,12 +3208,35 @@
         "beatDate": ""
       },
       {
+        "id": "pill-PAD-pad-f16-r2",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 16,
+        "label": "28 Nov",
+        "text": "Work continues on Pad 1.",
+        "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+        "links": 1,
+        "at": "2026-11-28",
+        "endAt": "2026-11-28",
+        "sources": [
+          {
+            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158"
+          }
+        ],
+        "sourceId": "x-2126775393306968158",
+        "sourceDate": "28 Nov",
+        "cardId": "rtf-pad-pad",
+        "beatId": "x-2126775393306968158",
+        "beatDate": "28 Nov"
+      },
+      {
         "id": "pill-PAD-pad-f16-r1",
         "box": "pad",
         "vehicle": "Pad 2",
         "vehicleId": "PAD",
         "flight": 16,
-        "label": "From 19 Nov",
+        "label": "19 Nov",
         "text": "Pad 2 work has resumed.",
         "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
         "links": 1,
@@ -3197,8 +3317,8 @@
         ],
         "sourceDate": "14 Nov",
         "cardId": "rtf-pad-pad",
-        "beatId": "x-2123269690457780726",
-        "beatDate": "19 Nov"
+        "beatId": "x-2126775393306968158",
+        "beatDate": "28 Nov"
       },
       {
         "id": "pill-B22-pad-f15-r2",
