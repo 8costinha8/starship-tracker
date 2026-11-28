@@ -3546,6 +3546,24 @@
       "gate": "hold passed (1 run)",
       "key": "S46|transport|26 Nov",
       "guard": "G4 (warn): S46 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🏗️ Pad activity · Flight 16",
+      "body": "Work continued on Pad 1.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2126775393306968158",
+      "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+      "at": "2026-11-28T20:29:01.000Z",
+      "sent_at": "2026-11-28T21:01:18.587Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "starship|pad_work|28 Nov",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
