@@ -8,22 +8,22 @@
       "last_ok": "2026-11-28T16:45:20.308Z"
     },
     "check-road": {
-      "at": "2026-11-28T17:45:24.869Z",
-      "status": "ok",
-      "error": null,
-      "consecutive_failures": 0,
+      "at": "2026-11-28T18:30:31.659Z",
+      "status": "failed",
+      "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\"",
+      "consecutive_failures": 1,
       "last_ok": "2026-11-28T17:45:24.869Z"
     }
   },
-  "updated": "2026-11-28T17:45:24.869Z",
-  "status": "ok",
-  "consecutive_failures": 0,
+  "updated": "2026-11-28T18:30:31.659Z",
+  "status": "failed",
+  "consecutive_failures": 1,
   "alert": false,
   "last_error": {
-    "at": "2026-11-14T21:31:42.993Z",
-    "error": "Value for argument \"data\" is not a valid Firestore document. Cannot use \"undefined\" as a Firestore value (found in field \"pendingPush.url\"). If you want to ignore undefined values, enable `ignoreUndefinedProperties`."
+    "at": "2026-11-28T18:30:31.659Z",
+    "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\""
   },
-  "committed_at": "2026-11-28T17:45:24.869Z",
+  "committed_at": "2026-11-28T18:30:31.659Z",
   "render_check": {
     "at": "2026-11-28T06:01:12.936Z",
     "status": "failed",
@@ -44,7 +44,7 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-11-28T12:15:28.996Z",
+    "at": "2026-11-28T18:30:26.324Z",
     "ok": true,
     "error": null,
     "gaps": 0,
