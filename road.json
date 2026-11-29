@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "29 Nov",
-  "updatedAt": "2026-11-29T01:45:25.158Z",
+  "updatedAt": "2026-11-29T06:00:40.284Z",
   "categories": [
     {
       "id": "cryo",
@@ -2379,20 +2379,26 @@
     "https://pbs.twimg.com/amplify_video_thumb/2112035083679043584/img/dw7Zle9xo9YHSp0k.jpg": "images/cache/amplify_video_thumb_2112035083679043584_img_dw7Zle9xo9YHSp0k.jpg",
     "https://pbs.twimg.com/media/HTwdsecaIAAK_9e.jpg": "images/cache/media_HTwdsecaIAAK_9e.jpg",
     "https://pbs.twimg.com/media/HUhjfCvWoAAeQ3A.jpg": "images/cache/media_HUhjfCvWoAAeQ3A.jpg",
-    "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg": "images/cache/media_HXdeREuXIAAswmd.jpg"
+    "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg": "images/cache/media_HXdeREuXIAAswmd.jpg",
+    "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg": "images/cache/media_HYBZR8RXcAAaFs6.jpg",
+    "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg": "images/cache/media_HYPS7fQasAAlzzP.jpg"
   },
   "self_check": {
-    "at": "2026-11-28T06:01:12.936Z",
-    "fixes": 0,
-    "flags": 1,
-    "counts": {},
+    "at": "2026-11-29T06:00:39.482Z",
+    "fixes": 2,
+    "flags": 3,
+    "counts": {
+      "image-cache": 2
+    },
     "judge_calls": 0,
     "flagged": [
-      "[render-tense] Flight Log raptor Booster 23 26 Nov: \"Booster 23 ready with all 33 Raptors.\" has no verb (fragment)"
+      "[render-tense] Road card Cryo tests · Ship 43: \"Back inside Mega Bay 2 after an overnight roll from Massey's.\" has no verb (fragment)",
+      "[render-tense] Road card Raptor engines · Ship 43: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)"
     ],
     "render": {
       "status": "failed",
-      "failures": 1
+      "failures": 3
     }
   },
   "mission_updates": {

@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "date": "2026-11-29T06:00:40.013Z",
+      "type": "render-tense",
+      "item": "Flight Log raptor Ship 43 26 Oct",
+      "values": [
+        "Due to receive all six Raptor 3 engines at Mega Bay 2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-11-29T06:00:40.013Z",
+      "type": "render-tense",
+      "item": "Road card Raptor engines · Ship 43",
+      "values": [
+        "Due to receive all six Raptor 3 engines at Mega Bay 2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Raptor engines · Ship 43: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-11-29T06:00:40.013Z",
+      "type": "render-tense",
+      "item": "Road card Cryo tests · Ship 43",
+      "values": [
+        "Back inside Mega Bay 2 after an overnight roll from Massey's."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Cryo tests · Ship 43: \"Back inside Mega Bay 2 after an overnight roll from Massey's.\" has no verb (fragment)"
+    },
+    {
       "date": "2026-11-28T18:15:29.465Z",
       "type": "summary_long",
       "item": "review-2114673311045353935",

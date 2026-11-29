@@ -25,11 +25,13 @@
   },
   "committed_at": "2026-11-29T06:00:27.412Z",
   "render_check": {
-    "at": "2026-11-28T06:01:12.936Z",
+    "at": "2026-11-29T06:00:39.482Z",
     "status": "failed",
-    "failures": 1,
+    "failures": 3,
     "items": [
-      "[render-tense] Flight Log raptor Booster 23 26 Nov: \"Booster 23 ready with all 33 Raptors.\" has no verb (fragment)"
+      "[render-tense] Road card Cryo tests · Ship 43: \"Back inside Mega Bay 2 after an overnight roll from Massey's.\" has no verb (fragment)",
+      "[render-tense] Road card Raptor engines · Ship 43: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)"
     ]
   },
   "sources": {
