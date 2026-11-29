@@ -186,6 +186,35 @@
     });
     return { rows: out, merged: dropped };
   }
-  return { condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
+  // 8. Pad scope (29 Nov, Bernardo: Page 1 Pad box said "Work continued on Pad 1." on Flight 16). The Pad box's summary and status come
+  //    from the CURRENT flight's pad (road.pad, default "Pad 2") and never from another pad's items. Same rule as app.js rtfCards
+  //    `otherPad` and review-rules detectVehicle: text/hardware that names a pad number which is not this flight's pad is another pad's.
+  //    padScoped(road, cat) is pure (render time, app.js useRoad); fixPadSummary(road, log) writes it (checker, every run).
+  const padName = (road) => String((road && road.pad) || "Pad 2");
+  const padRe = (road) => new RegExp("\\b" + padName(road).replace(/\s+/, "[- ]?") + "\\b", "i");
+  const isOtherPad = (text, road, hardware) => { const t = `${hardware || ""} ${text || ""}`; return /\bpad[- ]?(\d)\b/i.test(t) && !padRe(road).test(t); };
+  function padScoped(road, cat) {
+    if (!cat || cat.id !== "pad") return null;
+    const mine = (cat.history || []).filter((h) => h && h.kind !== "check" && !h.feed_hide && h.trust !== "unconfirmed" && !(Number.isInteger(h.flight) && Number.isInteger(road.flight) && h.flight > road.flight)
+      && !isOtherPad(`${h.text || ""} ${h.card_text || ""}`, road, h.hardware));
+    const newest = mine.slice().sort((a, b) => rowMs(b) - rowMs(a))[0] || null;
+    const bad = (t) => !!t && isOtherPad(t, road);
+    const latest = cat.latest, logLatest = cat.log_latest;
+    const out = { latest, log_latest: logLatest, status: cat.status };
+    if (bad(latest)) out.latest = newest ? String(newest.text || newest.card_text).slice(0, 160) : "Nothing reported yet";
+    if (bad(logLatest)) out.log_latest = newest ? String(newest.status_line || newest.log_text || newest.text || newest.card_text).slice(0, 160) : "Nothing reported yet";
+    // status: In progress only when this flight's pad has an item (a status set by another pad's post is not this box's)
+    if (!newest && (cat.status === "progress") && (bad(latest) || bad(logLatest))) out.status = "none";
+    return out;
+  }
+  function fixPadSummary(road, log) {
+    let changed = false;
+    for (const c of (road && road.categories) || []) {
+      const f = padScoped(road, c); if (!f) continue;
+      for (const k of ["latest", "log_latest", "status"]) if (f[k] !== c[k]) { if (log) log(`pad scope: [pad] ${k} "${String(c[k]).slice(0, 50)}" is another pad's → "${String(f[k]).slice(0, 50)}"`); c[k] = f[k]; changed = true; }
+    }
+    return changed;
+  }
+  return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows };
 });

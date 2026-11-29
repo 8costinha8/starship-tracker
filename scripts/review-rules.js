@@ -2,9 +2,9 @@
    Starts from the LIVE road and treats incoming posts as extra checker-collected sources.
    Never invents a road from fixtures alone. Checks stay in logs/tests, not the UI. */
 (function (root, factory) {
-  if (typeof module === "object" && module.exports) module.exports = factory(require("./sources.js"), require("./cleanup.js"));
-  else root.ReviewRules = factory(root.RoadSources || {}, root.RoadCleanup || {});
-})(typeof self !== "undefined" ? self : this, function (SRC, C) {
+  if (typeof module === "object" && module.exports) module.exports = factory(require("./sources.js"), require("./cleanup.js"), require("./road-rules.js"));
+  else root.ReviewRules = factory(root.RoadSources || {}, root.RoadCleanup || {}, root.RoadRules || {});
+})(typeof self !== "undefined" ? self : this, function (SRC, C, RULES) {
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const T1_HANDLES = new Set(["spacex", "faanews", "nasaspaceflight", "nasa", "spaceflightnow", "spacenews_inc", "spacenews"]);
   const T1_SITES = (SRC && SRC.TIER1_SITES) || ["spacex.com", "faa.gov", "nasaspaceflight.com", "spaceflightnow.com", "spacenews.com"];
@@ -1213,12 +1213,10 @@
     const hw = String(e.hardware || "").replace(/^Booster\s*/i, "B").replace(/^Ship\s*/i, "S");
     if (/^[SB]\d+$/i.test(hw)) return { id: hw.toUpperCase(), name: vName(hw) };
     if (box === "pad") {
-      // 29 Nov (same rule as app.js rtfCards otherPad): another pad's work (e.g. "Work continued on Pad 1.") is not this
-      // flight's pad card, so it never becomes a Pad pill or a pill target. The entry stays in the data.
-      const padName = String(road.pad || "Pad 2");
-      const ours = new RegExp(`\\b${padName.replace(/\s+/, "[- ]?")}\\b`, "i").test(t);
-      if (/\bpad[- ]?(\d)\b/i.test(t) && !ours) return null;
-      return { id: "PAD", name: padName };
+      // 29 Nov: another pad's work (e.g. "Work continued on Pad 1.") is not this flight's pad (road-rules.js isOtherPad, the same rule
+      // as app.js rtfCards otherPad and the Pad box summary): never a Pad pill or a pill target. The entry stays in the data.
+      if (RULES.isOtherPad(t, road)) return null;
+      return { id: "PAD", name: String(road.pad || "Pad 2") };
     }
     if (box === "faa") return { id: "FAA", name: "FAA licence" };
     if (box === "date") return { id: "DATE", name: "Launch date" };
@@ -1264,12 +1262,15 @@
     };
     return items.slice().sort((a, b) => score(b) - score(a) || String(b.iso || "").localeCompare(String(a.iso || "")))[0];
   }
-  function parseEntryDay(h) {
+  // 29 Nov: a day label without a year ("14 Nov") must never go through new Date() (V8 reads it as 2001 → pill `at` 2001-11-10).
+  // Year: the entry's own `at` / `when` (ms), a 4-digit year in its date, else refYear (the road's year, default 2026).
+  function parseEntryDay(h, refYear) {
     if (h.at && ukDate(h.at) && ukDate(h.at).iso) return ukDate(h.at);
-    if (h.date && ukDate(h.date) && ukDate(h.date).iso) return ukDate(h.date);
+    if (h.date && /\b(19|20)\d\d\b/.test(String(h.date)) && ukDate(h.date) && ukDate(h.date).iso) return ukDate(h.date);
     const m = String(h.date || "").match(/(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/i);
     if (m) {
-      const year = /202[5-9]/.test(String(h.at || h.date || "")) ? String(h.at || h.date).match(/202[5-9]/)[0] : "2026";
+      const whenY = Number.isFinite(Number(h.when)) && Number(h.when) > 0 ? new Date(Number(h.when)).getUTCFullYear() : null;
+      const year = (String(h.date || "").match(/\b(20[2-9]\d)\b/) || [])[1] || whenY || refYear || 2026;
       return ukDate(`${year}-${String(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].indexOf(m[2].slice(0,3))+1).padStart(2,"0")}-${String(m[1]).padStart(2,"0")}`);
     }
     return null;
@@ -1422,8 +1423,12 @@
         }
       } else {
         const cat = (road.categories || []).find((c) => c.id === p.box);
-        for (const h of (cat && cat.history) || []) {
+        // 29 Nov: road.categories[].history is the CURRENT flight's data; a past flight's pill (Flight 15 Pad on Flight 16's road) has no
+        // Page 2 beat there, so it keeps its card target instead of borrowing the newest current-flight post (was the Pad 1 post).
+        const pastFlight = p.flight != null && Number.isInteger(road.flight) && Number(p.flight) !== Number(road.flight);
+        for (const h of (pastFlight ? [] : (cat && cat.history) || [])) {
           if (!h || !h.id || !histVehOk(p, h)) continue;
+          if (p.box === "pad" && RULES.isOtherPad(`${h.text || ""} ${h.card_text || ""}`, road, h.hardware)) continue;
           if (p.flight != null && h.flight != null && Number(h.flight) !== Number(p.flight)) continue;
           pool.push({ id: h.id, date: h.date, at: h.at, text: h.text || h.card_text, kind: h.kind });
         }

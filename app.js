@@ -2100,6 +2100,9 @@ const doneToLabel = (t) => String(t || "").replace(/\b(Cryo tests|Raptor engines
 // road.json and the Road to Flight page keep every post). Cards keep _hi = the source entry index for taps.
 const ONE_CARD = ["static", "cryo", "raptor"];
 const logView = (m, road) => { try { return window.RoadCleanup ? window.RoadCleanup.flightLogView(m, road) : m; } catch { return m; } };
+// 29 Nov: the Pad box summary / status come from this flight's pad only (scripts/road-rules.js padScoped); the checker heals road.json the
+// same way (fixPadSummary), this keeps the page right for any road.json still carrying another pad's line.
+const roadPadScoped = (road, c) => { const RR = (typeof window !== "undefined" && window.RoadRules) || (typeof globalThis !== "undefined" && globalThis.RoadRules); const f = RR && RR.padScoped ? RR.padScoped(road, c) : null; return f && (f.latest !== c.latest || f.log_latest !== c.log_latest || f.status !== c.status) ? { ...c, ...f } : c; };
 function useRoad() {
   const [road, setRoad] = React.useState(() => {
     try { const d = JSON.parse(localStorage.getItem(ROAD_CACHE_KEY)) || null; if (d && d.image_cache) IMG_CACHE = d.image_cache; return d; } catch { return null; }
@@ -2119,7 +2122,7 @@ function useRoad() {
   }, []);
   // Raptor engines box shows the custom engine image instead of its data emoji (road.json and push text keep the emoji).
   return React.useMemo(() => (road && Array.isArray(road.categories)
-    ? { ...road, categories: road.categories.map((c) => (isRaptorCat(c) ? { ...c, icon: <CatIcon c={c} /> } : c)) } : road), [road]);
+    ? { ...road, categories: road.categories.map((c) => (isRaptorCat(c) ? { ...c, icon: <CatIcon c={c} /> } : roadPadScoped(road, c))) } : road), [road]);
 }
 
 // 9 Nov: "X feed offline" chip on the Road card. Shown only while check-road's last run recorded the X read failing with

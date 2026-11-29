@@ -7,6 +7,7 @@ function hwKey(hw) { const m = String(hw || "").match(/^\s*(?:Booster\s*|B)(\d+)
 function inScope(road, entry) {
   if (!entry) return false;
   if (Number.isInteger(entry.flight) && Number.isInteger(road.flight) && entry.flight !== road.flight) return false;
+  if (entry.box === "pad" || /^\s*pad\b/i.test(entry.hardware || "")) { if (require("./road-rules.js").isOtherPad([entry.text, entry.log_text, entry.status_line].filter(Boolean).join(" "), road, entry.hardware)) return false; } // 29 Nov: another pad's item never sets a summary
   const mine = new Set(road.vehicles || []);
   if (!mine.size) return true;
   const vs = new Set(named([entry.text, entry.log_text, entry.status_line].filter(Boolean).join(" ")));

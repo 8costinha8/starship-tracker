@@ -1136,10 +1136,12 @@ function applyUpdates(road, items, updates, log, limit) {
     if (trust === "unconfirmed") {
       log(`UNCONFIRMED [${box.id}] ${line} (${it.src}) — added with tag; status/headline left alone${want && want !== box.status ? ` (it suggested ${want})` : ""}`);
     } else {
+      if (box.id === "pad" && require("./road-rules.js").isOtherPad(line, road, entry.hardware)) { want = null; log(`pad scope: "${line.slice(0, 60)}" is another pad's — no status or headline change on [pad]`); } // 29 Nov
       if (statusRule(box, want, it.tier, it.src, log)) { change.to = want; box.status = want; }
       // headline: keep it unless Grok says this supersedes it, the status moved, or it's still the placeholder
       const short = cleanLine(u.short, { fullStop: false });
-      const replace = u.supersedes === true || change.to !== change.from || !box.latest || box.latest === "Nothing reported yet";
+      const otherPadLine = box.id === "pad" && require("./road-rules.js").isOtherPad(line, road, entry.hardware);
+      const replace = !otherPadLine && (u.supersedes === true || change.to !== change.from || !box.latest || box.latest === "Nothing reported yet");
       if (box.status === "complete" && change.to === "complete" && change.from !== "complete") { box.latest = doneLabel(box); change.headline = "replaced"; }
       if (want === "complete" && box.status === "complete") entry.complete = true; // the update that finished the stage (green tint in the app)
       else if (short && replace) { box.latest = short; change.headline = "replaced"; } else change.headline = "kept";
@@ -1466,6 +1468,8 @@ async function run(opts = {}) {
         ask: opts.askXFirst || ((prompt, o) => writer.askJson(prompt, { ...o, log })), log, now: clock(), maxCards: LIMITS.changesPerRun, pushHistory: !gateOn(opts) ? null : pushSync.readLog(notifLogPath).pushes,
         milestone: (v, post) => milestones.recordMilestone(road, { hardware: v.hardware, event: v.event, at: post.created_at, src: post.url }),
         status: (box, s, post, entry) => { // trusted accounts only (all X-first accounts are trusted)
+          const RRpad = require("./road-rules.js");
+          if (box.id === "pad" && RRpad.isOtherPad(entry && (entry.text || entry.log_text), road, entry && entry.hardware)) { log(`STATUS [pad] ignored: another pad's post (this flight's pad is ${road.pad || "Pad 2"})`); return null; } // 29 Nov: Pad box status/summary come from this flight's pad only
           let want = xStatus(box, s); const from = box.status;
           const tier = entry.official ? "official" : "trusted";
           if (want === "complete" && logText.hasVehicleEntries(box, road)) want = logText.rollupStatus(box, road) === "done" ? "done" : "progress"; // a vehicle section is done only when every vehicle completed
@@ -1859,6 +1863,7 @@ async function run(opts = {}) {
   // 4z-review. Default-on review layer (kill switch: REVIEW=off or opts.review === false).
   // Probe first so a quiet run that needs to persist road.review still enters the write path.
   // Applied again after guards (below) so the written road.review cannot be dropped.
+  changed = require("./road-rules.js").fixPadSummary(road, log) || changed; // 29 Nov: Pad box summary/status never from another pad (self-heals a stored "Work continued on Pad 1.")
   { const rv = applyReviewLayer(road, opts, { xf, items, log, clock, save: false, frameFiles, root: opts.roadPath ? path.dirname(roadPath) : ROOT }); if (rv.changed) changed = true; }
 
   // 5. Save, commit, then notify (so the app already has the new card when the push lands)
@@ -1897,6 +1902,7 @@ async function run(opts = {}) {
       for (const u of unlocked) log(`media lock removed (no recorded Bernardo pick): ${u.where} ${u.id} ${u.flags.join("+")}`);
     } catch (e) { log(`pre-publish guards skipped: ${e.message}`); }
     // Regenerate road.review last so earlier guards cannot drop it. Default on; REVIEW=off skips.
+    changed = require("./road-rules.js").fixPadSummary(road, log) || changed;
     { const rv = applyReviewLayer(road, opts, { xf, items, log, clock, save, frameFiles, root: opts.roadPath ? path.dirname(roadPath) : ROOT }); if (rv.changed) changed = true; }
     validateRoad(road);
     mission.validateMission(road);
