@@ -2362,7 +2362,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T09:16:02.471Z",
       "flight": 16
+    },
+    {
+      "id": "2126979482179547450",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2126979482179547450",
+      "published_utc": "2026-11-29T10:00:00.000Z",
+      "text": "65 years ago today, Mercury-Atlas 5 lifted off from LC-14 at Cape Canaveral with Enos the chimpanzee aboard. He became the first chimp to orbit Earth. The flight was planned for three orbits but was cut to two after a faulty roll thruster and a capsule cooling problem. Enos splashed down safely after 3 hours 21 minutes and was recovered by USS Stormes. Enos survived the flight. The flight cleared the way for John Glenn's MA-6 less than three months later.",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T10:01:27.281Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T09:16:02.471Z"
+  "updated_at": "2026-11-29T10:01:27.281Z"
 }
