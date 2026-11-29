@@ -5795,7 +5795,12 @@ const VARIANT_CSS = `
 @media (max-width: 899px) {
   .st { background: #0D111D; }
   .st::before { background: radial-gradient(90% 40% at 50% -6%, rgba(255,106,61,.22) 0%, rgba(255,106,61,0) 70%), radial-gradient(130% 60% at 50% -10%, #1B2238 0%, #0D111D 65%), #0D111D; }
-  .hdr-pill { background: linear-gradient(135deg, #FF6A3D 0%, #F04E6A 100%); border: 0; box-shadow: 0 8px 22px -8px rgba(255,106,61,.7); border-radius: 16px; }
+  /* 29 Nov: contain the red Flight Log / Road pill glow inside the rounded pill
+     (Bernardo: "its glow is overflowing outside the box and looks bad").
+     The previous outer shadow (0 8px 22px -8px rgba(255,106,61,.7)) spilled past the
+     pill and was cut into a hard rectangle by .hdr { overflow: hidden; height: 64px }.
+     Inset glow only — do not use a rectangular clip to hide an outer glow. */
+  .hdr-pill { background: linear-gradient(135deg, #FF6A3D 0%, #F04E6A 100%); border: 0; box-shadow: inset 0 1px 0 rgba(255,255,255,.28), inset 0 0 14px rgba(255,180,140,.35); border-radius: 16px; }
   .hdr-p b { font-size: 15px; font-weight: 800; letter-spacing: -.01em; }
   .hdr-p span { font-size: 11px; font-weight: 700; color: #fff; opacity: calc(.55 + .45 * var(--act)); }
   .round-btn:active { transform: scale(.9) !important; transition: transform .08s !important; }

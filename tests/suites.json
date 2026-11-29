@@ -81,7 +81,8 @@
   "scripts/test-summary-guard.js",
   "scripts/test-road-rules.js",
   "scripts/test-photo-lock.js",
-  "scripts/test-header-press.js"
+  "scripts/test-header-press.js",
+  "scripts/test-hdr-pill-glow.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",
