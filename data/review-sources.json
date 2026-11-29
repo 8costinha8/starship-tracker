@@ -2373,7 +2373,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T10:01:27.281Z",
       "flight": 16
+    },
+    {
+      "id": "2127036212649025975",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127036212649025975",
+      "published_utc": "2026-11-29T13:45:26.000Z",
+      "text": "This morning, NASA, SpaceX, and Northrop Grumman are slated to send a Cygnus XL spacecraft on its way to the International Space Station. Liftoff from pad 40 at Cape Canaveral Space Force Station is set for 10:47 a.m. EST (1547 UTC). Watch live:",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T14:00:31.631Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T10:01:27.281Z"
+  "updated_at": "2026-11-29T14:00:31.631Z"
 }
