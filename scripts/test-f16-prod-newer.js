@@ -8,7 +8,10 @@ const path = require("path");
 const RR = require("./review-rules.js");
 const { appFns } = require("./app-fns-test-helper.js");
 const ROOT = path.join(__dirname, "..");
-const live = JSON.parse(fs.readFileSync(path.join(ROOT, "road.json"), "utf8"));
+// 29 Nov: frozen to a fixture (production road.json at main 9a511a0, 28 Nov 23:2x UK) so live checker commits can't turn
+// this red (it went red on main over the 28 Nov "Work continued on Pad 1." entry). FIXTURE_ROAD=path overrides (e.g. live road.json).
+const FIX = process.env.FIXTURE_ROAD || path.join(ROOT, "tests/fixtures/f16-earlier/road-live-9a511a0.json");
+const live = JSON.parse(fs.readFileSync(FIX, "utf8"));
 const sources = JSON.parse(fs.readFileSync(path.join(ROOT, "tests/fixtures/f16-review/f16-sources.json"), "utf8"));
 const lox = JSON.parse(fs.readFileSync(path.join(ROOT, "tests/fixtures/f16-review/f16-lox-feed-item.json"), "utf8"));
 const snap = JSON.parse(fs.readFileSync(path.join(ROOT, "tests/fixtures/f16-review/preview-snapshot.json"), "utf8"));
@@ -93,10 +96,20 @@ appFns(["rtfCards"], ({ rtfCards }) => {
     if (h.flight && h.flight !== live.flight) continue;
     const named = /\b(?:Booster|Ship)\s+\d{2,3}\b|\bPad\s*\d\b/i.test(h.text + " " + (h.hardware || ""));
     if (!named) continue;
+    // another pad's work (e.g. "Work continued on Pad 1." while Flight 16 uses Pad 2) is not on this flight's Road by rule
+    // (app.js rtfCards otherPad, review-rules detectVehicle); it must stay in the data (checked above), not on a card.
+    const ourPad = new RegExp("\\b" + String(live.pad || "Pad 2").replace(/\s+/, "[- ]?") + "\\b", "i");
+    const hw = h.text + " " + (h.hardware || "");
+    if (/\bpad[- ]?\d\b/i.test(hw) && !ourPad.test(hw) && !/\b(?:Booster|Ship)\s+\d{2,3}\b/i.test(hw)) {
+      check(!cards.some((c) => c.h.url === h.url || ((c.h.updates || []).some((u) => u.url === h.url))), "another pad's entry " + h.id + " (" + h.text.slice(0, 50) + ") is not shown on a Flight 16 card");
+      continue;
+    }
     const hit = cards.some((c) => {
       const t = ((c.h && (c.h.text || c.h.card_text)) || "") + " " + ((c.h && c.h.updates) || []).map((u) => u.text || u.card_text || "").join(" ");
-      const urls = [c.h && c.h.url, c.h && c.h.id, ...((c.h && c.h.updates) || []).map((u) => u.url || u.id)].join(" ");
+      // a row's merged links and the card's covered list count (condenseRows / Option A carry dropped links, never lose them)
+      const urls = [c.h && c.h.url, c.h && c.h.id, ...((c.h && c.h.updates) || []).flatMap((u) => [u.url || u.id, ...(u.merged || []).map((m) => m && m.url)]), ...((c.h && c.h.covered) || []).map((x) => x.url)].join(" ");
       return (h.id && (c.h.id === h.id || String(c.h.beatId || "").includes(h.id) || urls.includes(h.id)))
+        || (h.url && urls.includes(h.url))
         || (h.text && t.includes(h.text.slice(0, 40)));
     });
     check(hit, "newer history " + h.id + " (" + h.cat + " " + h.date + ": " + h.text.slice(0, 70) + ") is on a Page 2 card after review");

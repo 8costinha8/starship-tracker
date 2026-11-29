@@ -53,7 +53,7 @@ for (const fl of flights) {
       moves++; const id = sid(m.post.url), what = `F${fl} ${v} ${m.post.at.slice(0, 16)} "${String(m.post.text).slice(0, 60)}"`;
       const lead = vc.find((c) => sid(c.h.url) === id && !c.h.test_trip);
       check(!lead, `no standalone move card: ${what} leads ${lead && lead.h.id}`);
-      const onCard = vc.some((c) => (c.h.updates || []).some((u) => sid(u.url) === id || (u.merged || []).some((x) => sid(x.url) === id)) || sid(c.h.url) === id);
+      const onCard = vc.some((c) => (c.h.updates || []).some((u) => sid(u.url) === id || (u.merged || []).some((x) => sid(x.url) === id)) || sid(c.h.url) === id || (c.h.covered || []).some((x) => sid(x.url) === id)); // 29 Nov Option A: a raw post behind a review-beat card is kept on that card's `covered` list (link + text), not as a duplicate row
       check(onCard, `the move stays on its test's card: ${what}`);
     }
     const tc = vc.find((c) => c.h.test_trip && c.h.test_trip.start === new Date(t.start).toISOString());

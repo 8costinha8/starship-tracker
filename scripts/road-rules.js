@@ -104,6 +104,88 @@
     }
     return { rows: out.map(({ _k, ...u }) => u).sort((a, b) => rowMs(b) - rowMs(a)), merged };
   }
-  return { PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
+  // 7. condenseRows (29 Nov, Bernardo: "semi synthesized" Earlier updates; every flight, every card). ONE pool of a card's
+  //    Earlier-updates rows (review beats, history, raw updates, single-source rows, in any mix) is condensed ONCE, after
+  //    every row has been added. Two rows are one when they make the same claim (claimKey) on the same card (the caller
+  //    passes one card's rows: one vehicle + one box) and
+  //      - both timed: within the claim's window — CLAIM_WIN.instant 2 h (on stand, test started …), CLAIM_WIN.move 3 days
+  //        (to / from / at a place), CLAIM_WIN.done 36 h (completions), or
+  //      - either is day-only (no clock time): the same UK calendar day,
+  //    or, with no claim class, they read the same words (identical normalised text) within 36 h (same or next UK day).
+  //    Kept row = best source (review beat > NSF > other > single source), then earliest; its own text, link and time stay
+  //    together, and every dropped row's link is carried on the kept row's `merged` list (nothing silently lost).
+  //    PENDING rows, a demoted completing headline (done_row) and a completion record (event_row) are never dropped.
+  //    Output keeps the input order (callers sort for display).
+  const CLAIM_WIN = { instant: MERGE_MS, move: MOVE_MERGE_MS, done: 36 * H, same_text: 36 * H };
+  const ukDayFmt = typeof Intl !== "undefined" ? new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }) : null;
+  const MON3 = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+  const isTimed = (u) => !!(u && u.at && String(u.at).length > 10 && Number.isFinite(Date.parse(u.at)) && u.time_known !== false);
+  // UK calendar day as "MM-DD" (year-agnostic: one card's rows are weeks apart, never a year)
+  function ukDay(u) {
+    if (!u) return null;
+    if (isTimed(u) && ukDayFmt) { const p = ukDayFmt.formatToParts(new Date(u.at)); const g = (t) => (p.find((x) => x.type === t) || {}).value; return `${g("month")}-${g("day")}`; }
+    const iso = String(u.at || "").match(/^\d{4}-(\d\d)-(\d\d)$/);
+    if (iso) return `${iso[1]}-${iso[2]}`;
+    const m = String(u.date || u.log_date || "").match(/(\d{1,2})(?:[–-]\d{1,2})?\s+([A-Za-z]{3})/);
+    if (m && MON3.includes(m[2].toLowerCase())) return `${String(MON3.indexOf(m[2].toLowerCase()) + 1).padStart(2, "0")}-${String(m[1]).padStart(2, "0")}`;
+    return null;
+  }
+  const dayIndex = (d) => { if (!d) return null; const [mm, dd] = d.split("-").map(Number); return Date.UTC(2000, mm - 1, dd) / 864e5; };
+  const textOf = (u) => String((u && (u.card_text || u.text)) || "");
+  const normText = (t) => String(t || "").toLowerCase().replace(/^\d{1,2}(?:[–-]\d{1,2})? [a-z]{3}:\s*/, "").replace(/[^a-z0-9]+/g, " ").trim();
+  // claim class for condensing: actionKey, plus completions in either word order ("Cryo proof testing completed …")
+  function claimKey(u) {
+    const t = textOf(u).toLowerCase();
+    if (/\bcryo\b[^.]*\b(completed|complete|finished|wrapped up|done)\b|\b(completed|finished|wrapped up|done with)\b[^.]*\bcryo\b/.test(t)) return "cryo_done";
+    if (/\bstatic fire\b[^.]*\b(completed|complete|finished|done)\b|\b(completed|finished)\b[^.]*\bstatic fire\b/.test(t)) return "static_done";
+    return actionKey(textOf(u));
+  }
+  const claimWin = (k) => (/_done$/.test(k) ? CLAIM_WIN.done : /^(to|from|at):/.test(k) ? CLAIM_WIN.move : CLAIM_WIN.instant);
+  const NSF_RE = /nasaspaceflight|\bnsf\b/i;
+  const singleSource = (u) => !!(u && (u.single_source || unverified(u) || /^single source$/i.test(String(u.review_source || ""))));
+  // 0 beat (review layer) · 1 NSF · 2 other · 3 single source
+  function sourceRank(u) {
+    if (!u) return 9;
+    if (singleSource(u)) return 3;
+    if (/^beat-/.test(String(u.id || "")) || u.beat === true) return 0;
+    if (NSF_RE.test(`${u.review_source || ""} ${u.handle || ""} ${u.src || ""} ${u.url || ""}`)) return 1;
+    return 2;
+  }
+  const sticky = (u) => !!(u && (u.done_row || u.event_row || PENDING.has(u.id)));
+  function sameClaim(a, b) {
+    if (a === b) return false;
+    const ta = isTimed(a), tb = isTimed(b);
+    const na = normText(textOf(a)), nb = normText(textOf(b));
+    const ka = claimKey(a), kb = claimKey(b);
+    // the same words: one row within the claim's own window (a real repeat days later stays), 36 h when no claim class
+    if (na && na === nb && !ka) {
+      if (!ta || !tb) { const da = dayIndex(ukDay(a)), db = dayIndex(ukDay(b)); return da != null && db != null && Math.abs(da - db) <= 1; }
+      return Math.abs(rowMs(a) - rowMs(b)) <= CLAIM_WIN.same_text;
+    }
+    if (!ka || ka !== kb) return false;
+    if (!ta || !tb) { const da = ukDay(a), db = ukDay(b); return !!da && da === db; }
+    return Math.abs(rowMs(a) - rowMs(b)) <= claimWin(ka);
+  }
+  function condenseRows(rows) {
+    const list = (rows || []).filter(Boolean);
+    const order = list.map((u, i) => ({ u, i })).sort((x, y) => ((sticky(y.u) ? 1 : 0) - (sticky(x.u) ? 1 : 0)) || (sourceRank(x.u) - sourceRank(y.u))
+      || ((isTimed(x.u) ? rowMs(x.u) : Infinity) - (isTimed(y.u) ? rowMs(y.u) : Infinity)) || (x.i - y.i));
+    const groups = [];
+    for (const { u, i } of order) {
+      const g = PENDING.has(u.id) ? null : groups.find((g) => !PENDING.has(g.lead.id) && !(sticky(u) && sticky(g.lead)) && g.rows.some((x) => sameClaim(x, u)));
+      if (g) g.rows.push(u); else groups.push({ lead: u, i, rows: [u] });
+    }
+    const dropped = [];
+    const out = groups.sort((a, b) => a.i - b.i).map((g) => {
+      if (g.rows.length === 1) return g.lead;
+      const extra = g.rows.slice(1).flatMap((x) => [{ url: x.url || "", text: textOf(x), at: x.at || x.date || "" }, ...((x.merged || []).filter((m) => m && typeof m === "object"))]); // a dropped row's own merged links travel too
+      dropped.push(...extra.map((x) => [g.lead.url || textOf(g.lead), x.url || x.text]));
+      const seenUrl = new Set([g.lead.url, ...((g.lead.merged || []).map((m) => (m && m.url) || m))].filter(Boolean));
+      const merged = [...(g.lead.merged || []), ...extra.filter((x) => !x.url || !seenUrl.has(x.url))];
+      return { ...g.lead, merged };
+    });
+    return { rows: out, merged: dropped };
+  }
+  return { condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows };
 });

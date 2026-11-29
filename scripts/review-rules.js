@@ -1212,7 +1212,14 @@
     }
     const hw = String(e.hardware || "").replace(/^Booster\s*/i, "B").replace(/^Ship\s*/i, "S");
     if (/^[SB]\d+$/i.test(hw)) return { id: hw.toUpperCase(), name: vName(hw) };
-    if (box === "pad") return { id: "PAD", name: road.pad || "Pad 2" };
+    if (box === "pad") {
+      // 29 Nov (same rule as app.js rtfCards otherPad): another pad's work (e.g. "Work continued on Pad 1.") is not this
+      // flight's pad card, so it never becomes a Pad pill or a pill target. The entry stays in the data.
+      const padName = String(road.pad || "Pad 2");
+      const ours = new RegExp(`\\b${padName.replace(/\s+/, "[- ]?")}\\b`, "i").test(t);
+      if (/\bpad[- ]?(\d)\b/i.test(t) && !ours) return null;
+      return { id: "PAD", name: padName };
+    }
     if (box === "faa") return { id: "FAA", name: "FAA licence" };
     if (box === "date") return { id: "DATE", name: "Launch date" };
     return null;

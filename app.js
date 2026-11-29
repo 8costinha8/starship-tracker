@@ -489,7 +489,7 @@ const fmtDay = (s) => normDay(s);
 const entryDate = (h) => { const iso = h && (h.publishedAt || h.at || (/^\d{1,2} [A-Z][a-z]{2}$/.test(normDay(h.date) || "") && postIdOf(h) && sfIso(postIdOf(h)))); return iso && Number.isFinite(Date.parse(iso)) ? ukStamp(iso, false) : fmtDay(h && h.date); }; // single day only, never a clock time
 // No public source names in the UI: @handles stay, outlet names are removed.
 const SRC_NAMES = /\s*(?:\(|\b)(?:per|via|from|according to)?\s*(?:NASASpaceflight(?:\.com)?|NSF|Spaceflight Now|SpaceNews|Teslarati|Next ?Spaceflight|LL2|Launch Library 2?|Spaceflight News API|LabPadre|Ars Technica|Space\.com)\b(?:\s*[-–]\s*NASASpaceflight\.com)?\)?/gi;
-const scrub = (s) => typeof s !== "string" ? s : doneToLabel(s).replace(/\((?=\s*(?:per|via|from|according to)?\s*(?:NASASpaceflight(?:\.com)?|NSF|Spaceflight Now|SpaceNews|Teslarati|Next ?Spaceflight|LL2|Launch Library 2?|Spaceflight News API|LabPadre|Ars Technica|Space\.com)\b(?:\s+(?:reports?|reported|says|said))?\s*,\s*\d)[^,]*,\s*/gi, "(").replace(SRC_NAMES, "").replace(/\(\s*(unofficial|secondary|estimate)\s*\)/gi, "($1)").replace(/\s*·\s*(?=·|$)/g, "").replace(/^\s*·\s*/, "").replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])(?=\s|$)/g, "$1").replace(/([.!?])\.+$/, "$1").trim();
+const scrub = (s) => { if (typeof s !== "string") return s; const t = doneToLabel(s).replace(/\((?=\s*(?:per|via|from|according to)?\s*(?:NASASpaceflight(?:\.com)?|NSF|Spaceflight Now|SpaceNews|Teslarati|Next ?Spaceflight|LL2|Launch Library 2?|Spaceflight News API|LabPadre|Ars Technica|Space\.com)\b(?:\s+(?:reports?|reported|says|said))?\s*,\s*\d)[^,]*,\s*/gi, "(").replace(SRC_NAMES, "").replace(/\(\s*(unofficial|secondary|estimate)\s*\)/gi, "($1)").replace(/\s*·\s*(?=·|$)/g, "").replace(/^\s*·\s*/, "").replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])(?=\s|$)/g, "$1").replace(/([.!?])\.+$/, "$1").trim().replace(/[,;:]\s*([.!?])(?=\s|$)/g, "$1"); /* 29 Nov: never leave an orphan verb (or a dangling ",." from "…, per NSF.") where an outlet name was removed ("NSF reports two tests" → "Two tests", never "Massey's. reports two"); an orphan already in the source text is left alone */ const ORPH = /(^|[.!?]\s+)(?:reports?|reported|said|says)\b/i; if (!ORPH.test(t) || ORPH.test(s)) return t; return t.replace(/(^|[.!?]\s+)(?:reports?|reported|said|says)(?:\s+that)?\s+([a-z0-9])/gi, (m, p, c) => p + c.toUpperCase()).replace(/(^|[.!?]\s+)(?:reports?|reported|said|says)\s*([.!?]|$)/gi, "$1").replace(/\s*\b(?:per|via|according to)\s*([.!?]?)$/i, "$1").replace(/\s{2,}/g, " ").trim(); };
 const uiSrc = (s) => { if (typeof s !== "string" || !s) return ""; if (/^@\w+$/.test(s.trim())) return s.trim(); const t = scrub(s).replace(/^(estimate|\(unofficial\)|\(secondary\)|\(estimate\))$/i, ""); return /^(FAA|SpaceX)\b/.test(t) ? t.replace(/\s+via\s*$/i, "") : ""; };
 // For the next-flight card specifically: local launch time and date together,
 // in the UK's own timezone (auto-adjusts BST/GMT), so there's no ambiguity.
@@ -2364,11 +2364,15 @@ function decorateFlogItem(m, flog, road, heroNet, heroFlight, now) {
 // 15 Nov (Tusk v2): each vehicle card also shows its Page 2 card's picture (same src via localImg, same crop), condensed;
 // Page 2's placeholder picture is not a photo, so it never shows here. Past Road boxes do the same with their summary photo.
 const ROAD_BOX_IDS = ["cryo", "raptor", "static", "pad", "faa", "date"];
+// 29 Nov: one Earlier-updates row text for Page 1 and Page 2 (RtfBuildUp): review-layer and single-source rows keep their own
+// words (never scrubbed; single-source beats carry review_source "Single source"), other rows are scrubbed; "Single source" for any unverified / unconfirmed / single-source row.
+const rowSingle = (u) => !!(u && (u.single_source || u.trust === "unconfirmed" || u.unverified === true));
+const rtfRowText = (u) => String((u && u.review_source) ? cardT(u) : scrub(cardT(u))).replace(/^\d{1,2}(?:[–-]\d{1,2})? [A-Z][a-z]{2}:\s*/, "");
 const parityText = (h) => scrub(String((h && (h.card_text || h.x_text || h.text)) || ""));
 function parityEarlier(h) {
   if (String(h.id || "").startsWith("rtf-")) // RtfBuildUp
     return earlierNewestFirst(h.updates)
-      .map((u) => { const iso = upIso(u); return { date: iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : fmtDay(u.date), text: scrub(cardT(u)).replace(/^\d{1,2}(?:[–-]\d{1,2})? [A-Z][a-z]{2}:\s*/, "") }; });
+      .map((u) => { const iso = upIso(u); return { date: iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : fmtDay(u.date), text: rtfRowText(u), single: rowSingle(u) }; }); // same words as RtfBuildUp (29 Nov: review rows unscrubbed)
   return roadUpdates(h).map(({ u, when }) => ({ date: when || entryDate(u), text: scrub(cardT(u)) })); // FeedBuildUp
 }
 function roadBoxEntries(road, rows) {
@@ -2530,7 +2534,7 @@ function ParityCard({ e, onTap, open }) {
       {e.image && <BoxPhoto src={e.image} crop={e.crop} />}
       {e.earlier.length > 0 && <details className="buildup" onClick={(k) => k.stopPropagation()}>
         <summary>Earlier updates</summary>
-        <ul>{e.earlier.map((u, i) => <li key={i} className="bu-plain"><div className="bu-top"><span className="bu-date">{u.date}</span></div><div className="bu-text">{u.text}</div></li>)}</ul>
+        <ul>{e.earlier.map((u, i) => <li key={i} className="bu-plain"><div className="bu-top"><span className="bu-date">{u.date}</span></div><div className="bu-text">{u.text}{u.single ? <>{" "}<span className="rev-src">Single source</span></> : null}</div></li>)}</ul>
       </details>}
     </div>
   );
@@ -3797,8 +3801,8 @@ function RtfBuildUp({ h }) {
       <summary>Earlier updates</summary>
       <ul>{rows.map((u, i) => {
       const iso = upIso(u);
-      const single = !!(u.single_source || u.trust === "unconfirmed");
-      const body = <><div className="bu-top"><span className="bu-date">{iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : fmtDay(u.date)}</span></div><div className="bu-text">{(u.review_source || single ? cardT(u) : scrub(cardT(u))).replace(/^\d{1,2}(?:[–-]\d{1,2})? [A-Z][a-z]{2}:\s*/, "")}{single ? <>{" "}<span className="rev-src">Single source</span></> : null}</div></>;
+      const single = rowSingle(u);
+      const body = <><div className="bu-top"><span className="bu-date">{iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : fmtDay(u.date)}</span></div><div className="bu-text">{rtfRowText(u)}{single ? <>{" "}<span className="rev-src">Single source</span></> : null}</div></>;
       const rowId = u.id ? `post-${h.id}__${u.id}` : undefined;
       return extOf(u) ? <li key={u.id || i} id={rowId} className="bu-pill bu-ext" data-beat={u.id || undefined} data-entry={u.id || undefined} data-date={u.date || undefined}><a href={extOf(u)} target="_blank" rel="noopener noreferrer" aria-label={`${u.text} — ${rtfLinkText(u.url).toLowerCase()}${rtfHandle(u) ? " (" + rtfHandle(u) + ")" : ""}`} onClick={stop}>{body}</a></li>
         : <li key={u.id || i} id={rowId} className="bu-pill bu-nolink" data-beat={u.id || undefined} data-entry={u.id || undefined} data-date={u.date || undefined}>{body}</li>;
@@ -4095,29 +4099,36 @@ function rtfCards(road) {
       add({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), src: h.src, review_source: "Single source", single_source: true, trust: "unconfirmed", handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
     }
     rows.sort(byNew);
-    // Review beats lead cryo/raptor; leftover production history (test-site trips,
-    // moves) stays as Earlier updates so nothing is lost and a move never leads.
-    // Only attach extras that are strictly older than the headline (date-only
-    // headlines cannot carry timed rows — Page 2 ordering treats missing cardIso as 0).
-    if (usedReviewBeats) {
-      const headT = Date.parse(cardIso(main) || "") || 0;
-      const headUrl = main.url || urlOf(main);
-      if (headT) {
-        for (const h of (bucket[cid + "|" + v] || [])) {
-          const at = cardIso(h) || h.at;
-          const t = Date.parse(at || "") || 0;
-          const url = h.url || urlOf(h);
-          if ((!url || url !== headUrl) && t && t < headT) add({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at, date: h.date, url, src: h.src, handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null), test_trip: h.test_trip });
-          for (const u of h.updates || []) {
-            if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue;
-            const ut = Date.parse(u.at || "") || 0;
-            const uv = rtfVeh(u.text, road);
-            if (ut && ut < headT && (v === "pad" ? !otherVehOnly(u.text, road) : uv.length ? uv.includes(v) : !otherVehOnly(u.text, road))) add({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, event_row: u.event_row, ...(u.merged ? { merged: u.merged } : {}), phase: u.phase, handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) });
-          }
-        }
-        rows.sort(byNew);
+    // 29 Nov (Bernardo 28 Nov 23:40, "semi synthesized"; every flight, every card): ONE pool of Earlier updates, condensed ONCE
+    // here after every row is in (scripts/road-rules.js condenseRows #7). Nothing is added after this line.
+    // Option A: a card that uses review beats shows the beats only. The raw history / raw updates[] posts behind those beats are
+    // not re-added (c1c95b6 re-added them after mergeRows, so the same claim showed 2-3 times); they stay in road.json and their
+    // links stay on the beats' sources. Cards without beats (pad, static, other flights) keep their raw rows, condensed.
+    // Nothing silently lost: each raw post behind a beat card is folded into the beat that makes the same claim (its link joins
+    // that row's `merged`), or else is listed on the card's `covered` (link + text + time), never as an extra row.
+    const covered = [];
+    const RRc = (globalThis.RoadRules || null);
+    if (usedReviewBeats && RRc && RRc.condenseRows) {
+      const headUrl = main.url || urlOf(main), shown = new Set([headUrl, ...rows.map((u) => u.url)].filter(Boolean));
+      const raw = [];
+      const rawRow = (o) => { if (!o.text || (o.url && shown.has(o.url))) return; shown.add(o.url); raw.push({ ...o, _raw: true }); };
+      for (const h of (bucket[cid + "|" + v] || [])) {
+        rawRow({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), src: h.src, review_source: h.review_source, unverified: RRc.unverified(h), handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (String(h.src || "").startsWith("@") ? h.src : null) });
+        for (const u of h.updates || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) rawRow({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, ...(u.merged ? { merged: u.merged } : {}), unverified: RRc.unverified(u), handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
       }
+      // the headline takes part as a row so a raw post of the headline's claim folds into it (it is never displayed as a row)
+      const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: headUrl, review_source: main.review_source || "beat", beat: true, _head: true };
+      const folded = RRc.condenseRows([headRow, ...rows, ...raw]).rows;
+      const keep = [];
+      for (const u of folded) {
+        const { _raw, _head, ...row } = u;
+        if (_head) { for (const m of u.merged || []) covered.push({ ...m, by: main.id || "headline" }); continue; }
+        if (_raw) { covered.push({ url: row.url || "", text: cardT(row), at: row.at || row.date || "", by: null }, ...(row.merged || []).map((m) => ({ ...m, by: null }))); continue; }
+        keep.push(row);
+      }
+      rows.splice(0, rows.length, ...keep);
     }
+    if (RRc && RRc.condenseRows) { const cr = RRc.condenseRows(rows); rows.splice(0, rows.length, ...cr.rows); rows.sort(byNew); }
     const own = headlineOwn(main);
     // 24 Nov: Bernardo's manual pick is the card's picture even when the photo is from another post: photo, credit and
     // View on X stay on that photo's post; the headline post stays on the second credit line (two-link layout). Never a placeholder.
@@ -4129,7 +4140,7 @@ function rtfCards(road) {
     const face = (face0.pic || !def) ? face0 : { pic: { ...def, type: "photo" }, fallback: true, ev: own, date: null };
     const pic = face.pic;
     const srcBeat = own.beatId || (own.id && !String(own.id).startsWith("rtf-") ? own.id : null);
-    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" } };
+    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" } };
     // picture, credit and View on X: headline post if it has a photo, else the newest earlier
     // same-vehicle/section photo (that photo's post only). Headline post stays reachable via RtfCredit.
     if (pic) h.media_override = { image: pic.image, type: pic.type, post_url: pic.post_url, author: String(pic.author || "").replace(/^@/, ""), keep_image: !!(pic.manual || (own.media_override && own.media_override.keep_image) || (face.ev && face.ev.media_override && face.ev.media_override.keep_image)), credit_only: false, fallback: !!face.fallback, default_photo: !!(pic.default_photo || (own.media_override && own.media_override.default_photo) || isDefaultPhoto(pic) || isDefaultPhoto(own && own.media_override)), photo_date: face.date || undefined, crop: pic.crop };
