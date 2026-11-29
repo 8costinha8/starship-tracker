@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "28 Nov",
-  "updatedAt": "2026-11-28T21:15:25.530Z",
+  "updated": "29 Nov",
+  "updatedAt": "2026-11-29T01:45:25.158Z",
   "categories": [
     {
       "id": "cryo",
@@ -724,7 +724,7 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "progress",
-      "latest": "Work continued on Pad 1.",
+      "latest": "Pad 2 work has resumed.",
       "history": [
         {
           "id": "x-2126775393306968158",
@@ -1151,7 +1151,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 1 work ongoing."
+      "log_latest": "Pad 2 repairs underway."
     },
     {
       "id": "faa",
@@ -2993,6 +2993,28 @@
         "beatDate": "9 Oct"
       },
       {
+        "id": "pill-B22-cryo-f15-r1",
+        "box": "cryo",
+        "vehicle": "Booster 22",
+        "vehicleId": "B22",
+        "flight": 15,
+        "label": "Round 1 · 10 Sep",
+        "text": "Booster 22 completed its first full cryo test.",
+        "url": "https://x.com/Blobifie/status/2097943705911193755",
+        "links": 1,
+        "at": "2026-09-10",
+        "endAt": "2026-09-10",
+        "sources": [
+          {
+            "url": "https://x.com/Blobifie/status/2097943705911193755"
+          }
+        ],
+        "sourceDate": "10 Sep",
+        "cardId": "rtf-cryo-B22",
+        "beatId": "rtf-cryo-B22",
+        "beatDate": ""
+      },
+      {
         "id": "pill-S42-cryo-r1",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -3166,28 +3188,6 @@
         "beatDate": "6 Sep"
       },
       {
-        "id": "pill-B22-cryo-f15-r1",
-        "box": "cryo",
-        "vehicle": "Booster 22",
-        "vehicleId": "B22",
-        "flight": 15,
-        "label": "Round 1 · 10 Sep",
-        "text": "Booster 22 completed its first full cryo test.",
-        "url": "https://x.com/Blobifie/status/2097943705911193755",
-        "links": 1,
-        "at": "2001-09-10",
-        "endAt": "2001-09-10",
-        "sources": [
-          {
-            "url": "https://x.com/Blobifie/status/2097943705911193755"
-          }
-        ],
-        "sourceDate": "10 Sep",
-        "cardId": "rtf-cryo-B22",
-        "beatId": "rtf-cryo-B22",
-        "beatDate": ""
-      },
-      {
         "id": "pill-FAA-faa-f15-r2",
         "box": "faa",
         "vehicle": "FAA licence",
@@ -3197,8 +3197,8 @@
         "text": "FAA approval has arrived for Starship Flight 15.",
         "url": "https://x.com/NASASpaceflight/status/2121317448477728883",
         "links": 1,
-        "at": "2001-11-13",
-        "endAt": "2001-11-13",
+        "at": "2026-11-13",
+        "endAt": "2026-11-13",
         "sources": [
           {
             "url": "https://x.com/NASASpaceflight/status/2121317448477728883"
@@ -3210,35 +3210,12 @@
         "beatDate": ""
       },
       {
-        "id": "pill-PAD-pad-f16-r2",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 16,
-        "label": "28 Nov",
-        "text": "Work continued on Pad 1.",
-        "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-        "links": 1,
-        "at": "2026-11-28",
-        "endAt": "2026-11-28",
-        "sources": [
-          {
-            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158"
-          }
-        ],
-        "sourceId": "x-2126775393306968158",
-        "sourceDate": "28 Nov",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2126775393306968158",
-        "beatDate": "28 Nov"
-      },
-      {
         "id": "pill-PAD-pad-f16-r1",
         "box": "pad",
         "vehicle": "Pad 2",
         "vehicleId": "PAD",
         "flight": 16,
-        "label": "19 Nov",
+        "label": "From 19 Nov",
         "text": "Pad 2 work has resumed.",
         "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
         "links": 1,
@@ -3254,6 +3231,72 @@
         "cardId": "rtf-pad-pad",
         "beatId": "x-2123269690457780726",
         "beatDate": "19 Nov"
+      },
+      {
+        "id": "pill-S42-pad-f15-r1",
+        "box": "pad",
+        "vehicle": "Ship 42",
+        "vehicleId": "S42",
+        "flight": 15,
+        "label": "11–14 Nov",
+        "text": "Ship 42 stacked on Booster 22 at Pad 2.",
+        "url": "https://x.com/efraser77/status/2121005568722964862",
+        "links": 1,
+        "at": "2026-11-11",
+        "endAt": "2026-11-14",
+        "sources": [
+          {
+            "url": "https://x.com/efraser77/status/2121005568722964862"
+          }
+        ],
+        "sourceDate": "12 Nov",
+        "cardId": "rtf-pad-S42",
+        "beatId": "rtf-pad-S42",
+        "beatDate": ""
+      },
+      {
+        "id": "pill-PAD-pad-f15-r1",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 15,
+        "label": "13–14 Nov",
+        "text": "Pad 2 chopsticks raised back after inspection.",
+        "url": "https://x.com/LabPadre/status/2121493937852473798",
+        "links": 1,
+        "at": "2026-11-13",
+        "endAt": "2026-11-14",
+        "sources": [
+          {
+            "url": "https://x.com/LabPadre/status/2121493937852473798"
+          }
+        ],
+        "sourceDate": "14 Nov",
+        "cardId": "rtf-pad-pad",
+        "beatId": "rtf-pad-pad",
+        "beatDate": ""
+      },
+      {
+        "id": "pill-B22-pad-f15-r2",
+        "box": "pad",
+        "vehicle": "Booster 22",
+        "vehicleId": "B22",
+        "flight": 15,
+        "label": "9–10 Nov",
+        "text": "Booster 22 lifted to the top of the tower.",
+        "url": "https://x.com/CSI_Starbase/status/2120046271859921250",
+        "links": 1,
+        "at": "2026-11-09",
+        "endAt": "2026-11-10",
+        "sources": [
+          {
+            "url": "https://x.com/CSI_Starbase/status/2120046271859921250"
+          }
+        ],
+        "sourceDate": "10 Nov",
+        "cardId": "rtf-pad-B22",
+        "beatId": "rtf-pad-B22",
+        "beatDate": ""
       },
       {
         "id": "pill-S43-pad-f16-r1",
@@ -3279,72 +3322,6 @@
         "beatDate": "27 Oct"
       },
       {
-        "id": "pill-S42-pad-f15-r1",
-        "box": "pad",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "label": "11–14 Nov",
-        "text": "Ship 42 stacked on Booster 22 at Pad 2.",
-        "url": "https://x.com/efraser77/status/2121005568722964862",
-        "links": 1,
-        "at": "2001-11-11",
-        "endAt": "2001-11-14",
-        "sources": [
-          {
-            "url": "https://x.com/efraser77/status/2121005568722964862"
-          }
-        ],
-        "sourceDate": "12 Nov",
-        "cardId": "rtf-pad-S42",
-        "beatId": "rtf-pad-S42",
-        "beatDate": ""
-      },
-      {
-        "id": "pill-PAD-pad-f15-r1",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 15,
-        "label": "10–14 Nov",
-        "text": "Pad 2 chopsticks raised back after inspection.",
-        "url": "https://x.com/LabPadre/status/2121493937852473798",
-        "links": 1,
-        "at": "2001-11-10",
-        "endAt": "2001-11-14",
-        "sources": [
-          {
-            "url": "https://x.com/LabPadre/status/2121493937852473798"
-          }
-        ],
-        "sourceDate": "14 Nov",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2126775393306968158",
-        "beatDate": "28 Nov"
-      },
-      {
-        "id": "pill-B22-pad-f15-r2",
-        "box": "pad",
-        "vehicle": "Booster 22",
-        "vehicleId": "B22",
-        "flight": 15,
-        "label": "9–10 Nov",
-        "text": "Booster 22 lifted to the top of the tower.",
-        "url": "https://x.com/CSI_Starbase/status/2120046271859921250",
-        "links": 1,
-        "at": "2001-11-09",
-        "endAt": "2001-11-10",
-        "sources": [
-          {
-            "url": "https://x.com/CSI_Starbase/status/2120046271859921250"
-          }
-        ],
-        "sourceDate": "10 Nov",
-        "cardId": "rtf-pad-B22",
-        "beatId": "rtf-pad-B22",
-        "beatDate": ""
-      },
-      {
         "id": "pill-B22-pad-f15-r1",
         "box": "pad",
         "vehicle": "Booster 22",
@@ -3354,8 +3331,8 @@
         "text": "Booster 22 was lifted to catch height on the launch mount.",
         "url": "https://x.com/RGVaerialphotos/status/2114578590792859900",
         "links": 1,
-        "at": "2001-10-24",
-        "endAt": "2001-10-26",
+        "at": "2026-10-24",
+        "endAt": "2026-10-26",
         "sources": [
           {
             "url": "https://x.com/RGVaerialphotos/status/2114578590792859900"
@@ -3390,6 +3367,28 @@
         "cardId": "rtf-raptor-S43",
         "beatId": "beat-2114673311045353935",
         "beatDate": "26 Oct"
+      },
+      {
+        "id": "pill-B22-raptor-f15-r1",
+        "box": "raptor",
+        "vehicle": "Booster 22",
+        "vehicleId": "B22",
+        "flight": 15,
+        "label": "Round 1 · 24 Oct",
+        "text": "Booster 22's Raptors were all in before its rollout.",
+        "url": "https://x.com/SpaceX/status/2114444137067844004",
+        "links": 1,
+        "at": "2026-10-24",
+        "endAt": "2026-10-24",
+        "sources": [
+          {
+            "url": "https://x.com/SpaceX/status/2114444137067844004"
+          }
+        ],
+        "sourceDate": "24 Oct",
+        "cardId": "rtf-raptor-B22",
+        "beatId": "rtf-raptor-B22",
+        "beatDate": ""
       },
       {
         "id": "pill-B23-raptor-r1",
@@ -3438,28 +3437,6 @@
         "beatDate": "18 Oct"
       },
       {
-        "id": "pill-B22-raptor-f15-r1",
-        "box": "raptor",
-        "vehicle": "Booster 22",
-        "vehicleId": "B22",
-        "flight": 15,
-        "label": "Round 1 · 24 Oct",
-        "text": "Booster 22's Raptors were all in before its rollout.",
-        "url": "https://x.com/SpaceX/status/2114444137067844004",
-        "links": 1,
-        "at": "2001-10-24",
-        "endAt": "2001-10-24",
-        "sources": [
-          {
-            "url": "https://x.com/SpaceX/status/2114444137067844004"
-          }
-        ],
-        "sourceDate": "24 Oct",
-        "cardId": "rtf-raptor-B22",
-        "beatId": "rtf-raptor-B22",
-        "beatDate": ""
-      },
-      {
         "id": "pill-S42-raptor-f15-r3",
         "box": "raptor",
         "vehicle": "Ship 42",
@@ -3469,8 +3446,8 @@
         "text": "Ship 42's Raptor engines are reportedly being reinstalled.",
         "url": "https://www.youtube.com/watch?v=t9iGVxSx0aw",
         "links": 1,
-        "at": "2001-10-14",
-        "endAt": "2001-10-14",
+        "at": "2026-10-14",
+        "endAt": "2026-10-14",
         "sources": [
           {
             "url": "https://www.youtube.com/watch?v=t9iGVxSx0aw"
@@ -3491,8 +3468,8 @@
         "text": "Five Raptor 3s were removed from Ship 42.",
         "url": "https://x.com/LabPadre/status/2105350891859501311",
         "links": 1,
-        "at": "2001-09-30",
-        "endAt": "2001-09-30",
+        "at": "2026-09-30",
+        "endAt": "2026-09-30",
         "sources": [
           {
             "url": "https://x.com/LabPadre/status/2105350891859501311"
@@ -3513,8 +3490,8 @@
         "text": "Ship 42 headed back for its six Raptors.",
         "url": "https://x.com/NASASpaceflight/status/2098104487428694216",
         "links": 1,
-        "at": "2001-09-10",
-        "endAt": "2001-09-10",
+        "at": "2026-09-10",
+        "endAt": "2026-09-10",
         "sources": [
           {
             "url": "https://x.com/NASASpaceflight/status/2098104487428694216"
@@ -3558,8 +3535,8 @@
         "text": "Ship 42 completed both its single- and six-engine static fire tests at Massey's.",
         "url": "https://x.com/NASASpaceflight/status/2115231900961005856",
         "links": 1,
-        "at": "2001-10-26",
-        "endAt": "2001-10-29",
+        "at": "2026-10-26",
+        "endAt": "2026-10-29",
         "sources": [
           {
             "url": "https://x.com/NASASpaceflight/status/2115231900961005856"
@@ -3580,8 +3557,8 @@
         "text": "Booster 22 conducted a static fire test on Pad 2.",
         "url": "https://x.com/NASASpaceflight/status/2114347288739098706",
         "links": 1,
-        "at": "2001-10-24",
-        "endAt": "2001-10-26",
+        "at": "2026-10-24",
+        "endAt": "2026-10-26",
         "sources": [
           {
             "url": "https://x.com/NASASpaceflight/status/2114347288739098706"
