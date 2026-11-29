@@ -2549,7 +2549,62 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T16:00:33.981Z",
       "flight": 16
+    },
+    {
+      "id": "2127071344093474829",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127071344093474829",
+      "published_utc": "2026-11-29T16:05:02.000Z",
+      "text": "Deployment of the Northrop Grumman Cygnus spacecraft from the SpaceX Falcon 9 rocket upper stage is confirmed. Read more about the mission: https://t.co/Sx6SAmG6mm",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:15:43.000Z",
+      "flight": 16
+    },
+    {
+      "id": "2127071288443244762",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127071288443244762",
+      "published_utc": "2026-11-29T16:04:48.000Z",
+      "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:15:43.000Z",
+      "flight": 16
+    },
+    {
+      "id": "2127070858870993164",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127070858870993164",
+      "published_utc": "2026-11-29T16:03:06.000Z",
+      "text": "Cygnus NG-25 S/C Sep. Heading to the ISS. https://t.co/JazNNJ0uAA",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:15:43.000Z",
+      "flight": 16
+    },
+    {
+      "id": "2127070839904628865",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127070839904628865",
+      "published_utc": "2026-11-29T16:03:01.000Z",
+      "text": "BYEEE CYGNUS!!! 👋👋👋",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:15:43.000Z",
+      "flight": 16
+    },
+    {
+      "id": "2127070510244597902",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127070510244597902",
+      "published_utc": "2026-11-29T16:01:43.000Z",
+      "text": "Meet our finalists for EMERGING SPACE COMPANY, and register to join us on Tuesday at the 2026 Icon Awards in Washington, D.C. as we announce all our winners. Register now: https://t.co/QJtlfx15zZ",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:15:43.000Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T16:00:33.981Z"
+  "updated_at": "2026-11-29T16:15:43.000Z"
 }
