@@ -2318,7 +2318,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T01:30:39.762Z",
       "flight": 16
+    },
+    {
+      "id": "2126855963940634635",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2126855963940634635",
+      "published_utc": "2026-11-29T01:49:11.000Z",
+      "text": "SpaceX scrubbed its planned launch of the USSF-380 mission from Vandenberg Space Force Base. It's now targeting launch on Sunday, Nov. 29, during a window opening at 6:26 p.m. PST / 9:26 p.m. EST (0226 UTC on Nov. 30). Background:",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T02:00:37.752Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T01:30:39.762Z"
+  "updated_at": "2026-11-29T02:00:37.752Z"
 }
