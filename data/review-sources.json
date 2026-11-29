@@ -2351,7 +2351,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T07:00:49.247Z",
       "flight": 16
+    },
+    {
+      "id": "2126965267834232855",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2126965267834232855",
+      "published_utc": "2026-11-29T09:03:31.000Z",
+      "text": "Starship Launching less times in 2026 than it did in 2025 despite 2025 having 3 failed launches and its test site being nuked. Ariane 6 launched 50% more than starship did in 2026 after people were genuinely saying starship would launch 25 times in 2025. https://t.co/odBcWevs5w",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T09:16:02.471Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T07:00:49.247Z"
+  "updated_at": "2026-11-29T09:16:02.471Z"
 }
