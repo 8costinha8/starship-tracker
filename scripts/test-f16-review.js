@@ -36,8 +36,8 @@ check(!/all 33 Raptors/.test(allText) && !/so all 33 Raptors are installed/.test
 const flogText = JSON.stringify(flog.boxes ? flog.boxes(road) : flog);
 check(!/ready with all 33 Raptors/.test(flogText), "2: flight log does not invent 'ready with all 33 Raptors'");
 const rap = b23Raptor[0];
-check(rap && /18 Oct/.test(rap.label) && /under way since 18 Oct/i.test(rap.text),
-  "3: B23 raptor pill: From 18 Oct, engine installation under way since 18 Oct (got " + (rap && rap.label + " | " + rap.text) + ")");
+check(rap && /30 Oct/.test(rap.label) && /under way since 30 Oct/i.test(rap.text) && !/since 18 Oct/i.test(rap.text),
+  "3: B23 raptor pill: From 30 Oct (last back at Mega Bay from latest cryo), not 18 Oct (got " + (rap && rap.label + " | " + rap.text) + ")");
 const b18 = b23Beats.find((b) => b.date === "18 Oct" && b.box === "raptor");
 check(b18 && /returned to Mega Bay 1 from cryo testing for engine installation/i.test(b18.text),
   "3: 18 Oct beat is raptor, wording keeps cryo context");

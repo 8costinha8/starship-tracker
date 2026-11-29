@@ -110,9 +110,13 @@ function cardChecks(road, label, names) {
   }
   return cards;
 }
-const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 2, "Cryo tests · Booster 23": 4, "Pad activity · Ship 43": 7 });
-{ const s43 = card(fixCards, "Cryo tests · Ship 43"); const t = (s43.h.updates || []).map((u) => A.rtfRowText(u)).join(" | ");
-  check(/NSF reports two tests that day/.test(t) && !/Massey's\. reports/.test(t), "S43 23 Oct review row keeps \"NSF reports two tests that day\" (never \"Massey's. reports\")"); }
+// B23 Earlier is 5 after the 29 Nov headline-relevance rule (30 Oct return demoted under the Round 2 pill).
+const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 2, "Cryo tests · Booster 23": 5, "Pad activity · Ship 43": 7 });
+{ const s43 = card(fixCards, "Cryo tests · Ship 43");
+  const earlier = (s43.h.updates || []).map((u) => A.rtfRowText(u));
+  const folded = [...(s43.h.covered || []), ...(s43.h.updates || []).flatMap((u) => u.merged || [])].map((m) => String((m && (m.text || m.card_text)) || ""));
+  const t = [s43.h.card_text || s43.h.text, ...earlier, ...folded].join(" | ");
+  check(/NSF reports two tests that day/.test(t) && !/Massey's\. reports/.test(t), "S43 23 Oct review row keeps \"NSF reports two tests that day\" (never \"Massey's. reports\"), including when folded into the pill headline"); }
 
 // ---------- 3. Asset presence: photo + credit + link kept on every card ----------
 for (const c of fixCards) {
@@ -157,7 +161,7 @@ check(A.rowSingle({ text: "x", unverified: true }) && A.rowSingle({ text: "x", t
   for (const f of r.feed_items || []) if (f.flight === 16) f.flight = 17;
   if (r.review) for (const k of ["beats", "pills"]) for (const b of r.review[k] || []) if (b.flight === 16) b.flight = 17;
   if (r.flightlog_pins && Number(r.flightlog_pins.flight) === 16) r.flightlog_pins.flight = 17;
-  cardChecks(r, "shifted to Flight 17", { "Cryo tests · Ship 44": 2, "Cryo tests · Booster 24": 4, "Pad activity · Ship 44": 7 }); }
+  cardChecks(r, "shifted to Flight 17", { "Cryo tests · Ship 44": 2, "Cryo tests · Booster 24": 5, "Pad activity · Ship 44": 7 }); }
 
 console.log(`\n${n - fails}/${n} checks passed`);
 if (fails) { console.error(fails + " failure(s)"); process.exit(1); }

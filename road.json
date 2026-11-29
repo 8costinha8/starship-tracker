@@ -3402,10 +3402,10 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 18 Oct",
-        "text": "Engine installation under way since 18 Oct.",
+        "label": "From 30 Oct",
+        "text": "Engine installation under way since 30 Oct.",
         "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-        "at": "2026-10-18",
+        "at": "2026-10-30",
         "sources": [
           {
             "handle": "NASASpaceFlight",

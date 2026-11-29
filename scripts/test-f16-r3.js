@@ -5,6 +5,9 @@ const fs = require("fs");
 const path = require("path");
 const http = require("http");
 const RR = require("./review-rules.js");
+const RoadRules = require("./road-rules.js");
+globalThis.RoadRules = RoadRules;
+try { globalThis.RoadMoveRoute = require("./move-route.js"); } catch (e) { /* optional */ }
 const { appFns } = require("./app-fns-test-helper.js");
 const flog = require("./flightlog.js");
 const ROOT = path.join(__dirname, "..");
@@ -216,8 +219,8 @@ check(/!isDefaultPhoto\(mo\) && mo\.post_url/.test(app),
 appFns(["rtfCards", "cardDate", "urlOf"], ({ rtfCards, cardDate, urlOf }) => {
   const cards = rtfCards(road).filter((c) => c.h && !c.empty);
   const b23 = cards.find((c) => c.h && c.h.id === "rtf-raptor-B23");
-  check(b23 && /18 Oct/.test(cardDate(b23.h) || b23.h.date || "") && !/25 Aug/.test(cardDate(b23.h) || ""),
-    "1: B23 Raptor Page 2 date is 18 Oct, not the default-photo 25 Aug (got " + (b23 && cardDate(b23.h)) + ")");
+  check(b23 && /30 Oct/.test(cardDate(b23.h) || b23.h.date || "") && !/18 Oct/.test(cardDate(b23.h) || "") && !/25 Aug/.test(cardDate(b23.h) || ""),
+    "1: B23 Raptor Page 2 date is From 30 Oct (last back from latest cryo), not 18 Oct or the default-photo 25 Aug (got " + (b23 && cardDate(b23.h)) + ")");
   for (const c of cards) {
     const h = c.h;
     if (!(h.media_override && (h.media_override.default_photo || /raptor-default/.test(h.media_override.image || "")))) continue;

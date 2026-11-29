@@ -3688,7 +3688,7 @@ const isDoneCard = (h) => !!(h && (h.complete || (h.milestone && h.milestone.pha
 // the X status id (snowflake) in the card's url, then an article's stored publishedAt. time_known: false (day-only source) or none → date only.
 const cardIso = (h) => { if (!h || h.time_known === false) return ""; const sid = (String(h.url || "").match(/(?:x|twitter)\.com\/\w+\/status\/(\d{15,})/) || [])[1];
   for (const v of [isDoneCard(h) && h.completed_at, h.at, sid && sfIso(sid), h.publishedAt]) if (v && Number.isFinite(Date.parse(v))) return v; return ""; };
-const cardDate = (h) => { const iso = cardIso(h); return iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : entryDate(h); };
+const cardDate = (h) => { if (h && h.date_span) return h.date_span; const iso = cardIso(h); return iso ? `${ukStamp(iso, false)} · ${feedTime(iso)}` : entryDate(h); };
 // Earlier updates box → that update's OWN card in the Road feed when it has one; else its source (see extOf).
 const statusIdOf = (u) => (String(u || "").match(/status\/(\d{15,})/) || [])[1] || null;
 function entryIndex(road) {
@@ -4102,6 +4102,56 @@ function rtfCards(road) {
       add({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), src: h.src, review_source: "Single source", single_source: true, trust: "unconfirmed", handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
     }
     rows.sort(byNew);
+    // 29 Nov (Bernardo: "the latest update being just returned to mega at make so the card text
+    // on the main card at the top is nothing relevant to the cryo [...] So the text at the top
+    // always stays relevant?"). Current-flight Page 2 headline = newest Page 1 review pill for
+    // this card (pill.cardId === rtf-{box}-{veh}, same flight), never categories[].latest. A
+    // newest post that is only a return / roll / move does not take the top just because it is
+    // newest. Photos / rtf_pic / manual pins stay on the current choice (text + date only).
+    // PENDING or unverified / single-source pills are skipped (Pad · Ship 43 stays as today).
+    // If the current headline already makes the same claim as the pill, keep its wording (tense).
+    {
+      const RR8 = (globalThis.RoadRules || null);
+      if (RR8 && RR8.newestPillForCard) {
+        const cardId = `rtf-${cid}-${v}`;
+        const shownNow = String(main.card_text || main.text || "");
+        const pill = RR8.newestPillForCard((road.review && road.review.pills) || [], cardId, road.flight);
+        let nextText = null, dateSpan = null, fromPill = false, fromRow = null;
+        if (pill && RR8.pillHeadlineOk(pill, main)) {
+          const pillText = String(pill.text || "").trim();
+          dateSpan = RR8.pillDateSpan(pill);
+          if (RR8.sameClaimText && RR8.sameClaimText(shownNow, pillText)) {
+            // already matches (Static · B23 tense, Pad · Launch pad): keep wording and date line unchanged
+          } else {
+            nextText = pillText; fromPill = true;
+          }
+        } else if (!pill && RR8.isOffCategoryMove && RR8.isOffCategoryMove(shownNow, cid) && RR8.lastRelevantCategoryRow) {
+          const rel = RR8.lastRelevantCategoryRow([main, ...list, ...rows], cid);
+          if (rel && String(rel.card_text || rel.text || "") !== shownNow) { nextText = String(rel.card_text || rel.text); fromRow = rel; }
+        }
+        if (nextText) {
+          const orig = main;
+          // the original leading post was reserved in `seen` as the headline; demoting it must put it back in rows
+          seen.delete(urlOf(orig)); seen.delete(orig.url); seen.delete(orig.text);
+          add({ id: orig.id, text: orig.text, ...(orig.card_text ? { card_text: orig.card_text } : {}), at: cardIso(orig) || orig.at, date: orig.date, url: orig.url || urlOf(orig), src: orig.src, review_source: orig.review_source, unverified: RR8.unverified ? RR8.unverified(orig) : false, handle: (orig.x_post && orig.x_post.author && orig.x_post.author.username) || (orig.media_override && orig.media_override.author) || (String(orig.src || "").startsWith("@") ? orig.src : null) });
+          const span = dateSpan || (fromRow && (fromRow.date || fromRow.at)) || null;
+          main = {
+            ...orig,
+            text: nextText, card_text: nextText, x_text: nextText, log_text: undefined,
+            date_span: span || undefined,
+            time_known: span ? false : orig.time_known,
+            // keep orig.at / media / x_post / image so the picture and credit stay on the current choice
+            date: (fromPill && pill.beatDate) || orig.date,
+            url: (fromPill && pill.url) ? pill.url : (fromRow && fromRow.url) || orig.url,
+            review_source: orig.review_source || (fromPill ? "pill" : orig.review_source),
+            beatId: fromPill ? (pill.beatId || orig.beatId) : (fromRow && (fromRow.id || fromRow.beatId)) || orig.beatId,
+            pill_headline: fromPill || undefined,
+            span_start: fromPill && pill.at ? pill.at : undefined,
+            span_end: fromPill && (pill.endAt || pill.at) ? (pill.endAt || pill.at) : undefined
+          };
+        }
+      }
+    }
     // 29 Nov (Bernardo 28 Nov 23:40, "semi synthesized"; every flight, every card): ONE pool of Earlier updates, condensed ONCE
     // here after every row is in (scripts/road-rules.js condenseRows #7). Nothing is added after this line.
     // Option A: a card that uses review beats shows the beats only. The raw history / raw updates[] posts behind those beats are
@@ -4120,7 +4170,7 @@ function rtfCards(road) {
         for (const u of h.updates || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) rawRow({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, ...(u.merged ? { merged: u.merged } : {}), unverified: RRc.unverified(u), handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
       }
       // the headline takes part as a row so a raw post of the headline's claim folds into it (it is never displayed as a row)
-      const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: headUrl, review_source: main.review_source || "beat", beat: true, _head: true };
+      const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: headUrl, review_source: main.review_source || "beat", beat: true, _head: true, ...(main.span_start ? { span_start: main.span_start, span_end: main.span_end, endAt: main.span_end } : {}) };
       const folded = RRc.condenseRows([headRow, ...rows, ...raw]).rows;
       const keep = [];
       for (const u of folded) {
@@ -4143,7 +4193,7 @@ function rtfCards(road) {
     const face = (face0.pic || !def) ? face0 : { pic: { ...def, type: "photo" }, fallback: true, ev: own, date: null };
     const pic = face.pic;
     const srcBeat = own.beatId || (own.id && !String(own.id).startsWith("rtf-") ? own.id : null);
-    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" } };
+    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
     // picture, credit and View on X: headline post if it has a photo, else the newest earlier
     // same-vehicle/section photo (that photo's post only). Headline post stays reachable via RtfCredit.
     if (pic) h.media_override = { image: pic.image, type: pic.type, post_url: pic.post_url, author: String(pic.author || "").replace(/^@/, ""), keep_image: !!(pic.manual || (own.media_override && own.media_override.keep_image) || (face.ev && face.ev.media_override && face.ev.media_override.keep_image)), credit_only: false, fallback: !!face.fallback, default_photo: !!(pic.default_photo || (own.media_override && own.media_override.default_photo) || isDefaultPhoto(pic) || isDefaultPhoto(own && own.media_override)), photo_date: face.date || undefined, crop: pic.crop };

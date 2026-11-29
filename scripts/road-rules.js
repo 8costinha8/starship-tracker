@@ -163,8 +163,24 @@
       return Math.abs(rowMs(a) - rowMs(b)) <= CLAIM_WIN.same_text;
     }
     if (!ka || ka !== kb) return false;
+    // a pill-headline span (at→endAt, or span_start/span_end) covers a same-claim row on any day in the visit
+    // (S43 "Completed two cryo proof tests… 22–26 Oct" vs the 23 Oct "Cryo proof testing completed…" beat)
+    const spans = [spanDaysOf(a), spanDaysOf(b)];
+    if (spans[0] || spans[1]) {
+      const da = ukDay(a), db = ukDay(b);
+      if (spans[0] && db && db >= spans[0][0] && db <= spans[0][1]) return true;
+      if (spans[1] && da && da >= spans[1][0] && da <= spans[1][1]) return true;
+    }
     if (!ta || !tb) { const da = ukDay(a), db = ukDay(b); return !!da && da === db; }
     return Math.abs(rowMs(a) - rowMs(b)) <= claimWin(ka);
+  }
+  function spanDaysOf(u) {
+    if (!u) return null;
+    const a = u.span_start || (u.endAt && u.at) || null, b = u.span_end || u.endAt || null;
+    if (!a || !b) return null;
+    const da = ukDay({ at: a }), db = ukDay({ at: b });
+    if (!da || !db) return null;
+    return da <= db ? [da, db] : [db, da];
   }
   function condenseRows(rows) {
     const list = (rows || []).filter(Boolean);
@@ -215,6 +231,81 @@
     }
     return changed;
   }
+
+  // 8. Headline relevance (29 Nov, Bernardo: "the latest update being just returned to mega at
+  //    make so the card text on the main card at the top is nothing relevant to the cryo, how can
+  //    we fix this? So the text at the top always stays relevant?"). Page 2 current-flight card
+  //    main text = the newest Page 1 review pill for that card (pill.cardId === card id, same
+  //    flight), never categories[].latest. A newest post that is only a return / roll / move does
+  //    not take the top line just because it is newest. PENDING or unverified / single-source
+  //    pills are not used (Pad · Ship 43 stays as today).
+  const BOX_RELEVANT = {
+    cryo: /\bcryo\b|\bproof tests?\b|\bambient pressure test\b/i,
+    raptor: /\braptors?\b|\bengines?\b|\binstallation\b/i,
+    static: /\bstatic fires?\b/i,
+    pad: /\bpad\b|\bchopsticks?\b|\bpusher\b|\btower\b|\bdeluge\b|\blaunch mount\b/i
+  };
+  function isOffCategoryMove(text, box) {
+    const t = String(text || "");
+    if (!isMoveText(t)) return false;
+    const re = BOX_RELEVANT[box];
+    return !(re && re.test(t));
+  }
+  function newestPillForCard(pills, cardId, flight) {
+    const mine = (pills || []).filter((p) => p && p.cardId === cardId && p.text
+      && (p.flight == null || flight == null || Number(p.flight) === Number(flight)));
+    mine.sort((a, b) => String(b.endAt || b.at || "").localeCompare(String(a.endAt || a.at || "")));
+    return mine[0] || null;
+  }
+  function pillHeadlineOk(pill, main) {
+    if (!pill || !String(pill.text || "").trim()) return false;
+    const ids = [pill.beatId, pill.sourceId, pill.id, main && main.id].filter(Boolean);
+    if (ids.some((id) => PENDING.has(id))) return false;
+    if (pill.unverified || pill.single_source || unverified(pill)) return false;
+    return true;
+  }
+  function pillDateSpan(pill) {
+    if (!pill) return "";
+    const lab = String(pill.label || "");
+    const cut = lab.split(" · ");
+    if (cut.length > 1) return cut[cut.length - 1].trim();
+    if (lab) return lab.trim();
+    const a = (pill.at || "").slice(0, 10), b = (pill.endAt || pill.at || "").slice(0, 10);
+    if (!a) return "";
+    const mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const fmt = (iso) => { const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})$/); return m ? `${Number(m[3])} ${mon[Number(m[2]) - 1]}` : iso; };
+    if (!b || a === b) return lab.startsWith("From ") ? lab : fmt(a);
+    const [ya, ma, da] = a.split("-"), [yb, mb, db] = b.split("-");
+    if (ma === mb) return `${Number(da)}–${Number(db)} ${mon[Number(ma) - 1]}`;
+    return `${fmt(a)}–${fmt(b)}`;
+  }
+  function lastRelevantCategoryRow(rows, box) {
+    const re = BOX_RELEVANT[box];
+    if (!re) return null;
+    const list = (rows || []).filter((u) => u && re.test(String(u.card_text || u.text || "")) && !isOffCategoryMove(u.card_text || u.text, box));
+    const rowTime = (u) => {
+      const t = Date.parse(u.at || u.endAt || "");
+      if (Number.isFinite(t) && t) return t;
+      const d = ukDay(u);
+      if (d) { const [mm, dd] = d.split("-").map(Number); return Date.UTC(2026, mm - 1, dd); }
+      return 0;
+    };
+    const score = (u) => {
+      const t = String(u.card_text || u.text || "");
+      const done = /(completed|complete|finished|done)/i.test(t) ? 2 : /(proof tests?|static fire|installed)/i.test(t) ? 1 : 0;
+      return done * 1e15 + rowTime(u);
+    };
+    list.sort((a, b) => score(b) - score(a));
+    return list[0] || null;
+  }
+  function sameClaimText(a, b) {
+    if (!a || !b) return false;
+    const soft = (t) => normText(String(t || "").replace(/\b(was|were|is|are|has been|have been)\b/gi, " "));
+    if (soft(a) && soft(a) === soft(b)) return true;
+    return condenseRows([{ text: a, at: "2026-01-01T12:00:00.000Z", url: "u-a" }, { text: b, at: "2026-01-01T12:00:00.000Z", url: "u-b" }]).rows.length === 1;
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
-    direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows };
+    direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
+    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText };
 });

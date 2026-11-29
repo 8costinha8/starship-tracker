@@ -824,20 +824,42 @@
     };
   }
 
-  function pillForRaptorRound(round, n) {
+  // 29 Nov (Bernardo: "the Raptor since date should always be when the vehicle was last back at
+  // Mega Bay from its latest cryo", not the first time install started). B23 was stuck on 18 Oct
+  // because dates[0] was the first raptor item. If the vehicle is currently away at Massey's, do
+  // not keep saying installation is under way from the old date (no "under way since" pill).
+  function lastCryoReturnDate(cryoRounds, raptorRounds) {
+    const items = [...(cryoRounds || []), ...(raptorRounds || [])].flatMap((r) => r.items || []);
+    const rets = items.filter((it) => it && it.date && (it.kind === "return" || it.kind === "return_engines" || it.kind === "no_visible"))
+      .sort((a, b) => a.date.iso.localeCompare(b.date.iso));
+    return rets.length ? rets[rets.length - 1].date : null;
+  }
+  function isAwayAtMasseys(cryoRounds, raptorRounds) {
+    const loc = new Set(["pre_move", "arrive", "return", "return_engines", "no_visible", "cryo_test", "cryo_complete"]);
+    const items = [...(cryoRounds || []), ...(raptorRounds || [])].flatMap((r) => r.items || [])
+      .filter((it) => it && it.date && loc.has(it.kind))
+      .sort((a, b) => a.date.iso.localeCompare(b.date.iso) || (({ pre_move: 1, arrive: 2, cryo_test: 3, cryo_complete: 4, no_visible: 5, return: 6, return_engines: 7 }[a.kind] || 9) - ({ pre_move: 1, arrive: 2, cryo_test: 3, cryo_complete: 4, no_visible: 5, return: 6, return_engines: 7 }[b.kind] || 9)));
+    if (!items.length) return false;
+    const last = items[items.length - 1];
+    return last.kind === "pre_move" || last.kind === "arrive" || last.kind === "cryo_test" || last.kind === "cryo_complete";
+  }
+  function pillForRaptorRound(round, n, cryoRounds, raptorRounds) {
     const all = round.items.flatMap((it) => it.group);
     const texts = all.map((f) => f.text).join(" ");
     const dates = round.items.map((it) => it.date).filter(Boolean).sort((a, b) => a.iso.localeCompare(b.iso));
-    const d = dates[0];
+    const installed = saysEnginesInstalled(texts);
+    if (!installed && isAwayAtMasseys(cryoRounds, raptorRounds)) return null;
+    const d = lastCryoReturnDate(cryoRounds, raptorRounds) || dates[0];
     const mKind = all.some((f) => f.kindEvent === "return_engines") ? "return_engines" : "engines";
-    const d0 = d;
+    const d0 = dates[0] || d;
     const linkSrc = primaryLink(all, mKind, { vehicle: round.vehicle, flight: flightGuess(round.vehicle), date: d0, start: d0, end: d0, kind: mKind });
     const place = placeOf(texts, round.vehicle[0] === "S" ? "ship" : "booster");
+    void place;
     return {
       id: `pill-${round.vehicle}-raptor-r${n}`,
       box: "raptor", vehicle: vName(round.vehicle), vehicleId: round.vehicle, flight: flightGuess(round.vehicle),
       label: `From ${fmtDay(d)}`,
-      text: saysEnginesInstalled(texts)
+      text: installed
         ? `All ${round.vehicle[0] === "S" ? 6 : 33} Raptors installed.`
         : `Engine installation under way since ${fmtDay(d)}.`,
       url: linkSrc ? linkSrc.url : "", at: (d && d.iso) || "",
@@ -1550,7 +1572,7 @@
     for (const [veh, groups] of Object.entries(byVeh)) {
       const { cryo, raptor } = roundsFromBeats(veh, groups);
       cryo.forEach((r, i) => pills.push(pillForCryoRound(r, i + 1, facts)));
-      raptor.forEach((r, i) => { if (veh !== "S42") pills.push(pillForRaptorRound(r, i + 1)); });
+      raptor.forEach((r, i) => { if (veh !== "S42") { const p = pillForRaptorRound(r, i + 1, cryo, raptor); if (p) pills.push(p); } });
       for (const g of groups) {
         const kind = beatKind(g);
         const r = cryo.find((rr) => rr.items.some((it) => it.group === g)) || raptor.find((rr) => rr.items.some((it) => it.group === g));
@@ -1885,6 +1907,7 @@
 
   return {
     applyToRoad, pillsFor, grouped, isCleanText, renderedTexts, saysEnginesInstalled, tidyPadPillText, sourceHandleOf,
+    lastCryoReturnDate, isAwayAtMasseys,
     parseEventDate, classify, about: aboutSource, authorityBand, primaryLink, factFromSource, extractClaims,
     isTier1, isStale, isBot, fmtDay, ukDate, carriesMilestone, isMilestoneKind, eventKind,
     RETURN_ENGINES, COMPLETED_CRYO_RE, linkInWindow, namesVehicle, namesOtherFlightOnly,
