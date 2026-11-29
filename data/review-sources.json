@@ -2329,7 +2329,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T02:00:37.752Z",
       "flight": 16
+    },
+    {
+      "id": "2126890933518266518",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2126890933518266518",
+      "published_utc": "2026-11-29T04:08:08.000Z",
+      "text": "Cant say shit on twitter istg",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T04:15:27.316Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T02:00:37.752Z"
+  "updated_at": "2026-11-29T04:15:27.316Z"
 }
