@@ -2450,7 +2450,106 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T15:30:33.623Z",
       "flight": 16
+    },
+    {
+      "id": "2127069024223703375",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127069024223703375",
+      "published_utc": "2026-11-29T15:55:49.000Z",
+      "text": "Falcon 9’s first stage lands at LZ-40",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127068968339087642",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127068968339087642",
+      "published_utc": "2026-11-29T15:55:35.000Z",
+      "text": "yay Falcon 9 RTLS!!",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067693664870842",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127067693664870842",
+      "published_utc": "2026-11-29T15:50:31.000Z",
+      "text": "Falcon 9 got its little thingy out wth",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067537762640070",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127067537762640070",
+      "published_utc": "2026-11-29T15:49:54.000Z",
+      "text": "Falcon 9 launching from enceladus rn",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067395802145030",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127067395802145030",
+      "published_utc": "2026-11-29T15:49:20.000Z",
+      "text": "Terrible weather for a launch failure. Will not happen.",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067388403409357",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127067388403409357",
+      "published_utc": "2026-11-29T15:49:19.000Z",
+      "text": "Liftoff! SpaceX's Falcon 9 rocket carrying Northrop Grumman's Cygnus XL spacecraft launched from pad 40 at Cape Canaveral Space Force Station at 10:47 a.m. EST (1547 UTC). Watch live: https://t.co/2WJf9YcgT8",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067331356495903",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127067331356495903",
+      "published_utc": "2026-11-29T15:49:05.000Z",
+      "text": "Liftoff!",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067131158380920",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127067131158380920",
+      "published_utc": "2026-11-29T15:48:17.000Z",
+      "text": "LAUNCH! SpaceX Falcon 9 B1096-9 launches CRS NG-25 from SLC-40 to the ISS. Live on X and YT: https://t.co/mlVZqwuW10 https://t.co/MSKlu4V16R",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2127067047511404927",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127067047511404927",
+      "published_utc": "2026-11-29T15:47:57.000Z",
+      "text": "Yayyyy cygnus launch and the first falcon 9 launch ive seen live in like over a week!!",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T16:00:33.981Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T15:30:33.623Z"
+  "updated_at": "2026-11-29T16:00:33.981Z"
 }
