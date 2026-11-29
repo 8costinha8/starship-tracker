@@ -2384,7 +2384,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T14:00:31.631Z",
       "flight": 16
+    },
+    {
+      "id": "2127052685706743969",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127052685706743969",
+      "published_utc": "2026-11-29T14:50:53.000Z",
+      "text": "Less than one hour until Falcon 9 launches @northropgrumman's NG-25 mission to the @Space_Station. All systems are looking good, and weather is 70% favorable for liftoff → https://t.co/7HN2qI0vrG",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:01:05.265Z",
+      "flight": 16
+    },
+    {
+      "id": "2127052616077087204",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127052616077087204",
+      "published_utc": "2026-11-29T14:50:37.000Z",
+      "text": "SpaceX Launches Falcon 9 with CRS Cygnus NG-25",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:01:05.265Z",
+      "flight": 16
+    },
+    {
+      "id": "2127052595441086834",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127052595441086834",
+      "published_utc": "2026-11-29T14:50:32.000Z",
+      "text": "SpaceX Launches Falcon 9 with CRS Cygnus NG-25",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:01:05.265Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T14:00:31.631Z"
+  "updated_at": "2026-11-29T15:01:05.265Z"
 }
