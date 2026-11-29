@@ -76,7 +76,11 @@ for (const n of [14, 15, base.flight]) {
   const b23rap = cards.find((p) => p.id === "rtf-raptor-B23");
   const onB23 = (re) => [b23, b23rap].some((c) => c && [c.h, ...(c.h.updates || [])].some((u) => re.test(u.text || u.card_text || "")));
   check(b23 && /30 Oct/.test(A.cardDate(b23.h)) && /Left Massey's/i.test(b23.h.text || b23.h.card_text || "") && !b23.h.complete, `Booster 23 cryo leads with the 30 Oct leave (${b23 && A.cardDate(b23.h)}: ${b23 && b23.h.text}); unconfirmed, not a complete card`);
-  check(onB23(/28 Oct|Rolled out to Massey's for Booster 23/) && onB23(/rolled back to the production site|Returned to Mega Bay 1 from cryo testing/), "B23 28 Oct Massey's visit and 18 Oct return remain on a B23 Page 2 card"); }
+  // 29 Nov: after wording-batch checker heal 1e7809d, stored/display text uses the short
+  // Flight 17 style ("Booster 23 rolled out to Massey's…", "Booster 23 returned to Mega Bay 1
+  // for engine installation.") as well as the older long lines. The facts (28 Oct Massey's
+  // visit; 18 Oct return) must still be on a B23 Page 2 card.
+  check(onB23(/28 Oct|Rolled out to Massey's for Booster 23|Booster 23 rolled out to Massey's/) && onB23(/rolled back to the production site|Returned to Mega Bay 1 from cryo testing|Booster 23 returned to Mega Bay 1 for engine installation/), "B23 28 Oct Massey's visit and 18 Oct return remain on a B23 Page 2 card"); }
 // (b) pictures: Page 1 past boxes show their road.archive summary photo (15 Nov: Page 2 has no past groups any more)
 for (const n of [14, 15]) {
   const items = base.archive[n].summary.items.filter((e) => e && e.text && e.vehicle && e.box !== "date"), p1 = A.pastCondensed(A.pastRoadGroup(base, n, A.FLIGHTS));
