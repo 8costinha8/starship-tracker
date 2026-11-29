@@ -2296,7 +2296,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T01:00:31.991Z",
       "flight": 16
+    },
+    {
+      "id": "2126844802247303205",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2126844802247303205",
+      "published_utc": "2026-11-29T01:04:50.000Z",
+      "text": "Isar Aerospace moves forward with Canadian launch site https://t.co/qrIZJRE3qY",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T01:15:56.179Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T01:00:31.991Z"
+  "updated_at": "2026-11-29T01:15:56.179Z"
 }
