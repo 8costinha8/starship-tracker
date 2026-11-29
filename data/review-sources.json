@@ -2615,7 +2615,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T17:00:43.231Z",
       "flight": 16
+    },
+    {
+      "id": "2127095939341205984",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127095939341205984",
+      "published_utc": "2026-11-29T17:42:46.000Z",
+      "text": "Nothing more Stanford than a chart of your team’s year. Needs an update now tho…",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T17:45:39.619Z",
+      "flight": 16
+    },
+    {
+      "id": "2127093602270818644",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2127093602270818644",
+      "published_utc": "2026-11-29T17:33:28.000Z",
+      "text": "My fundraiser is currently 25% complete. My foot is slowly healing but still very sore. Thanks so much to everyone who has donated so far! I still urgently need the other 75% to avoid being homeless on December 5th. Thanks so much for any assistance!",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T17:45:39.619Z",
+      "flight": 16
+    },
+    {
+      "id": "2127093389510562222",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2127093389510562222",
+      "published_utc": "2026-11-29T17:32:38.000Z",
+      "text": "My fundraiser is currently 25% complete. My foot is slowly healing but still very sore. Thanks so much to everyone who has donated so far! I still urgently need the other 75% to avoid being homeless on December 5th. Thanks so much any assistance!",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T17:45:39.619Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T17:00:43.231Z"
+  "updated_at": "2026-11-29T17:45:39.619Z"
 }
