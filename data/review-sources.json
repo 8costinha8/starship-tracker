@@ -2681,7 +2681,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T19:00:41.765Z",
       "flight": 16
+    },
+    {
+      "id": "2127116115243585810",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2127116115243585810",
+      "published_utc": "2026-11-29T19:02:56.000Z",
+      "text": "What its like traveling down to Starbase to view a Starship Launch in person! ✂️: @DeffGeff",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T19:16:00.297Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T19:00:41.765Z"
+  "updated_at": "2026-11-29T19:16:00.297Z"
 }
