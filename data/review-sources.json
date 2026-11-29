@@ -2274,7 +2274,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-28T22:01:08.134Z",
       "flight": 16
+    },
+    {
+      "id": "2126825603953545596",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126825603953545596",
+      "published_utc": "2026-11-28T23:48:33.000Z",
+      "text": "The Massey's test site on Wednesday Starbase Xpanded 46 is live now: https://t.co/ahz5IqelWw",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T00:01:29.655Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-28T22:01:08.134Z"
+  "updated_at": "2026-11-29T00:01:29.655Z"
 }
