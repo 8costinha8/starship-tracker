@@ -2692,7 +2692,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T19:16:00.297Z",
       "flight": 16
+    },
+    {
+      "id": "2127130704169291884",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127130704169291884",
+      "published_utc": "2026-11-29T20:00:54.000Z",
+      "text": "Our finalists for LIFETIME ACHIEVEMENT at the 2026 Icon Awards include Mark Danberg, Jean-Yves Le Gall, Chris Scolese, Karen St. Germain and Coyote Smith. Join us on Tuesday in Washington, D.C. to toast their lasting impact on the space industry as we announce our winners:",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T20:15:27.620Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T19:16:00.297Z"
+  "updated_at": "2026-11-29T20:15:27.620Z"
 }
