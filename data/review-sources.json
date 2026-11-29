@@ -2670,7 +2670,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T18:15:38.609Z",
       "flight": 16
+    },
+    {
+      "id": "2127112400318918668",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2127112400318918668",
+      "published_utc": "2026-11-29T18:48:10.000Z",
+      "text": "Due to the lack of activity around Starbase with the Holliday week, there will not be a Starbase This Week.",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T19:00:41.765Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T18:15:38.609Z"
+  "updated_at": "2026-11-29T19:00:41.765Z"
 }
