@@ -1,11 +1,11 @@
 {
   "scripts": {
     "check-flights": {
-      "at": "2026-11-29T06:00:27.412Z",
+      "at": "2026-11-29T07:00:31.386Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-11-29T06:00:27.412Z"
+      "last_ok": "2026-11-29T07:00:31.386Z"
     },
     "check-road": {
       "at": "2026-11-29T03:45:28.677Z",
@@ -15,7 +15,7 @@
       "last_ok": "2026-11-29T03:45:28.677Z"
     }
   },
-  "updated": "2026-11-29T06:00:27.412Z",
+  "updated": "2026-11-29T07:00:31.386Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-11-28T19:00:39.132Z",
     "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\""
   },
-  "committed_at": "2026-11-29T06:00:27.412Z",
+  "committed_at": "2026-11-29T07:00:31.386Z",
   "render_check": {
     "at": "2026-11-29T06:00:39.482Z",
     "status": "failed",
@@ -36,11 +36,11 @@
   },
   "sources": {
     "ll2": {
-      "at": "2026-11-29T06:00:27.412Z",
+      "at": "2026-11-29T07:00:31.386Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-11-29T06:00:27.412Z"
+      "last_ok": "2026-11-29T07:00:31.386Z"
     }
   },
   "missed_runs_24h": 0,
