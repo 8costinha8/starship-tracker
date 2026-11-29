@@ -2417,7 +2417,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T15:01:05.265Z",
       "flight": 16
+    },
+    {
+      "id": "2127062572499161336",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127062572499161336",
+      "published_utc": "2026-11-29T15:30:10.000Z",
+      "text": "The big vent is underway as SpaceX prepares to load liquid oxygen onboard the Falcon 9 rocket upper stage. Liftoff of the NG-25 mission from Cape Canaveral Space Force Station is set for 10:47 a.m. EST (1547 UTC). Watch live: https://t.co/2WJf9YbJ3A",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:30:33.623Z",
+      "flight": 16
+    },
+    {
+      "id": "2127062051822424315",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127062051822424315",
+      "published_utc": "2026-11-29T15:28:06.000Z",
+      "text": "T-20 minute vent. https://t.co/mlVZqwuobs https://t.co/reooVGpZ0b",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:30:33.623Z",
+      "flight": 16
+    },
+    {
+      "id": "2127060751273861291",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127060751273861291",
+      "published_utc": "2026-11-29T15:22:56.000Z",
+      "text": "Watch Falcon 9 launch @northropgrumman’s Cygnus XL spacecraft to the @Space_Station",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T15:30:33.623Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T15:01:05.265Z"
+  "updated_at": "2026-11-29T15:30:33.623Z"
 }
