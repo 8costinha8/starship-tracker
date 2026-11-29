@@ -2703,7 +2703,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T20:15:27.620Z",
       "flight": 16
+    },
+    {
+      "id": "2127135339114332473",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127135339114332473",
+      "published_utc": "2026-11-29T20:19:19.000Z",
+      "text": "Falcon 9 launches Cygnus cargo spacecraft to space station https://t.co/6lkG9NVxQS",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T20:30:29.245Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T20:15:27.620Z"
+  "updated_at": "2026-11-29T20:30:29.245Z"
 }
