@@ -2604,7 +2604,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T16:15:43.000Z",
       "flight": 16
+    },
+    {
+      "id": "2127083559101853960",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127083559101853960",
+      "published_utc": "2026-11-29T16:53:34.000Z",
+      "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened. We told the Washington Post weeks ago that their story was false. They recklessly published this hit piece anyway. The reporters, editors and publishers at the Washington Post should be ashamed of themselves. They should retract their story and issue an apology to SpaceX, and to the American people for misleading them.",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T17:00:43.231Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T16:15:43.000Z"
+  "updated_at": "2026-11-29T17:00:43.231Z"
 }
