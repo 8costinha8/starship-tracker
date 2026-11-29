@@ -29,8 +29,8 @@ const applied = RR.applyToRoad(liveForApply, { sources, extraFeedItems: extra, l
 let fails = 0, n = 0;
 const check = (ok, m) => { n++; console.log((ok ? "ok   " : "FAIL ") + m); if (!ok) fails++; };
 
-const S43_PILL = "Completed two cryo proof tests at Massey's on 23 Oct, then returned to Mega Bay 2.";
-const S43_MOVE = "Back inside Mega Bay 2 after an overnight roll from Massey's.";
+const S43_PILL = "Ship 43 completed two cryo proof tests at Massey's.";
+const S43_MOVE = "Ship 43 is at Mega Bay 2.";
 const BOX_LINE = "Both vehicles done.";
 
 function cardsOf(road, flight) {
@@ -43,7 +43,7 @@ function dateOf(c) { return A.cardDate(c.h); }
 function earlierOf(c) { return ((c && c.h && c.h.updates) || []).map((u) => String(u.card_text || u.text || "")); }
 
 let A;
-appFns(["rtfCards", "cardDate", "roadForFlight", "rtfRowText", "urlOf", "vehiclesForFlight"], (fns) => {
+appFns(["rtfCards", "cardDate", "roadForFlight", "rtfRowText", "urlOf", "rtfViewUrl", "rtfLinkText", "vehiclesForFlight"], (fns) => {
   const cs = fns.rtfCards(fns.roadForFlight(applied.road, 16));
   for (const c of cs) if (c && c.h) fns.cardDate(c.h);
   A = fns; return true;
@@ -62,7 +62,7 @@ const padP = byId(cards, "rtf-pad-pad");
 // ---------- 1. S43 cryo top text equals its Page 1 pill, not the Mega Bay return ----------
 const s43Pill = RoadRules.newestPillForCard(applied.pills, "rtf-cryo-S43", 16)
   || applied.pills.find((p) => p.cardId === "rtf-cryo-S43");
-check(s43Pill && s43Pill.text === S43_PILL, "S43 cryo Page 1 pill is the approved Massey's / Mega Bay 2 summary");
+check(s43Pill && s43Pill.text === S43_PILL, "S43 cryo Page 1 pill is the short Flight 17-style Massey's summary (return stays in Earlier)");
 check(headOf(s43c) === S43_PILL,
   "S43 cryo Page 2 top text equals its Page 1 pill (got " + headOf(s43c).slice(0, 80) + ")");
 check(headOf(s43c) !== S43_MOVE && !/overnight roll from Massey's/.test(headOf(s43c)),
@@ -71,7 +71,7 @@ check(dateOf(s43c) === "22–26 Oct", "S43 cryo date line is the pill span 22–
 check(!earlierOf(s43c).some((t) => t === S43_PILL) && !earlierOf(s43c).some((t) => /Cryo proof testing completed at Massey's/.test(t)),
   "S43 cryo: the pill claim (and the 23 Oct \"Cryo proof testing completed…\" beat) does not also appear in Earlier updates");
 check(earlierOf(s43c).some((t) => t === S43_MOVE),
-  "S43 cryo: the demoted return \"Back inside Mega Bay 2 after an overnight roll from Massey's.\" is an Earlier row");
+  "S43 cryo: the demoted return is the short Earlier row \"Ship 43 is at Mega Bay 2.\"");
 check(earlierOf(s43c).length === 2, "S43 cryo has 2 Earlier rows (got " + earlierOf(s43c).length + ": " + earlierOf(s43c).map((t) => t.slice(0, 40)).join(" | ") + ")");
 check(!cards.some((c) => headOf(c) === BOX_LINE) && !/Both vehicles done/.test(cards.map(headOf).join("\n")),
   "Page 2 never uses the category box line \"Both vehicles done.\"");

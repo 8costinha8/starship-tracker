@@ -126,8 +126,8 @@ check(/callout-hist-inner:has\(\.rev-empty\):not\(:has\(\.rev-pill\)\)::before/.
 const rollouts = beats.filter((b) => /Rolled out to Massey's/i.test(b.text));
 const set = new Set(rollouts.map((b) => b.text.trim()));
 check(rollouts.length === set.size, "10: no identical rollout lines (got " + rollouts.map((b) => b.date + " " + b.text).join(" | ") + ")");
-check(rollouts.every((b) => /cryo testing/.test(b.text)),
-  "10: rollout beats include cryo-testing context");
+check(rollouts.every((b) => b.box === "cryo" && /^(Ship|Booster) \d+ rolled out to Massey's/.test(b.text)),
+  "10: rollout beats are short vehicle + rolled-out-to-Massey's lines on the cryo box");
 
 // 11. generator never emits an empty date
 check(!beats.some((b) => !b.date || /on \.\s*$/.test(b.text || "") || b.at == null && !b.date),

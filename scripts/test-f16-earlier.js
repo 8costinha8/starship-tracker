@@ -116,7 +116,8 @@ const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 
   const earlier = (s43.h.updates || []).map((u) => A.rtfRowText(u));
   const folded = [...(s43.h.covered || []), ...(s43.h.updates || []).flatMap((u) => u.merged || [])].map((m) => String((m && (m.text || m.card_text)) || ""));
   const t = [s43.h.card_text || s43.h.text, ...earlier, ...folded].join(" | ");
-  check(/NSF reports two tests that day/.test(t) && !/Massey's\. reports/.test(t), "S43 23 Oct review row keeps \"NSF reports two tests that day\" (never \"Massey's. reports\"), including when folded into the pill headline"); }
+  check(/Ship 43 completed two cryo proof tests at Massey's/.test(t) && !/Massey's\. reports/.test(t) && !/then returned/.test(s43.h.card_text || s43.h.text || ""),
+    "S43 23 Oct is the short two-tests line (never \"Massey's. reports\", return not in the headline)"); }
 
 // ---------- 3. Asset presence: photo + credit + link kept on every card ----------
 for (const c of fixCards) {

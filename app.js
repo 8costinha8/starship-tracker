@@ -2370,7 +2370,11 @@ const ROAD_BOX_IDS = ["cryo", "raptor", "static", "pad", "faa", "date"];
 // 29 Nov: one Earlier-updates row text for Page 1 and Page 2 (RtfBuildUp): review-layer and single-source rows keep their own
 // words (never scrubbed; single-source beats carry review_source "Single source"), other rows are scrubbed; "Single source" for any unverified / unconfirmed / single-source row.
 const rowSingle = (u) => !!(u && (u.single_source || u.trust === "unconfirmed" || u.unverified === true));
-const rtfRowText = (u) => String((u && u.review_source) ? cardT(u) : scrub(cardT(u))).replace(/^\d{1,2}(?:[–-]\d{1,2})? [A-Z][a-z]{2}:\s*/, "");
+const rtfRowText = (u) => {
+  const raw = String((u && u.review_source) ? cardT(u) : scrub(cardT(u))).replace(/^\d{1,2}(?:[–-]\d{1,2})? [A-Z][a-z]{2}:\s*/, "");
+  const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
+  return (RR && RR.shortStatusText) ? RR.shortStatusText(raw, u && (u.vehicle || u.hardware || u.vehicleId)) : raw;
+};
 const parityText = (h) => scrub(String((h && (h.card_text || h.x_text || h.text)) || ""));
 function parityEarlier(h) {
   if (String(h.id || "").startsWith("rtf-")) // RtfBuildUp
@@ -2435,7 +2439,8 @@ function ReviewPills({ road, box, vehicles, flight, empty, onJump }) {
         <div className="rev-veh" key={g.vehicle}>
           <div className="rev-veh-name">{g.vehicle}</div>
           {g.items.map((p) => {
-            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{p.text}</span></>;
+            const pillText = ((typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.shortStatusText) ? globalThis.RoadRules.shortStatusText(p.text, p.vehicle || p.vehicleId) : p.text);
+            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{pillText}</span></>;
             // Page 1 pills never open X/NSF: they jump to the Page 2 beat (production glow highlight).
             return p.beatId && onJump
               ? <button type="button" key={p.id} className="rev-pill" data-beat={p.beatId} onClick={() => jump(p)}>{body}</button>
@@ -3772,14 +3777,23 @@ function FeedPost({ p, onPhotoTap, idx, st }) {
 // Source link wording: X → "@handle · View on X"; YouTube → "NSF · View video"; anything else → "NSF · View article".
 const rtfIsX = (u) => /^https?:\/\/(x|twitter)\.com\//i.test(u || "");
 const rtfLinkText = (u) => (rtfIsX(u) ? "View on X" : isYouTube(u) ? "View video" : "View article");
+// 29 Nov (Bernardo: "The post link for ship 43 should only to the x post just like the photo does.")
+// When the card photo comes from an X post, the main button opens that same X post and is labelled
+// "View on X". Do not point the main button at an article just because the headline text came from
+// that article. The article can stay on an Earlier row if it sources a fact. A default / stock
+// raptor photo is not "the card photo from an X post" (urlOf already skips it).
+const rtfViewUrl = (h) => {
+  const headUrl = h && h.url, photoUrl = urlOf(h);
+  if (/^https?:\/\/(x|twitter)\.com\//i.test(photoUrl || "")) return photoUrl;
+  return headUrl || photoUrl || null;
+};
 const rtfWho = (u, hd) => { const w = rtfIsX(u.url) ? (hd ? String(hd).replace(/^@?/, "@") : "") : String(u.src || "").replace(/^@/, "").trim() || hostOf(u.url); return w ? `${w} · ` : ""; };
 // Main post of a two-cards card: same View on X line; a source CreditLine can't link (YouTube) still opens its stored url.
 const FOOTER_V2 = true; // 24 Nov Road card footer (round photo badge only; one tidy row: Earlier updates + View on X)
 function RtfCredit({ h }) {
   const headUrl = h && h.url, photoUrl = urlOf(h);
   if (FOOTER_V2) {
-    // The headline post only: a fallback photo's own post lives in the image badge, never a second "View on X".
-    const u = headUrl || photoUrl;
+    const u = rtfViewUrl(h);
     if (!u) return null;
     return <SourceLink href={u} />;
   }
@@ -4194,12 +4208,28 @@ function rtfCards(road) {
     const pic = face.pic;
     const srcBeat = own.beatId || (own.id && !String(own.id).startsWith("rtf-") ? own.id : null);
     const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
-    // picture, credit and View on X: headline post if it has a photo, else the newest earlier
-    // same-vehicle/section photo (that photo's post only). Headline post stays reachable via RtfCredit.
+    // picture, credit and View on X: when the card photo comes from an X post, the main button
+    // opens that same X post ("View on X"). A headline article is not used just because the
+    // top text was taken from that article.
     if (pic) h.media_override = { image: pic.image, type: pic.type, post_url: pic.post_url, author: String(pic.author || "").replace(/^@/, ""), keep_image: !!(pic.manual || (own.media_override && own.media_override.keep_image) || (face.ev && face.ev.media_override && face.ev.media_override.keep_image)), credit_only: false, fallback: !!face.fallback, default_photo: !!(pic.default_photo || (own.media_override && own.media_override.default_photo) || isDefaultPhoto(pic) || isDefaultPhoto(own && own.media_override)), photo_date: face.date || undefined, crop: pic.crop };
     if (!pic && h.media_override && h.media_override.image && !h.media_override.credit_only && !h.media_override.fallback) { h.media_override = undefined; h.x_post = h.x_post ? { ...h.x_post, media: [] } : h.x_post; h.photo_gated = true; } // 24 Nov: a gated picture is not drawn by the card renderer either; keep fallback defaults
     // Headline post stays on h.url; Earlier updates stay strictly older (no same-time headline row).
     h.rtf_pic = pic ? (pic.from || face.ev) : own; h.media_context = null;
+    // 29 Nov: display the short Flight 17 "Vehicle + status" lines on the P2 headline and Earlier rows.
+    { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
+      if (RR && RR.shortStatusText) {
+        const who = vname(v);
+        const sh = (u) => {
+          if (!u) return u;
+          const tx = RR.shortStatusText(u.card_text || u.text, u.vehicle || u.hardware || u.vehicleId || who);
+          if (tx && tx !== (u.card_text || u.text)) return { ...u, text: tx, card_text: tx };
+          return u;
+        };
+        const ht = RR.shortStatusText(h.card_text || h.text, who);
+        if (ht) { h.text = ht; h.card_text = ht; }
+        h.updates = (h.updates || []).map(sh);
+      }
+    }
     out.push({ h, cat: { ...cat, name: `${cat.name} · ${vname(v)}` }, ci: 0, hi: 0, id: h.id, flight: road.flight, done: !!doneOne });
   }
   return relabelPadReturnCards(out);

@@ -790,27 +790,23 @@
     if (fl.noVisible && fl.start && fl.end) { start = fl.start; end = fl.end; }
     const span = spanDays(start, end);
     let label = `Round ${n} · ${span}`;
+    const who = vName(round.vehicle);
     let text;
+    // 29 Nov: short Flight 17 "Vehicle + status" style. Dates stay on the pill label, not in the line.
     if (fl.noVisible && !fl.completed) {
-      const which = n === 1 ? "A visit" : n === 2 ? "Second visit" : `Visit ${n}`;
-      text = `${which} to Massey's. No visible testing; the purpose is unconfirmed.`;
+      const nWord = n === 1 ? "visit" : n === 2 ? "second visit" : `visit ${n}`;
+      text = `${who}'s ${nWord} to Massey's had no visible testing (unconfirmed).`;
     } else if (fl.thirdTest) {
       label = `Round ${n} · ${span}`;
-      text = "Moved to Massey's for more testing after its engines were removed, and completed a third cryo proof test.";
-    } else if (fl.twoTests && fl.returned && /S/.test(round.vehicle)) {
-      const tdates = testDatesOf(round, start);
-      const testSpan = tdates.length >= 2 ? spanDays(tdates[0], tdates[tdates.length - 1]) : fmtDay(tdates[0] || fl.testDate || end);
-      text = `Completed two cryo proof tests at Massey's on ${testSpan}, then returned to Mega Bay 2.`;
+      text = `${who} completed a third cryo proof test after its engines were removed.`;
     } else if (fl.twoTests) {
-      const tdates = testDatesOf(round, start);
-      if (tdates.length >= 2) text = `Two cryo proof tests at Massey's, ${spanDays(tdates[0], tdates[tdates.length - 1])}.`;
-      else text = `Two cryo proof tests at Massey's${fl.testDate ? ", " + fmtDay(fl.testDate) : ""}.`;
+      text = `${who} completed two cryo proof tests at Massey's.`;
     } else if (fl.twelveH && fl.completed) {
-      text = `Completed one extended cryo proof test at Massey's on ${fmtDay(fl.testDate || end)}.`;
+      text = `${who} completed one extended cryo proof test at Massey's.`;
     } else if (fl.completed) {
-      text = `Completed cryo proof testing at Massey's on ${fmtDay(fl.testDate || end)}.`;
+      text = `${who} completed cryo testing at Massey's.`;
     } else {
-      text = `A visit to Massey's (${span}).`;
+      text = `${who} is at Massey's.`;
     }
     const mKind = fl.completed ? "cryo_complete" : null;
     const all = round.items.flatMap((it) => it.group);
@@ -874,48 +870,42 @@
     const date = eventDateOf(group);
     if (kind === "return_engines") {
       const place = placeOf(texts, facts[0].vehicle[0] === "S" ? "ship" : "booster");
-      return `Returned to ${place} from cryo testing for engine installation.`;
+      return `${v} returned to ${place} for engine installation.`;
     }
     if (kind === "engines_ahead") {
       const place = placeOf(texts, facts[0].vehicle[0] === "S" ? "ship" : "booster");
-      return `Due to receive all six Raptor 3 engines at ${place}.`;
+      return `${v} is due to receive all six Raptors at ${place}.`;
     }
     if (kind === "stand_lift") {
-      const ship = facts[0].vehicle[0] === "S";
-      const place = placeOf(texts, ship ? "ship" : "booster");
-      const stand = ship ? "cryo stand" : "booster cryo stand";
-      return `Lifted onto the ${stand} at ${place} ahead of the trip.`;
+      const place = placeOf(texts, facts[0].vehicle[0] === "S" ? "ship" : "booster");
+      return `${v} lifted onto the cryo stand at ${place}.`;
     }
     if (kind === "pre_move") {
       const n = opts && opts.roundN;
-      const who = v;
-      return n ? `Rolled out to Massey's for ${who} cryo testing (round ${n}).` : `Rolled out to Massey's for ${who} cryo testing.`;
+      return (n && n > 1) ? `${v} rolled out to Massey's (round ${n}).` : `${v} rolled out to Massey's.`;
     }
-    if (kind === "arrive") return `Arrived at Massey's.`;
+    if (kind === "arrive") return `${v} is at Massey's.`;
     if (kind === "cryo_complete" || kind === "cryo_test") {
       if (opts && opts.twelveH) {
-        return `Completed one extended cryo proof test of about 12 hours, most likely a pass. SpaceX has not stated a result.`;
+        return `${v} completed one extended cryo proof test at Massey's.`;
       }
       if (opts && opts.twoTests) {
-        return `Cryo proof testing completed at Massey's. NSF reports two tests that day. SpaceX has not stated a result.`;
+        return `${v} completed two cryo proof tests at Massey's.`;
       }
       if (kind === "cryo_test" && !opts.completed) {
-        if (/evening/i.test(texts)) return `First cryo proof test was under way in the evening.`;
-        return `The cryo proof test was under way.`;
+        return `${v} began cryo testing at Massey's.`;
       }
-      if (opts && opts.thirdTest) return `Completed a third cryo proof test after its engines were removed.`;
+      if (opts && opts.thirdTest) return `${v} completed a third cryo proof test after its engines were removed.`;
       const day = fmtDay(date);
       if (!day) return ""; // never emit "on ."
-      return `Completed cryo proof testing at Massey's on ${day}.`;
+      return `${v} completed cryo testing at Massey's.`;
     }
     if (kind === "return" || kind === "no_visible") {
       if (opts && opts.noVisible) {
-        const span = opts.span || "";
-        return `Left Massey's for Mega Bay 1. No visible testing during the ${span} visit; an ambient pressure test is unconfirmed.`;
+        return `${v} left Massey's.`;
       }
       const place = placeOf(texts, facts[0].vehicle[0] === "S" ? "ship" : "booster");
-      if (opts && opts.overnight) return `Back inside ${place} after an overnight roll from Massey's.`;
-      return `Returned to ${place}.`;
+      return `${v} is at ${place}.`;
     }
     return `${v}: ${(facts[0].text || "").split("\n")[0].slice(0, 180)}`;
   }
@@ -934,8 +924,8 @@
   function notPillCopy(text, pill, kind) {
     const t = tidyPlace(text);
     if (!pill || !pill.text) return t;
-    if (normText(t) !== normText(pill.text)) return t;
-    if (kind === "cryo_complete") return "Completed a third cryo proof test after its engines were removed.";
+    // Same claim as the pill: keep the beat (rtfCards folds it into the headline / covered).
+    // Never invent a "third cryo proof test" just because the wording matches.
     return t;
   }
   function mentionsEngineIntent(t) {

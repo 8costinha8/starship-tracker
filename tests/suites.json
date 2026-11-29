@@ -37,6 +37,7 @@
   "scripts/test-f16-review-default.js",
   "scripts/test-f16-earlier.js",
   "scripts/test-f16-headline-relevance.js",
+  "scripts/test-f16-headline-style.js",
   "scripts/test-pad-scope.js",
   "scripts/test-commit-if-changed.js",
   "scripts/test-grok-savers.js",

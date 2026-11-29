@@ -23,11 +23,11 @@ const allText = RR.renderedTexts(road).join("\n");
 const fails = [];
 function check(cond, msg) { if (!cond) { fails.push(msg); console.log("FAIL " + msg); } else console.log("ok   " + msg); }
 const r1 = b23CryoPills.find((p) => /Round 1/.test(p.label));
-check(r1 && /13–15 Oct/.test(r1.label) && /15 Oct/.test(r1.text) && /extended cryo proof test/.test(r1.text) && !/16 Oct/.test(r1.label + r1.text),
-  "1: B23 cryo pill is Round 1 · 13–15 Oct, extended test on 15 Oct (not 16)");
+check(r1 && /13–15 Oct/.test(r1.label) && /Booster 23 completed one extended cryo proof test at Massey's/.test(r1.text) && !/16 Oct/.test(r1.label + r1.text) && !/15 Oct/.test(r1.text),
+  "1: B23 cryo pill is Round 1 · 13–15 Oct, short extended-test line (date on the label, not in the text)");
 const b15 = b23Beats.find((b) => b.date === "15 Oct");
-check(b15 && /12 hours/.test(b15.text) && /most likely a pass/.test(b15.text) && /SpaceX has not stated a result/.test(b15.text),
-  "1: B23 15 Oct beat has 12 hours, most likely a pass, no SpaceX result");
+check(b15 && /Booster 23 completed one extended cryo proof test at Massey's/.test(b15.text) && !/most likely a pass/.test(b15.text) && !/SpaceX has not stated a result/.test(b15.text),
+  "1: B23 15 Oct beat is the short extended-test line (no stacked caveats)");
 check(!/16 Oct/.test(texts(b23CryoPills)) && !b23Beats.some((b) => b.date === "16 Oct" && /complet/i.test(b.text)),
   "1: no B23 cryo completion dated 16 Oct");
 check(!road.inferred, "2: road.inferred removed");
@@ -39,37 +39,38 @@ const rap = b23Raptor[0];
 check(rap && /30 Oct/.test(rap.label) && /under way since 30 Oct/i.test(rap.text) && !/since 18 Oct/i.test(rap.text),
   "3: B23 raptor pill: From 30 Oct (last back at Mega Bay from latest cryo), not 18 Oct (got " + (rap && rap.label + " | " + rap.text) + ")");
 const b18 = b23Beats.find((b) => b.date === "18 Oct" && b.box === "raptor");
-check(b18 && /returned to Mega Bay 1 from cryo testing for engine installation/i.test(b18.text),
-  "3: 18 Oct beat is raptor, wording keeps cryo context");
+check(b18 && /Booster 23 returned to Mega Bay 1 for engine installation/i.test(b18.text),
+  "3: 18 Oct beat is raptor, short return-for-engines line");
 const raptorCat = road.categories.find((c) => c.id === "raptor");
 check(raptorCat && !/nothing reported yet/i.test(raptorCat.latest || ""),
   "3: raptor latest is not 'Nothing reported yet'");
 check(!(raptorCat.history || []).some((h) => /B23|Booster 23/.test(h.hardware || h.text || "") && /rolled back to the production site after its cryo/.test(h.text || "")),
   "3: live 'rolled back after cryo' line no longer sits in the wrong filing as-is if refiled");
 const r2 = b23CryoPills.find((p) => /Round 2/.test(p.label));
-check(r2 && /28–30 Oct/.test(r2.label) && /Second visit/.test(r2.text) && /No visible testing/.test(r2.text) && /unconfirmed/.test(r2.text),
-  "4: B23 Round 2 · 28–30 Oct, no visible testing, purpose unconfirmed");
+check(r2 && /28–30 Oct/.test(r2.label) && /Booster 23's second visit to Massey's had no visible testing \(unconfirmed\)/.test(r2.text),
+  "4: B23 Round 2 · 28–30 Oct, short unconfirmed second-visit line");
 const b30 = b23Beats.find((b) => b.date === "30 Oct");
-check(b30 && /Left Massey's for Mega Bay 1/.test(b30.text) && /ambient pressure test is unconfirmed/.test(b30.text),
-  "4: 30 Oct return beat exists with unconfirmed ambient wording");
+check(b30 && /^Booster 23 left Massey's\.$/.test(b30.text) && !/ambient pressure test is unconfirmed/.test(b30.text),
+  "4: 30 Oct return beat is the short leave line (unconfirmed fact stays on the pill, not stacked on the beat)");
 const stand = b23Beats.filter((b) => b.date === "12 Oct" && /stand/.test(b.text));
 check(stand.length === 1, "4: 12 Oct cryo stand / thrust sim stand is one beat (got " + stand.length + ")");
 check(s43CryoPills.length === 1, "5: S43 has exactly one cryo round (got " + s43CryoPills.length + ")");
 const s43 = s43CryoPills[0];
-check(s43 && /22–26 Oct/.test(s43.label) && /23 Oct/.test(s43.text) && /Mega Bay 2/.test(s43.text),
-  "5: S43 Round 1 · 22–26 Oct, completed on 23 Oct, returned to Mega Bay 2");
-const s23 = s43Beats.find((b) => b.date === "23 Oct" && /two tests/.test(b.text));
-check(s23 && /NSF reports two tests/.test(s23.text), "5: 23 Oct beat: NSF reports two tests that day");
+check(s43 && /22–26 Oct/.test(s43.label) && s43.text === "Ship 43 completed two cryo proof tests at Massey's." && !/then returned/.test(s43.text) && !/23 Oct/.test(s43.text),
+  "5: S43 Round 1 · 22–26 Oct, short two-tests line (return stays in Earlier, date on the label)");
+const s23 = s43Beats.find((b) => b.date === "23 Oct" && /two cryo proof tests/.test(b.text));
+check(s23 && /Ship 43 completed two cryo proof tests at Massey's/.test(s23.text) && !/NSF reports/.test(s23.text),
+  "5: 23 Oct beat is the short two-tests line (no stacked NSF caveats)");
 const s26 = s43Beats.find((b) => b.date === "26 Oct");
-check(s26 && /overnight/.test(s26.text) && /Mega Bay 2/.test(s26.text), "5: 26 Oct overnight return to Mega Bay 2");
+check(s26 && /Ship 43 is at Mega Bay 2/.test(s26.text) && !/overnight/.test(s26.text), "5: 26 Oct short return: Ship 43 is at Mega Bay 2.");
 const s42Text = texts(s42CryoPills) + "\n" + beats.filter((b) => b.vehicleId === "S42").map((b) => b.date + " " + b.text).join("\n");
 check(s42CryoPills.length === 2, "6: S42 has exactly two cryo rounds (got " + s42CryoPills.length + ")");
 const s42r1 = s42CryoPills.find((p) => /Round 1/.test(p.label));
 const s42r2 = s42CryoPills.find((p) => /Round 2/.test(p.label));
-check(s42r1 && /2–6 Sep/.test(s42r1.label) && /two cryo proof tests/i.test(s42r1.text) && /3–4 Sep/.test(s42r1.text) && /Mega Bay 2/.test(s42r1.text),
-  "6: Round 1 · 2–6 Sep, two tests on 3–4 Sep, then returned to Mega Bay 2 (got " + (s42r1 && s42r1.label + " | " + s42r1.text) + ")");
-check(s42r2 && /9 Oct/.test(s42r2.label) && /third cryo proof test/.test(s42r2.text) && /engines were removed/.test(s42r2.text),
-  "6: Round 2 · 9 Oct, third test after engines were removed");
+check(s42r1 && /2–6 Sep/.test(s42r1.label) && s42r1.text === "Ship 42 completed two cryo proof tests at Massey's." && !/3–4 Sep/.test(s42r1.text) && !/Mega Bay 2/.test(s42r1.text),
+  "6: Round 1 · 2–6 Sep, short two-tests line (dates on the label, return not in the pill) (got " + (s42r1 && s42r1.label + " | " + s42r1.text) + ")");
+check(s42r2 && /9 Oct/.test(s42r2.label) && /Ship 42 completed a third cryo proof test after its engines were removed/.test(s42r2.text),
+  "6: Round 2 · 9 Oct, short third-test-after-engines line");
 check(!/27 Oct/.test(s42Text) && s42CryoPills.every((p) => !/27 Oct/.test(p.label)), "6: no stale 27 Oct S42 cryo pill");
 const s42RaptorBeats = beats.filter((b) => b.vehicleId === "S42" && b.box === "raptor");
 check(s42RaptorBeats.every((b) => b.date !== "3 Sep"), "P: no S42 raptor beat dated 3 Sep");

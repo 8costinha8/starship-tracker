@@ -305,7 +305,86 @@
     return condenseRows([{ text: a, at: "2026-01-01T12:00:00.000Z", url: "u-a" }, { text: b, at: "2026-01-01T12:00:00.000Z", url: "u-b" }]).rows.length === 1;
   }
 
+  // 29 Nov (Bernardo: Flight 17 Earlier updates are "just so clean I love them. Information
+  // should be structured like that clean and short"). Earlier rows and the matching P1 pill /
+  // P2 headline use the short Flight 17 pattern (vehicle name + short status). No long
+  // narrative or stacked caveats in those lines.
+  function vehicleNameOf(text, hint) {
+    const m = String(text || "").match(/\b((?:Ship|Booster)\s+\d+)\b/i);
+    if (m) return (/^ship/i.test(m[1]) ? "Ship " : "Booster ") + m[1].match(/\d+/)[0];
+    const h = String(hint || "").trim();
+    const id = h.match(/^([SB])(\d+)$/i);
+    if (id) return (id[1].toUpperCase() === "S" ? "Ship " : "Booster ") + id[2];
+    const n = h.match(/^(Ship|Booster)\s+(\d+)$/i);
+    if (n) return (/^ship/i.test(n[1]) ? "Ship " : "Booster ") + n[2];
+    return h;
+  }
+  function shortStatusText(text, vehicleHint) {
+    const raw = String(text || "").replace(/[’']/g, "'").trim();
+    if (!raw) return raw;
+    const V = vehicleNameOf(raw, vehicleHint);
+    const stacked = /\bthen\b|\bafter an overnight\b|\bNSF reports\b|\bmost likely\b|\bSpaceX has not\b|\bof about 12 hours\b|\bahead of the trip\b|\bthe purpose is unconfirmed\b|\ban ambient pressure test is unconfirmed\b|\bfor (?:Ship|Booster) \d+ cryo testing/i.test(raw)
+      || !/^(Ship|Booster)\s+\d+/i.test(raw)
+      || (raw.match(/[.!?]/g) || []).length > 1
+      || raw.length > 110;
+    if (V && /^(Ship|Booster)\s+\d+/i.test(raw) && !stacked) {
+      return /[.!?]$/.test(raw) ? raw : raw + ".";
+    }
+    if (!V) return raw;
+    const visitLead = /^(?:A visit|Second visit|Visit \d+) to Massey's/i.test(raw)
+      || (/visit to Massey's/i.test(raw) && /unconfirmed/i.test(raw) && !/left Massey's/i.test(raw));
+    if (visitLead || (/no visible testing/i.test(raw) && !/left Massey's/i.test(raw))) {
+      const n = /second visit/i.test(raw) ? "second visit" : (/visit\s+(\d+)/i.test(raw) ? ("visit " + RegExp.$1) : "visit");
+      return V + "'s " + n + " to Massey's had no visible testing (unconfirmed).";
+    }
+    if (/two cryo proof tests|NSF reports two tests|two tests that day/i.test(raw)) {
+      return V + " completed two cryo proof tests at Massey's.";
+    }
+    if (/third cryo proof test/i.test(raw)) {
+      return /engines were removed/i.test(raw)
+        ? V + " completed a third cryo proof test after its engines were removed."
+        : V + " completed a third cryo proof test at Massey's.";
+    }
+    if (/extended cryo proof test|about 12 hours/i.test(raw)) {
+      return V + " completed one extended cryo proof test at Massey's.";
+    }
+    if (/completed (cryo proof testing|cryo testing)|cryo proof testing completed/i.test(raw)) {
+      return V + " completed cryo testing at Massey's.";
+    }
+    if (/left Massey's/i.test(raw)) return V + " left Massey's.";
+    const mb = raw.match(/(?:back inside|returned to|is at)\s+(Mega\s*Bay\s*[12])/i);
+    if (mb) {
+      const place = mb[1].replace(/mega\s*bay/i, "Mega Bay");
+      if (/engine installation/i.test(raw)) return V + " returned to " + place + " for engine installation.";
+      return V + " is at " + place + ".";
+    }
+    const ret = raw.match(/returned to\s+([^.,;]+)/i);
+    if (ret) {
+      const place = ret[1].replace(/\s+from\s+.*$/, "").trim();
+      if (/engine installation/i.test(raw) && place) return V + " returned to " + place + " for engine installation.";
+      if (place) return V + " is at " + place + ".";
+    }
+    if (/rolled out to Massey's/i.test(raw)) {
+      const rn = Number((raw.match(/\(round\s+(\d+)\)/i) || [])[1] || 0);
+      return (rn > 1) ? (V + " rolled out to Massey's (round " + rn + ").") : (V + " rolled out to Massey's.");
+    }
+    if (/arrived at Massey's/i.test(raw)) return V + " is at Massey's.";
+    if (/began cryo testing|cryo proof test was under way|first cryo proof test was under way/i.test(raw)) {
+      return V + " began cryo testing at Massey's.";
+    }
+    if (/lifted onto the (?:booster )?cryo stand/i.test(raw)) {
+      const place = ((raw.match(/at\s+(Mega\s*Bay\s*[12])/i) || [])[1] || "").replace(/mega\s*bay/i, "Mega Bay");
+      return place ? V + " lifted onto the cryo stand at " + place + "." : V + " lifted onto the cryo stand.";
+    }
+    if (/Due to receive all six Raptor/i.test(raw)) {
+      const place = (raw.match(/at\s+(.+?)\.?$/) || [])[1];
+      return place ? V + " is due to receive all six Raptors at " + place + "." : V + " is due to receive all six Raptors.";
+    }
+    if (/^A visit to Massey's/i.test(raw)) return V + " is at Massey's.";
+    return raw;
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
-    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText };
+    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf };
 });
