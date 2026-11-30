@@ -3080,10 +3080,9 @@ function pastCompactTiers(road, n, e) {
     }
     return null;
   }
-  if (e.box === "faa") {
-    const d = pastLastDay(e.text);
-    return d ? [`Launch licence${NL}Issued in ${pastMonthOf(d)}`, `Licence${NL}Issued in ${pastMonthOf(d)}`, `Issued in ${pastMonthOf(d)}`] : null;
-  }
+  // D3 (Bernardo, 30 Nov): the past FAA line keeps the exact date, the licence card's own wording from that entry's own date,
+  // day + short month, no year ("Launch licence issued 5 Apr" / "Licence issued 5 Apr" / "Issued 5 Apr"). Never month-only.
+  if (e.box === "faa") return null;
   const what = pastCompactWhat(e.box, e.text, e.vehicle);
   const day = pastLastDay(e.text) || pastEntryDay(road, n, e.box, e.vehicle);
   const mon = pastMonthOf(day);
