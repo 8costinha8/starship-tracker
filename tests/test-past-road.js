@@ -33,9 +33,13 @@ const dc = g.cards.find((c) => c.box === "date");
 check(dc && dc.iso === "2026-09-28T12:48:59Z" && dc.text === "Flight 14 lifted off from Pad 2.", "Launch date card from the logged liftoff: " + (dc && dc.text));
 check(g.cards.filter((c) => c.box !== "date").every((c) => c.iso === null), "summary cards carry no invented date");
 const arch = road.archive["14"].summary.items;
-for (const c of g.cards.filter((c) => !["pad", "faa", "date"].includes(c.box))) check(arch.some((a) => a.box === c.box && a.vehicle === c.vehicle && a.text === c.text), `card text is the archived line: ${c.vehicle} · ${c.text}`);
-check(g.cards.find((c) => c.box === "faa").text === "Launch licence issued 26 Sep", "FAA card: licence date from the archive");
-check(g.cards.find((c) => c.box === "pad").text === "Stacked 23 Sep · Wet dress 24 Sep", "Pad card: stack + WDR dates from the archive");
+const MONTH_OF = { Jan: "January", Feb: "February", Mar: "March", Apr: "April", May: "May", Jun: "June", Jul: "July", Aug: "August", Sep: "September", Oct: "October", Nov: "November", Dec: "December" };
+// Compact Flight Log wording (30 Nov, Tusk sign-off): the archived line verbatim, or "<what>\nCompleted by <Month>" where the month is the archived line's own last date
+const compactOf = (archText, text) => { const d = String(archText || "").match(/\d{1,2}\s+([A-Z][a-z]{2})\b/g); const mon = d && MONTH_OF[d[d.length - 1].split(/\s+/)[1]];
+  return text === archText || (!!mon && new RegExp(`^[^\n]+\nCompleted by ${mon}$`).test(String(text || ""))); };
+for (const c of g.cards.filter((c) => !["pad", "faa", "date"].includes(c.box))) check(arch.some((a) => a.box === c.box && a.vehicle === c.vehicle && compactOf(a.text, c.text)), `card text is the archived line (or its compact form, month from the archive): ${c.vehicle} · ${c.text}`);
+check(g.cards.find((c) => c.box === "faa").text === "Launch licence\nIssued in September", "FAA card: licence date from the archive (26 Sep → compact 'Launch licence / Issued in September')");
+check(g.cards.find((c) => c.box === "pad").text === "Stacked on the 23rd\nWet dress on the 24th", "Pad card: stack + WDR dates from the archive (23 Sep / 24 Sep → compact 'Stacked on the 23rd / Wet dress on the 24th')");
 
 // system, not a one-off: a second archived flight appears too, oldest first; nothing for flights without data
 { const r = JSON.parse(JSON.stringify(live));

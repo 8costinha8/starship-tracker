@@ -48,7 +48,10 @@ check(CF.flightInAppJs(app, 15) && !CF.flightInAppJs(app, 99), "G: flightInAppJs
   check(!r.sent.some((n) => n.body === APPROVED || /story's up/i.test(n.body)), "D: never the whole paragraph, never 'The story's up in the app.'");
   const sentLog = [{ title: "✅ Ship caught!", body: "Flight 15", verdict: "sent", alert_key: "15|ship_result" }];
   r = await run(tiny, pre, sentLog);
-  check(r.sent.length === 0 && r.out.includes(`story: "${APPROVED}"`), "D: result pushes already in notifications.json → NO log-time push (story still logged verbatim)");
+  { const PP = require(path.join(ROOT, "scripts/push-policy.js")), now = Date.parse("2026-11-14T21:30:00Z"), opt = { now, vehicles: ["B22", "S42"], flight: 15 }; // item 8 (30 Nov, Tusk sign-off)
+    const fin = r.sent[0], prior = [{ title: "🏁 Flight 15 — Success", body: "Ship 42 was caught by the tower.", verdict: "sent", sent_at: "2026-11-13T23:30:00Z" }];
+    check(r.sent.length === 1 && fin.title === "🏁 Flight 15 — Success" && r.out.includes(`story: "${APPROVED}"`) && PP.decide({ ...fin, at: "2026-11-14T21:30:00Z" }, sentLog, opt).push === true && PP.decide({ ...fin, at: "2026-11-14T21:30:00Z" }, prior, opt).push === false,
+      "D: stage result pushes already in notifications.json → still ONE 🏁 log-time push (item 8, story logged verbatim); a prior F15 🏁 (F<n>|flight_result) → 0"); }
   r = await run(tiny, pre, [{ title: "x", verdict: "sent", alert_key: "14|ship_result" }, { title: "y", verdict: "blocked", alert_key: "15|booster_result" }]);
   check(r.sent.length === 1, "D: another flight's result push, or a blocked one, does not count");
   check(CF.logPush(16, "Success", ["Booster 23 was caught by the tower.", "Ship 43 splashed down in the Indian Ocean."]).body === "Booster 23 was caught by the tower.", "D: logPush picks the shortest whole result sentence");

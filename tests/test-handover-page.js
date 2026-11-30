@@ -56,7 +56,7 @@ check(JSON.stringify(H.pastRoadFlights(road, FLIGHTS)) === "[14,15]", "A: after 
   const news = { ...p, cat: { id: "feed-news", name: "Starship" } };
   check(H.settledFeedPost(news, road, FLIGHTS, true) === news, "B: news cards are untouched"); }
 { const uf = app.slice(app.indexOf("function UpdatesFeed("), app.indexOf("function StarshipTracker("));
-  check(/settledFeedPost\(r\.post, road, FLIGHTS, missionComplete\(road, r\.post\.flight\)\)/.test(uf), "B: every non-current row goes through settledFeedPost with the missionComplete rule"); }
+  check(/settledFeedPost\(r\.post, road, FLIGHTS, missionComplete\(road, r\.post\.flight(?:, [^()]+)?\)\)/.test(uf), "B: every non-current row goes through settledFeedPost with the missionComplete rule"); } // W1 (30 Nov): extra liftoff arg allowed
 
 // D — "The story's up in the app."
 { const p = { id: "flight-y", flight: 15, cat: { id: "feed-flight", name: "Flight 15 — Success" }, h: { id: "flight-y", text: "The story's up in the app." } };
@@ -84,6 +84,10 @@ check(JSON.stringify(H.pastRoadFlights(road, FLIGHTS)) === "[14,15]", "A: after 
   r.archive["23"] = { entries: [{ box: "faa", date: "6 Apr", text: "FAA approval has arrived for Starship Flight 24." }], summary: { items: [{ box: "cryo", vehicle: "Ship 52", text: "Cryo tested" }] } };
   check(H.pastSummary(r, 23).find((e) => e.box === "faa").text === "Launch licence issued", "H: another flight's approval date is never used"); }
 
+const MONTH_OF = { Jan: "January", Feb: "February", Mar: "March", Apr: "April", May: "May", Jun: "June", Jul: "July", Aug: "August", Sep: "September", Oct: "October", Nov: "November", Dec: "December" };
+// Compact Flight Log wording (30 Nov, Tusk sign-off): the archived line verbatim, or "<what>\nCompleted by <Month>" where the month is the archived line's own last date (I: or a dated road.archive[n] entry for that box naming the vehicle, as the app does)
+const compactOf = (archText, text) => { const d = String(archText || "").match(/\d{1,2}\s+([A-Z][a-z]{2})\b/g); const mon = d && MONTH_OF[d[d.length - 1].split(/\s+/)[1]];
+  return text === archText || (!!mon && new RegExp(`^[^\n]+\nCompleted by ${mon}$`).test(String(text || ""))); };
 // I — Page 1 past boxes == road.archive[n].summary (entries, text, photos); 15 Nov: no Page 2 group any more
 for (const n of [14, 15]) {
   const items = road.archive[n].summary.items.filter((e) => e && e.text && e.vehicle && e.box !== "date"), p1 = H.pastCondensed(H.pastRoadGroup(road, n, FLIGHTS, []));
@@ -92,7 +96,7 @@ for (const n of [14, 15]) {
     const src = items.filter((e) => e.box === b.box && (b.box === "pad" || b.box === "faa" || e.vehicle === b.vehicle));
     const photos = src.map((e) => e.photo && e.photo.image).filter(Boolean);
     if (!src.length) bad.push(`${b.box}/${b.vehicle}: not in the archive`);
-    else if (b.box !== "pad" && b.box !== "faa" && b.text !== src[0].text) bad.push(`${b.box}/${b.vehicle}: text "${b.text}" ≠ archive "${src[0].text}"`);
+    else if (b.box !== "pad" && b.box !== "faa" && !compactOf(src[0].text, b.text) && !((road.archive[n].entries || []).some((e) => e && e.box === b.box && String(e.text || "").includes(b.vehicle) && e.date && compactOf(`${src[0].text} ${e.date}`, b.text)))) bad.push(`${b.box}/${b.vehicle}: text "${b.text}" ≠ archive "${src[0].text}" (or its compact form)`);
     if (((b.photo && b.photo.image) || null) !== (photos[0] || null)) bad.push(`${b.box}/${b.vehicle}: photo ${b.photo && b.photo.image} ≠ archive ${photos[0]}`);
   }
   const want = new Set(items.map((e) => (e.box === "pad" || e.box === "faa" ? e.box : `${e.box}|${e.vehicle}`)));

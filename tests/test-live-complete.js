@@ -66,13 +66,13 @@ check(/Booster 22 skipped the tower catch and splashed down in the Gulf, while S
 // wiring (display only)
 const badge = app.slice(app.indexOf("function WatchLiveBadge("), app.indexOf("// \"Opens 22:30"));
 check(/if \(done\) return null;/.test(badge), "WatchLiveBadge: done → no Watch live button");
-check(/<WatchLiveBadge flight=\{f\} now=\{now\} done=\{missionComplete\(road, f\.n\)\} \/>/.test(app), "hero passes missionComplete(road, f.n) to the badge");
+check(/<WatchLiveBadge flight=\{f\} now=\{now\} done=\{missionComplete\(road, f\.n(?:, [^)]+)?\)\} \/>/.test(app), "hero passes missionComplete(road, f.n[, flight, now]) to the badge"); // W1 (30 Nov): extra liftoff args allowed
 const row = app.slice(app.indexOf("function RoadLiveRow("), app.indexOf("// Deep links"));
 check(/useFitTier\(rowRef, LIVE_TIERS, liveFits/.test(row), "done row keeps the fix2 measured tiers (LIVE_TIERS / liveFits)");
 const doneBranch = (row.match(/\{done \? ([\s\S]*?)\n\s*: <a/) || [])[1] || "";
 check(doneBranch && /rfs-done/.test(doneBranch) && !/Watch now|rfs-watch|rfs-sep|href/.test(doneBranch), "done row: plain line, no Watch now, no red dot, not a link");
 check(/\{liftIso && <span className="rfs-date">/.test(row), "done row still shows the launch date · time (liftIso)");
-check(/liveDone=\{livePost \? missionComplete\(road, road\.flight\) : false\}/.test(app), "Road card passes missionComplete(road, road.flight)");
+check(/liveDone=\{livePost \? missionComplete\(road, road\.flight(?:, [^)]+)?\) : false\}/.test(app), "Road card passes missionComplete(road, road.flight[, liftoff])"); // W1 (30 Nov): extra liftoff args allowed
 const css = (app.match(/\.rfs-live\.rfs-done \{[^}]*\}/) || [""])[0];
 check(css && /box-shadow: none/.test(css) && !/#ff|255,\s*(?:70|92)/i.test(css) && !/ellipsis|overflow/.test(css), "rfs-done CSS: no red glow, no clip: " + css);
 check(H.doneLineOf(15) === "Flight 15 lifted off", "done line text: " + H.doneLineOf(15));
