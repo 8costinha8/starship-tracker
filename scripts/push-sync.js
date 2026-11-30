@@ -52,7 +52,7 @@ function checkVisible(road, n, fleet = null) {
 // App text never names public data sources (credit stays in the @handle label). Idempotent.
 const SOURCE_NAMES = /\s*(?:[·•|—–-]\s*|,?\s*(?:per|via|according to)\s+)?\b(?:NSF|NASA ?Spaceflight(?:\.com)?|Spaceflight Now|SpaceNews|Teslarati|Launch Library(?: 2)?|LL2|Spaceflight News API)\b(?:\s*(?:reports?|says|said)\b)?/gi;
 const cleanText = (s) => typeof s === "string" ? s.replace(/\((?:per |via )?(?:NSF|NASA ?Spaceflight)(?:, )?/gi, "(").replace(/\(\s*\)/g, "").replace(SOURCE_NAMES, "").replace(/\(\s*,\s*/g, "(").replace(/\s{2,}/g, " ").replace(/\s+([.,;:)])/g, "$1").trim() : s;
-function addFeedItem(road, { title, body, url, at, kind, flight, source_text, event_at }) {
+function addFeedItem(road, { title, body, url, at, kind, flight, source_text, event_at, hold_key }) {
   title = cleanText(title); body = cleanText(body);
   const id = `${kind || "news"}-${Date.parse(at).toString(36)}-${require("crypto").createHash("sha1").update(title + body).digest("hex").slice(0, 6)}`;
   const list = (road.feed_items = road.feed_items || []);
@@ -66,7 +66,7 @@ function addFeedItem(road, { title, body, url, at, kind, flight, source_text, ev
     list.unshift(item);
   }
   list.sort((a, b) => Date.parse(b.at) - Date.parse(a.at)); require("./compact.js").archiveOverflow(road, FEED_KEEP); // overflow is archived in road.feed_archive, not deleted
-  return { title, body, url, at, link: `${SITE}?feed=1&item=${encodeURIComponent(id)}`, kind: kind || "news", visible: { where: "feed", id } };
+  return { title, body, url, at, link: `${SITE}?feed=1&item=${encodeURIComponent(id)}`, kind: kind || "news", visible: { where: "feed", id }, ...(hold_key ? { hold_key } : {}) }; // PREVIEW p16: the checker's hold key rides to sendPush (push-log row key)
 }
 // Stamps a Road entry with its push (title/link/source/time), so the entry and push are one item.
 function stampRoadEntry(box, entry, n) {

@@ -39,9 +39,9 @@ const quiet = () => {};
   const step = async (l, t) => { ll2 = l; if (t) nowIso = t; const b = sent.length; const log = console.log; console.log = quiet; try { await flights.run(deps); } finally { console.log = log; } return sent.slice(b); };
   await step(L("Go", "2026-12-10T01:00:00Z"));
   let got = await step(L("Hold", "2026-12-10T01:00:00Z"), "2026-12-01T12:15:00Z");
-  ok(got.length === 1 && got[0].title === "⚠️ Flight update" && got[0].body === "Now: On hold", `Go → Hold with the same NET now pushes: "${got[0] && got[0].title} / ${got[0] && got[0].body}" (before: nothing)`);
+  ok(got.length === 1 && got[0].title === "⚠️ Launch on hold" && got[0].body === "New time TBC", /* p16 hold announcement (was "⚠️ Flight update / Now: On hold") */ `Go → Hold with the same NET now pushes: "${got[0] && got[0].title} / ${got[0] && got[0].body}" (before: nothing)`);
   got = await step(L("Hold", "2026-12-10T01:00:00Z"), "2026-12-01T12:30:00Z"); ok(got.length === 0, "still on hold: no repeat");
-  got = await step(L("Go", "2026-12-10T01:00:00Z"), "2026-12-01T12:45:00Z"); ok(got.length === 1 && got[0].title === "✅ Launch time confirmed", "Hold → Go: back on, one push");
+  got = await step(L("Go", "2026-12-10T01:00:00Z"), "2026-12-01T12:45:00Z"); ok(got.length === 0, "Hold → Go on the same NET: nothing more after the hold push (p16; was one ✅ Launch time confirmed)");
   // TBD placeholder
   state = null; await step(L("TBC", "2026-12-20T00:00:00Z", "DAY"), "2026-12-01T13:00:00Z");
   got = await step(L("TBD", "2027-02-01T00:00:00Z", "DAY"), "2026-12-01T13:15:00Z");

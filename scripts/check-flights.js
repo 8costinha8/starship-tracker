@@ -476,6 +476,10 @@ async function run(deps) {
     current.storyWrittenFor = prev.storyWrittenFor; // carry forward until it changes
   }
   if (prev.liftoffNotifiedFor != null && current.liftoffNotifiedFor == null) current.liftoffNotifiedFor = prev.liftoffNotifiedFor;
+  // PREVIEW p16 hold announcement: sent-state keys (hold:F<n>:<held T-0>) carried forward; see hold-push.js
+  const HP = require("./hold-push.js");
+  current.pushKeys = HP.carryKeys(prev);
+  const prevHoldKey = HP.holdKey(prev.n, prev.date);
 
   // 4. Work out what changed, if anything, and pick the right message
   //    (skipped if we already have a completion notification above)
@@ -486,6 +490,14 @@ async function run(deps) {
       console.log(`Now tracking Flight ${current.n} (was ${prev.n}) — no push for the switch.`);
       // Pipeline fix 1: …unless the new flight arrives already with a real, confirmed time (Go + second/minute/hour precision).
       if (current.status === "confirmed" && isExactTime(current.precision) && new Date(current.date) > now()) notification = { title: "✅ Launch time confirmed", body: `Flight ${current.n} · ${fmtDateTime(current.date)}` };
+    } else if (HP.holdHere(prev, current)) {
+      // PREVIEW p16: on hold at an unchanged T-0 → one "⚠️ Launch on hold / New time TBC" per hold key, then silence while held
+      const k = HP.holdKey(current.n, current.date);
+      if (!HP.isSent(current.pushKeys, k)) { notification = { ...HP.HOLD_PUSH, hold_key: k }; current.pushKeys[k] = { verdict: "sent", at: new Date(now()).toISOString() }; }
+      else console.log(`Flight ${current.n}: still on hold (${k} already sent) — no push.`);
+    } else if (sameFlight && prev.status === "hold" && prev.date === current.date && current.status === "confirmed" && HP.isSent(current.pushKeys, prevHoldKey)) {
+      // PREVIEW p16: the hold cleared with no new time (Go on the SAME T-0) → nothing more (no "✅ Launch time confirmed")
+      console.log(`Flight ${current.n}: hold cleared at the same T-0 — no push.`);
     } else if (current.status === "inflight") {
       // Liftoff: one push per flight. No date/status pushes while in the air
       // (LL2 usually moves "net" to the real liftoff time at this point).
@@ -524,10 +536,21 @@ async function run(deps) {
     }
   }
 
+  // PREVIEW p16: a liftoff or a date change (scrub / new time) due this run for a T-0 whose hold key is unsent wins: the hold key is
+  // recorded as suppressed (never sent), so the same event never gets a hold push and a 🚧 / 🚀 push.
+  if (sameFlight && notification && !HP.holdHere(prev, current) && !HP.isSent(current.pushKeys, prevHoldKey) && (prev.status === "hold" || current.raw === "Hold"))
+    current.pushKeys[prevHoldKey] = { verdict: "suppressed", at: new Date(now()).toISOString(), by: notification.title };
+  // PREVIEW p16: still on Hold after the T-0 moved (a 🚧 / new-time push this run) → the same hold event, so the new T-0's hold key is
+  // recorded as suppressed too: no second hold push when Launch Library keeps "Hold" at the new date.
+  if (sameFlight && notification && current.raw === "Hold" && prev.date !== current.date && current.status !== "inflight") {
+    const nk = HP.holdKey(current.n, current.date);
+    if (!HP.isSent(current.pushKeys, nk)) current.pushKeys[nk] = { verdict: "suppressed", at: new Date(now()).toISOString(), by: notification.title };
+  }
+
   // 5. Livestream reminder — fires once, 60 minutes before liftoff
   const msUntilLaunch = new Date(current.date).getTime() - now();
   const alreadyNotifiedStream = prev.livestreamNotifiedFor === current.date;
-  if (!notification && !alreadyNotifiedStream && current.status !== "inflight" && current.status !== "done" && msUntilLaunch > 0 && msUntilLaunch <= 60 * 60 * 1000) {
+  if (!notification && !alreadyNotifiedStream && current.status !== "inflight" && current.status !== "hold" && current.status !== "done" && msUntilLaunch > 0 && msUntilLaunch <= 60 * 60 * 1000) {
     notification = { title: "📡 Livestream ready", body: "Liftoff in 60 min - tap to watch" };
     current.livestreamNotifiedFor = current.date;
   } else if (prev.livestreamNotifiedFor) {

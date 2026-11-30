@@ -79,12 +79,14 @@ const NOW_DATE = new RegExp(`\\b(?:flight \\d+|launch(?: date| time| window)?|T-
 const LIVESTREAM_TITLE = /\b(?:livestream|webcast)\b/i;
 // a loss is a milestone only for the current flight's vehicles, between liftoff and liftoff + LOSS_WINDOW_HOURS
 const LOSS_WINDOW_HOURS = 3;
+const HOLD_TITLE = /^\W*Launch on hold\b/i; // PREVIEW p16 hold announcement (check-flights.js "⚠️ Launch on hold")
 function launchDayType(title, body, { vehicles = [], liftoffAt = null, at = null } = {}) {
   const t = `${title} ${body}`;
   if (LOSS.test(t) && !HEDGE.test(body) && lossQualifies(t, { vehicles, liftoffAt, at })) return "vehicle_lost";
   if (RESULT.test(t)) return "flight_results";
   if (!SOFT_HEDGE.test(t) && (DATE_CHANGE.test(t) || NOW_DATE.test(t) || (MOVED_TO_DATE.test(t) && LAUNCH_SUBJECT.test(t) && !NOT_LAUNCH_SUBJECT.test(t)))) return "launch_date";
   if (LIFTOFF.test(t) && !COUNTDOWN.test(t) && !HEDGE.test(body)) return "launch";
+  if (HOLD_TITLE.test(title)) return "launch_hold"; // PREVIEW p16: the checker's hold push is a milestone (skips the quiet window, like a date slip)
   if (ROLLOVER.test(title)) return "rollover";
   return null;
 }
@@ -186,6 +188,10 @@ function classify(n, ctx0 = {}) {
   if (type === "livestream" && Number.isInteger(ctx0.flight) && vehicle === "starship") vehicle = `F${ctx0.flight}`;
   const date = ukDay(n.at || n.sent_at);
   const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}` };
+  // PREVIEW p16: a hold is deduped by the checker's own key hold:F<n>:<held T-0> (check-flights state.pushKeys). When the caller passes
+  // it (hold_key) it is the policy key too; otherwise (check-road's feed path drops extra fields) the key is per push time, never per
+  // UK day, so a second hold at a NEW T-0 on the same day is not mistaken for a duplicate.
+  if (type === "launch_hold") out.key = n.hold_key || `F${Number.isInteger(ctx0.flight) ? ctx0.flight : "?"}|launch_hold|${n.at || n.sent_at || date}`;
   if (type === "launch_date") { // one push per new launch date / time, whichever feed (flight checker, Road card, news) says it first
     const tt = `${title} ${t}`; out.target = launchTarget(t) || launchTarget(title); out.confirmed = isConfirmed(tt);
     out.vehicle = "flight"; out.key = `flight|launch_date${out.target ? "@" + out.target : ""}|${date}`;
