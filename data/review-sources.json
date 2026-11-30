@@ -2747,7 +2747,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:01:09.735Z",
       "flight": 16
+    },
+    {
+      "id": "2127254961365160002",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127254961365160002",
+      "published_utc": "2026-11-30T04:14:39.000Z",
+      "text": "JOHN INSPRUCKER ON THE LAUNCH STREAM???",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:15:41.809Z",
+      "flight": 16
+    },
+    {
+      "id": "2127254918159606144",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127254918159606144",
+      "published_utc": "2026-11-30T04:14:29.000Z",
+      "text": "🚨WE HAVE JOHN INSPRUCKER COMMENTARY!🚨",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:15:41.809Z",
+      "flight": 16
+    },
+    {
+      "id": "2127253521448022416",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127253521448022416",
+      "published_utc": "2026-11-30T04:08:56.000Z",
+      "text": "Watch Falcon 9 launch the USSF-380 mission from pad 4E in California",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:15:41.809Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T04:01:09.735Z"
+  "updated_at": "2026-11-30T04:15:41.809Z"
 }
