@@ -3000,7 +3000,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T16:00:46.830Z",
       "flight": 16
+    },
+    {
+      "id": "2127439018593788169",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127439018593788169",
+      "published_utc": "2026-11-30T16:26:02.000Z",
+      "text": "Isar Aerospace announces plans for reusable heavy-lift launch vehicle https://t.co/1t6VNfBl6l",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T16:30:39.665Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T16:00:46.830Z"
+  "updated_at": "2026-11-30T16:30:39.665Z"
 }
