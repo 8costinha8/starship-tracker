@@ -3564,6 +3564,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "You'll Thank Me Later barge headed into Brownsville from Florida.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx2rsiv4-408d2b",
+      "url": "https://x.com/efraser77/status/2127258988366745606",
+      "at": "2026-11-30T04:30:40.000Z",
+      "sent_at": "2026-11-30T04:46:00.253Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|30 Nov",
+      "guard": "G6 (warn): minor update at 04:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
