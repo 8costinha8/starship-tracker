@@ -7,7 +7,9 @@ process.env.PUSH_TIERS = "0"; process.env.PUSH_SHADOW = "0"; process.env.DATE_DE
 const fs = require("fs"), path = require("path");
 const ROOT = process.env.ROOT_DIR ? path.resolve(process.env.ROOT_DIR) : path.join(__dirname, "..");
 const CF = require(path.join(ROOT, "scripts", "check-flights.js"));
-const SIMS = path.join(__dirname, "..", "sim"); // fixtures always from this tree
+// PROD PORT: prod has no sim/ folders, so the 4 hold sims come from Proof's frozen copies of 92db285's full-app/sim (byte-identical)
+const SIM_DIR = path.join(__dirname, "..", "sim"), FROZEN = path.join(__dirname, "..", "tests", "fixtures", "hold-announce", "proto-92db285");
+const SIMS = fs.existsSync(path.join(SIM_DIR, "hold-then-resched", "polls.json")) ? SIM_DIR : FROZEN; // fixtures always from this tree
 let pass = 0, fail = 0; const check = (ok, m) => { ok ? pass++ : fail++; console.log(`${ok ? "✅" : "❌"} ${m}`); };
 const clone = (o) => JSON.parse(JSON.stringify(o));
 const KEY = "hold:F16:2026-12-01T12:00:00Z", HOLD = "⚠️ Launch on hold / New time TBC";
@@ -70,7 +72,12 @@ const holdCount = (out) => out.flat().filter((s) => s === HOLD).length;
   check(!r.out.flat().some((s) => /because|due to|weather|technical|issue|reason/i.test(s)) && !r.out.flat().some((s) => /Now: On hold/.test(s)), `hold push never gives a reason and replaces "⚠️ Flight update / Now: On hold" (got ${JSON.stringify(r.out)})`);
   // the app opens each hold sim without t=
   const appSrc = fs.readFileSync(path.join(ROOT, "app.js"), "utf8"), simNow = (appSrc.match(/const SIM_NOW = \{[\s\S]*?\};/) || [""])[0];
-  for (const n of ["hold-then-resched", "hold-then-launch", "hold-then-scrub", "hold-clears-same-window"]) check(simNow.includes(`"${n}":`), `SIM_NOW has "${n}"`);
+  const HOLD_SIMS = ["hold-then-resched", "hold-then-launch", "hold-then-scrub", "hold-clears-same-window"];
+  if (SIMS === SIM_DIR) for (const n of HOLD_SIMS) check(simNow.includes(`"${n}":`), `SIM_NOW has "${n}"`);
+  else { // PROD PORT: the app.js sim-time line is preview-only; the frozen sim-now.json (from 92db285 app.js) must list every sim, prod app.js none
+    const sn = JSON.parse(fs.readFileSync(path.join(FROZEN, "sim-now.json"), "utf8")).sim_now || {};
+    for (const n of HOLD_SIMS) check(typeof sn[n] === "string" && !simNow.includes(`"${n}":`), `frozen sim-now.json has "${n}" (${sn[n]}); prod app.js SIM_NOW has no preview hold sim`);
+  }
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
 })();
