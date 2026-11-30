@@ -2956,7 +2956,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T15:01:42.283Z",
       "flight": 16
+    },
+    {
+      "id": "2127418281703125335",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127418281703125335",
+      "published_utc": "2026-11-30T15:03:38.000Z",
+      "text": "JAXA's outreach is great! Translation: \"Hi, I'm Mio, the Mercury Magnetospheric Orbiter! There are 10 days left until my separation! It's been about eight years since the 2018 launch. After making it through many Earth, Venus and Mercury swingbys, the day when I'll separate and spin round and round is finally getting close! After separation, full-scale Mercury observations will begin. I'm so excited to see what kind of views we'll get! Please keep cheering us on!\"",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T15:15:35.060Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T15:01:42.283Z"
+  "updated_at": "2026-11-30T15:15:35.060Z"
 }
