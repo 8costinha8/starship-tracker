@@ -2813,7 +2813,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:30:33.083Z",
       "flight": 16
+    },
+    {
+      "id": "2127261126232859054",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127261126232859054",
+      "published_utc": "2026-11-30T04:39:09.000Z",
+      "text": "Flyover tomorrow at 9:45 AM Texas time. Patreon members can join us in Show and Tell later that night",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:45:57.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2127259535353995654",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127259535353995654",
+      "published_utc": "2026-11-30T04:32:50.000Z",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:45:57.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2127258988366745606",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127258988366745606",
+      "published_utc": "2026-11-30T04:30:40.000Z",
+      "text": "The unmistakable shape of SpaceX's You'll Thank Me Later barge is visible off the coast of Starbase as it makes it way into the Port of Brownsville after traveling from Florida. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:45:57.725Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T04:30:33.083Z"
+  "updated_at": "2026-11-30T04:45:57.725Z"
 }
