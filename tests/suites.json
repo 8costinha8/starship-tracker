@@ -94,7 +94,8 @@
   "scripts/test-past-compact-f16.js",
   "scripts/test-scrub-cancel.js",
   "scripts/test-stale-manual-t0.js",
-  "scripts/test-lagging-ll-exact.js"
+  "scripts/test-lagging-ll-exact.js",
+  "tests/test-past-override.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",

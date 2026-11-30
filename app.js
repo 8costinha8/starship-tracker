@@ -2993,7 +2993,7 @@ function pastSummary(road, n) {
   const raw = items.filter((e) => e && e.text && e.vehicle && e.box !== "date");
   if (!raw.length) return []; // no invented past section when the archive has nothing for this flight
   const row = [...raw.filter((e) => e.box !== "pad" && e.box !== "faa"), pastPadCard(raw.filter((e) => e.box === "pad"), pastFlightSources(road, n, "pad")), pastLicenceCard(raw.filter((e) => e.box === "faa"), pastFlightSources(road, n, "faa"), n)].filter(Boolean)
-    .map((e) => { const o = pastOverride(road, n, e.box); return o && (e.box === "faa" || e.box === "pad") ? { ...e, text: o, tiers: [o] } : e; });
+    .map((e) => { const o = pastOverride(road, n, e.box); return o ? { ...e, text: o, tiers: [o] } : e; }); // 30 Nov (Tusk): a manual override wins for every box type, as written
   // B1 (Tusk, 30 Nov): a manual override wins (15 Nov rule), so its text is shown as written and never re-compacted.
   return row.map((e) => { const ct = pastOverride(road, n, e.box) ? null : pastCompactTiers(road, n, e); return ({ box: e.box, vehicle: e.vehicle, text: ct ? ct[0] : e.text, tiers: ct || e.tiers || pastTiers(e.box, e.text, e.vehicle), label: PAST_LABEL[e.box] || e.box, labels: [PAST_LABEL[e.box] || e.box, ...(PAST_LABEL_SHORT[e.box] ? [PAST_LABEL_SHORT[e.box]] : [])], color: color(e.box), photo: e.photo && e.photo.image ? e.photo : null }); });
 }
