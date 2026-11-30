@@ -78,8 +78,8 @@ const oldFlight = RS.appendAndPrune(pack0, [{ id: "old", kind: "x_post", url: "h
 check(oldFlight.added === 0 && !oldFlight.store.sources.some((s) => s.flight === 12 || /status\/111\b/.test(s.url || "")), "prune by flight: a Flight 12 item is not kept when current flight is 16");
 
 const incoming = RS.collectAlreadyRead(
-  { posts: [{ post_id: "1", url: "https://x.com/StarshipGazer/status/1", text: "hi", created_at: "2026-11-20T00:00:00.000Z", author: { username: "StarshipGazer" } }] },
-  [{ url: "https://www.nasaspaceflight.com/2026/11/example/", title: "NSF", text: "article", publishedAt: "2026-11-20", src: "NSF", tier: "trusted" }],
+  { posts: [{ post_id: "1", url: "https://x.com/StarshipGazer/status/1", text: "Ship 43 is back at Mega Bay 2.", created_at: "2026-11-20T00:00:00.000Z", author: { username: "StarshipGazer" } }] },
+  [{ url: "https://www.nasaspaceflight.com/2026/11/example/", title: "NSF", text: "Booster 23 static fire article", publishedAt: "2026-11-20", src: "NSF", tier: "trusted" }],
   { nowIso: "2026-11-28T17:00:00.000Z", flight: 16 }
 );
 check(incoming.length === 2 && incoming[0].kind === "x_post" && incoming[1].kind === "article", "collectAlreadyRead maps in-memory posts and articles (no fetch)");

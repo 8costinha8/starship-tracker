@@ -96,12 +96,22 @@ function fromItem(it, meta) {
   };
 }
 
+// Topic rule (30 Nov 2026, after the 15:01 UK FAA "Traffic Report" leak): a trusted author is not enough. A review source
+// must also name Starship, one of its vehicles, Starbase / its sites, or a pad / vehicle event (text, title or URL).
+// Off-topic posts from trusted accounts (airport traffic, Falcon 9, other companies' rockets) are not stored.
+const TOPIC = /\b(?:star\s?ship|super\s?heavy|starbase|boca\s?chica|massey'?s?|mega\s?bay|starfactory|gigabay|raptors?|booster\s?\d{1,2}|ship\s?\d{1,2}|[BS]\d{2}\b|flight\s?\d{1,2}\b|ift-?\d|olm|olp|orbital\s+launch\s+(?:pad|mount|site|tower)|launch\s+(?:pad|tower|mount)|pad\s?(?:[12AB]|one|two)\b|chopsticks|mechazilla|tower\s+catch|static\s+fire|cryo|wet\s+dress|wdr|full\s+stack|stacked|destack|rollout|roll(?:ed)?\s+(?:out|back)|highway\s+4|hwy\s?4|road\s+closure|beach\s+closure|suborbital|\bV[1-4]\b|faa\s+licen[cs]e)/i;
+function onTopic(s) {
+  const url = String((s && s.url) || ""), isX = /(?:^https?:\/\/)?(?:www\.|mobile\.)?(?:x|twitter)\.com\//i.test(url);
+  // an X URL only carries the handle ("StarshipGazer"), never the topic, so only article URLs count
+  return TOPIC.test(`${(s && s.text) || ""} ${(s && s.title) || ""} ${isX ? "" : url}`);
+}
+
 function collectAlreadyRead(xf, items, meta, { isTrustedItem } = {}) {
   const raw = [];
   for (const p of (xf && xf.posts) || []) raw.push(fromPost(p, meta));
   for (const it of (xf && xf.news) || []) raw.push(fromItem(it, meta));
   for (const it of items || []) raw.push(fromItem(it, meta));
-  return raw.filter((s) => s.url && (!isTrustedItem || isTrustedItem(s)));
+  return raw.filter((s) => s.url && onTopic(s) && (!isTrustedItem || isTrustedItem(s)));
 }
 
 function appendAndPrune(store, incoming, { road, nowIso, cap = CAP } = {}) {
@@ -153,5 +163,5 @@ function appendAndPrune(store, incoming, { road, nowIso, cap = CAP } = {}) {
 
 module.exports = {
   reviewWanted, sourcesPath, normalizeUrl, load, save, flightOf,
-  collectAlreadyRead, appendAndPrune, fromPost, fromItem, CAP, FLIGHTS_KEPT
+  collectAlreadyRead, appendAndPrune, fromPost, fromItem, onTopic, TOPIC, CAP, FLIGHTS_KEPT
 };

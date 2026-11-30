@@ -1,0 +1,93 @@
+{
+ "_note": "Frozen replay fixture for the review-sources topic rule (30 Nov 2026). All entries are real, copied from this repo's own history; nothing synthetic. _expect/_why are test labels only.",
+ "xf": {
+  "posts": [
+   {
+    "post_id": "2127413834294214756",
+    "url": "https://x.com/FAANews/status/2127413834294214756",
+    "text": "✈️Traffic Report: Gusty 🌬️ could delay flights at @BostonLogan, @PHLAirport, @flySFO and in New York and Washington, D.C. Low ☁️ may slow traffic at @flyLAXairport, @SanDiegoAirport and @flySEA. https://t.co/teUeDe1ON5",
+    "created_at": "2026-11-30T14:45:58.000Z",
+    "author": {
+     "username": "FAANews"
+    },
+    "_expect": "reject",
+    "_why": "the 15:01 UK leak: FAA airport Traffic Report, off-topic",
+    "_from": "data/review-sources.json history (real)"
+   },
+   {
+    "post_id": "2116033100098752617",
+    "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
+    "text": "Booster 23 has entered Highway 4 and is on its way back to the production site.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/e3tfwUtTjH",
+    "created_at": "2026-10-30T05:02:59.000Z",
+    "author": {
+     "username": "TrackingTheSB"
+    },
+    "_expect": "keep",
+    "_why": "near-miss (real): Starbase traffic post, Booster 23 on Highway 4",
+    "_from": "data/review-sources.json history (real)"
+   },
+   {
+    "post_id": "2114572229958574344",
+    "url": "https://x.com/NASASpaceflight/status/2114572229958574344",
+    "text": "Ship 43 turning onto Highway 4 under the Moon. https://t.co/v0eLsgoWME https://t.co/uH8sfzGTDL",
+    "created_at": "2026-10-26T04:18:01.000Z",
+    "author": {
+     "username": "NASASpaceflight"
+    },
+    "_expect": "keep",
+    "_why": "real Starship source: Ship 43 on Highway 4",
+    "_from": "data/review-sources.json history (real)"
+   },
+   {
+    "post_id": "2095034490406183205",
+    "url": "https://x.com/RGVaerialphotos/status/2095034490406183205",
+    "text": "Ship 42 has entered Highway 4 and is heading to Massey's\n\nSeen from our robotic camera https://t.co/yR3G73gj4E",
+    "created_at": "2026-09-02T06:22:01.000Z",
+    "author": {
+     "username": "RGVaerialphotos"
+    },
+    "_expect": "keep",
+    "_why": "real Starship source: Ship 42 to Massey's",
+    "_from": "data/review-sources.json history (real)"
+   },
+   {
+    "post_id": "2127331223408132364",
+    "url": "https://x.com/SpaceX/status/2127331223408132364",
+    "text": "Falcon 9 launches USSF-380 to orbit from pad 4E in California",
+    "created_at": "2026-11-30T09:17:42.000Z",
+    "author": {
+     "username": "SpaceX"
+    },
+    "_expect": "reject",
+    "_why": "off-topic from a trusted author: Falcon 9 from pad 4E (California)",
+    "_from": "data/review-sources.json history (real)"
+   },
+   {
+    "post_id": "2114317866409595106",
+    "url": "https://x.com/Blobifie/status/2114317866409595106",
+    "text": "Road closed ahead of static fire test.",
+    "created_at": "2026-10-25T12:00:00.000Z",
+    "author": {
+     "username": "Blobifie"
+    },
+    "_expect": "keep",
+    "_why": "near-miss (real): Starbase road closure for a static fire; text as stored in road.json archive[15].entries[25] (25 Oct)",
+    "_from": "road.json archive (real)"
+   }
+  ],
+  "news": []
+ },
+ "items": [
+  {
+   "id": "faa:July 13, 2026:3fef9139cef8",
+   "url": "https://www.faa.gov/newsroom/statements/general-statements",
+   "src": "FAA",
+   "text": "FAA Closes SpaceX Starship Flight 12 Mishap Investigation, Flight 13 Can Proceed The FAA-required investigation of the SpaceX Starship Flight 12 launch mishap is closed. There are no reports of public injury or damage to public property. The FAA oversaw and accepted the findings and corrective actions of the SpaceX-led investigation. The final mishap report cites two most probable root causes for the loss of the Super Heavy booster as heat effects on propulsion system components during the ascent and erroneous engine alarm system settings. SpaceX identified four corrective actions, including vehicle hardware and software configuration updates to prevent a reoccurrence of the event. SpaceX can proceed with Starship Flight 13 launch operations provided all safety and other licensing requirements are met.",
+   "publishedAt": "2026-07-13T00:00:00.000Z",
+   "tier": "official",
+   "_expect": "keep",
+   "_why": "real Starship source: FAA Flight 12 mishap closure",
+   "_from": "data/review-sources.json history (real)"
+  }
+ ]
+}
