@@ -4,7 +4,9 @@
    line that admitted the post. Expected: (a) the leak is rejected, (b) real Starship / Starbase sources are kept,
    (c) near-misses (Starbase traffic / road closure naming a vehicle or a pad event) are kept,
    (d) anchor rule: generic event words alone (static fire, cryo) don't admit other companies' articles; Starbase-local authors (RGVaerialphotos, Blobifie, TrackingTheSB) count with an event / site word;
-   a pad name next to LC-n / Launch Complex (Rocket Lab) is not an anchor.
+   a pad name next to LC-n / Launch Complex (Rocket Lab) is not an anchor;
+   (e) Super Heavy preceded by another vehicle/company name (Spectrum Super Heavy, Isar ... Super Heavy) is not an anchor;
+   real Super Heavy B23 / Super Heavy Booster 23 and "Super frosty Super Heavy! Booster 23..." stay kept.
    node scripts/test-review-topic.js */
 const fs = require("fs"), path = require("path"), os = require("os");
 global.fetch = async () => { throw new Error("network blocked (test)"); };
@@ -24,6 +26,13 @@ for (const e of [...FX.xf.posts, ...FX.items]) {
   check(e._expect === "keep" ? has : !has, `${e._expect === "keep" ? "kept" : "rejected"}: @${(e.author && e.author.username) || e.src} — ${e._why} (${has ? "stored" : "not stored"})`);
 }
 check(typeof RS.onTopic === "function" && RS.onTopic({ text: "Ship 44 rolled out to Pad 1" }) && RS.onTopic({ text: "Fly-over of Starbase" }) && !RS.onTopic({ text: "two flyovers" }) && !RS.onTopic({ text: "Flying over Boston" }) && !RS.onTopic({ text: "Stage 2 static fire at Moses Lake" }) && RS.onTopic({ text: "SpaceX completed a static fire." }) && !RS.onTopic({ text: "Blue Origin cryo test. SpaceX has 11,200 Starlink satellites." }) && !RS.onTopic({ text: "Electron lifts off from Pad 2 at Launch Complex 1" }) && RS.onTopic({ text: "Pad 1 construction continues" }) && RS.onTopic({ handle_or_outlet: "Blobifie", text: "Road closed ahead of static fire test." }) && !RS.onTopic({ handle_or_outlet: "Blobifie", text: "Cant say much today" }) && !RS.onTopic({ handle_or_outlet: "SpaceflightNow", text: "Road closed ahead of static fire test." }) && !RS.onTopic({ text: "Low clouds may slow traffic at LAX" }), "review-sources.js exports the anchor rule (onTopic: anchor needed; event words, SpaceX or a local author alone are not enough; Pad N next to LC-n is not an anchor)");
+const ISAR_TWEET = "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy, targets 2031 debut.";
+const ISAR_ARTICLE = "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50\u2026 com . Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50 metric tons to low Earth orbit in a reusable configuration. The announcement takes the Munich-based company from small launch vehicles into the heavy-lift class. If it flies as planned, the vehicle would offer more than double the low Earth orbit capacity of Europe\u2019s Ariane 6. Isar revealed the rocket on Monday, Nov. 30, at the inauguration of its new headquarters near Munich. A first test flight is targeted for 2031. Spectrum Heavy launch \u2013 Credit: Isar Aerospace Spectrum Super Heavy will be seven meters in diameter, with a reusable first stage. According to Isar , it will be powered by a full-flow staged-combustion engine architecture burning liquid oxygen and liquid methane, and will feature a steel tank structure. A launch animation released by Isar shows the vehicle in bare stainless steel, with two large fins near the top of the first stage and landing legs. Spectrum Heavy\u2019s grid fins \u2013 Credit: Isar Aerospace Isar has not yet detailed how the first stage will be recovered,";
+const COLLEEN = "Super frosty Super Heavy!\n\nBooster 23 is currently undergoing cryogenic testing at Masseys today. @NASASpaceflight | https://t.co/tPjkWXgBZC https://t.co/VtWjpL1KSB";
+check(!RS.onTopic({ text: ISAR_TWEET, handle_or_outlet: "NASASpaceflight", url: "https://x.com/NASASpaceflight/status/2127388517944754194" }), "rejected: NASASpaceflight Isar Spectrum Super Heavy (2127388517944754194)");
+check(!RS.onTopic({ text: ISAR_ARTICLE, handle_or_outlet: "NSF", url: "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" }), "rejected: NSF Isar Spectrum Super Heavy article (?p=116370)");
+check(RS.onTopic({ text: "Super Heavy B23" }) && RS.onTopic({ text: "Super Heavy Booster 23" }), "kept: real Super Heavy B23 / Super Heavy Booster 23");
+check(RS.onTopic({ text: COLLEEN, handle_or_outlet: "colleenadastra" }), "kept: colleenadastra Super frosty Super Heavy! Booster 23");
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`${fail ? "❌" : "✅"} ${pass} passed, ${fail} failed (offline — nothing fetched, sent or committed)`);
 process.exit(fail ? 1 : 0);
