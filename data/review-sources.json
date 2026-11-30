@@ -2857,7 +2857,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T07:15:40.924Z",
       "flight": 16
+    },
+    {
+      "id": "2127331223408132364",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127331223408132364",
+      "published_utc": "2026-11-30T09:17:42.000Z",
+      "text": "Falcon 9 launches USSF-380 to orbit from pad 4E in California",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T09:31:01.290Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T07:15:40.924Z"
+  "updated_at": "2026-11-30T09:31:01.290Z"
 }
