@@ -2780,7 +2780,40 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:15:41.809Z",
       "flight": 16
+    },
+    {
+      "id": "2127257393876566343",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127257393876566343",
+      "published_utc": "2026-11-30T04:24:19.000Z",
+      "text": "Liftoff!",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:30:33.083Z",
+      "flight": 16
+    },
+    {
+      "id": "2127257094776561851",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127257094776561851",
+      "published_utc": "2026-11-30T04:23:08.000Z",
+      "text": "LAUNCH! SpaceX Falcon 9 B1082-27 launches USSF-380 from SLC-4E, Vandenberg. https://t.co/o6gukcUHQe",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:30:33.083Z",
+      "flight": 16
+    },
+    {
+      "id": "2127257014510199159",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127257014510199159",
+      "published_utc": "2026-11-30T04:22:49.000Z",
+      "text": "Liftoff! SpaceX's Falcon 9 rocket launched from Vandenberg Space Force Base on the USSF-380 mission at 8:22 p.m. PST (11:22 p.m. EST / 0422 UTC). Watch live: https://t.co/586epEOzxW",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:30:33.083Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T04:15:41.809Z"
+  "updated_at": "2026-11-30T04:30:33.083Z"
 }
