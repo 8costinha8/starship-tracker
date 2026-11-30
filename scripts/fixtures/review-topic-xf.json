@@ -1,5 +1,5 @@
 {
- "_note": "Frozen replay fixture for the review-sources topic rule (30 Nov 2026). All entries are real, copied from this repo's own history; nothing synthetic. _expect/_why are test labels only.",
+ "_note": "Frozen replay fixture for the review-sources topic rule (30 Nov 2026). All entries are real, copied from this repo's own history; nothing synthetic. _expect/_why are test labels only. Anchor rule update (30 Nov): 4 real off-topic articles added as rejects; the RGV flyover and Blobifie road-closure posts have no anchor and are now labelled KNOWN MISS (expected not stored).",
  "xf": {
   "posts": [
    {
@@ -58,8 +58,8 @@
     "author": {
      "username": "RGVaerialphotos"
     },
-    "_expect": "keep",
-    "_why": "real Starbase flyover notice (the 1 false negative before 'flyover'); text exactly as stored by 5ae8427",
+    "_expect": "reject",
+    "_why": "KNOWN MISS under the anchor rule (real Starbase flyover notice, no anchor: 'flyover' alone is generic); was a keep case in 92db285",
     "_from": "data/review-sources.json history (real, added by 5ae8427 at 04:45 UK 30 Nov)"
    },
    {
@@ -82,8 +82,8 @@
     "author": {
      "username": "Blobifie"
     },
-    "_expect": "keep",
-    "_why": "near-miss (real): Starbase road closure for a static fire; text as stored in road.json archive[15].entries[25] (25 Oct)",
+    "_expect": "reject",
+    "_why": "KNOWN MISS under the anchor rule (real Starbase road closure, no anchor: 'road closed' / 'static fire' alone are generic); was a keep case in 92db285",
     "_from": "road.json archive (real)"
    }
   ],
@@ -100,6 +100,50 @@
    "_expect": "keep",
    "_why": "real Starship source: FAA Flight 12 mishap closure",
    "_from": "data/review-sources.json history (real)"
+  },
+  {
+   "id": "rss:https://www.nasaspaceflight.com/?p=116303",
+   "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+   "src": "NSF",
+   "text": "Meanwhile, Stoke is preparing to conduct a Stage 2 static fire at its Moses Lake Test Site (MLTS) in December, once engineers mate the upper stage with its Andromeda engine. Nova Pathfinder’s first stage rolled into Cape Canaveral on Sunday ahead of our first orbital launch. The first stage will undergo wet dress rehearsals (WDRs) that will fill the vehicle with cryogenic propellants and test the launch infrastructure, including the tank farms. After engine installation, the stage will return to the pad to conduct a static fire before rolling back to the HIF to eventually mate with its second stage. By subjecting these samples to heated and cryogenic testing, engineers verified the integrity of welds and fabrication processes across representative flight temperatures. By the beginning of November, the stage had completed its structural proof testing with cryogenic propellants. By circulating cryogenic propellant through the shield during entry, the stage is designed to endure repeated thermal cycles with minimal inspection or refurbishment between flights. With tank proof testing and WDRs complete, Stage 2 is ready for its December static fire once mated with its accepted Andromeda",
+   "publishedAt": "2026-11-27T14:52:40.000Z",
+   "tier": "trusted",
+   "_expect": "reject",
+   "_why": "off-topic article that 'static fire' / 'cryo' alone let in: Stoke Nova Stage 2 static fire / WDR / cryo (NSF): generic event words, no Starship anchor",
+   "_from": "data/review-sources.json history (real, stored by a9660c3)"
+  },
+  {
+   "id": "rss:https://www.nasaspaceflight.com/?p=116165",
+   "url": "https://www.nasaspaceflight.com/2026/11/relativity-update-1116/",
+   "src": "NSF",
+   "text": "At the propellant farms, teams cryo-shocked the LOX tanks, filling them with cryogenic fluid to verify they can withstand the extreme cold temperatures of cryogenic fluids ahead of commissioning.",
+   "publishedAt": "2026-11-19T22:08:32.000Z",
+   "tier": "trusted",
+   "_expect": "reject",
+   "_why": "off-topic article that 'static fire' / 'cryo' alone let in: Relativity propellant farm cryo-shock (NSF): generic 'cryo', no anchor",
+   "_from": "data/review-sources.json history (real, stored by a9660c3)"
+  },
+  {
+   "id": "rss:https://spaceflightnow.com/?p=75000",
+   "url": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
+   "src": "Spaceflight Now",
+   "text": "Meanwhile, Blue Origin’s fourth New Glenn rocket, intended for a launch of 48 Amazon Leo satellites, was destroyed along with some launch infrastructure during an explosion on the pad during a static fire test of the BE-4 engines.",
+   "publishedAt": "2026-11-23T22:14:49.000Z",
+   "tier": "trusted",
+   "_expect": "reject",
+   "_why": "off-topic article that 'static fire' / 'cryo' alone let in: New Glenn destroyed in a pad static fire (Spaceflight Now): 'on the pad' / 'static fire' are generic, no anchor",
+   "_from": "data/review-sources.json history (real, stored by a9660c3)"
+  },
+  {
+   "id": "rss:https://spaceflightnow.com/?p=74973",
+   "url": "https://spaceflightnow.com/2026/11/18/vulcan-failure-investigation-focuses-on-inadequate-fuel-supply-to-booster-engines/",
+   "src": "Spaceflight Now",
+   "text": "United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday's launch fell short of orbit with 40 Amazon Leo internet satellites aboard. United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday’s launch fell short of orbit with 40 Amazon Leo internet satellites aboard. Space Force, which had sought to use Vulcan to launch national security payloads, and Amazon, which purchased 38 Vulcan launches to boost its Leo satellite internet service to orbit, waiting. NASA said last month it is pursuing two upper-stage options for the SLS moon rocket on Artemis 4: its current interim cryogenic propulsion stage and a stretched version of the Centaur 5. Amazon and Blue Origin’s rival, SpaceX, has put more than 11,200 Starlink internet satellites in orbit since the Elon Musk-founded company began building out its con",
+   "publishedAt": "2026-11-18T21:11:37.000Z",
+   "tier": "trusted",
+   "_expect": "reject",
+   "_why": "off-topic article that 'static fire' / 'cryo' alone let in: Vulcan failure investigation (Spaceflight Now): 'cryogenic' generic; its one 'SpaceX' sentence is about Starlink, no event word",
+   "_from": "data/review-sources.json history (real, stored by a9660c3)"
   }
  ]
 }

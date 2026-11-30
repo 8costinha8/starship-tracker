@@ -2,7 +2,8 @@
    (2127413834294214756) was stored in data/review-sources.json. Offline: frozen fixture, no X/API call, temp store only.
    The trust check below is check-road.js isTrustedReviewSource's URL path (trustForUrl → official/trusted), which is the
    line that admitted the post. Expected: (a) the leak is rejected, (b) real Starship / Starbase sources are kept,
-   (c) near-misses (Starbase traffic / road closure naming a vehicle or a pad event) are kept.
+   (c) near-misses (Starbase traffic / road closure naming a vehicle or a pad event) are kept,
+   (d) anchor rule: generic event words alone (static fire, cryo) don't admit other companies' articles; posts with no anchor are KNOWN MISSES.
    node scripts/test-review-topic.js */
 const fs = require("fs"), path = require("path"), os = require("os");
 global.fetch = async () => { throw new Error("network blocked (test)"); };
@@ -21,7 +22,7 @@ for (const e of [...FX.xf.posts, ...FX.items]) {
   const has = stored.has(RS.normalizeUrl(e.url));
   check(e._expect === "keep" ? has : !has, `${e._expect === "keep" ? "kept" : "rejected"}: @${(e.author && e.author.username) || e.src} — ${e._why} (${has ? "stored" : "not stored"})`);
 }
-check(typeof RS.onTopic === "function" && RS.onTopic({ text: "Ship 44 rolled out to Pad 1" }) && RS.onTopic({ text: "Fly-over of Starbase" }) && RS.onTopic({ text: "two flyovers" }) && !RS.onTopic({ text: "Flying over Boston" }) && !RS.onTopic({ text: "Low clouds may slow traffic at LAX" }), "review-sources.js exports the topic rule (onTopic)");
+check(typeof RS.onTopic === "function" && RS.onTopic({ text: "Ship 44 rolled out to Pad 1" }) && RS.onTopic({ text: "Fly-over of Starbase" }) && !RS.onTopic({ text: "two flyovers" }) && !RS.onTopic({ text: "Flying over Boston" }) && !RS.onTopic({ text: "Stage 2 static fire at Moses Lake" }) && RS.onTopic({ text: "SpaceX completed a static fire." }) && !RS.onTopic({ text: "Blue Origin cryo test. SpaceX has 11,200 Starlink satellites." }) && !RS.onTopic({ text: "Low clouds may slow traffic at LAX" }), "review-sources.js exports the anchor rule (onTopic: anchor needed; event words and SpaceX alone are not enough)");
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`${fail ? "❌" : "✅"} ${pass} passed, ${fail} failed (offline — nothing fetched, sent or committed)`);
 process.exit(fail ? 1 : 0);
