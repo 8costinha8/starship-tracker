@@ -2989,7 +2989,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T15:45:37.812Z",
       "flight": 16
+    },
+    {
+      "id": "2127429875568976384",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127429875568976384",
+      "published_utc": "2026-11-30T15:49:42.000Z",
+      "text": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight https://t.co/8lnMbDBQuA",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T16:00:46.830Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T15:45:37.812Z"
+  "updated_at": "2026-11-30T16:00:46.830Z"
 }
