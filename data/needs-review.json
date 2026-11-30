@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "date": "2026-11-30T06:00:54.106Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/Blobifie/status/2114673311045353935",
+      "values": [
+        "Due to receive all six Raptor 3 engines at Mega Bay 2.",
+        "Ship 43 is due to receive all six Raptors at Mega Bay 2."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
+    },
+    {
       "date": "2026-11-29T06:00:40.013Z",
       "type": "render-tense",
       "item": "Flight Log raptor Ship 43 26 Oct",

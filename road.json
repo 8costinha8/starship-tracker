@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "30 Nov",
-  "updatedAt": "2026-11-30T04:45:57.784Z",
+  "updatedAt": "2026-11-30T06:00:54.310Z",
   "categories": [
     {
       "id": "cryo",
@@ -1865,7 +1865,8 @@
       "url": "https://x.com/efraser77/status/2127258988366745606",
       "at": "2026-11-30T04:30:40.000Z",
       "date": "30 Nov",
-      "flight": 16
+      "flight": 16,
+      "src": "@efraser77"
     },
     {
       "id": "news-mwx0z800-ab6139",
@@ -2380,21 +2381,20 @@
     "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg": "images/cache/media_HYPS7fQasAAlzzP.jpg"
   },
   "self_check": {
-    "at": "2026-11-29T06:00:39.482Z",
-    "fixes": 2,
-    "flags": 3,
+    "at": "2026-11-30T06:00:53.777Z",
+    "fixes": 1,
+    "flags": 2,
     "counts": {
-      "image-cache": 2
+      "source-badge": 1
     },
     "judge_calls": 0,
     "flagged": [
-      "[render-tense] Road card Cryo tests · Ship 43: \"Back inside Mega Bay 2 after an overnight roll from Massey's.\" has no verb (fragment)",
-      "[render-tense] Road card Raptor engines · Ship 43: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
-      "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)"
+      "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ],
     "render": {
       "status": "failed",
-      "failures": 3
+      "failures": 2
     }
   },
   "mission_updates": {
