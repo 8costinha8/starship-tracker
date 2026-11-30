@@ -1,6 +1,7 @@
 /* Push gate (accuracy layer in front of push-policy; used by sendPush and the X-first card step).
    A. Hold: a push waits until a SECOND trusted source (different account) reports the same vehicle + event,
-      or HOLD_RUNS checker runs (15 min each) have passed. SpaceX / Elon posts and corrections never wait.
+      or HOLD_RUNS checker runs (15 min each) have passed. SpaceX / Elon posts and corrections of an earlier MILESTONE
+      push never wait; a post contradicting an earlier MINOR push is held like any other (p19, Scripto 18:13 UK).
       Right before a held push is sent, the source post is re-read (refetch); if it was edited, the card and the push
       take the edited text (an edit is never reported as "minor").
    B. Staleness: a recap ("Starship Update", "recap", weekly round-up…) or a post about a milestone that already
@@ -8,8 +9,11 @@
       makes a new card. If it carries media it is a media-only update: the existing card may take the better
       picture via the media cascade (tier climb), keeping its date and wording.
    C. Big news: SpaceX / Elon posts about Flight N milestones skip the 6h minor-update quiet window (push-policy MINOR_QUIET_MS) (dedupe and staleness still apply).
-   D. Corrections: a trusted post that contradicts a push already SENT (same vehicle, within CORRECTION_H, the
-      location changed launch site ↔ production site / Megabay) always pushes as "Correction" and updates the card.
+   D. Corrections: a trusted post that contradicts a MILESTONE push already SENT (same vehicle, within CORRECTION_H,
+      the location changed launch site ↔ production site / Megabay) takes the immediate path: pushes as "Correction"
+      (big) and updates the card. A post contradicting an earlier MINOR push is not a milestone: it is held, re-read and
+      corroborated as in A, and sends with its own title (never "Correction"). A prior row that is missing or can't be
+      classified as a milestone fails closed onto that hold path.
    Shadow mode: push-shadow.json { "until": ISO } in the repo root (or PUSH_SHADOW=1) → sendPush logs
    "shadow: would push" rows to notifications.json and sends nothing. No workflow change needed. */
 const fs = require("fs"), path = require("path");
@@ -69,7 +73,10 @@ function correctionOf(n, history, { vehicles = [] } = {}) {
 async function evaluate(n, { history = [], state = {}, now = Date.now(), seenPosts = [], vehicles = [], refetch = null, flight = undefined } = {}) {
   const pend = (state.pending = state.pending || []);
   const key = n.url || n.body;
-  const corr = correctionOf(n, history, { vehicles });
+  // PREVIEW p19 (Scripto 18:13 UK): only a contradiction of an earlier MILESTONE push keeps the immediate correction path. A post
+  // contradicting a MINOR push is not a milestone by itself: it is held, re-read, then corroborated like any other tracker post.
+  const corr0 = correctionOf(n, history, { vehicles });
+  const corr = corr0 && pp.classify(corr0, { vehicles }).milestone ? corr0 : null;
   // decided this run (correction / stale): leave the held list, or it is re-queued and re-logged every run (10 Nov loop)
   if (corr || staleCheck(n, history, { vehicles, flight }).stale) state.pending = pend.filter((x) => x.key !== key);
   if (corr) return { action: "send", n: { ...n, title: `Correction · ${n.title.replace(/^Correction · /, "")}` }, reason: `corrects "${corr.body}" (${corr.sent_at})`, correction: true, big: true };
