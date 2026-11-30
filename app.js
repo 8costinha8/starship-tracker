@@ -725,6 +725,8 @@ function effectiveStatus(flight, now = nowMs()) {
 // (road.mission_alerts.liftoff_actual for this flight, already reached). Display only; the hold, re-time and stale-T-0
 // rules (2b1f93a) are unchanged.
 const HOLD_LIKE_LL2 = /^(Hold|TBD|TBC)$/;
+// PREVIEW p16 hold announcement: Launch Library Hold before the old T-0 too → the same "T– Hold" (the countdown no longer ticks to a held T-0)
+const isOnHold = (f, now = nowMs()) => !!(f && f.ll2Status === "Hold" && effectiveStatus(f, now) === "confirmed" && Number.isFinite(Date.parse(f.date || "")));
 const isHeldPastT0 = (f, now = nowMs()) => !!(f && f.ll2Status === "Hold" && effectiveStatus(f, now) === "confirmed" && Number.isFinite(Date.parse(f.date || "")) && now >= Date.parse(f.date));
 // The top card's flight with a confirmed liftoff attached (only while Launch Library still says Hold / TBD / TBC).
 // Confirmed = the checker recorded Launch Library's In Flight (liftoff_source "ll2"), or a hand-entered liftoff more than
@@ -1662,7 +1664,7 @@ function Countdown({ flight, road }) {
   if (status === "net" && dateOnlyNet(flight)) return <div className="cd"><span className="cd-val">{netDayLabel(flight)}</span></div>;
 
   const rawDiff = new Date(flight.date).getTime() - now;
-  if (isHeldPastT0(flight, now) && rawDiff >= -RESULT_PENDING_AFTER_MS) { // W4: on hold past the old T-0, never "Launching" / T+
+  if (isOnHold(flight, now) && rawDiff >= -RESULT_PENDING_AFTER_MS) { // p16: before or past the held T-0. W4: on hold past the old T-0, never "Launching" / T+
     return (
       <div className="cd" aria-label="Countdown on hold">
         <span className="cd-tag">T–</span>
