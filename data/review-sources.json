@@ -2901,7 +2901,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T12:45:40.156Z",
       "flight": 16
+    },
+    {
+      "id": "2127384297510224357",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2127384297510224357",
+      "published_utc": "2026-11-30T12:48:36.000Z",
+      "text": "NASA troubleshoots Voyager 1 communications glitch during mission milestone https://t.co/U0mogfq7ZN",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T13:00:53.522Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T12:45:40.156Z"
+  "updated_at": "2026-11-30T13:00:53.522Z"
 }
