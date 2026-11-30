@@ -94,7 +94,21 @@
     return road;
   }
   const hwKey = (s) => String(s || "").toUpperCase().replace(/^SHIP\s*/, "S").replace(/^BOOSTER\s*/, "B").replace(/\s+/g, "");
-  const laterOnly = (h, lastN, oldV) => h && h.kind !== "check" && ((Number.isInteger(h.flight) && h.flight > lastN) || (!Number.isInteger(h.flight) && h.hardware && /^[BS]\d+$/.test(hwKey(h.hardware)) && !oldV.has(hwKey(h.hardware)) && false));
+  // 30 Nov (Tusk, not-done ruling): an item about one of flight N's vehicles never reaches N+1 (so it can never mark an N+1 box
+  // done), even if it carries a later flight number; only items about N+1's own vehicles may.
+  const oldHw = (h, oldV) => [h.hardware, h.milestone && h.milestone.hardware].some((x) => x && oldV.has(hwKey(x)));
+  const laterOnly = (h, lastN, oldV) => h && h.kind !== "check" && !oldHw(h, oldV) && ((Number.isInteger(h.flight) && h.flight > lastN) || (!Number.isInteger(h.flight) && h.hardware && /^[BS]\d+$/.test(hwKey(h.hardware)) && !oldV.has(hwKey(h.hardware)) && false));
+  // Review slot kind of a pill: a Booster, a Ship, or anything else (a pad, the FAA licence, the date).
+  const slotOf = (p) => { const k = hwKey(p.vehicleId || p.vehicle); return /^B\d+$/.test(k) ? "booster" : /^S\d+$/.test(k) ? "ship" : "other"; };
+  // Name the carried Booster / Ship slots after the Road's own vehicles (the app calls it again once the registry adds them).
+  function fillSlots(road) {
+    const pills = road && road.review && road.review.pills; if (!Array.isArray(pills)) return road;
+    const vs = (road.vehicles || []).map(hwKey), pick = (c) => vs.find((v) => new RegExp(`^${c}\\d+$`).test(v));
+    for (const p of pills) { if (!p || !p.carried || (p.slot !== "booster" && p.slot !== "ship")) continue;
+      const v = pick(p.slot === "booster" ? "B" : "S"); if (!v) continue;
+      p.vehicleId = v; p.vehicle = `${p.slot === "booster" ? "Booster" : "Ship"} ${v.slice(1)}`; }
+    return road;
+  }
   // The Road the app shows once the hero has moved on to flight lastN + 1 (the checker's rollover does the same, plus archiving).
   function roll(old, lastN, { updatedAt, updated } = {}) {
     if (!old || !Array.isArray(old.categories) || !(old.flight <= lastN)) return old;
@@ -115,9 +129,25 @@
     const mu = Object.fromEntries(Object.entries(old.mission_updates || {}).filter(([k]) => Number(k) > lastN));
     if (Object.keys(mu).length) road.mission_updates = mu;
     for (const k of ["feed_items", "image_cache", "hardware_flights", "rejected_lines"]) if (old[k] !== undefined) road[k] = old[k];
+    // 30 Nov (Tusk, every flight N -> N+1): the upcoming Road keeps its review shape. road.review's own settings carry over, and
+    // flight N's pill structure (box + Ship / Booster / other slot, same count and order) is carried as not-done slots for N+1's
+    // vehicles: none of flight N's text, dates, labels, vehicles or photos. Where the checker already wrote review pills for a
+    // later flight in a box (never about one of flight N's vehicles), those replace that box's carried slots. A road.json the
+    // checker has rolled itself (flight N+1, its own review) never comes through here: roll() returns it unchanged.
+    if (old.review && typeof old.review === "object" && !Array.isArray(old.review)) {
+      const mine = (arr) => (Array.isArray(arr) ? arr.filter((x) => x && x.flight != null && Number.isInteger(Number(x.flight)) && Number(x.flight) > lastN && !oldV.has(hwKey(x.vehicleId || x.vehicle))) : []);
+      const own = mine(old.review.pills), ownBox = new Set(own.map((p) => p.box));
+      const slots = (old.review.pills || []).filter((p) => p && Number(p.flight) === Number(old.flight) && !ownBox.has(p.box)).map((p, i) => {
+        const k = slotOf(p);
+        return { id: `carried-${n}-${p.box}-${i}`, box: p.box, flight: n, carried: true, slot: k, vehicle: k === "booster" ? "Booster" : k === "ship" ? "Ship" : p.vehicle, vehicleId: k === "other" ? p.vehicleId : null, label: "Not yet", text: "Nothing reported yet." }; });
+      const rv = {};
+      for (const [k, v] of Object.entries(old.review)) if (k !== "pills" && k !== "beats" && (v === null || typeof v !== "object")) rv[k] = v;
+      road.review = { ...rv, pills: [...own, ...slots], beats: mine(old.review.beats), carried_from: old.flight };
+      fillSlots(road);
+    }
     return syncStatuses(road);
   }
   // True once the top card has moved past flight n (logged and the grace period is over).
   const heroPast = (liftoffIso, now) => { const t = Date.parse(liftoffIso || ""); return !Number.isFinite(t) || now - t >= GRACE_MS; };
-  return { GRACE_MS, summarize, syncStatuses, roll, heroPast, sentence, mergeRepeats, mergeTwo, mergeVoice };
+  return { GRACE_MS, summarize, syncStatuses, fillSlots, roll, heroPast, sentence, mergeRepeats, mergeTwo, mergeVoice };
 });

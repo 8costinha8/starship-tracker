@@ -176,7 +176,7 @@ async function run(opts) {
   for (const [outcome, title] of [["caught", "✅ Ship caught!"], ["splashdown", "🌊 Ship splashed down"], ["lost", "❌ Ship lost in reentry"]]) {
     writeRoot();
     const s = sender(null), logs = [];
-    const { row, exitCode } = await MA.runFromEnv({ ALERT_KEY: "ship_result", ALERT_OUTCOME: outcome, ALERT_MODE: "now", SOURCE_URL: SRC, DRY_RUN: "false" },
+    const { row, exitCode } = await MA.runFromEnv({ ALERT_KEY: "ship_result", ALERT_OUTCOME: outcome, ALERT_MODE: "now", SOURCE_URL: SRC, DRY_RUN: "false", ...(outcome === "lost" ? { LOSS_AT: new Date(TARGET + 62 * MIN).toISOString() } : {}) }, // 0003: real loss time (item 6)
       { root: tmp, send: s.send, claims: claimStore(), log: (...m) => logs.push(m.join(" ")), now: () => TARGET + 62 * MIN });
     check(exitCode === 0 && row.verdict === "sent" && s.sent.length === 1 && s.sent[0].title === title && s.sent[0].body === "Flight 15", `override ship_result ${outcome} → "${s.sent[0] && s.sent[0].title} · ${s.sent[0] && s.sent[0].body}"`);
     check(row.source === "@SpaceX" && row.source_url === SRC, `override ${outcome}: source kept on the log row (${row.source})`);

@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "name": "Starship | Flight 16",
+      "url": "mock://f16",
+      "net": "2026-12-01T12:00:00.000Z",
+      "status": {
+        "abbrev": "Success"
+      },
+      "net_precision": {
+        "abbrev": "SEC"
+      },
+      "pad": {
+        "name": "Orbital Launch Pad 2"
+      },
+      "rocket": {
+        "configuration": {
+          "variant": "V3"
+        }
+      },
+      "mission": {
+        "type": "Test Flight",
+        "description": "Preview fixture for the Flight N -> N+1 hand-off (result posted, past the 2 h grace). Not live data."
+      }
+    },
+    {
+      "name": "Starship | Flight 17",
+      "url": "mock://f17",
+      "net": "2027-01-15T00:00:00.000Z",
+      "status": {
+        "abbrev": "TBD"
+      },
+      "net_precision": {
+        "abbrev": "MONTH"
+      },
+      "pad": {
+        "name": "Orbital Launch Pad 2"
+      },
+      "rocket": {
+        "configuration": {
+          "variant": "V3"
+        }
+      },
+      "mission": {
+        "type": "Test Flight",
+        "description": "Preview fixture: the next flight, no date yet. Not live data."
+      }
+    }
+  ]
+}

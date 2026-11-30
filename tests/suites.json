@@ -82,7 +82,18 @@
   "scripts/test-road-rules.js",
   "scripts/test-photo-lock.js",
   "scripts/test-header-press.js",
-  "scripts/test-hdr-pill-glow.js"
+  "scripts/test-hdr-pill-glow.js",
+  "scripts/test-flight-day-fixes.js",
+  "scripts/test-flight-handoff.js",
+  "scripts/test-handoff-review.js",
+  "scripts/test-hero-stale-manual.js",
+  "scripts/test-hold-not-launched.js",
+  "scripts/test-hold-reschedule.js",
+  "scripts/test-livestream-flight-key.js",
+  "scripts/test-logged-card.js",
+  "scripts/test-past-compact-f16.js",
+  "scripts/test-scrub-cancel.js",
+  "scripts/test-stale-manual-t0.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",

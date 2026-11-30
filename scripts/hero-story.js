@@ -2,8 +2,10 @@
    The checker's log step (check-flights.js) uses this instead of a written summary: it runs app.js's own hero
    composer (heroOutcomeItems → composeHeroParagraph, pulled out of app.js at run time, so it can't drift from the
    hero) on the flight's road.json hero data: road.hero_lines[n] / mission_updates[n] / mission_alerts, or the copy the
-   rollover keeps in road.archive[n].hero. Returns { story: "" , reason } when the data is missing or not final
-   (one stage without a confirmed result): the story is then left for review, never invented. Read-only. */
+   rollover keeps in road.archive[n].hero. That includes the same pre-liftoff result date gate as the on-screen hero
+   (isPreLiftoffHeroResult in app.js), so a stale abort recap cannot poison the logged story. Returns { story: "" , reason }
+   when the data is missing or not final (one stage without a confirmed result): the story is then left for review, never
+   invented. Read-only. */
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const WANT = ["heroOutcomeItems", "composeHeroParagraph"];

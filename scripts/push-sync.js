@@ -104,7 +104,7 @@ async function sendPush(n, { road, send, save = true, logRows, log = console.log
   const why = checkVisible(road, n, fleet);
   const row = { title: n.title, body: n.body, link: n.link || "", url: n.url || "", at: n.at || "", sent_at: new Date(now()).toISOString(), where: (n.visible || {}).where || "", verdict: "" };
   // shared policy for every feed: dedupe (vehicle + event type + UK day), milestones push, minor updates silent unless 24h quiet
-  const pol = policy && !why ? require("./push-policy.js").decide(n, allHist, { now: now(), vehicles: (road && road.vehicles) || [], big: !!(g && g.big), flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual) }) : null;
+  const pol = policy && !why ? require("./push-policy.js").decide(n, allHist, { now: now(), vehicles: (road && road.vehicles) || [], big: !!(g && g.big), flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual), liftoffAt: require("./push-policy.js").recordedLiftoff(road, now()) }) : null; // W1: losses count from the recorded liftoff, not only the liftoff push
   if (g) row.gate = g.reason;
   if (pol) row.key = pol.cls.key;
   if (n.fleet_key) row.fleet_key = n.fleet_key; // one push per vehicle + milestone (fleet.js), any flight

@@ -86,6 +86,95 @@ function isAborted(alerts, key) {
   const ov = (alerts.overrides && alerts.overrides[key]) || {};
   return ov.skip === true || ov.abort === true;
 }
+// PREVIEW (full-app) scrub-cancel: a scheduled pre-event warning (booster_soon / deorbit_soon) is skipped when the live
+// Launch Library status for THIS flight says it has not lifted off at the T-0 the timeline uses: a Hold, a scrub back to
+// TBD / TBC, or Go with T-0 slipped later (a recycle). No road.json edit needed. Lifted off (In Flight / Success / Failure /
+// Partial Failure) never vetoes; Go at the same T-0 (Launch Library can lag liftoff by a few minutes) never vetoes; no live
+// data → no veto (unchanged behaviour). live = { n, status (LL2 abbrev or the checker's mapped status), date (LL2 net) }.
+const LIVE_SLIP_MS = 2 * 60 * 1000;
+const LIVE_STATUS = { "Go": "confirmed", "TBC": "net", "TBD": "tbc", "Hold": "hold", "In Flight": "inflight", "Deployed": "inflight", "Success": "done", "Failure": "done", "Partial Failure": "done" };
+// PREVIEW (full-app) hold-reschedule (Tusk, on f8dd7b8): a slip no longer just cancels. liveTiming returns
+//   { hold: reason }            Hold / TBD / TBC: do not fire now (the watcher keeps waiting; still a hold at the end → skipped)
+//   { liftoff: iso, reason }    Go or In Flight with a Launch Library NET more than 2 min from the timeline's T-0 (incl. a
+//                                hand-entered T-0 nobody edited): re-time the warning from the Launch Library NET
+//   null                        no live data / another flight / same T-0 (Launch Library lag) / lifted at the same T-0: timeline as is
+// road.json (and a manual T-0) is never rewritten here; only the send time moves.
+function liveTiming(alerts, live, key) {
+  if (!alerts || !live || !SCHEDULED.has(key)) return null;
+  if (Number.isInteger(live.n) && Number.isInteger(alerts.flight) && live.n !== alerts.flight) return null; // another flight's record
+  const st = LIVE_STATUS[live.status] || String(live.status || "").toLowerCase();
+  if (!st) return null;
+  if (st === "hold") { const hn = Date.parse(live.date || ""); return { hold: `Launch Library shows a hold for Flight ${alerts.flight}`, net: Number.isFinite(hn) ? hn : null }; }
+  if (st === "tbc" || st === "net") return { hold: `Launch Library shows Flight ${alerts.flight} as ${live.status} (scrubbed / no launch time)` };
+  // W3 (wet dress, 30 Nov): a flight Launch Library (or the checker's own read) already calls a Failure is over: no "in 5 min"
+  // warning for any stage of it. No hand-set abort flag needed.
+  if (live.status === "Failure" || live.outcome === "failure") return { over: `Launch Library shows Flight ${alerts.flight} as Failure (flight over)` };
+  if (st !== "confirmed" && st !== "inflight" && st !== "done") return null;
+  const lo = Date.parse(resolveLiftoff(alerts) || ""), net = Date.parse(live.date || "");
+  // Phase 9 (Tusk): only a LATER Launch Library NET re-times (a slip / hold). An earlier NET is Launch Library lagging behind a
+  // hand-entered T-0 and never pulls the warning earlier.
+  if (Number.isFinite(lo) && Number.isFinite(net) && net - lo > LIVE_SLIP_MS) {
+    return { liftoff: new Date(net).toISOString(), reason: `re-timed from Launch Library NET ${new Date(net).toISOString()} (${live.status}; timeline T-0 was ${new Date(lo).toISOString()})` };
+  }
+  return null;
+}
+function liveVeto(alerts, live, key) { const d = liveTiming(alerts, live, key); return d && (d.hold || d.over) ? (d.hold || d.over) : null; } // hold / scrub / Failure (W3)
+// W3 (wet dress, 30 Nov): a scheduled warning is for a stage that is still flying. booster_soon is the booster's, deorbit_soon the
+// ship's. When that stage already has a result for this flight (a confirmed mission line naming its vehicle: caught / splashed
+// down / lost / RUD…, a manual hero result line, or a sent booster_result / ship_result alert), the warning is moot: cancel it.
+// Generic for every flight and vehicle; no hand-set abort flag needed. Returns the reason, or null.
+const STAGE_OF_KEY = { booster_soon: "booster", deorbit_soon: "ship" };
+function stageOver(road, flight, key, history = []) {
+  const stage = STAGE_OF_KEY[key];
+  if (!stage || !road || !Number.isInteger(flight)) return null;
+  const rk = stage === "booster" ? "booster_result" : "ship_result";
+  if (priorOwn(history, flight, rk)) return `the ${stage} result alert for Flight ${flight} was already sent`;
+  const pick = (o) => (o && (o[flight] || o[String(flight)])) || [];
+  const hero = pick(road.hero_lines).find((o) => o && o.kind === "result" && o.stage === stage);
+  if (hero) return `Flight ${flight}'s ${stage} already has a result ("${hero.line || hero.clause || "result"}")`;
+  if (Number.isInteger(road.flight) && road.flight !== flight) return null; // another flight's vehicles: never match this one's lines
+  const pp = require("./push-policy.js");
+  const u = pick(road.mission_updates).find((x) => { const r = x && pp.stageOutcome(x.line, road.vehicles || []); return r && r.stage === stage; });
+  return u ? `Flight ${flight}'s ${stage} already has a result ("${u.line}")` : null;
+}
+// Item 7 (wet dress, 30 Nov): "🚀 Liftoff!" must never arrive after an in-flight warning. The checker sends it at its first run
+// that sees In Flight (every 15 min), but booster_soon is due at T+1:35. So the first scheduled warning that actually sends for a
+// flight sends the same "🚀 Liftoff!" push first, unless one is already in the push log; the checker's own later liftoff push is
+// then a duplicate (same push-policy key F<n>|launch|<day>) and stays silent. One send across runs: claim "<flight>|liftoff".
+// Only inside LIFTOFF_FIRST_MS of the flight's liftoff (the checker's 15-min cadence + cron lag): later than that the checker has
+// had its run, and a late "Liftoff!" (e.g. with a T+21h deorbit warning) would be wrong news.
+const LIFTOFF_FIRST_MS = 30 * 60 * 1000;
+const LIFTOFF_TEXT = (flight) => ({ title: "🚀 Liftoff!", body: `Flight ${flight} is in the air · Watch now` });
+function liftoffLogged(history, flight) {
+  const t = LIFTOFF_TEXT(flight);
+  return (history || []).find((r) => r && !r.retracted && r.title === t.title && r.body === t.body && (r.verdict === "sent" || r.verdict === "dry_run" || r.dedupe_only === true));
+}
+async function liftoffFirst({ flight, road, history, logRows, dry_run, opts, now, log, send, liftoff }) {
+  const lo = Date.parse(liftoff || "");
+  if (!Number.isFinite(lo) || now() < lo || now() - lo > LIFTOFF_FIRST_MS) return null;
+  if (liftoffLogged(history, flight)) return null;
+  if (!dry_run && opts.claim) {
+    let c; try { c = await opts.claim(flight, "liftoff"); } catch (e) { c = { ok: false, error: true }; }
+    if (!c || c.ok !== true) { log(`mission-alert: liftoff push for Flight ${flight} not sent here (claim ${c && c.error ? "failed" : "taken"})`); return null; }
+  }
+  const at = new Date(now()).toISOString(), txt = LIFTOFF_TEXT(flight);
+  const n = ps.addFeedItem(road, { ...txt, at, kind: "flight", flight });
+  const row = await ps.sendPush(n, { road, send, save: dry_run ? false : (opts.save !== false), logRows, history, shadow: false, policy: false, log, now });
+  row.key = require("./push-policy.js").classify(n, { vehicles: road.vehicles || [], flight }).key;
+  row.alert_key = ownKey(flight, "liftoff");
+  if (dry_run && row.verdict === "not sent (test mode)") { row.verdict = "dry_run"; row.dedupe_only = true; }
+  log(`mission-alert: 🚀 Liftoff! for Flight ${flight} sent before the warning (${row.verdict})`);
+  return row;
+}
+// A slow Launch Library must not delay the warning: give up after LIVE_TIMEOUT_MS and use the timeline as is.
+const LIVE_TIMEOUT_MS = 5000;
+// During a hold, re-read Launch Library every 3 min, or sooner at the warning time a revised hold NET implies. Launch Library's
+// free tier is 15 calls / hour, shared with the 15-min checker, so a 1-min poll would be rate-limited (429 → no data) in a long hold.
+const LIVE_HOLD_POLL_MS = 3 * 60 * 1000;
+function withTimeout(p, ms = LIVE_TIMEOUT_MS) {
+  let timer;
+  return Promise.race([Promise.resolve(p).catch(() => null), new Promise((r) => { timer = setTimeout(() => r({ timedOut: true }), ms); })]).finally(() => clearTimeout(timer));
+}
 function resultText(key, outcome, flight) {
   const table = RESULT_TEXT[key];
   if (!table || !outcome) return null;
@@ -95,7 +184,48 @@ function resultText(key, outcome, flight) {
   if (!body) return null;
   return { title: hit.title, body };
 }
-function copyFor(alerts, key, outcome, flight) {
+// Item 6 (wet dress, 30 Nov): "❌ Ship lost" names the flight phase it happened in instead of always "in reentry".
+// General rule, any flight:
+//   loss time = an explicit loss time (opts.loss_at / env LOSS_AT), else the earliest confirmed ship-loss mission line of this
+//   flight (its own phase words win: ascent / launch → ascent; coast / in space / orbit → space; reentry / descent / landing
+//   burn / flip / splashdown → reentry; otherwise its post time). No real loss time → no phase (the send time is never used).
+//   phase from the time vs the RECORDED liftoff (resolveLiftoff: manual T-0 or Launch Library In Flight, 2b1f93a rule):
+//     before liftoff + ascent end (events ship_seco t_plus, default T+00:09:00) → ascent
+//     before the deorbit burn (deorbit_soon time + 5 min; the warning is "in 5 min") → in space
+//     at / after the deorbit burn → reentry
+//   unknown liftoff, or past ascent with no deorbit timeline → a plain "❌ Ship lost" (no phase is ever guessed).
+const SHIP_LOST_TITLE = { ascent: "❌ Ship lost on ascent", space: "❌ Ship lost in space", reentry: "❌ Ship lost in reentry", unknown: "❌ Ship lost" };
+const ASCENT_END_DEFAULT = "00:09:00";
+const PHASE_WORDS = [["reentry", /\b(re-?entry|re-?entering|descent|landing burn|flip|splash ?down|deorbit\w*|heat ?shield)\b/i], ["ascent", /\b(ascent|ascending|launch|liftoff|lift-off|climb\w*|max ?q|staging|hot[- ]?stag\w*|before (?:engine )?cutoff|before SECO)\b/i], ["space", /\b(coast\w*|in space|in orbit|orbit\w*|after (?:engine )?cutoff|after SECO|payload|pez)\b/i]]; // reentry words first: "lost on descent after launch" is a reentry loss
+function shipLossPhase(alerts, { road = null, flight = null, lossAt = null, nowMs = Date.now() } = {}) {
+  let t = Date.parse(lossAt || "");
+  if (!Number.isFinite(t) && road && Number.isInteger(flight) && (!Number.isInteger(road.flight) || road.flight === flight)) {
+    const pp = require("./push-policy.js");
+    const lines = (((road.mission_updates || {})[flight]) || []).filter((u) => u && u.line && /\b(?:was lost|lost|exploded|broke up|destroyed|did not survive|RUD|rapid unscheduled disassembly)\b/i.test(u.line))
+      .filter((u) => { const r = pp.stageOutcome(u.line, road.vehicles || []); return r && r.stage === "ship"; })
+      .sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+    if (lines[0]) {
+      const w = PHASE_WORDS.find(([, re]) => re.test(lines[0].line));
+      if (w) return w[0];
+      t = Date.parse(lines[0].at);
+    }
+  }
+  // 0003 fail-safe: no real loss time (no loss_at / LOSS_AT, no timestamped loss line) → never guess the phase from the send or
+  // dispatch time (a manual dispatch sent late after an ascent loss would read "in space"): plain "❌ Ship lost".
+  if (!Number.isFinite(t)) return "unknown";
+  const lo = Date.parse(resolveLiftoff(alerts) || "");
+  if (!Number.isFinite(lo) || t < lo) return "unknown";
+  const asc = alertAt(new Date(lo).toISOString(), resolvedEvent(alerts, "ship_seco").t_plus || ASCENT_END_DEFAULT);
+  if (asc && t < asc.getTime()) return "ascent";
+  const dw = timelineAt(alerts, "deorbit_soon");
+  if (dw == null) return "unknown";
+  return t < dw + 5 * 60 * 1000 ? "space" : "reentry";
+}
+function copyFor(alerts, key, outcome, flight, ctx = null) {
+  if (key === "ship_result" && normOutcome(outcome) === "lost" && ctx) { // item 6
+    const base = resultText(key, outcome, flight ?? flightOf(alerts));
+    return base && { ...base, title: SHIP_LOST_TITLE[shipLossPhase(alerts, ctx)] };
+  }
   if (RESULT_KEYS.has(key)) return resultText(key, outcome, flight ?? flightOf(alerts));
   const ev = resolvedEvent(alerts, key);
   const fallback = SCHEDULED_TEXT[key] || {};
@@ -143,7 +273,7 @@ function normMode(mode, send_at) {
 // Wait until a scheduled alert is due. Follows the live timeline (re-read every tick), so an
 // earlier (or later) t_plus / liftoff override moves the send; send_at is the fallback when the
 // timeline is unknown. Stops early when another run has already sent it.
-async function waitUntilDue({ key, flight = null, send_at, road, refresh, now, sleep, sentElsewhere, tickMs = TICK_MS, maxMs = WATCH_MAX_MS, aheadMs = WATCH_AHEAD_MS, log = () => {} }) {
+async function waitUntilDue({ key, flight = null, send_at, road, refresh, now, sleep, sentElsewhere, tickMs = TICK_MS, maxMs = WATCH_MAX_MS, aheadMs = WATCH_AHEAD_MS, log = () => {}, live = null, holdPollMs = LIVE_HOLD_POLL_MS }) {
   const fixed = send_at ? Date.parse(send_at) : null;
   if (send_at && !Number.isFinite(fixed)) return { skip: "send_at is not a real time" };
   let t = now();
@@ -153,6 +283,7 @@ async function waitUntilDue({ key, flight = null, send_at, road, refresh, now, s
   if (!road && refresh) { road = await refresh(); fresh = true; }
   let lastTarget = null;
   let kept = null, keptNote = false; // this flight's alerts, kept if road.json rolls over mid-watch
+  let liveD = null, liveAt = -Infinity; // PREVIEW: last Launch Library decision (liveTiming) and when it was read
   for (;;) {
     let alerts = road && road.mission_alerts;
     if (alerts && flight != null && alerts.flight !== flight) alerts = null; // never time one flight's alert from another's record
@@ -163,7 +294,41 @@ async function waitUntilDue({ key, flight = null, send_at, road, refresh, now, s
     }
     if (alerts && isAborted(alerts, key)) return { road, alerts };
     if (sentElsewhere && road && await sentElsewhere(road)) return { road, alerts, done: true };
-    const tl = alerts ? timelineAt(alerts, key) : null;
+    let tl = alerts ? timelineAt(alerts, key) : null;
+    // PREVIEW hold-reschedule: read Launch Library only when the warning is due (and every LIVE_HOLD_POLL_MS during a hold),
+    // never every tick (Launch Library's free tier is ~15 calls / hour). A slow read (>5 s) or no data keeps the last decision
+    // (none yet → timeline as is), so it never stalls the watch.
+    const retimed = () => { const at = liveD && liveD.liftoff ? alertAt(liveD.liftoff, resolvedEvent(alerts, key).t_plus) : null; return at ? at.getTime() : null; };
+    if (live && alerts) {
+      const held = !!(liveD && liveD.hold);
+      const cand = retimed() != null ? retimed() : (tl != null ? tl : fixed);
+      let nextPoll = liveAt + holdPollMs;
+      if (held && Number.isFinite(liveD.net)) { const at = alertAt(new Date(liveD.net).toISOString(), resolvedEvent(alerts, key).t_plus); if (at && at.getTime() > liveAt) nextPoll = Math.min(nextPoll, at.getTime()); }
+      if (held ? t >= nextPoll : (cand != null && t >= cand && liveAt < t)) {
+        liveAt = t;
+        const lv = await live();
+        if (lv && lv.timedOut) log(`mission-alert watch ${key}: Launch Library slower than ${LIVE_TIMEOUT_MS / 1000}s — ${liveD ? "keeping the last reading" : "timeline as is"}`);
+        else if (lv) {
+          const d = liveTiming(alerts, lv, key);
+          if (d && d.hold && !(liveD && liveD.hold)) log(`mission-alert watch ${key}: held — ${d.hold}`);
+          if (d && d.liftoff && !(liveD && liveD.liftoff === d.liftoff)) log(`mission-alert watch ${key}: ${d.reason}`);
+          liveD = d;
+        }
+        continue; // re-evaluate with the new reading
+      }
+      if (liveD && liveD.over) return { skip: `${key} cancelled: ${liveD.over}` }; // W3
+      if (liveD && liveD.hold) {
+        if (t - start > maxMs) return { skip: `${key} cancelled: ${liveD.hold} (still on hold when the watch window ended)` };
+        const ms = Math.max(1, Math.min(tickMs, nextPoll - t));
+        await sleep(ms);
+        t = Math.max(now(), t + ms);
+        fresh = false;
+        if (refresh) { road = await refresh(); fresh = true; }
+        continue;
+      }
+      if (retimed() != null) tl = retimed();
+    }
+    const liveLift = liveD && liveD.liftoff && retimed() != null ? liveD.liftoff : null;
     const target = tl != null ? tl : fixed;
     if (target == null) return { skip: `not due: no ${flight != null ? `Flight ${flight} ` : ""}liftoff_actual / t_plus for ${key}`, notDue: true };
     if (target !== lastTarget) { log(`mission-alert watch ${key}: target ${new Date(target).toISOString()}${tl != null ? " (timeline)" : " (send_at)"}`); lastTarget = target; }
@@ -171,7 +336,7 @@ async function waitUntilDue({ key, flight = null, send_at, road, refresh, now, s
     if (key === "deorbit_soon" && t > target + DEORBIT_STALE_MS) return { skip: "deorbit_soon warning stale (>5 min after its time)" };
     if (t >= target) {
       if (!fresh && refresh) { road = await refresh(); fresh = true; continue; } // re-check on fresh data before firing
-      return { road, alerts, target };
+      return { road, alerts, target, liveLift };
     }
     if (t - start > maxMs) return { skip: "watch window ended before the alert was due" };
     const ms = Math.max(1, Math.min(tickMs, target - t));
@@ -293,6 +458,7 @@ async function sendMissionAlert(opts = {}) {
 
     let watched = false;
     let alerts = null;
+    let liveLift = null; // PREVIEW: Launch Library T-0 the watcher re-timed to (hold / slip), else null
     if (mode === "watch") {
       const refresh = opts.refreshRoad ? () => opts.refreshRoad() : (readRoad ? async () => readRoad() : null);
       const sentElsewhere = async (rd) => {
@@ -302,7 +468,9 @@ async function sendMissionAlert(opts = {}) {
         if (opts.logPath && priorOwn(ps.readLog(opts.logPath).pushes, fl, key)) return true;
         return false;
       };
-      const w = await waitUntilDue({ key, flight: wantFlight, send_at, road, refresh, now, sleep, sentElsewhere, log, tickMs: opts.tick_ms, maxMs: opts.watch_max_ms, aheadMs: opts.watch_ahead_ms });
+      const live = SCHEDULED.has(key) && typeof opts.liveStatus === "function" ? () => withTimeout(opts.liveStatus(wantFlight), opts.live_timeout_ms || LIVE_TIMEOUT_MS) : null;
+      const w = await waitUntilDue({ key, flight: wantFlight, send_at, road, refresh, now, sleep, sentElsewhere, log, tickMs: opts.tick_ms, maxMs: opts.watch_max_ms, aheadMs: opts.watch_ahead_ms, live, holdPollMs: opts.live_hold_poll_ms });
+      liveLift = w.liveLift || null;
       if (w.skip) { const r = skip(w.skip); if (w.notDue) r.not_due = true; return r; }
       road = w.road;
       alerts = w.alerts || null;
@@ -326,7 +494,7 @@ async function sendMissionAlert(opts = {}) {
     if (alerts && isAborted(alerts, key)) return skip(`abort flag for ${key}`);
 
     if (SCHEDULED.has(key)) {
-      const liftoff = alerts ? resolveLiftoff(alerts) : null;
+      const liftoff = liveLift || (alerts ? resolveLiftoff(alerts) : null);
       // Hand-send (no send_at): send immediately, even without liftoff_actual.
       // The >T+5 skip applies only when liftoff is known.
       if (!watched) {
@@ -335,14 +503,22 @@ async function sendMissionAlert(opts = {}) {
         if (!liftoff) return skip("missing liftoff_actual");
         if (key === "booster_soon" && isTooLateBoosterSoon(liftoff, now())) return skip("booster_soon too late (>T+5)");
       }
+      // PREVIEW scrub-cancel: a hand-send (no watch) still checks for a hold / scrub (5 s timeout); the watcher did it above
+      if (!watched && alerts && typeof opts.liveStatus === "function") {
+        const lv = await withTimeout(opts.liveStatus(flight), opts.live_timeout_ms || LIVE_TIMEOUT_MS);
+        if (lv && lv.timedOut) log(`mission-alert ${key}: Launch Library slower than ${LIVE_TIMEOUT_MS / 1000}s — sending on the timeline`);
+        const v = lv && !lv.timedOut ? liveVeto(alerts, lv, key) : null;
+        if (v) return skip(`${key} cancelled: ${v}`);
+      }
     }
-    const copy = copyFor(alerts || { template: DEFAULT_TEMPLATE }, key, outcome, flight);
+    const copy = copyFor(alerts || { template: DEFAULT_TEMPLATE }, key, outcome, flight, { road, flight, lossAt: opts.loss_at || null, nowMs: now() });
     if (!copy) return skip(RESULT_KEYS.has(key) ? "missing or unknown outcome" : "missing alert text");
 
     // Prefer the on-disk push log after any send_at refresh so dedupe sees what is on main.
     let prior = opts.history;
     if (opts.logPath) prior = ps.readLog(opts.logPath).pushes;
     const history = [...(prior || []), ...logRows];
+    if (SCHEDULED.has(key)) { const so = stageOver(road, flight, key, history); if (so) return skip(`${key} cancelled: ${so}`); } // W3
     if (priorOwn(history, flight, key)) {
       const row = { title: copy.title, body: copy.body, verdict: `silent: duplicate ${ownKey(flight, key)}`, key: ownKey(flight, key), alert_key: ownKey(flight, key), at: new Date(now()).toISOString() };
       logRows.push(row);
@@ -398,6 +574,9 @@ async function sendMissionAlert(opts = {}) {
       ? async () => { throw new Error("FCM blocked (dry_run)"); }
       : (opts.send || (async () => { throw new Error("no send function"); }));
 
+    // Item 7: a scheduled in-flight warning never goes out before "🚀 Liftoff!" for its flight
+    const liftRow = SCHEDULED.has(key) ? await liftoffFirst({ flight, road, history, logRows, dry_run, opts, now, log, send, liftoff: liveLift || (alerts ? resolveLiftoff(alerts) : null) }) : null;
+
     const row = await ps.sendPush(n, {
       road,
       send,
@@ -411,6 +590,7 @@ async function sendMissionAlert(opts = {}) {
     });
     row.alert_key = ownKey(flight, key);
     row.key = (resultCls && resultCls.cls && resultCls.cls.key) || row.key || ownKey(flight, key);
+    if (liftRow) row.liftoff_first = { title: liftRow.title, body: liftRow.body, verdict: liftRow.verdict, at: liftRow.sent_at }; // item 7
     if (dry_run && row.verdict === "not sent (test mode)") {
       row.verdict = "dry_run";
       row.dedupe_only = true; // blocks a later classifier catch / rerun; is not a real push
@@ -476,10 +656,47 @@ async function syncFromChecker(opts = {}) {
       alerts.liftoff_source = "ll2";
       changed = true;
     }
+  } else if (current.status === "inflight" && current.date && isManualLiftoff(alerts) && Number.isInteger(alerts.flight) && (!Number.isInteger(current.n) || current.n === alerts.flight)) {
+    // PREVIEW (full-app) stale manual T-0 (Tusk, on e8e701d; tightened on 6b7abe2): once Launch Library says In Flight, a
+    // hand-entered T-0 more than 2 min EARLIER than its NET (a slipped pre-fill) is replaced by the Launch Library In Flight NET, so the date gate, the liftoff display and every other reader of
+    // the T-0 are not left on the stale time. A manual T-0 within 2 min is kept. Only In Flight: Go, Hold, TBD / TBC, or before
+    // liftoff never touch a manual T-0. The replaced value is kept in liftoff_replaced (audit; cleared on rollover).
+    const net = Date.parse(current.date), man = Date.parse(resolveLiftoff(alerts) || "");
+    if (Number.isFinite(net) && Number.isFinite(man) && net - man > LIVE_SLIP_MS) { // Phase 9: only a manual T-0 EARLIER than LL (a lagging LL NET never replaces a later manual T-0)
+      const iso = new Date(net).toISOString(), ov = alerts.overrides || {};
+      alerts.liftoff_replaced = { manual: new Date(man).toISOString(), from: ov.liftoff_actual ? "overrides.liftoff_actual" : "liftoff_actual", by: iso, at: new Date(nowMs).toISOString(), reason: "Launch Library In Flight, manual T-0 more than 2 min off" };
+      if (ov.liftoff_actual) { delete ov.liftoff_actual; if (ov.liftoff_source === "manual") delete ov.liftoff_source; }
+      alerts.liftoff_actual = iso;
+      alerts.liftoff_source = "ll2";
+      changed = true;
+      console.log(`mission-alert: stale manual T-0 ${alerts.liftoff_replaced.manual} replaced by the Launch Library In Flight NET ${iso}`);
+    }
   }
 
   const already = { ...(prev.mission_alerts_dispatched || {}), ...(current.mission_alerts_dispatched || {}), ...(alerts.dispatched || {}) };
-  const due = dueScheduled(alerts, nowMs, already);
+  // PREVIEW scrub-cancel: the checker's own Launch Library read (current) vetoes dispatching a scheduled warning
+  // PREVIEW hold-reschedule: hold / TBD → no dispatch; Go / In Flight with a NET more than 2 min from the timeline T-0 (also a
+  // hand-entered T-0 nobody edited) → dispatch at the Launch Library time; a warning already dispatched for the OLD time is
+  // dispatched again for the new one (the one-send claim still allows a single send). road.json's T-0 is not rewritten.
+  const liveCur = { n: current.n, status: current.status, date: current.date, outcome: current.outcome }; // W3: outcome failure = flight over
+  const timing = Object.fromEntries([...SCHEDULED].map((k) => [k, liveTiming(alerts, liveCur, k)]));
+  const lift = Object.values(timing).map((d) => d && d.liftoff).find(Boolean);
+  const effAlerts = lift ? { ...alerts, liftoff_actual: lift, overrides: { ...(alerts.overrides || {}), liftoff_actual: undefined } } : alerts;
+  // re-timed (live slip, or this flight's stale manual T-0 was replaced): only an identical send_at counts as already dispatched
+  const retimed = !!(lift || alerts.liftoff_replaced);
+  const pending = {};
+  for (const k of Object.keys(already)) if (!(retimed && SCHEDULED.has(k))) pending[k] = already[k];
+  const effDispatched = retimed ? Object.fromEntries(Object.entries(alerts.dispatched || {}).filter(([k]) => !SCHEDULED.has(k))) : alerts.dispatched;
+  const due = dueScheduled({ ...effAlerts, dispatched: effDispatched }, nowMs, pending).filter((ev) => {
+    const d = timing[ev.key];
+    if (d && d.hold) { console.log(`mission-alert: ${ev.key} not dispatched — ${d.hold}`); return false; }
+    if (d && d.over) { console.log(`mission-alert: ${ev.key} not dispatched — ${d.over}`); return false; } // W3
+    const so = stageOver(road, alerts.flight, ev.key); // W3: that stage already has a result
+    if (so) { console.log(`mission-alert: ${ev.key} not dispatched — ${so}`); return false; }
+    if (retimed && already[ev.key] === ev.send_at) return false; // this new time was already dispatched
+    if (d && d.liftoff) console.log(`mission-alert: ${ev.key} ${d.reason}`);
+    return true;
+  });
   const dispatched = [];
   for (const ev of due) {
     if (typeof opts.dispatch === "function") {
@@ -573,6 +790,20 @@ async function firestoreTokenCount() {
 }
 
 // CI entry (env from mission-alert.yml). deps are injectable for offline tests.
+// PREVIEW scrub-cancel: live Launch Library status for flight n (same endpoint and flight pick as the checker). null on error.
+async function liveStatusFromLL2(n, fetchFn = (typeof fetch === "function" ? fetch : null), timeoutMs = LIVE_TIMEOUT_MS) {
+  if (!fetchFn) return null;
+  const ac = typeof AbortController === "function" ? new AbortController() : null;
+  const timer = ac ? setTimeout(() => ac.abort(), timeoutMs) : null;
+  let r;
+  try { r = await fetchFn("https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Starship&limit=10&mode=list", ac ? { signal: ac.signal } : undefined); }
+  catch { return null; } finally { if (timer) clearTimeout(timer); }
+  if (!r || !r.ok) return null;
+  const j = await r.json();
+  const nf = require("./next-flight.js");
+  const l = (j.results || []).find((x) => nf.flightNumber(x && x.name) === n);
+  return l ? { n, status: l.status && l.status.abbrev, date: l.net } : null;
+}
 async function runFromEnv(env = process.env, deps = {}) {
   const key = String(env.ALERT_KEY || "").trim();
   const outcome = String(env.ALERT_OUTCOME || "").trim();
@@ -617,10 +848,11 @@ async function runFromEnv(env = process.env, deps = {}) {
     } catch (e) { log(`mission-alert ${key}: due time unavailable (${e.message})`); }
   }
   const row = await sendMissionAlert({
-    key, outcome, send_at, mode, source_url, dry_run, requireSource: true, flight, strictFlight: true,
+    key, outcome, send_at, mode, source_url, dry_run, requireSource: true, flight, strictFlight: true, loss_at: String(env.LOSS_AT || "").trim() || null, // item 6: optional loss time
     roadPath, logPath, save: !dry_run, saveLog: !dry_run,
     send, log, now: deps.now, sleep: deps.sleep, tick_ms: deps.tick_ms,
     refreshRoad: deps.refreshRoad || (watching && env.CI ? () => refreshRoadFromMain(root) : undefined),
+    liveStatus: deps.liveStatus || (env.CI ? liveStatusFromLL2 : undefined),
     claim: claims && claims.claim, claimExists: claims && claims.exists,
     preview: dry_run ? (deps.preview || previewFor({ countTokens: deps.countTokens || (env.FIREBASE_SERVICE_ACCOUNT ? firestoreTokenCount : null), log })) : undefined,
     history: ps.readLog(logPath).pushes,
@@ -653,8 +885,8 @@ async function main() {
 module.exports = {
   KEYS, SCHEDULED, DEFAULT_TEMPLATE, SCHEDULED_TEXT, RESULT_TEXT,
   parseTPlus, alertAt, resolveLiftoff, isManualLiftoff, resolvedEvent, isAborted,
-  resultText, copyFor, rollover, dueScheduled, emptyAlerts, ownKey,
-  sendMissionAlert, syncFromChecker, dispatchMissionAlert, refreshRoadFromMain,
+  resultText, copyFor, shipLossPhase, SHIP_LOST_TITLE, rollover, dueScheduled, emptyAlerts, ownKey,
+  sendMissionAlert, syncFromChecker, liveVeto, liveTiming, stageOver, liftoffLogged, LIFTOFF_TEXT, liveStatusFromLL2, withTimeout, LIVE_TIMEOUT_MS, dispatchMissionAlert, refreshRoadFromMain,
   timelineAt, normOutcome, confirmSource, normMode, waitUntilDue, claimTag, gitClaims, previewFor, runFromEnv,
 };
 

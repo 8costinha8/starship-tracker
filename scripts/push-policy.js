@@ -71,6 +71,8 @@ const LIFTOFF = /\b(lift ?off!|liftoff of|lifted off|lifts off|is in the air|has
 const RESULT = /🏁|\bflight \d+\s*[—–-]\s*(?:success|partial|failure)\b|\bflight \d+ (?:was a (?:success|failure|partial success)|ended in (?:success|failure))\b/i;
 const LOSS = /\b(?:booster|ship|super heavy|B\d{2,3}|S\d{2,3})\b[^.]{0,40}?\b(?:was lost|lost|exploded|broke up|was destroyed|did not survive|didn't survive|RUD|rapid unscheduled disassembly)\b|\bloss of (?:the )?(?:booster|ship|vehicle|super heavy)\b|\b(?:catch|landing|reentry|splashdown) (?:attempt )?failed\b|\bfailed (?:the |its )?(?:catch|landing|reentry)\b/i;
 const ROLLOVER = /^\W*Road to Flight \d+\s*$/i;
+// Item 8: the checker's overall result push title (check-flights.js logPush): "🏁 Flight 16 — Success"
+const FINAL_RESULT_TITLE = /^\s*🏁\s*Flight (\d+)\s*[—–-]\s*(Success|Partial|Failure)\b/i;
 // "Flight 15 is now 14 Nov" / "Flight 15 now 14 Nov 22:45": a date change only when the flight / launch itself is the subject
 const NOW_DATE = new RegExp(`\\b(?:flight \\d+|launch(?: date| time| window)?|T-0|liftoff)\\s+(?:is\\s+)?now\\s+(?:(?:NET|on|at|for|targeting|set for)\\s+)?(?:\\d{1,2} (?:${MONS})|(?:[01]?\\d|2[0-3]):[0-5]\\d)\\b`, "i");
 // the pre-launch livestream reminder ("📡 Livestream ready" / "Liftoff in 60 min"): its own event type, so it never dedupes a real liftoff push
@@ -94,9 +96,11 @@ function lossQualifies(t, { vehicles = [], liftoffAt = null, at = null } = {}) {
   const named = [...String(t).matchAll(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))\b/gi)].map((m) => (m[1] ? `B${m[1]}` : `S${m[2]}`));
   if (named.some((v) => !cur.has(v))) return false;
   if (!cur.has(vehicleOf(t, vehicles).toUpperCase())) return false;
-  const lo = Date.parse(liftoffAt), when = Date.parse(at);
-  if (!Number.isFinite(lo) || !Number.isFinite(when)) return false;
-  return when >= lo && when <= lo + LOSS_WINDOW_HOURS * 3600000;
+  // W1: liftoffAt may be one ISO time or a list (recorded liftoff + liftoff push); the loss counts inside ANY anchor's window
+  const when = Date.parse(at);
+  if (!Number.isFinite(when)) return false;
+  return (Array.isArray(liftoffAt) ? liftoffAt : [liftoffAt]).map((x) => Date.parse(x)).filter(Number.isFinite)
+    .some((lo) => when >= lo && when <= lo + LOSS_WINDOW_HOURS * 3600000);
 }
 // liftoff time from the history: the latest real liftoff push / card ("🚀 Liftoff!", "… lifted off …"), whatever its verdict (a deduped
 // generic liftoff row is still evidence), not a retracted row, not a countdown / livestream reminder
@@ -110,6 +114,33 @@ function liftoffFrom(history, now = Infinity) {
     if (Number.isFinite(ts) && ts <= now && (best === null || ts > best)) best = ts;
   }
   return best === null ? null : new Date(best).toISOString();
+}
+// W1 (flight-day wet dress, 30 Nov): the RECORDED liftoff time of the tracked flight, from road.json mission_alerts, read the
+// same way mission-alert.js resolveLiftoff() reads it (overrides.liftoff_actual first, then liftoff_actual). That value already
+// follows the 2b1f93a one-way rule: syncFromChecker writes the Launch Library In Flight time when there is no manual T-0, and
+// replaces a manual T-0 only when Launch Library In Flight is more than 2 min LATER (a lagging NET never replaces a later
+// manual T-0). Only a time that has passed counts (a pre-filled future T-0 is a plan, not a liftoff), and only for the flight
+// road.json is tracking (another flight's record never anchors this one's losses).
+function recordedLiftoff(road, now = Date.now()) {
+  const a = road && road.mission_alerts;
+  if (!a) return null;
+  if (Number.isInteger(a.flight) && Number.isInteger(road.flight) && a.flight !== road.flight) return null;
+  const ov = a.overrides || {};
+  const t = Date.parse(ov.liftoff_actual || a.liftoff_actual || "");
+  if (!Number.isFinite(t) || t > now) return null;
+  return new Date(t).toISOString();
+}
+// W3: which stage a confirmed result line is about ("Booster 23 was lost …", "Ship 43 splashed down …", "the booster was caught").
+// Returns { vehicle, stage: "booster" | "ship" } or null. Hedged / planned wording is never a result, and the vehicle must be one of
+// the current flight's (an explicit other vehicle is not this flight's result).
+const STAGE_RESULT = /\b(caught|was caught|catch (?:was )?successful|splash(?:ed)? ?down|splashed|landed|soft landing)\b/i;
+function stageOutcome(text, vehicles = []) {
+  const t = String(text || "");
+  if (!t || HEDGE.test(t) || FUTURE.test(t)) return null;
+  if (!LOSS.test(t) && !STAGE_RESULT.test(t)) return null;
+  const v = vehicleOf(t, vehicles), cur = new Set((vehicles || []).map((x) => String(x).toUpperCase()));
+  if (!cur.has(String(v).toUpperCase())) return null;
+  return { vehicle: v, stage: /^B/i.test(v) ? "booster" : "ship" };
 }
 // The launch date / time a launch_date push names ("14 Nov 22:45", "12 Nov"); attribution "(SpaceX, 14 Nov)" ignored.
 function launchTarget(text) {
@@ -129,6 +160,12 @@ function classify(n, ctx0 = {}) {
   if (!unconfirmed) {
     const when = n.at || n.sent_at || (Number.isFinite(now) ? new Date(now).toISOString() : null);
     const ld = launchDayType(title, t, { vehicles, liftoffAt, at: when });
+    // Item 8: the checker's "🏁 Flight N — Success / Partial / Failure" is its own event, one per flight. Its body repeats a
+    // result sentence ("Booster 23 was caught by the tower.") that a mission line usually pushed already; keyed on that
+    // sentence it was always a duplicate, so users never got the overall result. Keyed on the flight it is never confused
+    // with a stage push (and a stage push is never deduped by it).
+    const fr = FINAL_RESULT_TITLE.exec(title);
+    if (fr) { const date = ukDay(n.at || n.sent_at); return { vehicle: `F${fr[1]}`, type: "flight_result", milestone: true, rank: 100, date, key: `F${fr[1]}|flight_result|${date}`, flight: Number(fr[1]), outcome: fr[2] }; }
     if (ld === "vehicle_lost") type = ld; // before "launch" / "catch": "Ship 42 was lost after liftoff"
     if (!type && LIVESTREAM_TITLE.test(title) && COUNTDOWN.test(`${title} ${t}`)) type = "livestream"; // milestone, as before, but its own key
     if (!type) for (const [k, re, mode] of MILESTONES) {
@@ -142,6 +179,11 @@ function classify(n, ctx0 = {}) {
   const milestone = !!type;
   if (!type) type = minorType(t);
   let vehicle = vehicleOf(t, vehicles, ctx0);
+  // PREVIEW (full-app) rehearsal fix: the T-60 "📡 Livestream ready" body names no vehicle or flight, so vehicleOf fell back to
+  // "starship" and every flight shared one key (starship|livestream|<day>). staleCheck then treated Flight 16's alert as already
+  // pushed because of Flight 15's sent 13 Nov row. Key it on the flight it is for (F16|livestream|<day>) when the caller knows it;
+  // a repeat for the SAME flight on the same day is still a duplicate. Generic for every flight.
+  if (type === "livestream" && Number.isInteger(ctx0.flight) && vehicle === "starship") vehicle = `F${ctx0.flight}`;
   const date = ukDay(n.at || n.sent_at);
   const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}` };
   if (type === "launch_date") { // one push per new launch date / time, whichever feed (flight checker, Road card, news) says it first
@@ -155,8 +197,11 @@ const sentRows = (h) => (h || []).filter((r) => r && r.verdict === "sent");
 const dedupeRows = (h) => (h || []).filter((r) => r && !r.retracted && (r.verdict === "sent" || r.dedupe_only === true)); // retracted: a stale / wrong push fixed by hand, not an event
 // history: earlier log rows (notifications.json + this run). now: ms. Returns { push, reason, cls }
 // big: SpaceX / Elon Flight N milestone or a correction (push-gate.js) → skips the quiet window (dedupe still applies)
-function decide(n, history, { now = Date.now(), vehicles = [], big = false, flight = undefined, live = false } = {}) {
-  const cls = classify(n, { vehicles, flight, live, liftoffAt: liftoffFrom(history, now), now });
+// liftoffAt (optional, W1): the recorded liftoff time of the tracked flight (recordedLiftoff(road)); a loss counts from it as
+// well as from the liftoff push in the history, so a T+3..T+8 loss posted before the first In Flight checker run is not lost.
+function decide(n, history, { now = Date.now(), vehicles = [], big = false, flight = undefined, live = false, liftoffAt = null } = {}) {
+  const anchors = [liftoffAt, liftoffFrom(history, now)].filter(Boolean);
+  const cls = classify(n, { vehicles, flight, live, liftoffAt: anchors.length > 1 ? anchors : anchors[0] || null, now });
   // Fleet milestones (fleet.js, any vehicle / flight): ONE push per vehicle + milestone, ever. Never throttled by the quiet window.
   if (n.fleet_key) {
     const dup = (history || []).find((r) => r && !r.retracted && r.fleet_key === n.fleet_key && (r.verdict === "sent" || r.dedupe_only === true || /^shadow/.test(r.verdict || "")));
@@ -168,6 +213,11 @@ function decide(n, history, { now = Date.now(), vehicles = [], big = false, flig
   const tiers = require("./push-tiers.js");
   if (tiers.enabled()) { const t = tiers.decide({ ...n, at: n.at || n.sent_at }, history, { now, vehicles, flight: arguments[2] && arguments[2].flight }); return { push: t.push, reason: t.reason, cls: { ...cls, tier: t.tier, event: t.event, tierKey: t.key } }; }
   const sent = sentRows(history);
+  // Item 8: exactly one "🏁 Flight N" result per flight, whatever the UK day; nothing else dedupes it and no quiet window applies
+  if (cls.type === "flight_result") {
+    const prior = dedupeRows(history).find((r) => { const c = classify(r, { vehicles }); return c.type === "flight_result" && c.vehicle === cls.vehicle; });
+    return prior ? { push: false, reason: `duplicate ${cls.vehicle} result (one 🏁 per flight; already ${prior.verdict === "sent" ? "sent" : "logged"} ${prior.sent_at || prior.at || ""})`, cls } : { push: true, reason: `flight result ${cls.vehicle} (one per flight)`, cls };
+  }
   const dup = dedupeRows(history).find((r) => (r.key || classify(r, { vehicles, flight, live }).key) === cls.key);
   if (dup && !big) return { push: false, reason: dup.dedupe_only ? `already on the card (silent backfill ${cls.key}) — not a new event` : `duplicate ${cls.key}`, cls };
   if (dup && big && dup.verdict === "sent" && !/^Correction/.test(n.title || "")) return { push: false, reason: `duplicate ${cls.key}`, cls };
@@ -189,4 +239,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };

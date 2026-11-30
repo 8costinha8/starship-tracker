@@ -103,6 +103,13 @@ function isCoarseOrPlaceholderPrecision(precision) {
   return !!precision && !isExactTime(precision);
 }
 
+// W2 (wet dress, 30 Nov): a push never invents a clock time. When Launch Library says the NET is only known to the day or
+// coarser (DAY, AM/PM, WK, month, quarter…), print the date only, as "NET 3 Dec" (fmtEstimate); "3 Dec 00:00" was a
+// placeholder midnight. An exact precision (SEC / MIN / HR), or a missing / unknown one, keeps the date + time as before.
+function fmtWhen(iso, precision) {
+  return isCoarseOrPlaceholderPrecision(precision) ? `NET ${fmtEstimate(iso, precision)}` : fmtDateTime(iso);
+}
+
 function fmtNetTime(iso) {
   const d = new Date(iso);
   const day = Number(d.toLocaleString("en-GB", { day: "numeric", timeZone: "Europe/London" }));
@@ -450,12 +457,14 @@ async function run(deps) {
         deps.commitAndPush(current.n, OUTCOME_LABEL[current.outcome]);
 
         current.storyWrittenFor = current.n;
-        // Log-time push, short and sweet (15 Nov): none when this flight's booster/ship result pushes already went out
-        // (notifications.json pushes[]); otherwise one short line, "🏁 Flight N — Success" + the shortest confirmed result.
+        // Log-time push, short and sweet (15 Nov): one short line, "🏁 Flight N — Success" + the shortest confirmed result.
         // Never the whole paragraph, never the vague "story's up"; no final story → no push.
+        // Item 8 (wet dress, 30 Nov): the 🏁 overall result is sent once per flight even when stage result pushes (mission lines
+        // or ❌/✅/🌊 alerts) already went out: those name one stage, never the overall Success / Partial / Failure. push-policy
+        // keys it on the flight (F<n>|flight_result), so it is never deduped by a stage sentence and never sent twice.
         const already = resultPushesFor(deps.readPushes ? deps.readPushes() : [], current.n);
-        notification = !story || already.length ? null : logPush(current.n, OUTCOME_LABEL[current.outcome], hero.results);
-        console.log(`Flight ${current.n} logged${notification ? " and pushed" : already.length ? ` (no push: ${already.length} result push(es) already sent)` : " (no push: story left for review)"}.`);
+        notification = !story ? null : logPush(current.n, OUTCOME_LABEL[current.outcome], hero.results);
+        console.log(`Flight ${current.n} logged${notification ? ` and pushed${already.length ? ` (after ${already.length} stage result push(es))` : ""}` : " (no push: story left for review)"}.`);
       }
     } catch (err) {
       console.error("Story write/commit failed:", err);
@@ -504,12 +513,12 @@ async function run(deps) {
           ? { title: "✅ Launch time confirmed", body: fmtDateTime(current.date) }
           : { title: "📅 New estimated time", body: fmtNetTime(current.date) }
         : delayed
-          ? { title: "🚧 Launch delayed", body: `Now ${fmtDateTime(current.date)}` }
+          ? { title: "🚧 Launch delayed", body: `Now ${fmtWhen(current.date, current.precision)}` }
           : isExactTime(current.precision)
             ? { title: "✅ Launch time confirmed", body: fmtDateTime(current.date) }
             : { title: "📅 New estimated date", body: `NET ${fmtEstimate(current.date, current.precision)}` };
     } else if (prev.status !== current.status && current.status === "confirmed") {
-      notification = { title: "✅ Launch time confirmed", body: fmtDateTime(current.date) };
+      notification = { title: "✅ Launch time confirmed", body: fmtWhen(current.date, current.precision) };
     } else if (prev.status !== current.status && STATUS_WORDS[current.status] && prev.status !== "inflight" && prev.status !== "done") {
       notification = { title: "⚠️ Flight update", body: `Now: ${STATUS_WORDS[current.status]}` };
     }
@@ -540,7 +549,7 @@ async function run(deps) {
   return { notification, current };
 }
 
-module.exports = { run, makeFetchJson, UA, mapLL2Status, fmtDateTime, addFlightToAppJs, flightInAppJs, resultPushesFor, logPush, isPlaceholderTimeUpgrade, fmtNetTime, ukDayKey };
+module.exports = { run, makeFetchJson, UA, mapLL2Status, fmtDateTime, fmtWhen, addFlightToAppJs, flightInAppJs, resultPushesFor, logPush, isPlaceholderTimeUpgrade, fmtNetTime, ukDayKey };
 
 if (require.main === module) { process.on("exit", () => console.log(writer.grokCallsLine())); }
 if (require.main === module) {
