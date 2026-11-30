@@ -2912,7 +2912,29 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T13:00:53.522Z",
       "flight": 16
+    },
+    {
+      "id": "2127388517944754194",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127388517944754194",
+      "published_utc": "2026-11-30T13:05:22.000Z",
+      "text": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy, targets 2031 debut.",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T13:15:40.517Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116370",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+      "published_utc": "2026-11-30T13:04:28.000Z",
+      "text": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… com . Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50 metric tons to low Earth orbit in a reusable configuration. The announcement takes the Munich-based company from small launch vehicles into the heavy-lift class. If it flies as planned, the vehicle would offer more than double the low Earth orbit capacity of Europe’s Ariane 6. Isar revealed the rocket on Monday, Nov. 30, at the inauguration of its new headquarters near Munich. A first test flight is targeted for 2031. Spectrum Heavy launch – Credit: Isar Aerospace Spectrum Super Heavy will be seven meters in diameter, with a reusable first stage. According to Isar , it will be powered by a full-flow staged-combustion engine architecture burning liquid oxygen and liquid methane, and will feature a steel tank structure. A launch animation released by Isar shows the vehicle in bare stainless steel, with two large fins near the top of the first stage and landing legs. Spectrum Heavy’s grid fins – Credit: Isar Aerospace Isar has not yet detailed how the first stage will be recovered,",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-30T13:15:40.517Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T13:00:53.522Z"
+  "updated_at": "2026-11-30T13:15:40.517Z"
 }
