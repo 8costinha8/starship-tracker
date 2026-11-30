@@ -2934,7 +2934,18 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-30T13:15:40.517Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://spacenews.com/?p=629971",
+      "kind": "article",
+      "handle_or_outlet": "SpaceNews",
+      "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+      "published_utc": "2026-11-30T14:00:00.000Z",
+      "text": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-30T14:00:44.373Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T13:15:40.517Z"
+  "updated_at": "2026-11-30T14:00:44.373Z"
 }
