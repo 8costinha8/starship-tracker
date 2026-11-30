@@ -2010,7 +2010,29 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T15:45:37.812Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116370",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+      "published_utc": "2026-11-30T13:04:28.000Z",
+      "text": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… com . Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50 metric tons to low Earth orbit in a reusable configuration. The announcement takes the Munich-based company from small launch vehicles into the heavy-lift class. If it flies as planned, the vehicle would offer more than double the low Earth orbit capacity of Europe’s Ariane 6. Isar revealed the rocket on Monday, Nov. 30, at the inauguration of its new headquarters near Munich. A first test flight is targeted for 2031. Spectrum Heavy launch – Credit: Isar Aerospace Spectrum Super Heavy will be seven meters in diameter, with a reusable first stage. According to Isar , it will be powered by a full-flow staged-combustion engine architecture burning liquid oxygen and liquid methane, and will feature a steel tank structure. A launch animation released by Isar shows the vehicle in bare stainless steel, with two large fins near the top of the first stage and landing legs. Spectrum Heavy’s grid fins – Credit: Isar Aerospace Isar has not yet detailed how the first stage will be recovered,",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-30T18:00:36.643Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:_XSaGohrCR4",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+      "published_utc": "2026-11-26T00:00:09.000Z",
+      "text": "Also on Amazon: 🔥🔥 SpaceX continues preparations for Starship Flights 16 and 17 at Starbase, with Ship 43 receiving engines inside Megabay 2, Ship 44 and Booster 24 completing cryogenic proof testing at Massey’s after rolling out this week, and Booster 25 advancing through stacking while the Gigabay reaches a major construction milestone with the removal of its final tower crane. At the Launch Site, teams lower a work platform into the Pad 2 Launch Mount and perform maintenance on the chopsticks and Ship Quick Disconnect following the successful Ship 42 catch on Flight 15, as Pad 1 progresses with flame trench wall installations and continues toward eventual reactivation. This episode also covers ongoing Raptor testing at McGregor, production pacing between Ships and Boosters, and the latest infrastructure work as SpaceX aims to increase flight cadence and reusability.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-30T18:00:36.643Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T16:30:39.665Z"
+  "updated_at": "2026-11-30T18:00:36.643Z"
 }
