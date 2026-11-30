@@ -2967,7 +2967,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T15:15:35.060Z",
       "flight": 16
+    },
+    {
+      "id": "2127421521383608386",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127421521383608386",
+      "published_utc": "2026-11-30T15:16:30.000Z",
+      "text": "18 years ago today, Space Shuttle Endeavour landed at Edwards in California to conclude STS-126, touching down on temporary Runway 04L after Florida weather ruled out KSC. Chris Ferguson, Eric Boe, Donald Pettit, Stephen Bowen, Heidemarie Stefanyshyn-Piper and Shane Kimbrough brought Gregory Chamitoff home after about six months on the ISS, leaving Sandra Magnus aboard. Their \"home improvement\" flight delivered the crew quarters and life support hardware needed for bigger station crews. Endeavour has since retired to California, the birthplace of the orbiters.",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T15:30:43.346Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T15:15:35.060Z"
+  "updated_at": "2026-11-30T15:30:43.346Z"
 }
