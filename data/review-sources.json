@@ -2714,7 +2714,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T20:30:29.245Z",
       "flight": 16
+    },
+    {
+      "id": "2127240799611945345",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2127240799611945345",
+      "published_utc": "2026-11-30T03:18:23.000Z",
+      "text": "Kinda crazy that a post about our weekly article not being posted could be taken as Starbase physically being gone! I love our community!",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T03:30:51.963Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-29T20:30:29.245Z"
+  "updated_at": "2026-11-30T03:30:51.963Z"
 }
