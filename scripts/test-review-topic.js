@@ -21,7 +21,7 @@ for (const e of [...FX.xf.posts, ...FX.items]) {
   const has = stored.has(RS.normalizeUrl(e.url));
   check(e._expect === "keep" ? has : !has, `${e._expect === "keep" ? "kept" : "rejected"}: @${(e.author && e.author.username) || e.src} — ${e._why} (${has ? "stored" : "not stored"})`);
 }
-check(typeof RS.onTopic === "function" && RS.onTopic({ text: "Ship 44 rolled out to Pad 1" }) && !RS.onTopic({ text: "Low clouds may slow traffic at LAX" }), "review-sources.js exports the topic rule (onTopic)");
+check(typeof RS.onTopic === "function" && RS.onTopic({ text: "Ship 44 rolled out to Pad 1" }) && RS.onTopic({ text: "Fly-over of Starbase" }) && RS.onTopic({ text: "two flyovers" }) && !RS.onTopic({ text: "Flying over Boston" }) && !RS.onTopic({ text: "Low clouds may slow traffic at LAX" }), "review-sources.js exports the topic rule (onTopic)");
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`${fail ? "❌" : "✅"} ${pass} passed, ${fail} failed (offline — nothing fetched, sent or committed)`);
 process.exit(fail ? 1 : 0);

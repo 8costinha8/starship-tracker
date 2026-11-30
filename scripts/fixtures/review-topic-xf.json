@@ -51,6 +51,18 @@
     "_from": "data/review-sources.json history (real)"
    },
    {
+    "post_id": "2127261126232859054",
+    "url": "https://x.com/RGVaerialphotos/status/2127261126232859054",
+    "text": "Flyover tomorrow at 9:45 AM Texas time. Patreon members can join us in Show and Tell later that night",
+    "created_at": "2026-11-30T04:39:09.000Z",
+    "author": {
+     "username": "RGVaerialphotos"
+    },
+    "_expect": "keep",
+    "_why": "real Starbase flyover notice (the 1 false negative before 'flyover'); text exactly as stored by 5ae8427",
+    "_from": "data/review-sources.json history (real, added by 5ae8427 at 04:45 UK 30 Nov)"
+   },
+   {
     "post_id": "2127331223408132364",
     "url": "https://x.com/SpaceX/status/2127331223408132364",
     "text": "Falcon 9 launches USSF-380 to orbit from pad 4E in California",
