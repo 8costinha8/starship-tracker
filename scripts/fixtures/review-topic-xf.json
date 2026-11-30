@@ -1,5 +1,5 @@
 {
- "_note": "Frozen replay fixture for the review-sources topic rule (30 Nov 2026). All entries are real, copied from this repo's own history; nothing synthetic. _expect/_why are test labels only. Anchor rule update (30 Nov): 4 real off-topic articles added as rejects; the RGV flyover and Blobifie road-closure posts have no anchor and are now labelled KNOWN MISS (expected not stored).",
+ "_note": "Frozen replay fixture for the review-sources topic rule (30 Nov 2026). All entries are real, copied from this repo's own history; nothing synthetic. _expect/_why are test labels only. Anchor rule update (30 Nov): 4 real off-topic articles added as rejects; option 2 (Scripto 16:31 UK): Starbase-local authors (RGVaerialphotos, Blobifie, TrackingTheSB) + an event / site word count, so the RGV flyover and Blobifie road-closure posts are KEPT again; Rocket Lab 'Pad 2 at Launch Complex 1' added as a reject.",
  "xf": {
   "posts": [
    {
@@ -58,8 +58,8 @@
     "author": {
      "username": "RGVaerialphotos"
     },
-    "_expect": "reject",
-    "_why": "KNOWN MISS under the anchor rule (real Starbase flyover notice, no anchor: 'flyover' alone is generic); was a keep case in 92db285",
+    "_expect": "keep",
+    "_why": "real Starbase flyover notice; kept via a Starbase-local author (RGVaerialphotos) + event word 'flyover'",
     "_from": "data/review-sources.json history (real, added by 5ae8427 at 04:45 UK 30 Nov)"
    },
    {
@@ -82,8 +82,8 @@
     "author": {
      "username": "Blobifie"
     },
-    "_expect": "reject",
-    "_why": "KNOWN MISS under the anchor rule (real Starbase road closure, no anchor: 'road closed' / 'static fire' alone are generic); was a keep case in 92db285",
+    "_expect": "keep",
+    "_why": "near-miss (real): Starbase road closure for a static fire, kept via a Starbase-local author (Blobifie) + event words; text as stored in road.json archive[15].entries[25] (25 Oct)",
     "_from": "road.json archive (real)"
    }
   ],
@@ -143,6 +143,17 @@
    "tier": "trusted",
    "_expect": "reject",
    "_why": "off-topic article that 'static fire' / 'cryo' alone let in: Vulcan failure investigation (Spaceflight Now): 'cryogenic' generic; its one 'SpaceX' sentence is about Starlink, no event word",
+   "_from": "data/review-sources.json history (real, stored by a9660c3)"
+  },
+  {
+   "id": "rss:https://spaceflightnow.com/?p=75034",
+   "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+   "src": "Spaceflight Now",
+   "text": "A Rocket Lab Electron rocket lifts off from Pad 2 at Launch Complex 1 in Mahia, New Zealand, on the ‘Night Owls Never Sleep’ mission for Synspective. Flying from pad 1B at its private launch complex in Mahia, New Zealand, the company launched the ‘Night Owls Never Sleep’ mission on behalf of Japanese Earth-imaging company, Synspective.",
+   "publishedAt": "2026-11-28T19:11:47.000Z",
+   "tier": "trusted",
+   "_expect": "reject",
+   "_why": "off-topic article: Rocket Lab Electron from 'Pad 2 at Launch Complex 1' (a pad name next to LC / Launch Complex is not Starbase)",
    "_from": "data/review-sources.json history (real, stored by a9660c3)"
   }
  ]

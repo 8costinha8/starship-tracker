@@ -100,17 +100,26 @@ function fromItem(it, meta) {
 // must also carry an ANCHOR in the same item (text, title or article URL; X URLs only carry the handle, so they don't count):
 // Starship, Super Heavy, a ship / booster number (Ship N, Booster N, S##, B##, IFT-N), Starbase or its sites (Boca Chica,
 // Massey's, Mega Bay, Starfactory, Gigabay, Highway 4, OLM / launch mount / launch tower, chopsticks), or a named pad
-// (Pad 1 / 2 / A / B). Generic event words (static fire, cryo, WDR, stacking, roll out / back, road or beach closure,
-// catch, FAA licence, flyover, launch pad, Raptor, V1-V4, Flight N) never count on their own: other companies' rockets
-// use them too (Stoke, Relativity, New Glenn, Vulcan). "SpaceX" is a weak anchor: it counts only in the same sentence as
-// an event word, because SpaceX articles and asides are mostly Falcon 9 / Starlink.
-const ANCHOR = /\b(?:star\s?ship|super\s?heavy|starbase|boca\s?chica|massey'?s?|mega\s?bay|starfactory|gigabay|booster\s?\d{1,2}\b|ship\s?\d{1,2}\b|[BS]\d{2}\b|ift-?\d|highway\s?4\b|hwy\s?4\b|olm\b|olp\b|orbital\s+launch\s+(?:pad|mount|site|tower)|launch\s+(?:tower|mount)|chopsticks|mechazilla|pad\s?(?:[12AB]|one|two)\b)/i;
+// (Pad 1 / 2 / A / B, but not next to "LC-n" / "Launch Complex" / "SLC-n": Rocket Lab's LC-1 has a Pad 2 and Pads A / B).
+// Generic event words (static fire, cryo, WDR, stacking, roll out / back, road or beach closure, catch, FAA licence,
+// flyover, launch pad, Raptor, V1-V4, Flight N) never count on their own: other companies' rockets use them too (Stoke,
+// Relativity, New Glenn, Vulcan). Two weaker anchors need an event (or site) word as well:
+//  - "SpaceX" counts only in the same SENTENCE as an event word (SpaceX articles and asides are mostly Falcon 9 / Starlink);
+//  - a Starbase-local author (LOCAL_AUTHORS: they post only about Starbase) counts with an event or site word in the same item.
+const ANCHOR = /\b(?:star\s?ship|super\s?heavy|starbase|boca\s?chica|massey'?s?|mega\s?bay|starfactory|gigabay|booster\s?\d{1,2}\b|ship\s?\d{1,2}\b|[BS]\d{2}\b|ift-?\d|highway\s?4\b|hwy\s?4\b|olm\b|olp\b|orbital\s+launch\s+(?:pad|mount|site|tower)|launch\s+(?:tower|mount)|chopsticks|mechazilla)/i;
+const PAD = /\bpad\s?(?:[12AB]|one|two)\b/gi;
+const PAD_ELSEWHERE = /\b(?:s?lc-?\d+[a-z]?|launch\s+complex)\b/i; // within 40 characters either side of the pad name
 const SPACEX = /\bspace\s?x\b/i;
 const EVENT = /\b(?:static\s+fire|cryo|wet\s+dress|wdr|full\s+stack|stack(?:ed|ing)?|destack|roll\s?out|roll(?:ed|s)?\s+(?:out|back)|road\s+(?:closure|closed|delays?)|beach\s+closure|catch|faa\s+licen[cs]e|fly-?overs?|launch\s+pad|suborbital|raptors?|V[1-4]\b|flight\s?\d{1,2}\b)/i;
+const SITE = /\b(?:(?:launch|test|production|build)\s+site|pad|tower|sanchez|thrust\s+sim(?:ulator)?|cryo\s+stand|flame\s+trench)\b/i;
+const LOCAL_AUTHORS = ["RGVaerialphotos", "Blobifie", "TrackingTheSB"];
+const namedPad = (t) => [...t.matchAll(PAD)].some((m) => !PAD_ELSEWHERE.test(t.slice(Math.max(0, m.index - 40), m.index + m[0].length + 40)));
 function onTopic(s) {
   const url = String((s && s.url) || ""), isX = /(?:^https?:\/\/)?(?:www\.|mobile\.)?(?:x|twitter)\.com\//i.test(url);
   const t = `${(s && s.text) || ""} ${(s && s.title) || ""} ${isX ? "" : url}`;
-  if (ANCHOR.test(t)) return true;
+  if (ANCHOR.test(t) || namedPad(t)) return true;
+  const handle = String((s && s.handle_or_outlet) || (isX && (url.match(/(?:x|twitter)\.com\/([^/?#]+)/i) || [])[1]) || "").replace(/^@/, "").toLowerCase();
+  if (LOCAL_AUTHORS.some((h) => h.toLowerCase() === handle) && (EVENT.test(t) || SITE.test(t))) return true;
   return t.split(/(?<=[.!?])\s+|\n+/).some((x) => SPACEX.test(x) && EVENT.test(x));
 }
 
@@ -171,5 +180,5 @@ function appendAndPrune(store, incoming, { road, nowIso, cap = CAP } = {}) {
 
 module.exports = {
   reviewWanted, sourcesPath, normalizeUrl, load, save, flightOf,
-  collectAlreadyRead, appendAndPrune, fromPost, fromItem, onTopic, ANCHOR, SPACEX, EVENT, CAP, FLIGHTS_KEPT
+  collectAlreadyRead, appendAndPrune, fromPost, fromItem, onTopic, ANCHOR, PAD, SPACEX, EVENT, SITE, LOCAL_AUTHORS, CAP, FLIGHTS_KEPT
 };
