@@ -10,16 +10,20 @@
 //   3. rejected → fetch the newest main. If we are not behind, it was a transient failure: back off, push again.
 //      If we are behind: re-apply ONLY this commit's own change (HEAD~1 → HEAD) on top of the fresh files:
 //        - JSON files: structural 3-way merge (base = our parent, ours = our commit, theirs = fresh main).
-//          Their changes are always kept; ours are replayed key by key / array item by array item (items
-//          matched by id / post_id / key / url). Both sides changing the same value differently = conflict,
-//          except ISO timestamps (the later one is kept). Nothing is taken "ours" or "theirs" wholesale.
+//          Their changes are always kept; ours are replayed key by key / array item by array item. Items are
+//          matched by id / post_id / key / url when those are unique, otherwise by whole content (canonical JSON,
+//          sorted keys, + occurrence number). Both sides changing the same value differently = conflict, except a
+//          short allowlist of bookkeeping stamps (BOOKKEEPING: updatedAt, updated, sent_at, last_* ...) where the
+//          later ISO time is kept. Nothing is taken "ours" or "theirs" wholesale.
 //        - other text files: `git merge-file` (git's own 3-way text merge); any conflict hunk = conflict.
 //      then `git reset --keep <fresh main>` (git refuses rather than overwrite a local uncommitted change),
 //      write the merged files, run them through the deploy gate (warn only, logged, never blocks), commit with
 //      the same message, push again. Up to `attempts` pushes in total.
-//   4. any conflict / refusal / last attempt failing → SKIP cleanly: abort any rebase or merge, move HEAD back
-//      to where it was before this call and unstage; the working tree keeps this run's files exactly as the
-//      caller wrote them; the remote main is untouched (nothing was pushed). The next run starts from fresh main.
+//   4. any conflict / refusal / last attempt failing → SKIP cleanly: abort any rebase or merge; if HEAD moved, clean
+//      ONLY the named files and `reset --keep` back to where HEAD was before this call; unstage; write this run's
+//      content (kept in memory) back to the named files. The remote main is untouched (nothing was pushed).
+//   5. catchUp({ files }) between retries: a named file left dirty by a skip no longer blocks the fast-forward; its
+//      change is held in memory, the file restored, main fast-forwarded, the change re-applied (or nothing moves).
 // Never: --force, --force-with-lease, a "+" refspec, history rewrite of anything already pushed.
 const { execFileSync } = require("node:child_process");
 const fs = require("node:fs"), path = require("node:path");
@@ -55,7 +59,13 @@ const idOf = (el) => {
   return `v:${canon(el)}`;
 };
 
-function merge3(base, ours, theirs, at = "") {
+// "Later timestamp wins" ONLY for bookkeeping fields (when a file / entry was last written), never for event times
+// (t0, net, liftoff, at, date, published_*, ...): those are normal values and two different edits are a conflict.
+// Field names checked against the real files (30 Nov): road.json updatedAt; data/review-sources.json updated_at,
+// retrieved_at; data/health.json updated, committed_at, last_ok; data/vehicles.json updated; notifications.json sent_at.
+const BOOKKEEPING = /^(updatedAt|updated_at|updated|committed_at|checkedAt|checked_at|lastRun|last_run|retrieved_at|sent_at|last_[a-z_]+)$/;
+
+function merge3(base, ours, theirs, at = "", key = null) {
   if (eq(ours, theirs)) return ours;
   if (eq(ours, base)) return theirs;
   if (eq(theirs, base)) return ours;
@@ -65,22 +75,41 @@ function merge3(base, ours, theirs, at = "") {
     const keys = [...new Set([...Object.keys(theirs), ...Object.keys(ours)])];
     for (const k of keys) {
       const inO = k in ours, inT = k in theirs, inB = k in b;
-      if (inO && inT) { const m = merge3(inB ? b[k] : undefined, ours[k], theirs[k], `${at}.${k}`); if (m === CONFLICT) return CONFLICT; out[k] = m; }
+      if (inO && inT) { const m = merge3(inB ? b[k] : undefined, ours[k], theirs[k], `${at}.${k}`, k); if (m === CONFLICT) return CONFLICT; out[k] = m; }
       else if (inT) { if (!inB) out[k] = theirs[k]; else if (!eq(theirs[k], b[k])) return CONFLICT; /* we deleted, they changed */ }
       else if (inO) { if (!inB) out[k] = ours[k]; else if (!eq(ours[k], b[k])) return CONFLICT; /* they deleted, we changed */ }
     }
     return out;
   }
   if (Array.isArray(ours) && Array.isArray(theirs)) return mergeArray(Array.isArray(base) ? base : [], ours, theirs, at);
-  if (typeof ours === "string" && typeof theirs === "string" && ISO.test(ours) && ISO.test(theirs)) return Date.parse(ours) >= Date.parse(theirs) ? ours : theirs; // e.g. updatedAt: newer wins
+  if (key && BOOKKEEPING.test(key) && typeof ours === "string" && typeof theirs === "string" && ISO.test(ours) && ISO.test(theirs)) return Date.parse(ours) >= Date.parse(theirs) ? ours : theirs; // bookkeeping stamp: later wins
   return CONFLICT;
 }
 
+// Array identity. 1st choice: the item's own id / post_id / key / url (an edited item is then merged field by field).
+// When those are NOT unique in base, ours or theirs (the real notifications.json: 309 rows, 142 distinct key/url),
+// match rows by WHOLE CONTENT instead: canonical JSON with sorted keys, plus an occurrence number so a row that is
+// genuinely repeated in the file (identical content twice) keeps both copies, never doubles and never drops.
+// In content mode an edited row is "old row removed + new row added"; if BOTH sides replaced the same base row with
+// different rows that share its key id, that is a conflict (no silent duplicate of one logical row).
+const contentIds = (a) => { const n = new Map(); return a.map((e) => { const c = canon(e), i = n.get(c) || 0; n.set(c, i + 1); return `v:${c}#${i}`; }); };
+const uniq = (a) => new Set(a).size === a.length;
+
 function mergeArray(base, ours, theirs, at) {
-  const ids = (a) => a.map(idOf);
-  const bI = ids(base), oI = ids(ours), tI = ids(theirs);
-  if (new Set(bI).size !== bI.length || new Set(oI).size !== oI.length || new Set(tI).size !== tI.length) return CONFLICT; // ambiguous identity
+  let bI = base.map(idOf), oI = ours.map(idOf), tI = theirs.map(idOf);
+  const byContent = !(uniq(bI) && uniq(oI) && uniq(tI));
+  if (byContent) { bI = contentIds(base); oI = contentIds(ours); tI = contentIds(theirs); }
   const B = new Map(base.map((e, i) => [bI[i], e])), O = new Map(ours.map((e, i) => [oI[i], e])), T = new Map(theirs.map((e, i) => [tI[i], e]));
+  if (byContent) { // both sides replaced the same base row (same key id) with different rows → conflict
+    const added = (I, M) => I.filter((id) => !B.has(id)).map((id) => M.get(id));
+    const oAdd = added(oI, O), tAdd = added(tI, T);
+    for (const id of bI) {
+      if (O.has(id) || T.has(id)) continue; // still there on at least one side
+      const k = idOf(B.get(id)); if (k.startsWith("v:")) continue;
+      const oa = oAdd.filter((e) => idOf(e) === k).map(canon), ta = tAdd.filter((e) => idOf(e) === k).map(canon);
+      if (oa.length && ta.length && canon(oa.slice().sort()) !== canon(ta.slice().sort())) return CONFLICT;
+    }
+  }
   const result = [];
   for (const id of tI) { // their order is the base: newer live data first-class
     if (O.has(id)) { const m = merge3(B.get(id), O.get(id), T.get(id), `${at}[${id}]`); if (m === CONFLICT) return CONFLICT; result.push({ id, v: m }); }
@@ -88,7 +117,7 @@ function mergeArray(base, ours, theirs, at) {
     else result.push({ id, v: T.get(id) }); // they added it
   }
   for (const id of bI) if (!T.has(id) && O.has(id) && !eq(O.get(id), B.get(id))) return CONFLICT; // they removed it, we changed it
-  // our additions, placed after the nearest preceding item they follow in our list (prepend stays prepend)
+  // our additions (not in base, not already added identically by them), placed after the nearest preceding item they follow in our list
   for (let i = 0; i < oI.length; i++) {
     const id = oI[i];
     if (B.has(id) || T.has(id)) continue;
@@ -146,6 +175,8 @@ function commitAndPushSafe({ root, files, message, exec = execFileSync, log = co
   const up = (() => { const r = tryGit(["rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"]); const s = r.ok ? String(r.out).trim() : "origin/main"; const i = s.indexOf("/"); return { remote: s.slice(0, i), branch: s.slice(i + 1) }; })();
   const upRef = `${up.remote}/${up.branch}`;
 
+  // this run's intended content for the named files, kept in memory: restored to disk if the commit finally skips
+  const own = new Map(list.map((f) => [f, fs.readFileSync(path.join(root, f))]));
   git(["add", "--", ...list]);
   const staged = tryGit(["diff", "--cached", "--quiet"]);
   if (staged.ok) return { status: "nothing" };
@@ -157,8 +188,15 @@ function commitAndPushSafe({ root, files, message, exec = execFileSync, log = co
     if (fs.existsSync(path.join(gdir, "rebase-merge")) || fs.existsSync(path.join(gdir, "rebase-apply"))) tryGit(["rebase", "--abort"]);
     if (fs.existsSync(path.join(gdir, "MERGE_HEAD"))) tryGit(["merge", "--abort"]);
     const now = String(git(["rev-parse", "HEAD"])).trim();
-    if (now !== startHead) tryGit(["reset", "-q", "--soft", startHead]);
-    tryGit(["reset", "-q", "--", ...list]); // unstage; the files on disk stay as this run wrote them
+    if (now !== startHead) {
+      // clean ONLY the named files, then move HEAD + those files back to the start point with --keep (never --hard:
+      // any other uncommitted file is left alone, git refuses rather than overwrite one)
+      const inHead = list.filter((f) => tryGit(["cat-file", "-e", `HEAD:${f}`]).ok);
+      if (inHead.length) tryGit(["checkout", "-q", "HEAD", "--", ...inHead]);
+      if (!tryGit(["reset", "-q", "--keep", startHead]).ok) tryGit(["reset", "-q", "--soft", startHead]);
+    }
+    tryGit(["reset", "-q", "--", ...list]); // unstage
+    for (const [f, buf] of own) { const abs = path.join(root, f); fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, buf); } // this run's content back on disk, as the caller wrote it
     log(`commit skipped, main untouched (${reason}) — the next run starts from the newest main`);
     return { status: "skipped", reason };
   };
@@ -200,15 +238,40 @@ function commitAndPushSafe({ root, files, message, exec = execFileSync, log = co
   return skip(`push still rejected after ${attempts} tries`);
 }
 
-// Catch up with main at the start of a run: fast-forward only, never leaves a rebase or merge behind.
-function catchUp({ root, exec = execFileSync, log = console.log } = {}) {
+// Catch up with main: fetch + fast-forward only, never leaves a rebase or merge behind.
+// files (optional, e.g. ["notifications.json"] between push-log retries): named files that are dirty from a skipped
+// commit AND changed on main would block the fast-forward ("local changes would be overwritten"). For those ONLY:
+// keep this run's change in memory (base = HEAD version, ours = disk), check it re-applies cleanly on main's version,
+// restore just those files to HEAD, fast-forward, and write the re-applied content back. If any re-apply conflicts, or
+// the fast-forward still fails (another dirty file), nothing moves and the files keep this run's content on disk.
+function catchUp({ root, exec = execFileSync, log = console.log, files = [] } = {}) {
   const { git, tryGit } = makeGit(root, exec);
   const r = tryGit(["rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"]);
   const s = r.ok ? String(r.out).trim() : "origin/main", i = s.indexOf("/");
   if (!tryGit(["fetch", "-q", s.slice(0, i), s.slice(i + 1)]).ok) { log("could not fetch main (carrying on)"); return false; }
+  const show = (rev, f) => { const x = tryGit(["show", `${rev}:${f}`]); return x.ok ? String(x.out) : null; };
+  const held = []; // { f, ours, merged }
+  for (const f of (files || []).filter(Boolean)) {
+    const abs = path.join(root, f);
+    const ours = fs.existsSync(abs) ? fs.readFileSync(abs, "utf8") : null, base = show("HEAD", f), theirs = show(s, f);
+    if (ours === base || theirs === base) continue; // not dirty, or main did not change it: the fast-forward keeps it as is
+    const merged = mergeOne(f, base, ours, theirs, { root, exec });
+    if (merged === CONFLICT) { log(`could not fast-forward to main (carrying on): ${f} changed here and on main in the same place`); return false; }
+    held.push({ f, ours, merged });
+  }
+  const inHead = held.filter((h) => tryGit(["cat-file", "-e", `HEAD:${h.f}`]).ok).map((h) => h.f);
+  if (inHead.length) git(["checkout", "-q", "HEAD", "--", ...inHead]); // restore ONLY the named files
+  const put = (f, c) => { const abs = path.join(root, f); if (c == null) { try { fs.unlinkSync(abs); } catch {} return; } fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, c); };
   const m = tryGit(["merge", "--ff-only", "-q", s]);
-  if (!m.ok) { if (fs.existsSync(path.join(root, String(git(["rev-parse", "--git-dir"])).trim(), "MERGE_HEAD"))) tryGit(["merge", "--abort"]); log(`could not fast-forward to main (carrying on): ${String(m.err.stderr || m.err.message).split("\n")[0]}`); return false; }
+  if (!m.ok) {
+    if (fs.existsSync(path.join(root, String(git(["rev-parse", "--git-dir"])).trim(), "MERGE_HEAD"))) tryGit(["merge", "--abort"]);
+    for (const h of held) put(h.f, h.ours); // nothing moved: this run's content back exactly
+    log(`could not fast-forward to main (carrying on): ${String(m.err.stderr || m.err.message).split("\n")[0]}`);
+    return false;
+  }
+  for (const h of held) put(h.f, h.merged); // this run's change re-applied on main's newer file (still uncommitted)
+  if (held.length) log(`caught up with main; re-applied this run's change to ${held.map((h) => h.f).join(", ")}`);
   return true;
 }
 
-module.exports = { commitAndPushSafe, catchUp, gateAfterMerge, merge3, mergeJsonText, mergeOne, assertNoForce, CONFLICT, BACKOFF_MS, ATTEMPTS };
+module.exports = { commitAndPushSafe, catchUp, gateAfterMerge, merge3, mergeArray, BOOKKEEPING, mergeJsonText, mergeOne, assertNoForce, CONFLICT, BACKOFF_MS, ATTEMPTS };

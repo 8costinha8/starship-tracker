@@ -4,7 +4,8 @@
    Now commitAlert() commits road.json + notifications.json through safe-commit: never forced; main moved →
    re-apply only the alert's change on the newest main; a real conflict → skip cleanly, logged, not thrown.
    No send path is reachable here: firebase-admin / fcm-send / push-send are blocked at require time, global fetch
-   throws, and only commitAlert() (the git step) is called — never sendMissionAlert / runFromEnv. */
+   throws, and only commitAlert() (the git step) is called — never sendMissionAlert / runFromEnv.
+   (5) reproduces Tusk's R1 (7cc9fb2 verification) on a FROZEN copy of the real notifications.json (tests/fixtures). */
 "use strict";
 const fs = require("fs"), os = require("os"), path = require("path"), Module = require("module");
 const { execFileSync } = require("child_process");
@@ -119,7 +120,33 @@ console.log("== (4) true conflict: skipped cleanly, logged, not thrown, main unt
   check(fs.readFileSync(path.join(A, "road.json"), "utf8") === before && !inRebase(A), "the alert's files stay on disk as written; no rebase left");
 }
 
-console.log("== (5) nothing sent ==");
+console.log("== (5) Tusk's R1 on a FROZEN copy of the real notifications.json: check-road saves, then the mission-alert save ==");
+{
+  const FIX = path.join(__dirname, "..", "tests", "fixtures", "commit-conflict", "notifications-bc5c6a4.json");
+  const fixture = JSON.parse(fs.readFileSync(FIX, "utf8"));
+  const { bare, A, B } = setup();
+  fs.copyFileSync(FIX, path.join(B, "notifications.json")); git(B, "commit", "-qam", "real push log"); git(B, "push", "-q");
+  // the alert run (watch mode) refreshed road.json + notifications.json from origin/main BEFORE check-road's save landed
+  git(A, "fetch", "-q", "origin", "main"); git(A, "checkout", "origin/main", "--", "road.json", "notifications.json");
+  const last = fixture.pushes[fixture.pushes.length - 1];
+  // check-road (B) saves: a Road feed item + its push-log row (same key as an existing row: repeated key ids)
+  const rb = rj(B, "road.json"); rb.feed_items.unshift({ id: "fB", title: "NEWER Road item" }); wj(B, "road.json", rb);
+  const nb = rj(B, "notifications.json"); nb.pushes.push({ ...last, title: "check-road push (newer)", at: "2026-11-30T18:40:00.000Z", sent_at: "2026-11-30T18:40:04.000Z" }); wj(B, "notifications.json", nb);
+  git(B, "commit", "-qam", "Auto: Road + push log (check-road)"); git(B, "push", "-q");
+  // then the mission alert's save: sent marker + its push-log row
+  const ra = rj(A, "road.json"); ra.mission_alerts.sent["16|liftoff"] = "2026-11-30T18:41:00Z"; wj(A, "road.json", ra);
+  const na = rj(A, "notifications.json"); na.pushes.push({ title: "🚀 Liftoff! Flight 16", body: "stub", at: "2026-11-30T18:41:00.000Z", sent_at: "2026-11-30T18:41:02.000Z", where: "mission", verdict: "sent", key: last.key }); wj(A, "notifications.json", na);
+  calls.length = 0; const logs = [];
+  const r = MA.commitAlert({ root: A, key: "liftoff", verdict: "sent", watching: true, log: (...m) => logs.push(m.join(" ")), exec });
+  const road = showMain(bare, "road.json"), rows = showMain(bare, "notifications.json").pushes;
+  check(r.status === "pushed" && r.merged === true, `the alert's save re-applied on check-road's newer main and pushed, not skipped (status ${r.status}${r.reason ? ", " + r.reason : ""})`);
+  check(rows.length === 311 && rows.some((x) => x.title === "check-road push (newer)") && rows.some((x) => x.title === "🚀 Liftoff! Flight 16"), "both saves land: check-road's push row and the alert's push row (309 + 2)");
+  check(fixture.pushes.every((x, i) => JSON.stringify(x) === JSON.stringify(rows[i])), "all 309 existing rows kept in place, none duplicated or dropped");
+  check(road.feed_items.some((x) => x.id === "fB") && road.mission_alerts.sent["16|liftoff"], "road.json: check-road's newer item and the alert's sent marker both in main");
+  check(noForce() && !inRebase(A), "no force push, no rebase left");
+}
+
+console.log("== (6) nothing sent ==");
 check(blockedLoads.length === 0, `no firebase-admin / fcm-send / push-send load was even attempted (${blockedLoads.length})`);
 check(fetchCalls === 0, "no network fetch");
 check(!Object.keys(require.cache).some((k) => /firebase-admin|fcm-send/.test(k)), "fcm-send / firebase-admin not in the module cache");

@@ -1240,8 +1240,8 @@ function firebaseDeps() {
 
 // Catch up with main: fetch + fast-forward only (scripts/safe-commit.js). Never leaves a rebase or merge
 // in progress (a failed pull-with-rebase used to, and every later commit in the run then failed).
-function syncToMain(log = console.log) {
-  try { require("./safe-commit.js").catchUp({ root: ROOT, log }); }
+function syncToMain(log = console.log, files = []) {
+  try { require("./safe-commit.js").catchUp({ root: ROOT, log, files }); }
   catch (e) { log(`could not catch up with main before the run (carrying on): ${String(e.message).split("\n")[0]}`); }
 }
 
@@ -1986,7 +1986,7 @@ async function run(opts = {}) {
     // the log is the idempotency memory for the next run: retry the commit (catch up with main in between) instead of giving up after one failure
     for (let attempt = 1; attempt <= 3; attempt++) {
       try { commit("notifications.json", `Auto: push log — ${pushLog.length} push(es)`); break; }
-      catch (e) { log(`push log commit failed (try ${attempt}/3): ${e.message}`); if (attempt < 3) { try { syncToMain(log); } catch {} } else console.log("::error::push log not committed — the next run may not know these pushes were sent"); }
+      catch (e) { log(`push log commit failed (try ${attempt}/3): ${e.message}`); if (attempt < 3) { try { syncToMain(log, ["notifications.json"]); } catch {} } else console.log("::error::push log not committed — the next run may not know these pushes were sent"); }
     }
   }
 
