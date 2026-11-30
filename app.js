@@ -3122,7 +3122,7 @@ function pastRoadGroup(road, n, flights, hidden) {
   const cards = sum.filter((e) => cats.some((m) => m.id === e.box)).map((e, i) => ({ id: `past-${n}-${e.box}-${i}`, box: e.box, cat: cat(e.box), vehicle: e.vehicle, text: e.text, iso: null,
     tiers: e.tiers, label: e.label, labels: e.labels, color: e.color, photo: e.photo || null }));
   const lift = liftoffIsoFor(road, n, flights);
-  if (lift && cats.some((m) => m.id === "date")) cards.push({ id: `past-${n}-date`, box: "date", cat: cat("date"), vehicle: null, text: `Flight ${n} lifted off${f.pad ? ` from ${f.pad}` : ""}.`, iso: lift });
+  if (lift && cats.some((m) => m.id === "date")) cards.push({ id: `past-${n}-date`, box: "date", cat: cat("date"), vehicle: null, text: pastOverride(road, n, "date") || `Flight ${n} lifted off${f.pad ? ` from ${f.pad}` : ""}.`, iso: lift }); // a manual override wins here too (Tusk, 30 Nov: every past box)
   return { flight: n, items, cards };
 }
 // Page 1 condensed view of a past group: every card except the Launch date one.
