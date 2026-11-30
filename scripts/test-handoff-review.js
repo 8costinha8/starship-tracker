@@ -6,6 +6,8 @@
    D  not-done ruling: only an item about an N+1 vehicle (Ship 44 / Booster 24) may mark an N+1 box done; a flight N vehicle
       item (Ship 43 / Booster 23), even filed under flight N+1, never does.
    T  bare ?sim=after-handoff / -partial / -failure (no t=): SIM_NOW has a time for each, past the 2 h grace, card on N+1.
+   W  result sentence (Tusk / Scripto 30 Nov, every flight): "while" only joins two different outcomes; the same outcome for
+      both vehicles merges ("Booster 23 and Ship 43 were both lost."), for any outcome, not only a loss.
    S  every after-handoff sim fixture loads on its own (?sim=<name>: its own road.json + vehicles.json + ll2.json) and its
       result lines match its Launch Library outcome: no "caught" / success wording on a Partial or Failure card or hero. */
 const fs = require("fs"), path = require("path");
@@ -133,6 +135,27 @@ for (const [variant, abbrev, outcome] of [["after-handoff-partial", "Partial Fai
   check(!!f && f.outcome === outcome && !!story && !WIN.test(story), `${tag} Flight Log card story fits ${abbrev}: "${story}"`);
   check(!!f && !/\bcaught\b/i.test(head) && !(outcome === "failure" ? WIN : /(?<!partly )\bsucceeds\b|\bsuccess\b/i).test(head), `${tag} Flight Log card headline fits ${abbrev}: "${head}"`);
   check(!/\breleased\b/i.test(JSON.stringify(r.mission_updates || {})), `${tag} satellites "deployed", never "released"`);
+}
+{ // W: one sentence per outcome pair
+  const W = app(["composeHeroParagraph", "heroMissionLines", "flightFromLL2"]);
+  const o = (stage, name, clause) => ({ stage, kind: "result", name, clause, line: `${name} ${clause}.` });
+  const para = (b, sh, extra) => (W.composeHeroParagraph ? W.composeHeroParagraph([o("booster", ...b), o("ship", ...sh), ...(extra || [])], base) : "");
+  const cases = [
+    ["both lost", ["Booster 23", "was lost"], ["Ship 43", "was lost"], (t) => !/\bwhile\b/.test(t) && /\bboth lost\b/.test(t) && t === "Booster 23 and Ship 43 were both lost."],
+    ["both lost (any flight)", ["Booster 31", "was lost"], ["Ship 51", "was lost."], (t) => t === "Booster 31 and Ship 51 were both lost."],
+    ["both caught (non-loss pair merges)", ["Booster 24", "was caught by the tower"], ["Ship 44", "was caught by the tower"], (t) => t === "Booster 24 and Ship 44 were both caught by the tower."],
+    ["both splashed down (non-loss pair merges)", ["Booster 24", "splashed down in the Gulf"], ["Ship 44", "splashed down in the Gulf"], (t) => t === "Booster 24 and Ship 44 both splashed down in the Gulf."],
+    ["mixed: lost / splashed down keeps while", ["Booster 23", "was lost"], ["Ship 43", "splashed down in the Indian Ocean"], (t) => t === "Booster 23 was lost, while Ship 43 splashed down in the Indian Ocean."],
+    ["mixed: caught / lost keeps while", ["Booster 23", "was caught by the tower"], ["Ship 43", "was lost"], (t) => /\bwhile\b/.test(t) && !/\bboth\b/.test(t)],
+  ];
+  for (const [name, b, sh, ok] of cases) { const t = para(b, sh); check(!!t && ok(t), `[W] ${name}: "${t}"`); }
+  // the failure fixture as the app writes it
+  const dir = path.join(SIMDIR, "after-handoff-failure");
+  if (ex(path.join(dir, "road.json"))) { const r = J(path.join(dir, "road.json")), l = J(path.join(dir, "ll2.json")).results.find((x) => Number((x.name.match(/Flight (\d+)/) || [])[1]) === N);
+    const T0 = Date.parse(r.mission_alerts.liftoff_actual || l.net); globalThis.__SIM_NOW = T0 + 3600000;
+    const line = (W.heroMissionLines(r, N, W.flightFromLL2(l), T0 + 3600000) || [])[0] || "";
+    check(!/\bwhile\b/.test(line) && /\bboth lost\b/.test(line), `[W] after-handoff-failure story: no "while", "both lost": "${line}"`); }
+  else check(false, `[W] after-handoff-failure story: no road.json`);
 }
 console.log(`\n${fail ? "❌" : "✅"} ${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
 process.exit(fail ? 1 : 0);

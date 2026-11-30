@@ -3587,6 +3587,14 @@ function composeShipPhrase(ship, live) {
   const body = joinHeroClauses(acts, lost ? "but" : "and");
   return body ? ship.name + " " + body : "";
 }
+// Two result clauses that say the same thing (case, spacing and end punctuation aside).
+const sameOutcome = (a, b) => { const k = (t) => String(t || "").toLowerCase().replace(/[\s.;,!]+$/, "").replace(/\s+/g, " ").trim(); return !!k(a) && k(a) === k(b); };
+// One vehicle's clause said of both: "was lost" -> "were both lost", "splashed down in X" -> "both splashed down in X".
+const bothClause = (c) => { const t = String(c || "").trim().replace(/[\s.;,!]+$/, "");
+  if (/^was\s/i.test(t)) return "were both " + t.replace(/^was\s+/i, "");
+  if (/^has\s/i.test(t)) return "have both " + t.replace(/^has\s+/i, "");
+  if (/^is\s/i.test(t)) return "are both " + t.replace(/^is\s+/i, "");
+  return "both " + t; };
 function composeHeroParagraph(outcomes, road) {
   const list = (outcomes || []).filter((o) => o && o.kind && (o.clause || o.line));
   if (!list.length) return "";
@@ -3603,7 +3611,12 @@ function composeHeroParagraph(outcomes, road) {
   const booClause = boosterRes ? (bareClause(boosterRes) || heroResultClause(boosterRes.line || "", "booster")) : "";
   const pend = !shipRes ? pendingSentence(shipPend) : "";
   let para = "";
-  if (booClause && ship) para = booName + " " + booClause + ", while " + ship + ".";
+  // 30 Nov (Tusk/Scripto, every flight): "while" only joins two different outcomes; the same outcome for both vehicles
+  // merges into one clause ("Booster 23 and Ship 43 were both lost.", "... were both caught by the tower.").
+  const shipOnly = shipRes && !orbit && !deploy && !record && !shipPend ? bareClause(shipRes) : "";
+  const same = booClause && shipOnly && sameOutcome(booClause, shipOnly);
+  if (same && shipName && booName) para = booName + " and " + shipName + " " + bothClause(booClause) + ".";
+  else if (booClause && ship) para = booName + " " + booClause + ", while " + ship + ".";
   else if (booClause) para = booName + " " + booClause + ".";
   else if (ship) para = ship + ".";
   if (pend) para = para ? para + " " + pend : pend;
