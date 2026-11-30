@@ -2994,7 +2994,8 @@ function pastSummary(road, n) {
   if (!raw.length) return []; // no invented past section when the archive has nothing for this flight
   const row = [...raw.filter((e) => e.box !== "pad" && e.box !== "faa"), pastPadCard(raw.filter((e) => e.box === "pad"), pastFlightSources(road, n, "pad")), pastLicenceCard(raw.filter((e) => e.box === "faa"), pastFlightSources(road, n, "faa"), n)].filter(Boolean)
     .map((e) => { const o = pastOverride(road, n, e.box); return o && (e.box === "faa" || e.box === "pad") ? { ...e, text: o, tiers: [o] } : e; });
-  return row.map((e) => { const ct = pastCompactTiers(road, n, e); return ({ box: e.box, vehicle: e.vehicle, text: ct ? ct[0] : e.text, tiers: ct || e.tiers || pastTiers(e.box, e.text, e.vehicle), label: PAST_LABEL[e.box] || e.box, labels: [PAST_LABEL[e.box] || e.box, ...(PAST_LABEL_SHORT[e.box] ? [PAST_LABEL_SHORT[e.box]] : [])], color: color(e.box), photo: e.photo && e.photo.image ? e.photo : null }); });
+  // B1 (Tusk, 30 Nov): a manual override wins (15 Nov rule), so its text is shown as written and never re-compacted.
+  return row.map((e) => { const ct = pastOverride(road, n, e.box) ? null : pastCompactTiers(road, n, e); return ({ box: e.box, vehicle: e.vehicle, text: ct ? ct[0] : e.text, tiers: ct || e.tiers || pastTiers(e.box, e.text, e.vehicle), label: PAST_LABEL[e.box] || e.box, labels: [PAST_LABEL[e.box] || e.box, ...(PAST_LABEL_SHORT[e.box] ? [PAST_LABEL_SHORT[e.box]] : [])], color: color(e.box), photo: e.photo && e.photo.image ? e.photo : null }); });
 }
 // PREVIEW (full-app): compact "what / when" wording for the past-flight (Flight Log) Road boxes only. Display only: road.json
 // facts, statuses and photos are untouched; the upcoming Road card never calls this. Line 1 = what (reworded from the box's
