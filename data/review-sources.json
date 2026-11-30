@@ -2890,7 +2890,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T12:15:37.013Z",
       "flight": 16
+    },
+    {
+      "id": "2127382182847275294",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127382182847275294",
+      "published_utc": "2026-11-30T12:40:11.000Z",
+      "text": "50T to LEO reusable is pretty damn good",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T12:45:40.156Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T12:15:37.013Z"
+  "updated_at": "2026-11-30T12:45:40.156Z"
 }
