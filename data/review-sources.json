@@ -2846,7 +2846,18 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:45:57.725Z",
       "flight": 16
+    },
+    {
+      "id": "2127300012518617452",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127300012518617452",
+      "published_utc": "2026-11-30T07:13:40.000Z",
+      "text": "Notice how the lighting on V1 is bright but still a bit cloudy V2's lighting is cloudy and grimm looking and V3's lighting has sunlight beaming on the stack with beautiful weather",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T07:15:40.924Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T04:45:57.725Z"
+  "updated_at": "2026-11-30T07:15:40.924Z"
 }
