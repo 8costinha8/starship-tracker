@@ -33,6 +33,15 @@ check(!RS.onTopic({ text: ISAR_TWEET, handle_or_outlet: "NASASpaceflight", url: 
 check(!RS.onTopic({ text: ISAR_ARTICLE, handle_or_outlet: "NSF", url: "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/" }), "rejected: NSF Isar Spectrum Super Heavy article (?p=116370)");
 check(RS.onTopic({ text: "Super Heavy B23" }) && RS.onTopic({ text: "Super Heavy Booster 23" }), "kept: real Super Heavy B23 / Super Heavy Booster 23");
 check(RS.onTopic({ text: COLLEEN, handle_or_outlet: "colleenadastra" }), "kept: colleenadastra Super frosty Super Heavy! Booster 23");
+check(!RS.onTopic({ text: "Blue Origin compares New Glenn to Super Heavy" }), "rejected: Blue Origin compares New Glenn to Super Heavy");
+check(RS.onTopic({ text: "Super Heavy B23 rolls to the pad" }), "kept: Super Heavy B23 rolls to the pad");
+check(RS.onTopic({ text: "Super Heavy booster catch at Starbase" }), "kept: Super Heavy booster catch at Starbase");
+check(RS.onTopic({ text: "Elon says Super Heavy B23 is stacked and ready to roll." }), "kept: Elon says Super Heavy B23 ...");
+check(RS.onTopic({ text: "Gigabay Super Heavy B23 is being stacked this morning." }), "kept: Gigabay Super Heavy B23");
+check(RS.onTopic({ text: "Raptor Super Heavy B23 completed a static fire." }), "kept: Raptor Super Heavy B23");
+check(RS.onTopic({ text: "Starfactory Super Heavy B23 rolled out to the launch site." }), "kept: Starfactory Super Heavy B23");
+check(RS.onTopic({ text: "FAA Super Heavy B23 is cleared for flight." }), "kept: FAA Super Heavy B23");
+check(!RS.onTopic({ text: "NASA Super Heavy" }), "rejected: plain NASA Super Heavy");
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(`${fail ? "❌" : "✅"} ${pass} passed, ${fail} failed (offline — nothing fetched, sent or committed)`);
 process.exit(fail ? 1 : 0);

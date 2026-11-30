@@ -112,8 +112,8 @@ const PAD = /\bpad\s?(?:[12AB]|one|two)\b/gi;
 const PAD_ELSEWHERE = /\b(?:s?lc-?\d+[a-z]?|launch\s+complex)\b/i; // within 40 characters either side of the pad name
 const SUPER_HEAVY = /\bsuper\s?heavy\b/gi;
 // "Super Heavy" is not an anchor when preceded (same sentence) by another vehicle/company name.
-const OTHER_SH_NAME = /\b(?:isar(?:\s+aerospace)?|spectrum)\b/i;
-const SH_PREV_OK = /^(?:spacex|starship|the|a|an|this|that|their|its|our|one|two|first|next)$/i;
+const OTHER_SH_NAME = /\b(?:isar(?:\s+aerospace)?|spectrum|blue\s+origin|new\s+glenn|new\s+shepard|rocket\s+lab|neutron|ula|vulcan|stoke|nova|relativity|terran|ariane|long\s+march)\b/i;
+const SH_PREV_OK = /^(?:spacex|starship|the|a|an|this|that|their|its|our|one|two|first|next|elon|faa|gigabay|raptor|starfactory)$/i;
 const SPACEX = /\bspace\s?x\b/i;
 const EVENT = /\b(?:static\s+fire|cryo|wet\s+dress|wdr|full\s+stack|stack(?:ed|ing)?|destack|roll\s?out|roll(?:ed|s)?\s+(?:out|back)|road\s+(?:closure|closed|delays?)|beach\s+closure|catch|faa\s+licen[cs]e|fly-?overs?|launch\s+pad|suborbital|raptors?|V[1-4]\b|flight\s?\d{1,2}\b)/i;
 const SITE = /\b(?:(?:launch|test|production|build)\s+site|pad|tower|sanchez|thrust\s+sim(?:ulator)?|cryo\s+stand|flame\s+trench)\b/i;
