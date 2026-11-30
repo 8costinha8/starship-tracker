@@ -15,7 +15,8 @@
 //          except ISO timestamps (the later one is kept). Nothing is taken "ours" or "theirs" wholesale.
 //        - other text files: `git merge-file` (git's own 3-way text merge); any conflict hunk = conflict.
 //      then `git reset --keep <fresh main>` (git refuses rather than overwrite a local uncommitted change),
-//      write the merged files, commit with the same message, push again. Up to `attempts` pushes in total.
+//      write the merged files, run them through the deploy gate (warn only, logged, never blocks), commit with
+//      the same message, push again. Up to `attempts` pushes in total.
 //   4. any conflict / refusal / last attempt failing → SKIP cleanly: abort any rebase or merge, move HEAD back
 //      to where it was before this call and unstage; the working tree keeps this run's files exactly as the
 //      caller wrote them; the remote main is untouched (nothing was pushed). The next run starts from fresh main.
@@ -124,7 +125,19 @@ function mergeOne(file, b, o, t, { root, exec }) {
 }
 
 // ---- the commit path ---------------------------------------------------------------------------
-function commitAndPushSafe({ root, files, message, exec = execFileSync, log = console.log, attempts = ATTEMPTS, backoffMs = BACKOFF_MS, sleep = sleepSync, identity = true } = {}) {
+// After a re-apply merge: run the merged files through the deploy gate (scripts/gate.js assertClean) against the newest
+// main (HEAD = fresh main at this point, working tree = merged). WARN only: findings are logged, never block the commit;
+// a throw (PIPELINE_GATE=block, or a gate crash) is caught and logged too. Returns what the gate said (for the log / tests).
+function gateAfterMerge({ root, files, gate, log }) {
+  try {
+    const g = gate || require("./gate.js");
+    const r = g.assertClean({ root, files, log: (m) => log(`gate after re-apply: ${m}`) });
+    if (r && r.warned) log(`gate after re-apply: ${r.newErrors.length} finding(s) logged, not blocking`);
+    return r || { ok: true };
+  } catch (e) { log(`gate after re-apply: ${String(e.message).split("\n")[0]} (logged, not blocking)`); return { ok: false, error: e.message, notBlocking: true }; }
+}
+
+function commitAndPushSafe({ root, files, message, exec = execFileSync, log = console.log, attempts = ATTEMPTS, backoffMs = BACKOFF_MS, sleep = sleepSync, identity = true, gate = null, onGate = null } = {}) {
   const { git, tryGit } = makeGit(root, exec);
   const list = (Array.isArray(files) ? files : String(files || "").split(/\s+/)).filter((f) => f && fs.existsSync(path.join(root, f)));
   if (!list.length) return { status: "nothing" };
@@ -175,8 +188,10 @@ function commitAndPushSafe({ root, files, message, exec = execFileSync, log = co
       const abs = path.join(root, f);
       if (c == null) { tryGit(["rm", "-q", "--", f]); continue; }
       fs.mkdirSync(path.dirname(abs), { recursive: true }); fs.writeFileSync(abs, c);
-      git(["add", "--", f]);
     }
+    const gr = gateAfterMerge({ root, files: Object.keys(out).filter((f) => out[f] != null), gate, log });
+    if (onGate) onGate(gr);
+    for (const [f, c] of Object.entries(out)) if (c != null) git(["add", "--", f]);
     if (tryGit(["diff", "--cached", "--quiet"]).ok) { log("this run's change is already on main — nothing to push"); return { status: "nothing", attempts: attempt, merged: true }; }
     git(["commit", "-q", "-m", message0]);
     merged = true;
@@ -196,4 +211,4 @@ function catchUp({ root, exec = execFileSync, log = console.log } = {}) {
   return true;
 }
 
-module.exports = { commitAndPushSafe, catchUp, merge3, mergeJsonText, mergeOne, assertNoForce, CONFLICT, BACKOFF_MS, ATTEMPTS };
+module.exports = { commitAndPushSafe, catchUp, gateAfterMerge, merge3, mergeJsonText, mergeOne, assertNoForce, CONFLICT, BACKOFF_MS, ATTEMPTS };

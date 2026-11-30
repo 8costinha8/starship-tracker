@@ -100,7 +100,8 @@
   "scripts/test-hold-announce.js",
   "scripts/test-run-tests-env.js",
   { "file": "tests/test-hold-announce.js", "env": { "HOLD_ANNOUNCE_NEXT": "1" } },
-  "scripts/test-commit-conflict.js"
+  "scripts/test-commit-conflict.js",
+  "scripts/test-mission-alert-commit.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",

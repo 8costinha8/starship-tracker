@@ -8,7 +8,10 @@
    (1b) a true conflict (same value changed two ways): A skips cleanly, no rebase left, main untouched.
    (2) non-fast-forward push rejection (no text conflict): B appended to data/review-sources.json first.
    (3) a transient push error retries with the small in-run backoff; (4) permanent rejection skips cleanly;
-   (5) catch-up at the start of a run never leaves a rebase or merge behind.
+   (5) catch-up at the start of a run never leaves a rebase or merge behind; (6) merge rules;
+   (7) after a re-apply merge the merged files go through gate.assertClean in WARN mode (logged, never blocking);
+   (8) check-road / check-flights / health / mission-alert commit through safe-commit;
+   (9) ONE skipped run (the commit throws) does not alarm: health.js alert needs 2+ failed runs in a row.
    Every git call is recorded: no push may carry --force / --force-with-lease / a "+" refspec. */
 "use strict";
 const fs = require("fs"), os = require("os"), path = require("path");
@@ -171,10 +174,79 @@ console.log("== (6) merge rules ==");
   check(threw && threw2, "assertNoForce refuses --force-with-lease and a + refspec");
 }
 
-console.log("== (7) the checkers use this path ==");
+console.log("== (7) deploy gate after a re-apply merge: warn only, logged, never blocks ==");
+{
+  const setupRace = () => {
+    const env = setup();
+    const rb = rj(env.B, "road.json"); rb.feed_items.unshift({ id: "fB", title: "NEWER from B", at: "2026-11-30T15:10:00Z" }); wj(env.B, "road.json", rb);
+    git(env.B, "commit", "-qam", "B"); git(env.B, "push", "-q");
+    const ra = rj(env.A, "road.json"); ra.feed_items.unshift({ id: "fA", title: "A item", at: "2026-11-30T15:05:00Z" }); wj(env.A, "road.json", ra);
+    return env;
+  };
+  { // stub gate that reports a finding (as assertClean does in warn mode)
+    const { bare, A } = setupRace(); const fresh = mainOf(bare); const seen = []; const logs = [];
+    const gate = { assertClean: ({ root, files, log }) => { seen.push({ head: git(root, "rev-parse", "HEAD").trim(), files, disk: rj(root, "road.json").feed_items.map((x) => x.id).join(",") }); log("::error::Deploy gate: 1 NEW validator error(s)\n  [A1] stub finding"); return { ok: true, warned: true, newErrors: [{ id: "A1", msg: "stub finding" }] }; } };
+    const r = SC.commitAndPushSafe({ root: A, files: ["road.json"], message: "Auto: Road (A)", exec: recExec(), sleep, log: (m) => logs.push(m), identity: false, gate });
+    check(seen.length === 1 && seen[0].files.join() === "road.json", "gate.assertClean called once after the re-apply, on the merged road.json");
+    check(seen[0] && seen[0].head === fresh && seen[0].disk === "fA,fB,f1", "gate compares the merged file against the NEWEST main (HEAD = fresh main, working tree = merged)");
+    check(logs.some((l) => /gate after re-apply: ::error::Deploy gate: 1 NEW/.test(l)) && logs.some((l) => /1 finding\(s\) logged, not blocking/.test(l)), "the finding is logged");
+    check(r.status === "pushed" && showMain(bare, "road.json").feed_items.some((x) => x.id === "fA"), "a gate finding does not block: merged commit pushed");
+  }
+  { // a gate that throws (PIPELINE_GATE=block or a crash) still does not block after a re-apply
+    const { bare, A } = setupRace(); const logs = [];
+    const gate = { assertClean: () => { throw new Error("GATE blocked the commit: A1"); } };
+    const r = SC.commitAndPushSafe({ root: A, files: ["road.json"], message: "Auto: Road (A)", exec: recExec(), sleep, log: (m) => logs.push(m), identity: false, gate });
+    check(r.status === "pushed" && logs.some((l) => /GATE blocked the commit: A1 \(logged, not blocking\)/.test(l)), "a throwing gate is caught and logged; the merged commit is still pushed");
+  }
+  { // the real scripts/gate.js (validate.mjs --ratchet) in its default warn mode, on a copy of the real data files
+    const saved = process.env.PIPELINE_GATE; delete process.env.PIPELINE_GATE;
+    const ROOT = path.join(__dirname, ".."), t = fs.mkdtempSync(path.join(os.tmpdir(), "commit-conflict-real-"));
+    const bare = path.join(t, "remote.git"), seed = path.join(t, "seed"), A = path.join(t, "A"), B = path.join(t, "B");
+    git(t, "init", "-q", "--bare", "-b", "main", bare); git(bare, "config", "receive.denyNonFastForwards", "true");
+    git(t, "init", "-q", "-b", "main", seed); git(seed, "config", "user.name", "seed"); git(seed, "config", "user.email", "seed@example.invalid");
+    for (const f of ["app.js", "road.json", "road-media.json", "notifications.json", "index.html", "data/health.json", "data/needs-review.json"]) { fs.mkdirSync(path.dirname(path.join(seed, f)), { recursive: true }); fs.copyFileSync(path.join(ROOT, f), path.join(seed, f)); }
+    git(seed, "add", "-A"); git(seed, "commit", "-q", "-m", "seed"); git(seed, "remote", "add", "origin", bare); git(seed, "push", "-q", "origin", "main");
+    for (const d of [A, B]) { git(t, "clone", "-q", bare, d); git(d, "config", "user.name", path.basename(d)); git(d, "config", "user.email", path.basename(d) + "@example.invalid"); }
+    const addItem = (d, id, title) => { const r = rj(d, "road.json"); const tpl = r.feed_items[0] || {}; r.feed_items.unshift({ ...tpl, id, title }); wj(d, "road.json", r); };
+    addItem(B, "cc-test-B", "NEWER item from B"); git(B, "commit", "-qam", "B"); git(B, "push", "-q");
+    addItem(A, "cc-test-A", "Item from A");
+    const logs = []; let got = null, err = null, r = null;
+    try { r = SC.commitAndPushSafe({ root: A, files: ["road.json"], message: "Auto: Road (A)", exec: recExec(), sleep, log: (m) => logs.push(m), identity: false, onGate: (g) => { got = g; } }); } catch (e) { err = e; }
+    if (saved !== undefined) process.env.PIPELINE_GATE = saved;
+    const ids = (() => { try { return showMain(bare, "road.json").feed_items.map((x) => x.id); } catch { return []; } })();
+    check(!err && r && r.status === "pushed" && got && got.ok === true && !got.crashed && !got.skipped, `real gate.assertClean (warn) validated the merged road.json without blocking (${got ? `${(got.newErrors || []).length} new, ${got.existing} known, ${(got.advisory || []).length} advisory` : "not called"})`);
+    check(ids.includes("cc-test-A") && ids.includes("cc-test-B"), "newer-live-data-not-lost on the real data: both items in final main");
+    check(logs.some((l) => /^gate after re-apply: /.test(l)), `gate output logged: ${(logs.find((l) => /^gate after re-apply: /.test(l)) || "").slice(0, 110)}`);
+  }
+  { // no re-apply (plain push) → the gate after merge is not run again
+    const { A } = setup(); let called = 0;
+    const ra = rj(A, "road.json"); ra.flight = 20; wj(A, "road.json", ra);
+    SC.commitAndPushSafe({ root: A, files: ["road.json"], message: "Auto: Road (A)", exec: recExec(), sleep, log: quiet, identity: false, gate: { assertClean: () => { called++; return { ok: true }; } } });
+    check(called === 0, "no re-apply → no extra gate run (the normal pre-commit gate in commitAndPush still applies)");
+  }
+}
+
+console.log("== (8) the checkers use this path ==");
 {
   const src = (f) => fs.readFileSync(path.join(__dirname, f), "utf8");
-  for (const f of ["check-road.js", "check-flights.js", "health.js"]) check(!/pull --rebase/.test(src(f)) && /safe-commit\.js/.test(src(f)), `${f}: no \`git pull --rebase\`, commits through safe-commit.js`);
+  for (const f of ["check-road.js", "check-flights.js", "health.js", "mission-alert.js"]) check(!/pull --rebase/.test(src(f)) && /safe-commit\.js/.test(src(f)), `${f}: no \`git pull --rebase\`, commits through safe-commit.js`);
+}
+
+console.log("== (9) one skipped run does not alarm (health.js / watchdog) ==");
+{
+  const H = require("./health.js");
+  const skipErr = new Error("commit skipped, main untouched (road.json: this run and the newer main changed the same value)");
+  const prev = { scripts: { "check-road": { status: "ok", consecutive_failures: 0 }, "check-flights": { status: "ok", consecutive_failures: 0 } } };
+  const one = H.update(prev, "check-road", { ok: false, error: skipErr, now: Date.parse("2026-11-30T18:00:00Z") });
+  check(one.consecutive_failures === 1 && one.alert === false && one.alert_reasons.length === 0, `1 skipped run: consecutive_failures 1, alert ${one.alert} (alert needs >= 2 in a row)`);
+  const ok = H.update(one, "check-road", { ok: true, now: Date.parse("2026-11-30T18:15:00Z") });
+  check(ok.consecutive_failures === 0 && ok.alert === false, "the next good run resets it to 0");
+  const two = H.update(one, "check-road", { ok: false, error: skipErr, now: Date.parse("2026-11-30T18:15:00Z") });
+  check(two.alert === true && /2 failed runs in a row/.test(two.alert_reasons[0]), "2 skipped runs in a row would alert (threshold unchanged, health.js)");
+  const appSrc = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+  check(/X read failed: HTTP 402/.test(appSrc) && !/X read failed: HTTP 402/.test(skipErr.message), "the skip error is not the app's 'X feed offline' chip trigger (HTTP 402 only)");
+  const hs = fs.readFileSync(path.join(__dirname, "health.js"), "utf8");
+  check(!/require\(["'][^"']*(fcm|firebase|push-sync|notif|mission-alert)/i.test(hs) && !/\bfetch\(/.test(hs), "health.js loads no fcm / firebase / push / notification code and makes no fetch (it only writes + commits data/health.json)");
 }
 
 console.log(`\n${pass} passed, ${fails.length} failed`);

@@ -804,6 +804,26 @@ async function liveStatusFromLL2(n, fetchFn = (typeof fetch === "function" ? fet
   const l = (j.results || []).find((x) => nf.flightNumber(x && x.name) === n);
   return l ? { n, status: l.status && l.status.abbrev, date: l.net } : null;
 }
+// Commit the alert's road.json + notifications.json after a send (live CI only). Same safe path as the checkers
+// (scripts/safe-commit.js): push never forced; main moved → re-apply only this alert's change on the newest main and
+// retry (small in-run backoff); a real conflict → skip cleanly (main untouched, files left on disk), logged, not thrown
+// (the push already went out and the claim tag stops a second send, as before).
+function commitAlert({ root = ROOT, key, verdict, watching = false, log = console.log, exec = null, sc = null } = {}) {
+  const ex = exec || require("node:child_process").execFileSync;
+  const g = (args) => ex("git", args, { cwd: root, stdio: ["ignore", "pipe", "pipe"] });
+  if (watching) {
+    // watch mode re-read road.json / notifications.json from origin/main: move HEAD (index only) onto origin/main so the
+    // commit holds just this alert, and drop the stale pre-reset copies of every OTHER file (the alert's two files are kept)
+    try { g(["reset", "-q", "origin/main"]); } catch (e) { log("mission-alert reset:", e.message); }
+    try { g(["checkout", "-q", "--", ".", ":(exclude)road.json", ":(exclude)notifications.json"]); } catch {}
+  }
+  try {
+    const r = (sc || require("./safe-commit.js")).commitAndPushSafe({ root, files: ["road.json", "notifications.json"], message: `Auto: mission alert — ${key} (${verdict})`, exec: ex, log: (m) => log(`mission-alert commit: ${m}`) });
+    if (r.status === "skipped") log(`mission-alert commit/push: skipped, main untouched (${r.reason})`);
+    return r;
+  } catch (e) { log("mission-alert commit/push:", e.message); return { status: "error", error: e.message }; }
+}
+
 async function runFromEnv(env = process.env, deps = {}) {
   const key = String(env.ALERT_KEY || "").trim();
   const outcome = String(env.ALERT_OUTCOME || "").trim();
@@ -857,18 +877,7 @@ async function runFromEnv(env = process.env, deps = {}) {
     preview: dry_run ? (deps.preview || previewFor({ countTokens: deps.countTokens || (env.FIREBASE_SERVICE_ACCOUNT ? firestoreTokenCount : null), log })) : undefined,
     history: ps.readLog(logPath).pushes,
   });
-  if (!dry_run && (row.verdict === "sent") && env.CI) {
-    const run = deps.git || ((c) => execSync(c, { cwd: root, stdio: "pipe" }));
-    run('git config user.name "Starship Tracker Bot"');
-    run('git config user.email "actions@github.com"');
-    // watch mode re-read road.json / notifications.json from origin/main: commit on top of origin/main
-    // (index only; working files kept) so the commit holds just this alert, not a revert of newer main.
-    if (watching) { try { run("git reset -q origin/main"); } catch (e) { log("mission-alert reset:", e.message); } }
-    run("git add road.json notifications.json");
-    try { run(`git commit -m "Auto: mission alert — ${key} (${row.verdict})"`); } catch {}
-    if (watching) { try { run("git checkout -q -- ."); } catch {} } // drop the stale pre-reset copies of other files
-    try { run("git pull --rebase --quiet"); run("git push"); } catch (e) { log("mission-alert commit/push:", e.message); }
-  }
+  if (!dry_run && (row.verdict === "sent") && env.CI) commitAlert({ root, key, verdict: row.verdict, watching, log, exec: deps.exec });
   log(`mission-alert ${key}: ${row.verdict}`);
   const ok = row.verdict === "sent" || row.verdict === "dry_run" || /^silent:/.test(row.verdict) || row.not_due === true;
   return { row, exitCode: ok ? 0 : 1 };
@@ -887,7 +896,7 @@ module.exports = {
   parseTPlus, alertAt, resolveLiftoff, isManualLiftoff, resolvedEvent, isAborted,
   resultText, copyFor, shipLossPhase, SHIP_LOST_TITLE, rollover, dueScheduled, emptyAlerts, ownKey,
   sendMissionAlert, syncFromChecker, liveVeto, liveTiming, stageOver, liftoffLogged, LIFTOFF_TEXT, liveStatusFromLL2, withTimeout, LIVE_TIMEOUT_MS, dispatchMissionAlert, refreshRoadFromMain,
-  timelineAt, normOutcome, confirmSource, normMode, waitUntilDue, claimTag, gitClaims, previewFor, runFromEnv,
+  timelineAt, normOutcome, confirmSource, normMode, waitUntilDue, claimTag, gitClaims, previewFor, runFromEnv, commitAlert,
 };
 
 if (require.main === module) {
