@@ -5,12 +5,18 @@
 // exact file name test-push.js are NEVER spawned, even if they are listed in suites.json.
 // (test-push-tiers, test-push-policy, test-push-gate, test-push-sync are different files and stay allowed.)
 // Every test file is a child process (network blocked with `unshare -rn` when --offline and available; no secrets in the env).
+// suites.json entries may be { file, env } to give one test its own env (merged into that child only).
 // Exit code 1 if any test in a selected suite fails or crashes. A test file that prints no result at all counts as FAILED (not skipped).
 const fs = require("fs"), path = require("path"), { spawn, spawnSync } = require("child_process");
 const ROOT = path.join(__dirname, ".."), arg = (k, d) => (process.argv.includes(k) ? process.argv[process.argv.indexOf(k) + 1] : d);
 const suiteSel = arg("--suite", "default"), jobs = Number(arg("--jobs", 4)), outJson = arg("--json", null), offline = process.argv.includes("--offline");
 const defs = JSON.parse(fs.readFileSync(path.join(ROOT, "tests", "suites.json"), "utf8"));
-const listOf = (s) => s === "frozen" ? Object.keys(defs.frozen || {}) : [...(defs[s] || [])];
+// An entry in logic / broken / manual is a file name, or { file, env }: env is merged into THAT child's env only
+// (string values; the secret-name scrub below still applies). frozen stays { file: sha }.
+const fileOf = (e) => (e && typeof e === "object" ? e.file : e);
+const ENTRY_ENV = {};
+for (const s of ["logic", "broken", "manual"]) for (const e of defs[s] || []) if (e && typeof e === "object" && e.env) ENTRY_ENV[e.file] = Object.fromEntries(Object.entries(e.env).map(([k, v]) => [k, String(v)]));
+const listOf = (s) => s === "frozen" ? Object.keys(defs.frozen || {}) : (defs[s] || []).map(fileOf);
 const listed = [...new Set([...listOf("logic"), ...listOf("frozen"), ...listOf("broken"), ...listOf("manual")])];
 // Forbidden names: the live scripts/test-push.js sends real FCM if credentials are present. Never start it.
 // A literal /test-push/ would also match test-push-tiers.js (and test-push-policy/gate/sync), which must run.
@@ -41,10 +47,11 @@ if (process.argv.includes("--list")) {
 }
 const canUnshare = offline && spawnSync("unshare", ["-rn", "true"]).status === 0;
 if (offline && !canUnshare) console.log("(unshare not available: tests run with network access)");
-const env = { ...process.env, PUSH_SHADOW: "0", TZ: "UTC" };
-for (const k of Object.keys(env)) {
+const scrub = (env) => { for (const k of Object.keys(env)) {
   if (/^(FIREBASE|GOOGLE|FCM)/.test(k) || /^(FIREBASE_SERVICE_ACCOUNT|XAI_API_KEY|ANTHROPIC_API_KEY|X_BEARER_TOKEN|GITHUB_TOKEN|FCM_TOKEN)$/.test(k)) delete env[k];
-}
+} return env; };
+const env = scrub({ ...process.env, PUSH_SHADOW: "0", TZ: "UTC" });
+const envFor = (f) => (ENTRY_ENV[f] ? scrub({ ...env, ...ENTRY_ENV[f] }) : env);
 const HISTORY = arg("--history", fs.existsSync(path.join(ROOT, ".git")) ? ROOT : null) || (fs.existsSync("/workspace/tusk/pipeline-review/repo/.git") ? "/workspace/tusk/pipeline-review/repo" : null);
 const DATA = ["road.json", "road-media.json", "notifications.json", "push-shadow.json", "data/health.json", "data/needs-review.json", "review-queue.json"];
 function frozenTree(sha) {
@@ -54,13 +61,13 @@ function frozenTree(sha) {
 }
 const results = []; let i = 0;
 const count = (txt) => ({ ok: (txt.match(/^\s*(?:✅|✓)/gm) || []).length, bad: (txt.match(/^\s*(?:❌|✗)/gm) || []).length });
-const suiteOf = (f) => (defs.manual || []).includes(f) ? "manual" : (defs.broken || []).includes(f) ? "broken" : (defs.frozen || {})[f] ? "frozen" : "logic";
+const suiteOf = (f) => listOf("manual").includes(f) ? "manual" : listOf("broken").includes(f) ? "broken" : (defs.frozen || {})[f] ? "frozen" : "logic";
 function one(f) { return new Promise((res) => {
   if (forbidden(f)) { results.push({ file: f, suite: suiteOf(f), status: "REFUSED", ok: 0, bad: 0, ms: 0, tail: "blocked name: never spawned" }); return res(); }
   const t0 = Date.now(), cmd = canUnshare ? "unshare" : process.execPath, args = canUnshare ? ["-rn", process.execPath, f] : [f];
   let cwd = ROOT, tmp = null;
   if (suiteOf(f) === "frozen") { if (!HISTORY) return res(results.push({ file: f, suite: "frozen", status: "NO-HISTORY", ok: 0, bad: 0, ms: 0, tail: "needs git history (--history <clone>)" })); tmp = cwd = frozenTree(defs.frozen[f]); }
-  const p = spawn(cmd, args, { cwd, env }); let out = ""; p.stdout.on("data", (d) => (out += d)); p.stderr.on("data", (d) => (out += d));
+  const p = spawn(cmd, args, { cwd, env: envFor(f) }); let out = ""; p.stdout.on("data", (d) => (out += d)); p.stderr.on("data", (d) => (out += d));
   const to = setTimeout(() => p.kill("SIGKILL"), 120000);
   p.on("close", (code, sig) => { clearTimeout(to); if (tmp) fs.rmSync(tmp, { recursive: true, force: true }); const c = count(out); const status = sig ? "TIMEOUT" : code !== 0 ? "FAIL" : (c.ok + c.bad === 0 && !/pass|ok|all good|✅/i.test(out)) ? "NO-RESULT" : c.bad ? "FAIL" : "PASS";
     results.push({ file: f, suite: suiteOf(f), status, ok: c.ok, bad: c.bad, ms: Date.now() - t0, tail: out.trim().split("\n").slice(-3).join(" ⏎ ").slice(0, 300) }); res(); }); }); }
