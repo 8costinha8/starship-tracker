@@ -2725,7 +2725,29 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T03:30:51.963Z",
       "flight": 16
+    },
+    {
+      "id": "2127248113937080519",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2127248113937080519",
+      "published_utc": "2026-11-30T03:47:27.000Z",
+      "text": "SpaceX is fueling its Falcon 9 rocket at Vandenberg Space Force Base ahead of the planned launch of the USSF-380 mission. Liftoff is set for 8:22 p.m. PST (11:22 p.m. EST / 0422 UTC). Watch live:",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:01:09.735Z",
+      "flight": 16
+    },
+    {
+      "id": "2127247572062609854",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2127247572062609854",
+      "published_utc": "2026-11-30T03:45:18.000Z",
+      "text": "Propellant load is about to begin for tonight’s Falcon 9 launch of the USSF-380 mission from California → https://t.co/sPfzOWJeZz",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:01:09.735Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-11-30T03:30:51.963Z"
+  "updated_at": "2026-11-30T04:01:09.735Z"
 }
