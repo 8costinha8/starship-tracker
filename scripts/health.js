@@ -60,12 +60,10 @@ function record(name, res, { root = ROOT, commit = null, now = Date.now(), log =
   } catch (e) { log(`health: could not write (${e.message})`); return null; }
 }
 function gitCommit(file, msg) {
-  const run = (c) => execSync(c, { cwd: ROOT, stdio: "pipe" });
   try {
-    run(`git config user.name "Starship Tracker Bot"`); run(`git config user.email "actions@github.com"`);
-    run(`git add ${file}`); try { run(`git diff --cached --quiet -- ${file}`); return; } catch {}
-    run(`git commit -m ${JSON.stringify(msg)}`);
-    try { run("git push"); } catch { run("git pull --rebase"); run("git push"); }
+    // scripts/safe-commit.js: re-apply on the newest main + retry, or skip cleanly (no rebase left behind, main untouched)
+    const r = require("./safe-commit.js").commitAndPushSafe({ root: ROOT, files: [file], message: msg, log: (m) => console.log(`health: ${m}`) });
+    if (r.status === "skipped") console.log(`health: commit skipped (${r.reason})`);
   } catch (e) { console.log(`health: commit failed (${String(e.message).split("\n")[0]})`); }
 }
 // A named check result kept beside the run statuses (e.g. render_check from the daily self-check). Does not change

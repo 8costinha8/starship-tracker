@@ -1238,8 +1238,10 @@ function firebaseDeps() {
   };
 }
 
+// Catch up with main: fetch + fast-forward only (scripts/safe-commit.js). Never leaves a rebase or merge
+// in progress (a failed pull-with-rebase used to, and every later commit in the run then failed).
 function syncToMain(log = console.log) {
-  try { execSync("git pull --rebase --quiet", { cwd: ROOT, stdio: "pipe" }); }
+  try { require("./safe-commit.js").catchUp({ root: ROOT, log }); }
   catch (e) { log(`could not catch up with main before the run (carrying on): ${String(e.message).split("\n")[0]}`); }
 }
 
@@ -1277,12 +1279,11 @@ function commitIfChanged(root, file, message, { exec = execSync } = {}) {
   return true;
 }
 function commitAndPush(file, message) {
-  const run = (cmd) => execSync(cmd, { cwd: ROOT, stdio: "pipe" });
   require("./gate.js").assertClean({ root: ROOT, files: String(file).split(/\s+/).filter(Boolean) }); // deploy gate: a bad data write stops here
-  run(`git config user.name "Starship Tracker Bot"`);
-  run(`git config user.email "actions@github.com"`);
-  if (!commitIfChanged(ROOT, file, message)) return; // nothing staged — not a failure
-  try { run("git push"); } catch { run("git pull --rebase"); run("git push"); }
+  // push rejected (main moved) → re-apply only this run's change on the newest main and retry (small backoff, this run only);
+  // a real conflict → skip cleanly (no rebase left behind, main untouched) and throw, so nothing is sent for an uncommitted card
+  const r = require("./safe-commit.js").commitAndPushSafe({ root: ROOT, files: String(file).split(/\s+/).filter(Boolean), message });
+  if (r.status === "skipped") { console.log(`::warning::commit skipped: ${r.reason}`); const e = new Error(`commit skipped, main untouched (${r.reason})`); e.skipped = true; throw e; }
 }
 
 // Next flight from check-flights.js (same job, written to the runner's temp dir),

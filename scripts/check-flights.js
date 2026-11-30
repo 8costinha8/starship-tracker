@@ -218,13 +218,11 @@ function addFlightToAppJs(appJsText, flight) {
 
 function commitAndPush(flightN, label) {
   require("./gate.js").assertClean({ root: process.cwd(), files: ["app.js"] }); // deploy gate: a bad app.js write stops here
-  execSync(`git config user.name "Starship Tracker Bot"`);
-  execSync(`git config user.email "actions@github.com"`);
-  execSync(`git add app.js`);
-  try { execSync(`git add data/needs-review.json`, { stdio: "pipe" }); } catch {} // a story left for review (flagStoryReview)
-  execSync(`git commit -m "Auto: log Flight ${flightN} (${label})"`);
-  // a queued run can start behind main; catch up and retry once (same as the Road checker)
-  try { execSync(`git push`, { stdio: "pipe" }); } catch { execSync(`git pull --rebase`); execSync(`git push`); }
+  // app.js + a story left for review (flagStoryReview). A queued run can start behind main: scripts/safe-commit.js
+  // re-applies only this run's change on the newest main and retries (small backoff, this run only); a real conflict
+  // skips cleanly (no rebase left behind, main untouched) and throws, as a failed push did before.
+  const r = require("./safe-commit.js").commitAndPushSafe({ root: process.cwd(), files: ["app.js", "data/needs-review.json"], message: `Auto: log Flight ${flightN} (${label})` });
+  if (r.status === "skipped") { console.log(`::warning::commit skipped: ${r.reason}`); throw new Error(`commit skipped, main untouched (${r.reason})`); }
 }
 
 
