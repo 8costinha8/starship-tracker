@@ -1,0 +1,126 @@
+{
+ "frozen_from": "92db28507163df682b7481f6f4932b4e15d1536f",
+ "frozen_at": "2026-11-30T16:03:23.621Z",
+ "note": "Proto's p16 hold sims, frozen via git show from 92db285 (read-only). Not live data.",
+ "files": [
+  {
+   "file": "hold-then-resched/ll2.json",
+   "source": "full-app/sim/hold-then-resched/ll2.json",
+   "blob": "3cab63fac2ded9e6d19b9ced88bb3811f48a90a7",
+   "sha256": "7b869cae7372b4f61dd236e65755f4f952c8ffe3b284b85d84f25fc1299b315c",
+   "bytes": 587
+  },
+  {
+   "file": "hold-then-resched/road.json",
+   "source": "full-app/sim/hold-then-resched/road.json",
+   "blob": "b98895941f0b86467a2a076b61651deae8b32878",
+   "sha256": "4819d69788fa6c4e654259e4214a9538dbc9bfffdad4a47054c8dbbbe73e8c57",
+   "bytes": 101997
+  },
+  {
+   "file": "hold-then-resched/vehicles.json",
+   "source": "full-app/sim/hold-then-resched/vehicles.json",
+   "blob": "523ff9d478abd9a7eeef7710e8641d9dde0d94ec",
+   "sha256": "67d3d430a60074357a33aad315e7ebfba8038c7376168e9de2039006bd735f13",
+   "bytes": 65086
+  },
+  {
+   "file": "hold-then-resched/polls.json",
+   "source": "full-app/sim/hold-then-resched/polls.json",
+   "blob": "d5178b781a131100f122038e07082d31970eb474",
+   "sha256": "356eba738de06d8620f2df3466be753fa2d4d97972ff8451da999009392f0aee",
+   "bytes": 1018
+  },
+  {
+   "file": "hold-then-launch/ll2.json",
+   "source": "full-app/sim/hold-then-launch/ll2.json",
+   "blob": "3cab63fac2ded9e6d19b9ced88bb3811f48a90a7",
+   "sha256": "7b869cae7372b4f61dd236e65755f4f952c8ffe3b284b85d84f25fc1299b315c",
+   "bytes": 587
+  },
+  {
+   "file": "hold-then-launch/road.json",
+   "source": "full-app/sim/hold-then-launch/road.json",
+   "blob": "b98895941f0b86467a2a076b61651deae8b32878",
+   "sha256": "4819d69788fa6c4e654259e4214a9538dbc9bfffdad4a47054c8dbbbe73e8c57",
+   "bytes": 101997
+  },
+  {
+   "file": "hold-then-launch/vehicles.json",
+   "source": "full-app/sim/hold-then-launch/vehicles.json",
+   "blob": "523ff9d478abd9a7eeef7710e8641d9dde0d94ec",
+   "sha256": "67d3d430a60074357a33aad315e7ebfba8038c7376168e9de2039006bd735f13",
+   "bytes": 65086
+  },
+  {
+   "file": "hold-then-launch/polls.json",
+   "source": "full-app/sim/hold-then-launch/polls.json",
+   "blob": "4d60609df3110da3f99abddfdc3cd55cd81ede9d",
+   "sha256": "c08ede4b66da96e2216ba09f8f0549015823630e1e43f1b1c8d09b284e56fee7",
+   "bytes": 1040
+  },
+  {
+   "file": "hold-then-scrub/ll2.json",
+   "source": "full-app/sim/hold-then-scrub/ll2.json",
+   "blob": "3cab63fac2ded9e6d19b9ced88bb3811f48a90a7",
+   "sha256": "7b869cae7372b4f61dd236e65755f4f952c8ffe3b284b85d84f25fc1299b315c",
+   "bytes": 587
+  },
+  {
+   "file": "hold-then-scrub/road.json",
+   "source": "full-app/sim/hold-then-scrub/road.json",
+   "blob": "b98895941f0b86467a2a076b61651deae8b32878",
+   "sha256": "4819d69788fa6c4e654259e4214a9538dbc9bfffdad4a47054c8dbbbe73e8c57",
+   "bytes": 101997
+  },
+  {
+   "file": "hold-then-scrub/vehicles.json",
+   "source": "full-app/sim/hold-then-scrub/vehicles.json",
+   "blob": "523ff9d478abd9a7eeef7710e8641d9dde0d94ec",
+   "sha256": "67d3d430a60074357a33aad315e7ebfba8038c7376168e9de2039006bd735f13",
+   "bytes": 65086
+  },
+  {
+   "file": "hold-then-scrub/polls.json",
+   "source": "full-app/sim/hold-then-scrub/polls.json",
+   "blob": "d4b0061a28ddb62d0735770ac99b270742a31a72",
+   "sha256": "090ce2c4ebd8464cd5a593cae57a04c92f0c9d65e1a6198f29b425c33b86da69",
+   "bytes": 1016
+  },
+  {
+   "file": "hold-clears-same-window/ll2.json",
+   "source": "full-app/sim/hold-clears-same-window/ll2.json",
+   "blob": "3cab63fac2ded9e6d19b9ced88bb3811f48a90a7",
+   "sha256": "7b869cae7372b4f61dd236e65755f4f952c8ffe3b284b85d84f25fc1299b315c",
+   "bytes": 587
+  },
+  {
+   "file": "hold-clears-same-window/road.json",
+   "source": "full-app/sim/hold-clears-same-window/road.json",
+   "blob": "b98895941f0b86467a2a076b61651deae8b32878",
+   "sha256": "4819d69788fa6c4e654259e4214a9538dbc9bfffdad4a47054c8dbbbe73e8c57",
+   "bytes": 101997
+  },
+  {
+   "file": "hold-clears-same-window/vehicles.json",
+   "source": "full-app/sim/hold-clears-same-window/vehicles.json",
+   "blob": "523ff9d478abd9a7eeef7710e8641d9dde0d94ec",
+   "sha256": "67d3d430a60074357a33aad315e7ebfba8038c7376168e9de2039006bd735f13",
+   "bytes": 65086
+  },
+  {
+   "file": "hold-clears-same-window/polls.json",
+   "source": "full-app/sim/hold-clears-same-window/polls.json",
+   "blob": "0602e291a34d786b7ba97f102cd944aeef2185b7",
+   "sha256": "6977aea92475cd35441ee4327e022b01fdc4af8fb6e94aa9305864cc8783a09a",
+   "bytes": 1038
+  },
+  {
+   "file": "sim-now.json",
+   "source": "full-app/app.js SIM_NOW (blob 7bd6c3a0ffb2a6bc7a8fa28327073dae780e210f)",
+   "blob": "7bd6c3a0ffb2a6bc7a8fa28327073dae780e210f",
+   "sha256": "7f34a367f478b98be9ad90cc001138740e9f7848198f3faffa229dd608d3c5ff",
+   "bytes": 377
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "note": "p16 checker poll sequence (dry run, offline). ll2.json = the hold moment the app opens on (SIM_NOW).",
+ "seed": {
+  "n": 16,
+  "status": "confirmed",
+  "raw": "Go",
+  "date": "2026-12-01T12:00:00.000Z",
+  "precision": "SEC",
+  "checkedAt": "2026-12-01T11:30:00.000Z",
+  "livestreamNotifiedFor": "2026-12-01T12:00:00.000Z"
+ },
+ "polls": [
+  {
+   "at": "2026-12-01T11:45:00Z",
+   "status": "Go",
+   "net": "2026-12-01T12:00:00.000Z",
+   "precision": "SEC",
+   "expect": null
+  },
+  {
+   "at": "2026-12-01T11:50:00Z",
+   "status": "Hold",
+   "net": "2026-12-01T12:00:00.000Z",
+   "precision": "SEC",
+   "expect": [
+    "⚠️ Launch on hold",
+    "New time TBC"
+   ]
+  },
+  {
+   "at": "2026-12-01T11:58:00Z",
+   "status": "Go",
+   "net": "2026-12-01T12:00:00.000Z",
+   "precision": "SEC",
+   "expect": null
+  },
+  {
+   "at": "2026-12-01T12:13:00Z",
+   "status": "In Flight",
+   "net": "2026-12-01T12:00:00.000Z",
+   "precision": "SEC",
+   "expect": [
+    "🚀 Liftoff!",
+    "Flight 16 is in the air · Watch now"
+   ]
+  }
+ ]
+}

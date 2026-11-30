@@ -1,0 +1,74 @@
+{
+ "frozen_from": "0279b90402760cfbf0c0bf3170b6d3960a516f45",
+ "frozen_at": "2026-11-30T15:17:56.918Z",
+ "note": "LOCAL synthetic fixtures for Proof's HOLD_ANNOUNCE_NEXT test. Not live data. Proto's sims (?sim=hold-then-resched, hold-then-launch, hold-then-scrub, hold-clears-same-window) are NOT in 0279b90; these are Proof's own scenarios matching their names. Proto's sim files get frozen when his SHA lands.",
+ "sources": [
+  {
+   "path": "full-app/sim/var-hold-launch-1205/ll2.json",
+   "blob": "37e484d03a57d6e5af0abaa04d9d8dbb07ee500a",
+   "sha256": "e95c1ba1d2e50df380ed25812e8ae41444cf10fa7379ea56f69831c7f05118a8"
+  },
+  {
+   "path": "full-app/sim/var-hold-launch-1205/road.json",
+   "blob": "b98895941f0b86467a2a076b61651deae8b32878",
+   "sha256": "4819d69788fa6c4e654259e4214a9538dbc9bfffdad4a47054c8dbbbe73e8c57"
+  },
+  {
+   "path": "full-app/road.json",
+   "blob": "7f9799cfc3ffdd26a480772ac54340036ad292a8",
+   "sha256": "ec843ed980d9e3ef76a45ed1a11cab3c566ada869a82a16b2ed09cd9e4df026c"
+  }
+ ],
+ "files": [
+  {
+   "file": "base-ll2-launch.json",
+   "sha256": "25288790ecfd8bbf9f63adf36350249377169c92b98e7cb5aef6551d7d4dba85",
+   "bytes": 786
+  },
+  {
+   "file": "base-road.json",
+   "sha256": "1591cf6a4ccc1c393adb2ed59e524180873b325076fbd2bac5fe982adbdf3417",
+   "bytes": 1092
+  },
+  {
+   "file": "hold-then-resched.json",
+   "sha256": "a3c9e68441598ceaf41a86b621508adff327a26da03a4824d21aa5dd2c6af997",
+   "bytes": 1556
+  },
+  {
+   "file": "hold-then-launch.json",
+   "sha256": "b2ef3518fe858e39a76d1ddb61bda776f149752f3a3f073448328db5c0111d0b",
+   "bytes": 1533
+  },
+  {
+   "file": "hold-then-scrub.json",
+   "sha256": "8cf61a136004c2a2f40cc939f04b896611b96956ff31c4c449e19d2702219006",
+   "bytes": 1518
+  },
+  {
+   "file": "hold-clears-same-window.json",
+   "sha256": "48390af140b2fe9271e942efa37cc6dbe89b38d9ba5513027c1b49d73c7adc39",
+   "bytes": 1003
+  },
+  {
+   "file": "hold-flap-same-key.json",
+   "sha256": "4fef41518ebdd20980413934defd2c082c704eae30b418f3c22cc9b4b826136f",
+   "bytes": 1105
+  },
+  {
+   "file": "hold-rerun-same-key.json",
+   "sha256": "efa011e1b1b996a4a63d18413dca51d89816cb94f29e697802ed81184512bded",
+   "bytes": 1009
+  },
+  {
+   "file": "hold-unsampled.json",
+   "sha256": "d5e1bf9a3a6fe151bf44a4889091b6a043b3a79fcadf7d5d74095a7ac1aa99e8",
+   "bytes": 909
+  },
+  {
+   "file": "hold-and-scrub-same-run.json",
+   "sha256": "da8aec354131b442f64b86f10b4ee1fa828192f0b8be4ff3c2777ef7ee42d641",
+   "bytes": 979
+  }
+ ]
+}

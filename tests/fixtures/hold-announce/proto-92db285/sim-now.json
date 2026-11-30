@@ -1,0 +1,11 @@
+{
+ "source": "full-app/app.js",
+ "blob": "7bd6c3a0ffb2a6bc7a8fa28327073dae780e210f",
+ "app_sha256": "8a194368255a9cbba28bcd9fcb8527db803564ad29b359e21cbc8503ee2caf08",
+ "sim_now": {
+  "hold-then-resched": "2026-12-01T11:52:00Z",
+  "hold-then-launch": "2026-12-01T12:03:00Z",
+  "hold-then-scrub": "2026-12-01T11:55:00Z",
+  "hold-clears-same-window": "2026-12-01T11:50:00Z"
+ }
+}
