@@ -2,7 +2,7 @@ name: Flight change checker
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
+    - cron: "*/5 * * * *"    # every 5 minutes (checker-cadence.js decides 5 vs 15 min; off-window ticks exit before any API call)
   workflow_dispatch:          # adds a "Run workflow" button for manual testing
     inputs:
       test_mode:

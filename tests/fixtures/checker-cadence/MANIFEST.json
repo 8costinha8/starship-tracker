@@ -1,0 +1,34 @@
+{
+ "frozen_from": "ace5af18016502fb6d34d126861f63bd8bf88ad7",
+ "frozen_at": "2026-11-30T18:14:43.876Z",
+ "note": "LOCAL synthetic inputs for Proof's checker-cadence (option C) test. Not live data.",
+ "sources": [
+  {
+   "path": "full-app/road.json",
+   "blob": "7f9799cfc3ffdd26a480772ac54340036ad292a8",
+   "sha256": "ec843ed980d9e3ef76a45ed1a11cab3c566ada869a82a16b2ed09cd9e4df026c"
+  },
+  {
+   "path": "full-app/scripts/push-policy.js",
+   "blob": "1a97164a79b95e23c7c0fb0d82221b846755aaf2",
+   "sha256": "ab6538b134b908ba893736d31ef9e2229f531a0e9bd69019bca28ffb4a72b1c8"
+  },
+  {
+   "path": "full-app/scripts/check-flights.js",
+   "blob": "450348143551c52d843aca13f664d2a326c70e1e",
+   "sha256": "096aedd38009471aba4ba2ecd53d59264ad5648682b6d494ee31c4df19ab391c"
+  }
+ ],
+ "files": [
+  {
+   "file": "cadence-cases.json",
+   "sha256": "0b670b6b0fdc02ea798b9fb687e67d10df1bc576136bb238a92aed461dbfdcc3",
+   "bytes": 8375
+  },
+  {
+   "file": "quiet-cases.json",
+   "sha256": "76412d5269ae0f7bb5038c660aa20a5f99c6360084684987ead559434c133c85",
+   "bytes": 3762
+  }
+ ]
+}

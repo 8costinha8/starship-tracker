@@ -1,0 +1,172 @@
+{
+ "spec": "MINOR_QUIET_MS = 6h (was 24h): a minor sends when >= 6h since the last; milestones (launch_hold, liftoff, scrub) bypass the quiet window",
+ "vehicles": [
+  "B23",
+  "S43"
+ ],
+ "flight": 16,
+ "MINOR_QUIET_MS": 21600000,
+ "history": [
+  {
+   "title": "🚀 Starship",
+   "body": "Ship 43 returns to Mega Bay 2",
+   "at": "2026-12-01T06:00:00Z",
+   "sent_at": "2026-12-01T06:00:00Z",
+   "verdict": "sent"
+  }
+ ],
+ "cases": [
+  {
+   "id": "minor 5h after the last",
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-01T11:00:00Z"
+   },
+   "now": "2026-12-01T11:00:00Z",
+   "expect": {
+    "push": false,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor exactly 6h after the last",
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-01T12:00:00Z"
+   },
+   "now": "2026-12-01T12:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor 7h after the last",
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-01T13:00:00Z"
+   },
+   "now": "2026-12-01T13:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor 12h after the last",
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-01T18:00:00Z"
+   },
+   "now": "2026-12-01T18:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor 23h after the last",
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-02T05:00:00Z"
+   },
+   "now": "2026-12-02T05:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor 5h59m after a MILESTONE (🚀 Liftoff!) stays quiet",
+   "history": [
+    {
+     "title": "🚀 Liftoff!",
+     "body": "Flight 16 is in the air · Watch now",
+     "at": "2026-12-02T06:00:00Z",
+     "sent_at": "2026-12-02T06:00:00Z",
+     "verdict": "sent"
+    }
+   ],
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-02T11:59:00Z"
+   },
+   "now": "2026-12-02T11:59:00Z",
+   "expect": {
+    "push": false,
+    "milestone": false
+   }
+  },
+  {
+   "id": "minor exactly 6h after a MILESTONE (🚀 Liftoff!) sends",
+   "history": [
+    {
+     "title": "🚀 Liftoff!",
+     "body": "Flight 16 is in the air · Watch now",
+     "at": "2026-12-02T06:00:00Z",
+     "sent_at": "2026-12-02T06:00:00Z",
+     "verdict": "sent"
+    }
+   ],
+   "n": {
+    "title": "🚀 Starship",
+    "body": "Crews working on the Pad 2 trench",
+    "at": "2026-12-02T12:00:00Z"
+   },
+   "now": "2026-12-02T12:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": false
+   }
+  },
+  {
+   "id": "milestone launch_hold 1h after a minor",
+   "n": {
+    "title": "⚠️ Launch on hold",
+    "body": "New time TBC",
+    "at": "2026-12-01T07:00:00Z",
+    "hold_key": "hold:F16:2026-12-01T12:00:00Z"
+   },
+   "now": "2026-12-01T07:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": true,
+    "type": "launch_hold"
+   }
+  },
+  {
+   "id": "milestone liftoff 1h after a minor",
+   "n": {
+    "title": "🚀 Liftoff!",
+    "body": "Flight 16 is in the air · Watch now",
+    "at": "2026-12-01T07:00:00Z"
+   },
+   "now": "2026-12-01T07:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": true,
+    "type": "launch"
+   }
+  },
+  {
+   "id": "milestone scrub 1h after a minor",
+   "n": {
+    "title": "🚧 Launch delayed",
+    "body": "Now NET 3 Dec",
+    "at": "2026-12-01T07:00:00Z"
+   },
+   "now": "2026-12-01T07:00:00Z",
+   "expect": {
+    "push": true,
+    "milestone": true,
+    "type": "launch_date"
+   }
+  }
+ ]
+}

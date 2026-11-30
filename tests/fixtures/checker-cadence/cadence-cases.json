@@ -1,0 +1,382 @@
+{
+ "spec": "LAUNCH_WINDOW {beforeMs 24h, afterMs 2h}; window t0-24h .. (liftoffAt||t0)+2h → 5, else 15; holdActive → 5 always; scrub / new time moves t0 only",
+ "window": {
+  "beforeMs": 86400000,
+  "afterMs": 7200000
+ },
+ "cases": [
+  {
+   "id": "T-3d",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "T-6h",
+   "now": "2026-12-01T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "hold at T-30h",
+   "now": "2026-11-30T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "hold at T-3d (holdActive always 5)",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "stale hold at liftoff+5h (liftoff recorded → hold ignored)",
+   "now": "2026-12-01T18:30:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": true,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "stale hold at liftoff+1h (liftoff recorded, still inside the window)",
+   "now": "2026-12-01T14:30:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": true,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "T-24h01m",
+   "now": "2026-11-30T11:59:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "T-23h59m",
+   "now": "2026-11-30T12:01:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "T0",
+   "now": "2026-12-01T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "T+1h59m, no liftoff",
+   "now": "2026-12-01T13:59:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "T+2h01m, no liftoff",
+   "now": "2026-12-01T14:01:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "liftoff+2h01m",
+   "now": "2026-12-01T15:31:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "liftoff+1h59m (= t0+3h29m: liftoffAt extends the window past t0+2h)",
+   "now": "2026-12-01T15:29:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "t0+2h01m but liftoff only 31m ago (still in window)",
+   "now": "2026-12-01T14:01:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "moved t0 (scrub to 3 Dec 00:00Z): 1 Dec 13:00Z = old t0+1h but new T-35h",
+   "now": "2026-12-01T13:00:00Z",
+   "t0": "2026-12-03T00:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15,
+   "note": ""
+  },
+  {
+   "id": "moved t0: 2 Dec 01:00Z = new T-23h",
+   "now": "2026-12-02T01:00:00Z",
+   "t0": "2026-12-03T00:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "moved t0: 2 Dec 23:59Z = new T-1m",
+   "now": "2026-12-02T23:59:00Z",
+   "t0": "2026-12-03T00:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "moved t0: 3 Dec 02:01Z = new t0+2h01m",
+   "now": "2026-12-03T02:01:00Z",
+   "t0": "2026-12-03T00:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15,
+   "note": ""
+  }
+ ],
+ "boundaries": [
+  {
+   "id": "exactly t0-24h (window start, inclusive)",
+   "now": "2026-11-30T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "exactly t0+2h, no liftoff (window end, inclusive)",
+   "now": "2026-12-01T14:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "exactly liftoff+2h (window end with liftoff, inclusive)",
+   "now": "2026-12-01T15:30:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T13:30:00Z",
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "early liftoff 09:00Z (before t0): exactly liftoff+2h = 11:00Z",
+   "now": "2026-12-01T11:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T09:00:00Z",
+   "expect": 5,
+   "note": ""
+  },
+  {
+   "id": "early liftoff 09:00Z (before t0): liftoff+2h01m = 11:01Z, still before t0",
+   "now": "2026-12-01T11:01:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": "2026-12-01T09:00:00Z",
+   "expect": 15,
+   "note": ""
+  }
+ ],
+ "invalidT0": [
+  {
+   "id": "t0 missing",
+   "kind": "missing",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15
+  },
+  {
+   "id": "t0 missing, hold active",
+   "kind": "missing",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5
+  },
+  {
+   "id": "t0 null",
+   "kind": "null",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15
+  },
+  {
+   "id": "t0 null, hold active",
+   "kind": "null",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5
+  },
+  {
+   "id": "t0 garbage",
+   "kind": "garbage",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15
+  },
+  {
+   "id": "t0 garbage, hold active",
+   "kind": "garbage",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5
+  },
+  {
+   "id": "t0 NaN",
+   "kind": "NaN",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "expect": 15
+  },
+  {
+   "id": "t0 NaN, hold active",
+   "kind": "NaN",
+   "now": "2026-12-01T06:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "expect": 5
+  }
+ ],
+ "ticks": [
+  {
+   "id": "15-min mode, lastRunAt missing",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": null,
+   "expect": {
+    "run": true,
+    "cadence": 15
+   }
+  },
+  {
+   "id": "15-min mode, 12m59s since last run",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": "2026-11-28T11:47:01Z",
+   "expect": {
+    "run": false,
+    "cadence": 15
+   }
+  },
+  {
+   "id": "15-min mode, exactly 13m since last run",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": "2026-11-28T11:47:00Z",
+   "expect": {
+    "run": true,
+    "cadence": 15
+   }
+  },
+  {
+   "id": "15-min mode, 20m since last run",
+   "now": "2026-11-28T12:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": "2026-11-28T11:40:00Z",
+   "expect": {
+    "run": true,
+    "cadence": 15
+   }
+  },
+  {
+   "id": "5-min mode, 1m since last run (always runs)",
+   "now": "2026-12-01T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": "2026-12-01T05:59:00Z",
+   "expect": {
+    "run": true,
+    "cadence": 5
+   }
+  },
+  {
+   "id": "5-min mode, 0s since last run (always runs)",
+   "now": "2026-12-01T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": "2026-12-01T06:00:00Z",
+   "expect": {
+    "run": true,
+    "cadence": 5
+   }
+  },
+  {
+   "id": "5-min mode via hold at T-30h, 1m since last run",
+   "now": "2026-11-30T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": true,
+   "liftoffAt": null,
+   "lastRunAt": "2026-11-30T05:59:00Z",
+   "expect": {
+    "run": true,
+    "cadence": 5
+   }
+  },
+  {
+   "id": "5-min mode, lastRunAt missing",
+   "now": "2026-12-01T06:00:00Z",
+   "t0": "2026-12-01T12:00:00Z",
+   "holdActive": false,
+   "liftoffAt": null,
+   "lastRunAt": null,
+   "expect": {
+    "run": true,
+    "cadence": 5
+   }
+  }
+ ]
+}

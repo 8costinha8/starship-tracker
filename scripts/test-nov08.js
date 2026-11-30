@@ -1,3 +1,4 @@
+process.env.CHECKER_FORCE = "1"; // p18: these runs share one clock instant (change logic only), so the 5/15-min cadence gate is bypassed here; tests/test-checker-cadence-proto.js covers the gate
 process.env.DATE_DEBOUNCE = process.env.DATE_DEBOUNCE || "off"; // this file tests the date-push TEXT rules; the two-poll debounce has its own tests (test-checker-hardening.js)
 /* 8 Nov quality review: a same-UK-date placeholder time upgrade is not
    "Launch delayed"; Ship 40 news is not Flight 15; feed headlines and card

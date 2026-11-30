@@ -7,7 +7,7 @@
       PUSHED on an earlier UK day (same vehicle + event, no "second/another/new" wording) never pushes and never
       makes a new card. If it carries media it is a media-only update: the existing card may take the better
       picture via the media cascade (tier climb), keeping its date and wording.
-   C. Big news: SpaceX / Elon posts about Flight N milestones skip the 24h quiet window (dedupe and staleness still apply).
+   C. Big news: SpaceX / Elon posts about Flight N milestones skip the 6h minor-update quiet window (push-policy MINOR_QUIET_MS) (dedupe and staleness still apply).
    D. Corrections: a trusted post that contradicts a push already SENT (same vehicle, within CORRECTION_H, the
       location changed launch site ↔ production site / Megabay) always pushes as "Correction" and updates the card.
    Shadow mode: push-shadow.json { "until": ISO } in the repo root (or PUSH_SHADOW=1) → sendPush logs

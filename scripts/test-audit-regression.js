@@ -1,3 +1,4 @@
+process.env.CHECKER_FORCE = "1"; // p20: these runs share one clock instant (change logic only), so the 5/15-min cadence gate is bypassed here; tests/test-checker-cadence-proto.js covers the gate
 // Regression for the 22 Nov audit of the last 10 pushes (Scripto: 7 correct, 3 wrong: #4 "plans to catch", #5 "chopsticks first Starship", #8 "Super Heavy safe abort").
 // Replays all 10 through: tagging (scope.feedFlight / missionTarget), vehicleOf, push-gate recap/stale (official accounts included), push-guards, news dedupe memory,
 // mission-update routing in check-road, prompt wording, relative dates. Offline, fake send, saved/fixture data only.

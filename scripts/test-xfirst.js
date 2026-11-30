@@ -1,3 +1,4 @@
+process.env.CHECKER_FORCE = "1"; // p19: check-road runs here share one clock instant (change logic only), so the 5/15-min cadence gate is bypassed; tests/test-check-road-gate.js covers the gate
 process.env.PUSH_GUARDS = process.env.PUSH_GUARDS || "off"; // this file tests the older send path / policy on fixed fixtures; the guards have their own test (test-push-guards.js)
 
 process.env.PUSH_SHADOW = process.env.PUSH_SHADOW || "0"; // live push-shadow.json must not turn this suite into shadow mode

@@ -3,6 +3,7 @@
    fake story writer and git. Nothing is fetched, saved or sent.
      node scripts/test-flights.js
    ───────────────────────────────────────────────────────────── */
+process.env.CHECKER_FORCE = "1"; // p18: these runs share one clock instant (change logic only), so the 5/15-min cadence gate is bypassed here; tests/test-checker-cadence-proto.js covers the gate
 const flights = require("./check-flights.js");
 
 let failed = 0;

@@ -3,7 +3,8 @@
    - Milestones always push (unless deduped). Everything else is a minor update: silent in-app,
      except after a quiet stretch — if NO push of any kind went out in the last QUIET_WINDOW_HOURS,
      the single most significant minor update pushes (then the window resets, so at most 1 per stretch). */
-const QUIET_WINDOW_HOURS = 24;
+const MINOR_QUIET_MS = 6 * 3600e3; // PREVIEW p18 (Bernardo via Cypher, 30 Nov 17:58 UK): minor-update quiet window 6 h (was 24 h)
+const QUIET_WINDOW_HOURS = MINOR_QUIET_MS / 3600e3;
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const ukDay = (iso) => { const t = Date.parse(iso); if (!Number.isFinite(t)) return "?"; const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "numeric", timeZone: "Europe/London" }).formatToParts(new Date(t)).map((x) => [x.type, x.value])); return `${Number(p.day)} ${MON[p.month - 1]}`; };
 
@@ -236,7 +237,7 @@ function decide(n, history, { now = Date.now(), vehicles = [], big = false, flig
   if (big) return { push: true, reason: `big news / correction (skips the ${QUIET_WINDOW_HOURS}h quiet window)`, cls };
   const last = Math.max(-Infinity, ...sent.map((r) => Date.parse(r.sent_at)).filter(Number.isFinite));
   const quietH = (now - last) / 3600000;
-  if (quietH < QUIET_WINDOW_HOURS) return { push: false, reason: `minor ${cls.type} — a push went out ${quietH.toFixed(1)}h ago (quiet window ${QUIET_WINDOW_HOURS}h)`, cls };
+  if (now - last < MINOR_QUIET_MS) return { push: false, reason: `minor ${cls.type} — a push went out ${quietH.toFixed(1)}h ago (quiet window ${QUIET_WINDOW_HOURS}h)`, cls };
   return { push: true, reason: `minor ${cls.type} after ${Number.isFinite(quietH) ? quietH.toFixed(1) + "h" : "no earlier"} quiet`, cls };
 }
 // Order a batch so milestones go first, then the single most significant minor (sendPush then keeps the rest silent).
@@ -245,4 +246,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { MINOR_QUIET_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };

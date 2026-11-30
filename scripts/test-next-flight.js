@@ -1,3 +1,4 @@
+process.env.CHECKER_FORCE = "1"; // p20: these runs share one clock instant (change logic only), so the 5/15-min cadence gate is bypassed here; tests/test-checker-cadence-proto.js covers the gate
 /* Pipeline fix 1: next-flight picker + precision gate. Replays SAVED Launch Library responses (fixtures/), fake state, fake push.
    node scripts/test-next-flight.js            (offline; nothing fetched, saved, committed or sent)
    env BASELINE=/path/to/original/scripts/check-flights.js  → also replays the ORIGINAL code to show the wrong-flight push it made. */

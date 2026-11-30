@@ -230,21 +230,21 @@ function commitAndPush(flightN, label) {
 // network error / HTTP 5xx → up to 3 tries (5s, 10s); HTTP 429 → no retry in this run (free LL2 limit is 15 calls/hour; the next run is 15 min away).
 // Always sends an identifiable User-Agent (LL2 asks for one).
 const UA = "StarshipTracker/1.0 (+https://8costinha8.github.io/starship-tracker/)";
-function makeFetchJson({ fetchFn, sleep = (ms) => new Promise((ok) => setTimeout(ok, ms)), log = console.log } = {}) {
+function makeFetchJson({ fetchFn, sleep = (ms) => new Promise((ok) => setTimeout(ok, ms)), log = console.log, tries = 3 } = {}) {
   return async function fetchJson(url) {
     const f = fetchFn || (globalThis.fetch && (globalThis.fetch.__raw || globalThis.fetch));
     let lastErr;
-    for (let i = 1; i <= 3; i++) {
+    for (let i = 1; i <= tries; i++) {
       try {
         const r = await f(url, { headers: { "user-agent": UA, accept: "application/json" }, signal: AbortSignal.timeout(20000) });
-        if (!r.ok) { const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e; }
+        if (!r.ok) { const e = new Error(`HTTP ${r.status}`); e.status = r.status; try { e.retryAfter = r.headers && r.headers.get ? r.headers.get("retry-after") : null; } catch {} throw e; }
         return await r.json();
       } catch (err) {
         lastErr = err;
         log(`Try ${i} failed for ${url}: ${err.message}`);
         if (err.status === 429) { log("::warning::Launch Library rate limit (HTTP 429) — not retrying in this run"); break; }
         if (err.status && err.status < 500) break; // other 4xx: retrying cannot help
-        if (i < 3) await sleep(5000 * i);
+        if (i < tries) await sleep(5000 * i);
       }
     }
     throw lastErr;
@@ -295,6 +295,8 @@ function liveDeps() {
     fetchJson,
     async loadState() { const snap = await stateRef.get(); return snap.exists ? snap.data() : null; },
     async saveState(st) { await stateRef.set(st); },
+    ll2Store: require("./ll2-cache.js").firestoreStore(db.collection("app-state").doc("ll2-cache")), // PREVIEW p19 shared LL2 cache + cap
+    ll2FetchOnce: makeFetchJson({ tries: 1 }), // one network attempt per counted call (the cap counts every call)
     async stampRun(iso) { await stateRef.set({ checkedAt: iso }, { merge: true }); }, // a run that skipped (LL2 down / no numbered flight) still counts as a run for the dead-man's switch
     writeNextLaunch: (snap, needsWrite) => { const f = path.join(__dirname, "..", "data", "next-launch.json"); let prev = null; try { prev = JSON.parse(fs.readFileSync(f, "utf8")); } catch {}
       if (needsWrite(prev, snap, Date.parse(snap.updatedAt))) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(snap, null, 2) + "\n"); } },
@@ -339,10 +341,35 @@ function liveDeps() {
 // Returns { notification, current } (used by scripts/test-flights.js).
 async function run(deps) {
   const now = deps.now || (() => Date.now());
+  // PREVIEW p18 cadence (option C): 5 min near launch / during a hold, 15 min otherwise. Decided from the saved state only (next
+  // flight's T-0, hold, liftoff) BEFORE any Launch Library or xAI call; a skipped tick saves nothing. CHECKER_FORCE=1 always runs.
+  const prev0 = await deps.loadState();
+  let liftoffAt = null;
+  try { const ma = prev0 && deps.readRoad ? (deps.readRoad() || {}).mission_alerts : null; if (ma && Number(ma.flight) === Number(prev0.n) && ma.liftoff_actual) liftoffAt = ma.liftoff_actual; } catch {}
+  const tick = require("./checker-cadence.js").shouldRunTick({ now: now(), t0: prev0 && prev0.date, holdActive: !!(prev0 && (prev0.status === "hold" || prev0.raw === "Hold")), liftoffAt, lastRunAt: prev0 && prev0.lastRunAt });
+  if (process.env.CHECKER_FORCE !== "1") {
+    if (!tick.run) { console.log(`Cadence: ${tick.reason} — no Launch Library or xAI call this tick.`); return { notification: null, skipped: true, cadence: tick.cadence, reason: tick.reason }; }
+    console.log(`Cadence: ${tick.reason}.`);
+  }
   // 1. Get the real, current next-flight data (same source app.js uses)
-  let json;
+  // PREVIEW p19: through the shared Launch Library cache + cap (scripts/ll2-cache.js) when deps.ll2Store is given (live runs).
+  // 5-min window: pacing (p21 — fresh by default, reuse the previous tick's reading only when ≥ 7 calls this hour (p22), never twice in
+  // a row); outside it: < 8 min reuse. Cap fully used → the run CONTINUES on the last good reading (p22, Scripto 19:11 UK): hand-off,
+  // snapshot, dead-man stamp, livestream reminder, mission-alert hook and the state save still run; only the Launch-Library-driven
+  // decisions are skipped (status / date changes, slip confirmation, result story) and the saved LL2 fields stay as they were. A 429 / backoff / error keeps the last good data but this
+  // run makes no push and saves nothing (same as "Launch Library unavailable").
+  const LC = require("./ll2-cache.js");
+  const ll2Get = async (url) => {
+    if (!deps.ll2Store) return deps.fetchJson(url);
+    const r = await LC.get(url, { store: deps.ll2Store, fetchJson: deps.ll2FetchOnce || deps.fetchJson, now, ...LC.optsFor(tick.cadence, "check-flights"), log: console.log });
+    if (url === LL2_ENDPOINT) ll2Source = r.source;
+    if (r.source === "cap-cache") { capStale = true; console.log(`Launch Library cap reached (${LC.LL2_CAP_PER_HOUR}/h) — last good reading (${Math.round(r.ageMs / 1000)} s old); no status / date decisions this tick.`); }
+    if (r.source === "429-cache" || r.source === "backoff-cache" || r.source === "error-cache") { const e = new Error(`Launch Library ${r.source} (last good data kept, no push this run)`); e.ll2Cache = r.source; throw e; }
+    return r.data;
+  };
+  let json, capStale = false, ll2Source = "network"; // p22: capStale = the hourly cap is full and the reading is the cached one
   try {
-    json = await deps.fetchJson(LL2_ENDPOINT);
+    json = await ll2Get(LL2_ENDPOINT);
   } catch (err) {
     if (deps.health) { try { deps.health.noteSource("ll2", false, err); } catch {} }
     // the run DID happen: stamp it so the next run does not count an LL2 outage as missed runs
@@ -351,7 +378,7 @@ async function run(deps) {
     console.log(`::warning::Watchdog: Launch Library unavailable (${String(err && err.message || "").slice(0, 80)}) — flight checker skipped this run`); // visible on the run page, not silent
     return { notification: null };
   }
-  if (deps.health) { try { deps.health.noteSource("ll2", true); } catch {} }
+  if (deps.health && !capStale) { try { deps.health.noteSource("ll2", true); } catch {} }
   const pick = nextFlight.pickNext(json.results);
   const launch = pick.launch;
   if (!launch) {
@@ -382,10 +409,11 @@ async function run(deps) {
   }
 
   // 2. Load what we saw last time we ran
-  const prev = await deps.loadState();
+  const prev = prev0; // loaded once at the top (cadence gate)
   // Batch 1 / P2: dead-man's switch (retrospective). Stamp this run in the checker's own state; if the previous run was long ago, record the missed runs.
   const gap = require("./deadman.js").gapInfo(prev && prev.checkedAt, now());
   current.checkedAt = new Date(now()).toISOString();
+  current.lastRunAt = current.checkedAt; // PREVIEW p18: only runs that proceed reach here (cadence gate)
   if (gap.missed > 0) {
     console.log(`::warning::Dead-man: ${gap.missed} scheduled checker run(s) missed (last run ${gap.gapMin} min ago, expected every 15)`);
     if (deps.health) { try { deps.health.noteGap(gap); } catch {} }
@@ -398,6 +426,8 @@ async function run(deps) {
   }
 
   let notification = null;
+  // p22 full cap: the LL2 fields stay exactly as last saved (a repeated cached reading must never confirm a slip or change status)
+  if (capStale && prev.n === current.n) for (const k of ["status", "date", "precision", "outcome", "raw", "pendingDate"]) { if (prev[k] === undefined) delete current[k]; else current[k] = prev[k]; }
   const sameFlight = prev.n === current.n;
 
   // Batch 1 (Rami-reported, verified): date pushes gated on status + precision, and debounced.
@@ -407,9 +437,10 @@ async function run(deps) {
   const dateMoved = sameFlight && prev.date !== current.date && current.status !== "inflight" && current.status !== "done";
   const tbdPlaceholder = dateMoved && current.raw === "TBD";
   let debounced = false;
-  if (dateMoved && !tbdPlaceholder && current.status !== "confirmed" && process.env.DATE_DEBOUNCE !== "off") {
+  if (!capStale && dateMoved && !tbdPlaceholder && current.status !== "confirmed" && process.env.DATE_DEBOUNCE !== "off") {
     const soon = Math.abs(new Date(prev.date).getTime() - now()) < 24 * 3600000 || Math.abs(new Date(current.date).getTime() - now()) < 24 * 3600000;
-    if (!soon && prev.pendingDate !== current.date) { debounced = true; }
+    // p22: the second poll must be a NEW network reading — a reused cached one (8-min reuse / pacing) never confirms a slip
+    if (!soon && (prev.pendingDate !== current.date || ll2Source !== "network")) { debounced = true; }
   }
   if (debounced) {
     console.log(`Flight ${current.n}: date moved ${prev.date} → ${current.date} (status ${current.raw || current.status}) — waiting for a second poll before any push.`);
@@ -419,10 +450,10 @@ async function run(deps) {
   // 3. Has this flight's final result just come in, and have we not
   //    already handled it? If so, write the story and commit it —
   //    before anything else, since it changes what "current" means.
-  if (current.outcome && prev.storyWrittenFor !== current.n) {
+  if (!capStale && current.outcome && prev.storyWrittenFor !== current.n) {
     console.log(`Flight ${current.n} result confirmed (${current.outcome}) — writing its story.`);
     try {
-      const full = await deps.fetchJson(launch.url);
+      const full = await ll2Get(launch.url);
       const flightData = {
         n: current.n,
         outcome: current.outcome,
@@ -481,7 +512,8 @@ async function run(deps) {
 
   // 4. Work out what changed, if anything, and pick the right message
   //    (skipped if we already have a completion notification above)
-  if (!notification) {
+  if (!notification && capStale) console.log("Full Launch Library cap — status / date changes not evaluated this tick (last good reading kept).");
+  if (!notification && !capStale) {
     if (!sameFlight) {
       // A different flight is now first in LL2's list: switch silently.
       // (check-road.js sends "🚀 Road to Flight N" at 09:00 the next morning.)
@@ -567,7 +599,7 @@ async function run(deps) {
 
   // 7. Save today's data as the new "last known state" for next time
   await deps.saveState(current);
-  return { notification, current };
+  return capStale ? { notification, current, capCache: true } : { notification, current };
 }
 
 module.exports = { run, makeFetchJson, UA, mapLL2Status, fmtDateTime, fmtWhen, addFlightToAppJs, flightInAppJs, resultPushesFor, logPush, isPlaceholderTimeUpgrade, fmtNetTime, ukDayKey };

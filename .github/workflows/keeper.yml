@@ -42,7 +42,7 @@ jobs:
           start=$(date +%s); end=$((start + 345*60))
           while :; do
             dispatch flight-checker.yml || { sleep 20; dispatch flight-checker.yml || true; }
-            next=$(( ( $(date +%s) / 900 + 1 ) * 900 ))   # next quarter-hour
+            next=$(( ( $(date +%s) / 300 + 1 ) * 300 ))   # next 5-minute slot (checker-cadence.js skips off-window ticks)
             [ $next -ge $end ] && break
             sleep $(( next - $(date +%s) ))
           done

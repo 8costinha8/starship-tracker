@@ -19,7 +19,7 @@ ok(!pp.decide({ title: "t", body: MINOR[2], at }, recent, { now: Date.parse(at),
 // 3. quiet-period rule
 const quiet = [{ ...recent[0], sent_at: new Date(Date.parse(at) - 25 * H).toISOString() }];
 ok(pp.decide({ title: "t", body: MINOR[2], at }, quiet, { now: Date.parse(at), vehicles: V }).push, `minor after >${pp.QUIET_WINDOW_HOURS}h quiet → pushes`);
-ok(!pp.decide({ title: "t", body: MINOR[2], at }, [{ ...recent[0], sent_at: new Date(Date.parse(at) - 23.9 * H).toISOString() }], { now: Date.parse(at), vehicles: V }).push, "minor 23.9h after ANY push → silent");
+ok(!pp.decide({ title: "t", body: MINOR[2], at }, [{ ...recent[0], sent_at: new Date(Date.parse(at) - 5.9 * H).toISOString() }], { now: Date.parse(at), vehicles: V }).push, "minor 5.9h after ANY push → silent"); // p18: 6 h window (was 23.9h / 24 h)
 { const h = [...quiet]; let n = 0; for (const [i, body] of MINOR.entries()) { const nn = { title: "t", body, at: new Date(Date.parse(at) + i * 60000).toISOString() }; const d = pp.decide(nn, h, { now: Date.parse(nn.at), vehicles: V }); if (d.push) { n++; h.push({ ...nn, verdict: "sent", sent_at: nn.at, key: d.cls.key }); } } ok(n === 1, `at most 1 minor push per quiet stretch (${n})`); }
 { const batch = [{ title: "t", body: MINOR[0], at }, { title: "t", body: "Ship 42 heads to Massey's.", at }, { title: "t", body: MS.static_fire, at }]; const o = pp.orderBatch(batch, { vehicles: V }); ok(o[0].body === MS.static_fire && o[1].body === "Ship 42 heads to Massey's.", "batch order: milestone first, then the most significant minor"); }
 ok(pp.decide({ title: "t", body: MS.static_fire, at }, recent, { now: Date.parse(at), vehicles: V }).push, "milestones unaffected by the quiet window");
@@ -28,7 +28,7 @@ const past = require("./fixtures/pushes-23-26oct.json").pushes;
 ok(past.length === 25, "fixture: 25 past pushes");
 const h = []; const sent = [];
 for (const r of past) { const d = pp.decide(r, h, { now: Date.parse(r.sent_at), vehicles: V }); if (d.push) { sent.push(r.body); h.push({ ...r, verdict: "sent", key: d.cls.key }); } }
-ok(sent.length === 6, `replay: ${sent.length} of 25 would push under the new policy`);
+ok(sent.length === 9, `replay: ${sent.length} of 25 would push under the new policy`); // p18: 6 h minor quiet window → 9 (was 6 under 24 h)
 ok(sent.includes("Booster 22 completed its static fire at the launch site."), "replay keeps the B22 static fire (25 Oct)");
 const news = past.find((r) => /Full duration static fire completed/.test(r.body)), road = past.find((r) => /Booster 22 completed its static fire/.test(r.body));
 ok(pp.classify(news, { vehicles: V }).key === pp.classify(road, { vehicles: V }).key, `cross-feed key: news "🚀 Starship" = Road card (${pp.classify(news, { vehicles: V }).key})`);
