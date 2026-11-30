@@ -1284,7 +1284,7 @@ function bernardoPicksFor(road, n) {
 }
 function loggedPhotoOf(road, n) {
   const h = bernardoPicksFor(road, n)[0];
-  if (!h) return { thumb: RTF_PLACEHOLDER_IMG, gallery: [], placeholder_flag: true, picked_only: true };
+  if (!h) return { thumb: LOGGED_CARD_PLACEHOLDER_IMG, gallery: [], placeholder_flag: true, picked_only: true };
   // 30 Nov (Scripto): every carousel slot of an auto-logged card is one of Bernardo's picks for the flight (his card pick first),
   // never an unpicked Road / livestream still or an automatic story photo; nothing he picked is dropped.
   const seen = new Set(), gallery = [];
@@ -1292,7 +1292,7 @@ function loggedPhotoOf(road, n) {
     gallery.push({ src: m.image, author: String(m.author || "").replace(/^@/, "") || "SpaceX", focus: m.crop && m.crop !== "center" ? m.crop : undefined }); }
   return { thumb: h.media_override.image, gallery, picked: true, picked_only: true };
 }
-const RTF_PLACEHOLDER_IMG = "images/rtf-placeholder.jpg";
+const LOGGED_CARD_PLACEHOLDER_IMG = "images/rtf-placeholder.jpg";
 const NEXT_LAUNCH_URL = "data/next-launch.json";
 const NEXT_LAUNCH_MAX_MS = 6 * 60 * 60 * 1000;
 function flightFromCheckerFile(j, now = nowMs()) {
