@@ -91,6 +91,7 @@
   "scripts/test-hold-reschedule.js",
   "scripts/test-livestream-flight-key.js",
   "scripts/test-logged-card.js",
+  "tests/test-logged-card-cold.js",
   "scripts/test-past-compact-f16.js",
   "scripts/test-scrub-cancel.js",
   "scripts/test-stale-manual-t0.js",

@@ -599,22 +599,41 @@ const DONE_MAX_MS = 24 * 60 * 60 * 1000;
 // The top card's flight after the hand-off rule: logs a finished flight with its result (memory only), then a logged flight
 // past its grace never stays on the top card — N+1 (TBC) until Launch Library's next lookup lists it.
 function heroAfterHandoff(liveNext, road, now = nowMs()) {
+  refreshAutoLogged(road, now);
   logFlightFromResult(liveNext, road, now);
   const handedOff = !!(liveNext && !liveNext.placeholder && isLaunched(liveNext.n) && isFinishedLaunch(liveNext.n, liveNext.status, liveNext.date, now));
   return (!handedOff && liveNext) || placeholderFlight(LAST_LOGGED_N + 1);
 }
-function logFlightFromResult(d, road, now = nowMs()) {
-  if (!d || d.placeholder || !Number.isInteger(d.n) || d.status !== "done" || !OUTCOME_LABEL[d.outcome]) return false;
-  if (d.n !== LAST_LOGGED_N + 1 || FLIGHTS.some((f) => f.n === d.n)) return false;
-  const lo = heroLiftoffMs(road, d.n, d, now), t0 = Number.isFinite(lo) ? lo : Date.parse(d.date || "");
-  if (!Number.isFinite(t0) || now - t0 < DONE_GRACE_MS) return false;
+// 1 Dec (Tusk hero review of 5e2d325, Scripto 11:25 UK): the auto-logged card's vehicles, story and hand-picked photo all come
+// from road.json, so a cold first render must not log the flight before road.json has arrived (useRoad starts at null with no
+// cache): that froze "V3 · /" and the placeholder photo into FLIGHTS for good. Until road.json is loaded the top card keeps the
+// flight's result (the loading state); and an auto-logged entry built from an older road (e.g. a cached copy) is rebuilt when a
+// newer road.json arrives. A real FLIGHTS entry (story writer / Bernardo) is never touched.
+const roadLoaded = (road) => !!(road && Array.isArray(road.categories));
+const AUTO_LOGGED_FROM = new WeakMap(); // auto-logged FLIGHTS entry → { road, d, t0 } it was built from
+function autoLoggedEntry(d, road, t0, now) {
   const own = road && Number(road.flight) === d.n ? (road.vehicles || []).map((v) => String(v).toUpperCase()) : [];
   let story = "";
   try { story = (heroMissionLines(road, d.n, d, now) || [])[0] || ""; } catch { story = ""; }
-  FLIGHTS.push({ n: d.n, date: new Date(t0).toISOString(), pad: d.pad || "", block: d.block || "",
+  const f = { n: d.n, date: new Date(t0).toISOString(), pad: d.pad || "", block: d.block || "",
     booster: d.booster || own.find((v) => /^B\d+$/.test(v)) || "", ship: d.ship || own.find((v) => /^S\d+$/.test(v)) || "",
     outcome: d.outcome, headline: resultHeadline(d.n, d.outcome, d.pad), highlights: "", story,
-    photo: loggedPhotoOf(road, d.n), auto_logged: true });
+    photo: loggedPhotoOf(road, d.n), auto_logged: true };
+  AUTO_LOGGED_FROM.set(f, { road, d, t0 });
+  return f;
+}
+function refreshAutoLogged(road, now = nowMs()) {
+  if (!roadLoaded(road)) return;
+  FLIGHTS.forEach((f, i) => { const src = f && f.auto_logged && AUTO_LOGGED_FROM.get(f);
+    if (src && src.road !== road) FLIGHTS[i] = autoLoggedEntry(src.d, road, src.t0, now); });
+}
+function logFlightFromResult(d, road, now = nowMs()) {
+  if (!d || d.placeholder || !Number.isInteger(d.n) || d.status !== "done" || !OUTCOME_LABEL[d.outcome]) return false;
+  if (d.n !== LAST_LOGGED_N + 1 || FLIGHTS.some((f) => f.n === d.n)) return false;
+  if (!roadLoaded(road)) return false; // cold first render: wait for road.json (vehicles, story, picked photo)
+  const lo = heroLiftoffMs(road, d.n, d, now), t0 = Number.isFinite(lo) ? lo : Date.parse(d.date || "");
+  if (!Number.isFinite(t0) || now - t0 < DONE_GRACE_MS) return false;
+  FLIGHTS.push(autoLoggedEntry(d, road, t0, now));
   LAST_LOGGED_N = d.n;
   return true;
 }
@@ -1868,7 +1887,7 @@ function FlightCard({ f, open, onTap, onPhotoTap, register, road, listIndex = 0 
           </div>
           <div className="date">{ukStamp(f.date, false, true)}</div>
           <div className="sub">{f.pad}, {siteLabel(f)}</div>
-          <div className="sub">{f.block} · {f.booster} / {f.ship}</div>
+          <div className="sub">{f.block}{f.booster || f.ship ? <> · {f.booster || "TBC"} / {f.ship || "TBC"}</> : null}</div>{/* 1 Dec: never "V3 · /" */}
         </div>
         <svg className="chev" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
           <path d="M3 5.5l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
