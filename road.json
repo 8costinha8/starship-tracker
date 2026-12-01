@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "1 Dec",
-  "updatedAt": "2026-12-01T06:00:59.219Z",
+  "updatedAt": "2026-12-01T15:45:47.303Z",
   "categories": [
     {
       "id": "cryo",
@@ -2664,6 +2664,13 @@
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
             "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
+            "tier": 1,
+            "band": 1
+          },
+          {
+            "handle": "NSF",
+            "outlet": "NSF",
+            "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
             "tier": 1,
             "band": 1
           },
