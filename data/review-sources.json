@@ -2043,7 +2043,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T07:15:48.610Z",
       "flight": 16
+    },
+    {
+      "id": "2127674068723741064",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127674068723741064",
+      "published_utc": "2026-12-01T08:00:02.000Z",
+      "text": "Megabay 1 update 1. Booster 24 is sitting in the center stand after its cryo campaign and Booster 23 on the left with a tarp for painting the aft section. 2. Booster 25's LOX tank in the front left turn table which was completed before Thanksgiving. 3. Booster 25's CH4 tank. It is hard to tell if it got the final barrel section for it, but seeing as the LOX landing tank stand isn't close by for the final joining of the two tanks, you could assume they are still waiting on the F3:4.",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T08:01:00.190Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-01T07:15:48.610Z"
+  "updated_at": "2026-12-01T08:01:00.190Z"
 }
