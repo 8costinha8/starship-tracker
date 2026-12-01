@@ -2032,7 +2032,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T01:45:47.099Z",
       "flight": 16
+    },
+    {
+      "id": "2127661923651223640",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127661923651223640",
+      "published_utc": "2026-12-01T07:11:47.000Z",
+      "text": "We had another successful flyover today. Patreon members get to listen to a replay of the Show and Tell stream covering todays images.",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T07:15:48.610Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-01T01:45:47.099Z"
+  "updated_at": "2026-12-01T07:15:48.610Z"
 }
