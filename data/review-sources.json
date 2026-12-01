@@ -2109,7 +2109,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T16:01:31.350Z",
       "flight": 16
+    },
+    {
+      "id": "2127840154819711300",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127840154819711300",
+      "published_utc": "2026-12-01T19:00:00.000Z",
+      "text": "Pad 1 OLM and flame diverter at Sanchez",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T19:00:58.817Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-01T16:01:31.350Z"
+  "updated_at": "2026-12-01T19:00:58.817Z"
 }
