@@ -297,7 +297,7 @@ function liveDeps() {
     async saveState(st) { await stateRef.set(st); },
     ll2Store: require("./ll2-cache.js").firestoreStore(db.collection("app-state").doc("ll2-cache")), // PREVIEW p19 shared LL2 cache + cap
     ll2FetchOnce: makeFetchJson({ tries: 1 }), // one network attempt per counted call (the cap counts every call)
-    async stampRun(iso) { await stateRef.set({ checkedAt: iso }, { merge: true }); }, // a run that skipped (LL2 down / no numbered flight) still counts as a run for the dead-man's switch
+    async stampRun(iso) { await stateRef.set({ checkedAt: iso, lastRunAt: iso }, { merge: true }); }, // a run that passed the cadence gate counts as a run for the dead-man's switch and the 15-min gate (merge: only these two fields change)
     writeNextLaunch: (snap, needsWrite) => { const f = path.join(__dirname, "..", "data", "next-launch.json"); let prev = null; try { prev = JSON.parse(fs.readFileSync(f, "utf8")); } catch {}
       if (needsWrite(prev, snap, Date.parse(snap.updatedAt))) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(snap, null, 2) + "\n"); } },
     writeHandoff: (h) => fs.writeFileSync(path.join(process.env.RUNNER_TEMP || require("os").tmpdir(), "starship-next-flight.json"), JSON.stringify(h)),
@@ -351,6 +351,12 @@ async function run(deps) {
     if (!tick.run) { console.log(`Cadence: ${tick.reason} — no Launch Library or xAI call this tick.`); return { notification: null, skipped: true, cadence: tick.cadence, reason: tick.reason }; }
     console.log(`Cadence: ${tick.reason}.`);
   }
+  // Every run that proceeds past the cadence gate records lastRunAt (and checkedAt) once, on the existing stampRun write.
+  // Early returns (no numbered flight, Launch Library down, 429 / backoff / error-cache) must not skip this, or the
+  // 15-min gate keeps seeing "no previous run recorded" and the checker runs on every off-window tick. Merge only:
+  // no other saved-state field is touched. No extra git commit (stampRun is a Firestore merge, not a repo write).
+  const ranAt = new Date(now()).toISOString();
+  if (deps.stampRun) { try { await deps.stampRun(ranAt); } catch {} }
   // 1. Get the real, current next-flight data (same source app.js uses)
   // PREVIEW p19: through the shared Launch Library cache + cap (scripts/ll2-cache.js) when deps.ll2Store is given (live runs).
   // 5-min window: pacing (p21 — fresh by default, reuse the previous tick's reading only when ≥ 7 calls this hour (p22), never twice in
@@ -372,8 +378,7 @@ async function run(deps) {
     json = await ll2Get(LL2_ENDPOINT);
   } catch (err) {
     if (deps.health) { try { deps.health.noteSource("ll2", false, err); } catch {} }
-    // the run DID happen: stamp it so the next run does not count an LL2 outage as missed runs
-    if (deps.stampRun) { try { await deps.stampRun(new Date(now()).toISOString()); } catch {} }
+    // lastRunAt / checkedAt already stamped when this run passed the cadence gate
     console.log("Launch data unavailable right now — skipping this run, will retry in 15 min.");
     console.log(`::warning::Watchdog: Launch Library unavailable (${String(err && err.message || "").slice(0, 80)}) — flight checker skipped this run`); // visible on the run page, not silent
     return { notification: null };
@@ -382,7 +387,7 @@ async function run(deps) {
   const pick = nextFlight.pickNext(json.results);
   const launch = pick.launch;
   if (!launch) {
-    if (deps.stampRun) { try { await deps.stampRun(new Date(now()).toISOString()); } catch {} }
+    // lastRunAt / checkedAt already stamped when this run passed the cadence gate. Other saved-state fields stay untouched.
     // Pipeline fix 1: never track an unnumbered mission (HLS demo, Superbird…) as "the next flight". No push, saved state untouched.
     console.log(`No numbered next flight (${pick.reason}) — no date or status push this run.`);
     console.log(`::warning::Watchdog: LL2 has no numbered Starship flight (${pick.reason}) — flight checker made no date push`);
@@ -412,8 +417,8 @@ async function run(deps) {
   const prev = prev0; // loaded once at the top (cadence gate)
   // Batch 1 / P2: dead-man's switch (retrospective). Stamp this run in the checker's own state; if the previous run was long ago, record the missed runs.
   const gap = require("./deadman.js").gapInfo(prev && prev.checkedAt, now());
-  current.checkedAt = new Date(now()).toISOString();
-  current.lastRunAt = current.checkedAt; // PREVIEW p18: only runs that proceed reach here (cadence gate)
+  current.checkedAt = ranAt;
+  current.lastRunAt = ranAt; // already stamped at the start of this run (cadence gate); kept on the full save too
   if (gap.missed > 0) {
     console.log(`::warning::Dead-man: ${gap.missed} scheduled checker run(s) missed (last run ${gap.gapMin} min ago, expected every 15)`);
     if (deps.health) { try { deps.health.noteGap(gap); } catch {} }

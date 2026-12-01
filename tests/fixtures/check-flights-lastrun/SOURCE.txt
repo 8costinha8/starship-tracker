@@ -1,0 +1,12 @@
+Frozen Launch Library list fixtures for tests/test-check-flights-lastrun.js.
+Copied from the repo's fixtures/ — no live API call.
+
+ll2-unnumbered-hls-on-top.json
+  = fixtures/ll2-upcoming-2026-11-21-hls-on-top.json
+  Real upcoming list captured 21 Nov 2026, 17:25 UK.
+  Order: SpaceX HLS LEO Demo, Superbird-9, Starlab (no numbered Starship flight).
+  Same order Scripto reported on live LL2 (HLS LEO Demo first) for this lastRunAt bug.
+
+ll2-numbered-flight16.json
+  = fixtures/ll2-upcoming-fake-flight16-exact.json
+  Synthetic: Flight 16 listed first, Go, exact time. Used to show the numbered path is unchanged.

@@ -104,6 +104,7 @@
   "scripts/test-mission-alert-commit.js",
   "tests/test-checker-cadence.js",
   "tests/test-checker-cadence-proto.js",
+  "tests/test-check-flights-lastrun.js",
   "tests/test-check-road-gate.js",
   "tests/test-ll2-cap.js",
   "tests/test-ll2-cache-txn.js",
