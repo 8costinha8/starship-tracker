@@ -382,6 +382,9 @@ async function run(deps) {
     console.log("Launch data unavailable right now — skipping this run, will retry in 15 min.");
     console.log(`::warning::Watchdog: Launch Library unavailable (${String(err && err.message || "").slice(0, 80)}) — flight checker skipped this run`); // visible on the run page, not silent
     return { notification: null };
+  } finally {
+    // Read-only peek of app-state/ll2-cache, at most once per run, after this run's LC.get. Never throws or blocks.
+    if (deps.ll2Store) { try { await require("./ll2-cache-peek.js").logPeek(deps.ll2Store, { now, log: console.log }); } catch {} }
   }
   if (deps.health && !capStale) { try { deps.health.noteSource("ll2", true); } catch {} }
   const pick = nextFlight.pickNext(json.results);

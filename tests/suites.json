@@ -108,6 +108,7 @@
   "tests/test-check-road-gate.js",
   "tests/test-ll2-cap.js",
   "tests/test-ll2-cache-txn.js",
+  "tests/test-ll2-cache-observe.js",
   "tests/test-ll2-cap-run-continues.js",
   "tests/test-ll2-pacing-26h.js",
   "tests/test-ma-live-veto.js",
