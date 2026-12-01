@@ -4,7 +4,7 @@
    APP_DIR=<app root>  — point at base main to show the new checks fail. */
 process.env.PUSH_TIERS = "0"; process.env.PUSH_SHADOW = "0"; delete process.env.CHECKER_FORCE; delete process.env.CI;
 for (const k of Object.keys(process.env)) if (/XAI|ANTHROPIC|X_BEARER|FIREBASE|GITHUB_TOKEN|GH_TOKEN|API_KEY|SECRET|FCM/i.test(k)) delete process.env[k];
-const path = require("path");
+const fs = require("fs"), path = require("path");
 const APP = path.resolve(process.env.APP_DIR || path.join(__dirname, ".."));
 const Module = require("module"), origLoad = Module._load;
 let blocked = 0;
@@ -133,16 +133,84 @@ function watch(inner) {
       `hit (error) log: ${JSON.stringify(a.lines)}`);
   }
 
-  // ── fail-open: Firestore transaction throws; the call still goes ahead and logs ─
+  // ── fail-open: Firestore transaction throws (token from code, never message text) ─
   {
-    const db = { runTransaction: async () => { throw new Error("UNAVAILABLE"); } };
+    const err = new Error("Could not load credentials from /run/secrets/firebase.json"); err.code = "unavailable";
+    const db = { runTransaction: async () => { throw err; } };
     const ref = { get: async () => ({ exists: false, data: () => null }), set: async () => { throw new Error("should not write"); }, firestore: db };
     const store = LC.firestoreStore(ref, db);
     let net = 0;
     const a = await callGet({ store, fetchJson: async () => { net++; return { results: [launch] }; }, now: () => T0 });
-    check(!a.err && a.res && a.res.source === "network" && net === 1, `fail-open: no crash, Launch Library data still returned (${a.err || (a.res && a.res.source)})`);
-    check(a.lines.length === 1 && a.lines[0] === "ll2-cache: fail-open(UNAVAILABLE) — calls this hour 1/10, reading age 0s, written no",
-      `fail-open log: ${JSON.stringify(a.lines)}`);
+    check(!a.err && a.res && a.res.source === "network" && net === 1, `fail-open txn: no crash, Launch Library data still returned (${a.err || (a.res && a.res.source)})`);
+    check(a.lines.length === 1 && a.lines[0] === "ll2-cache: fail-open(unavailable) — calls this hour 1/10, reading age 0s, written no",
+      `fail-open txn log: ${JSON.stringify(a.lines)}`);
+  }
+
+  // ── allowlist tokens from code/name only; message text never appears in the log ─
+  console.log("\n── fail-open allowlist + no leaks");
+  {
+    const TOKENS = (LC.FAIL_OPEN_TOKENS || []).slice();
+    check(Array.isArray(TOKENS) && TOKENS.join(",") === "timeout,network,permission,auth,quota,aborted,unavailable,not-found,invalid,unknown",
+      `FAIL_OPEN_TOKENS allowlist (${TOKENS.join(",")})`);
+    const byCode = [
+      [{ code: "ETIMEDOUT" }, "timeout"],
+      [{ code: "ECONNRESET" }, "network"],
+      [{ code: "EACCES" }, "permission"],
+      [{ code: "unauthenticated" }, "auth"],
+      [{ code: "resource-exhausted" }, "quota"],
+      [{ code: "aborted" }, "aborted"],
+      [{ code: "unavailable" }, "unavailable"],
+      [{ code: "not-found" }, "not-found"],
+      [{ code: "invalid-argument" }, "invalid"],
+      [{ name: "TimeoutError" }, "timeout"],
+    ];
+    for (const [props, tok] of byCode) {
+      const db = { runTransaction: async () => { throw Object.assign(new Error("leak me /run/secrets/x Bearer y key=z"), props); } };
+      const store = LC.firestoreStore({ get: async () => ({ exists: false, data: () => null }), set: async () => {}, firestore: db }, db);
+      const a = await callGet({ store, fetchJson: async () => ({ results: [launch] }), now: () => T0 });
+      check(a.lines.length === 1 && a.lines[0] === `ll2-cache: fail-open(${tok}) — calls this hour 1/10, reading age 0s, written no` && !/=/.test(a.lines[0]),
+        `token from ${JSON.stringify(props)} → fail-open(${tok}) (${JSON.stringify(a.lines)})`);
+    }
+    const LEAKS = [
+      "Could not load credentials from /run/secrets/firebase.json",
+      "GOOGLE_APPLICATION_CREDENTIALS=/run/secrets/sa.json",
+      "Authorization: Bearer X",
+      "?key=X",
+    ];
+    for (const msg of LEAKS) {
+      const db = { runTransaction: async () => { throw new Error(msg); } };
+      const store = LC.firestoreStore({ get: async () => ({ exists: false, data: () => null }), set: async () => {}, firestore: db }, db);
+      const a = await callGet({ store, fetchJson: async () => ({ results: [launch] }), now: () => T0 });
+      const text = a.logs.join("\n");
+      const leaked = LEAKS.some((s) => text.includes(s)) || /\/run\/secrets/.test(text) || /Bearer/.test(text) || /key=/.test(text) || /=/.test(text);
+      check(a.lines.length === 1 && a.lines[0] === "ll2-cache: fail-open(unknown) — calls this hour 1/10, reading age 0s, written no" && !leaked,
+        `message-only leak not logged (${JSON.stringify(msg)} → ${JSON.stringify(a.lines)})`);
+    }
+  }
+
+  // ── throwing load(), throwing save(), missing store: get() continues, one fail-open line ─
+  console.log("\n── fail-open: load / save / missing store");
+  {
+    let net = 0;
+    const loadStore = { load: async () => { throw Object.assign(new Error("EACCES /home/runner/secrets/firebase.json"), { code: "EACCES" }); }, save: async () => { throw new Error("save should not be required for the decision"); } };
+    const a = await callGet({ store: loadStore, fetchJson: async () => { net++; return { results: [launch] }; }, now: () => T0 });
+    check(!a.err && a.res && a.res.source === "network" && net === 1, `throwing load(): continues on the network path (err=${a.err && a.err.message})`);
+    check(a.lines.length === 1 && a.lines[0] === "ll2-cache: fail-open(permission) — calls this hour 1/10, reading age 0s, written no" && !/secrets|EACCES \//.test(a.logs.join("\n")),
+      `throwing load() log: ${JSON.stringify(a.lines)}`);
+
+    net = 0;
+    const mem = { calls: [], entries: {}, backoffUntil: null };
+    const saveStore = { load: async () => JSON.parse(JSON.stringify(mem)), save: async () => { throw Object.assign(new Error("EACCES /home/runner/secrets/firebase.json"), { code: "EACCES" }); } };
+    const b = await callGet({ store: saveStore, fetchJson: async () => { net++; return { results: [launch] }; }, now: () => T0 });
+    check(!b.err && b.res && b.res.source === "network" && net === 1, "throwing save(): continues on the network path, data returned");
+    check(b.lines.length === 1 && b.lines[0] === "ll2-cache: fail-open(permission) — calls this hour 1/10, reading age 0s, written no" && !/secrets/.test(b.logs.join("\n")),
+      `throwing save() log: ${JSON.stringify(b.lines)}`);
+
+    net = 0;
+    const c = await callGet({ store: null, fetchJson: async () => { net++; return { results: [launch] }; }, now: () => T0 });
+    check(!c.err && c.res && c.res.source === "network" && net === 1, "missing store on LC.get(): continues on the network path");
+    check(c.lines.length === 1 && c.lines[0] === "ll2-cache: fail-open(invalid) — calls this hour 0/10, reading age 0s, written no",
+      `missing store log: ${JSON.stringify(c.lines)}`);
   }
 
   // ── exactly one ll2-cache: line per LC.get ────────────────────────
@@ -213,6 +281,61 @@ function watch(inner) {
       `check-flights: exactly one ll2-cache line for the one LC.get (${JSON.stringify(cacheLines)})`);
     check(peekLines.length === 1 && /^ll2-cache-peek: calls this hour 1\/10, last write /.test(peekLines[0]),
       `check-flights: exactly one peek line after the get (${JSON.stringify(peekLines)})`);
+  }
+
+  // ── check-flights: missing ll2Store is a deliberate bypass (no line, no peek) ─
+  console.log("\n── check-flights early returns + bypass");
+  {
+    const farPrev = { n: 16, status: "confirmed", raw: "Go", date: iso(T0 + 72 * 3600e3), precision: "SEC", checkedAt: iso(T0 - 20 * M), lastRunAt: iso(T0 - 20 * M) };
+    const cf = async ({ state0, at, results, store, fetchThrow, pushes }) => {
+      const logs = []; const calls = { fetch: 0, push: 0 }; let state = JSON.parse(JSON.stringify(state0));
+      const lg = console.log; console.log = (...a) => logs.push(a.join(" ")); let res;
+      try {
+        res = await CF.run({
+          now: () => at, ll2Store: store,
+          fetchJson: async () => { calls.fetch++; if (fetchThrow) throw fetchThrow; return results; },
+          loadState: async () => JSON.parse(JSON.stringify(state)),
+          saveState: async (s) => { state = s; },
+          stampRun: async (isoT) => { state = { ...state, checkedAt: isoT, lastRunAt: isoT }; },
+          push: async (n) => { calls.push++; (pushes || []).push(n); },
+          readAppJs: () => "const FLIGHTS = [\n];\n", writeAppJs: () => {}, commitAndPush: () => {},
+          writeStory: async () => ({ headline: "x" }), readRoad: () => ({}), flagReview: () => {},
+        });
+      } finally { console.log = lg; }
+      return { res, logs, calls, state, cache: linesOf(logs), peek: logs.filter((l) => /^ll2-cache-peek: /.test(l)) };
+    };
+
+    // missing store: bypass LC.get — no cache line, no peek, fetch still happens
+    const bypass = await cf({ state0: farPrev, at: T0, results: { results: [launch] }, store: undefined });
+    check(bypass.calls.fetch === 1 && !bypass.res.skipped && bypass.cache.length === 0 && bypass.peek.length === 0,
+      `check-flights missing ll2Store: deliberate bypass, no ll2-cache line and no peek (fetch=${bypass.calls.fetch}, cache=${JSON.stringify(bypass.cache)}, peek=${JSON.stringify(bypass.peek)})`);
+
+    // (a) cadence skip, store attached: no ll2-cache line, no peek
+    const skipPrev = { ...farPrev, lastRunAt: iso(T0 - 5 * M), checkedAt: iso(T0 - 5 * M) };
+    const skipped = await cf({ state0: skipPrev, at: T0, results: { results: [launch] }, store: LC.memoryStore() });
+    check(skipped.res && skipped.res.skipped === true && skipped.calls.fetch === 0 && skipped.cache.length === 0 && skipped.peek.length === 0,
+      `early return (a) cadence skip: no ll2-cache line and no peek (skipped=${skipped.res && skipped.res.skipped}, fetch=${skipped.calls.fetch})`);
+
+    // (b) unnumbered HLS-first list: one miss (written yes), one peek, no push
+    const hls = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures", "check-flights-lastrun", "ll2-unnumbered-hls-on-top.json"), "utf8"));
+    const un = await cf({ state0: farPrev, at: T0, results: hls, store: LC.memoryStore() });
+    check(un.res && un.res.unresolved === true && un.calls.fetch === 1 && un.calls.push === 0
+      && un.cache.length === 1 && un.cache[0] === "ll2-cache: miss — calls this hour 1/10, reading age 0s, written yes"
+      && un.peek.length === 1,
+      `early return (b) unnumbered HLS-first: one miss written yes, one peek, no push (cache=${JSON.stringify(un.cache)}, peek=${un.peek.length}, push=${un.calls.push})`);
+
+    // (c) LL2 timeout / error-cache: one line, one peek, run continues, no push
+    const prior = LC.memoryStore({
+      calls: [iso(T0 - 20 * M)],
+      entries: { [LIST]: { at: iso(T0 - 20 * M), json: JSON.stringify({ results: [launch] }) } },
+      backoffUntil: null,
+    });
+    const to = Object.assign(new Error("ETIMEDOUT connecting to ll.thespacedevs.com"), { code: "ETIMEDOUT" });
+    const er = await cf({ state0: farPrev, at: T0, results: { results: [launch] }, store: prior, fetchThrow: to });
+    check(er.res && er.res.notification === null && !er.res.skipped && er.calls.fetch === 1 && er.calls.push === 0
+      && er.cache.length === 1 && er.cache[0] === "ll2-cache: hit — calls this hour 2/10, reading age 1200s, written no"
+      && er.peek.length === 1,
+      `early return (c) LL2 timeout / error-cache: one line, one peek, continues, no push (cache=${JSON.stringify(er.cache)}, peek=${er.peek.length})`);
   }
 
   check(blocked === 0, `offline: no firebase / fcm-send / test-push / send-oneoff (blocked=${blocked})`);

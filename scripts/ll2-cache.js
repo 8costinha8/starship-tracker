@@ -24,13 +24,36 @@ const tidy = (s, now) => { s = s && typeof s === "object" ? s : blank(); s.calls
 // Every store has update(fn): an atomic read-modify-write. fn(raw) → { write: <state>|null, result } and must be pure (a
 // transaction may run it more than once). p19b (Scripto 18:24 UK): Firestore does it inside runTransaction, so two writers
 // can't both take the last slot or drop each other's call timestamps. Memory / file stores: plain load → fn → save (as before).
-const safeReason = (err) => String(err && (err.message || err))
-  .replace(/-----BEGIN[\s\S]+?-----END[^-]+-----/g, "[redacted]")
-  .replace(/(credential|secret|token|api[_-]?key|private[_-]?key|FIREBASE_SERVICE_ACCOUNT)[=: ]\S+/gi, "$1=[redacted]")
-  .replace(/[()]/g, "")
-  .slice(0, 80);
+// fail-open reasons: ALLOWLIST only, from error code / name / numeric status — NEVER message text,
+// paths, bearer values, query values or env var values.
+const FAIL_OPEN_TOKENS = Object.freeze(["timeout", "network", "permission", "auth", "quota", "aborted", "unavailable", "not-found", "invalid", "unknown"]);
+function failOpenToken(err) {
+  if (err == null) return "unknown";
+  if (typeof err === "string") return FAIL_OPEN_TOKENS.includes(err) ? err : "unknown";
+  const code = String(err.code != null ? err.code : "").toLowerCase();
+  const name = String(err.name != null ? err.name : "").toLowerCase();
+  const statusN = Number(err.status != null ? err.status : err.statusCode);
+  const s = `${code} ${name}`;
+  if (statusN === 401) return "auth";
+  if (statusN === 403) return "permission";
+  if (statusN === 404) return "not-found";
+  if (statusN === 408 || statusN === 504) return "timeout";
+  if (statusN === 429) return "quota";
+  if (statusN === 503) return "unavailable";
+  if (/deadline|timeout|etimedout/.test(s)) return "timeout";
+  if (/unauth|unauthorized/.test(s)) return "auth";
+  if (/permission|eacces|eperm|forbidden/.test(s)) return "permission";
+  if (/\bauth\b/.test(s)) return "auth";
+  if (/resource-exhausted|resource_exhausted|quota/.test(s)) return "quota";
+  if (/aborted|econnaborted|cancelled|canceled/.test(s)) return "aborted";
+  if (/econnrefused|econnreset|enotfound|enetunreach|enetdown|ehostunreach|eai_again|\bnetwork\b/.test(s)) return "network";
+  if (/unavailable/.test(s)) return "unavailable";
+  if (/not-found|not_found|enoent|notfound/.test(s)) return "not-found";
+  if (/invalid|einval/.test(s)) return "invalid";
+  return "unknown";
+}
 const outcomeOf = (kind, failOpen) => {
-  if (failOpen) return `fail-open(${safeReason(failOpen) || "store"})`;
+  if (failOpen) return `fail-open(${failOpenToken(failOpen)})`;
   return ({ network: "miss", "fresh-cache": "fresh", "paced-cache": "reuse", "cap-cache": "cap-full",
     "backoff-cache": "hit", "429-cache": "hit", "error-cache": "hit" })[kind] || String(kind || "miss");
 };
@@ -39,20 +62,34 @@ function logGet(log, { kind, failOpen, n, ageMs, written }) {
   const calls = `${Number.isFinite(n) ? n : 0}/${LL2_CAP_PER_HOUR}`;
   log(`ll2-cache: ${outcomeOf(kind, failOpen)} — calls this hour ${calls}, reading age ${age}, written ${written ? "yes" : "no"}`);
 }
-const plainUpdate = (st) => async (fn) => { const { write, result } = fn(await st.load()); if (write) await st.save(write); return result; };
+const plainUpdate = (st) => async (fn) => {
+  let raw;
+  try { raw = await st.load(); }
+  catch (err) {
+    const r = fn(null).result, tok = failOpenToken(err);
+    if (r && typeof r === "object") { r.failOpen = tok; return r; }
+    return { kind: "fail-open", failOpen: tok, e: null, n: 0 };
+  }
+  const { write, result } = fn(raw);
+  if (write) {
+    try { await st.save(write); }
+    catch (err) { if (result && typeof result === "object") result.failOpen = failOpenToken(err); }
+  }
+  return result;
+};
 function memoryStore(init = null) { let v = init ? JSON.parse(JSON.stringify(init)) : null; const st = { load: async () => (v ? JSON.parse(JSON.stringify(v)) : null), save: async (s) => { v = JSON.parse(JSON.stringify(s)); }, peek: () => v }; st.update = plainUpdate(st); return st; }
 function fileStore(p) { const st = { load: async () => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } }, save: async (s) => { try { fs.writeFileSync(p, JSON.stringify(s)); } catch {} } }; st.update = plainUpdate(st); return st; }
 const parseDoc = (d) => { try { return d && d.exists && d.data().state ? JSON.parse(d.data().state) : null; } catch { return null; } };
 function firestoreStore(ref, db = ref && ref.firestore) {
-  const st = { load: async () => { try { return parseDoc(await ref.get()); } catch { return null; } }, save: async (s) => { try { await ref.set({ state: JSON.stringify(s) }); } catch {} } };
+  const st = { load: async () => parseDoc(await ref.get()), save: async (s) => { await ref.set({ state: JSON.stringify(s) }); } };
   const plain = plainUpdate(st);
   st.update = async (fn) => {
     if (!db || typeof db.runTransaction !== "function") return plain(fn);
     try { return await db.runTransaction(async (tx) => { const { write, result } = fn(parseDoc(await tx.get(ref))); if (write) tx.set(ref, { state: JSON.stringify(write) }); return result; }); }
-    catch (err) { // Firestore unavailable → same as before (empty state, nothing saved) but tagged so get() can log fail-open
-      const r = fn(null).result, failOpen = safeReason(err) || "firestore";
-      if (r && typeof r === "object") { r.failOpen = failOpen; return r; }
-      return { kind: "fail-open", failOpen, e: null, n: 0 };
+    catch (err) { // store failed → empty state, nothing saved, tagged so get() logs fail-open(<token>) and continues
+      const r = fn(null).result, tok = failOpenToken(err);
+      if (r && typeof r === "object") { r.failOpen = tok; return r; }
+      return { kind: "fail-open", failOpen: tok, e: null, n: 0 };
     }
   };
   return st;
@@ -69,10 +106,36 @@ function liveStore() {
 const retryMs = (err) => { const v = err && (err.retryAfter != null ? err.retryAfter : null); if (v == null || v === "") return DEFAULT_BACKOFF_MS; const n = Number(v); if (Number.isFinite(n)) return Math.max(0, n * 1000); const d = Date.parse(v); return Number.isFinite(d) ? Math.max(0, d - Date.now()) : DEFAULT_BACKOFF_MS; };
 // → { data, source: "network"|"fresh-cache"|"cap-cache"|"backoff-cache"|"429-cache"|"error-cache", ageMs }
 async function get(url, { store, fetchJson, now = Date.now, maxAgeMs = 0, pace = null, log = () => {} } = {}) {
-  if (!store || typeof fetchJson !== "function") throw new Error("ll2-cache: store and fetchJson are required");
-  const t = now(); const update = updateOf(store);
+  if (typeof fetchJson !== "function") throw new Error("ll2-cache: fetchJson is required");
+  const t = now();
+  // Missing store: fail-open and still use the network path (one line). check-flights deliberately
+  // bypasses LC.get when deps.ll2Store is absent (no line, no peek) — that is a caller choice, not this throw.
+  if (!store) {
+    try {
+      const data = await fetchJson(url);
+      logGet(log, { kind: "network", failOpen: "invalid", n: 0, ageMs: 0, written: false });
+      return { data, source: "network", ageMs: 0 };
+    } catch (err) {
+      logGet(log, { kind: "network", failOpen: "invalid", n: 0, ageMs: 0, written: false });
+      throw err;
+    }
+  }
+  const update = updateOf(store);
   let failOpen = null;
-  const tracked = async (fn) => { const r = await update(fn); if (r && r.failOpen) failOpen = r.failOpen; return r; };
+  const tracked = async (fn) => {
+    try {
+      const r = await update(fn);
+      if (r && r.failOpen) failOpen = r.failOpen;
+      return r;
+    } catch (err) {
+      failOpen = failOpenToken(err);
+      try {
+        const r = fn(null).result;
+        if (r && typeof r === "object") { r.failOpen = failOpen; return r; }
+      } catch {}
+      return { kind: "fail-open", failOpen, e: null, n: 0 };
+    }
+  };
   // one atomic step: read the shared state, check fresh cache / backoff / cap, and record the call timestamp if we take a slot
   const d = await tracked((raw) => {
     const s = tidy(raw, t), e = s.entries[url] || null, nOf = () => s.calls.length;
@@ -123,4 +186,4 @@ async function get(url, { store, fetchJson, now = Date.now, maxAgeMs = 0, pace =
     return done("network", { ageMs: 0, written: false, err });
   }
 }
-module.exports = { LL2_CAP_PER_HOUR, CAP_WINDOW_MS, FRESH_OUTSIDE_MS, PACE_RESERVE_AT, PACE_MAX_AGE_MS, maxAgeForCadence, optsFor, DEFAULT_BACKOFF_MS, get, memoryStore, fileStore, firestoreStore, liveStore };
+module.exports = { LL2_CAP_PER_HOUR, CAP_WINDOW_MS, FRESH_OUTSIDE_MS, PACE_RESERVE_AT, PACE_MAX_AGE_MS, maxAgeForCadence, optsFor, DEFAULT_BACKOFF_MS, FAIL_OPEN_TOKENS, failOpenToken, get, memoryStore, fileStore, firestoreStore, liveStore };

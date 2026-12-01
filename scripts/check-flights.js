@@ -366,7 +366,7 @@ async function run(deps) {
   // run makes no push and saves nothing (same as "Launch Library unavailable").
   const LC = require("./ll2-cache.js");
   const ll2Get = async (url) => {
-    if (!deps.ll2Store) return deps.fetchJson(url);
+    if (!deps.ll2Store) return deps.fetchJson(url); // deliberate bypass: no LC.get, so no ll2-cache line and no peek
     const r = await LC.get(url, { store: deps.ll2Store, fetchJson: deps.ll2FetchOnce || deps.fetchJson, now, ...LC.optsFor(tick.cadence, "check-flights"), log: console.log });
     if (url === LL2_ENDPOINT) ll2Source = r.source;
     if (r.source === "cap-cache") { capStale = true; console.log(`Launch Library cap reached (${LC.LL2_CAP_PER_HOUR}/h) — last good reading (${Math.round(r.ageMs / 1000)} s old); no status / date decisions this tick.`); }
