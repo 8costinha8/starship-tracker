@@ -2120,7 +2120,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T19:00:58.817Z",
       "flight": 16
+    },
+    {
+      "id": "2127885451667366208",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127885451667366208",
+      "published_utc": "2026-12-01T22:00:00.000Z",
+      "text": "Wen static fire?",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T22:00:51.071Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-01T19:00:58.817Z"
+  "updated_at": "2026-12-01T22:00:51.071Z"
 }
