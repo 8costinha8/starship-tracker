@@ -51,6 +51,8 @@ function pointsElsewhere(text, ctx = {}) {
   return !ctx.live && PAST_OUTCOME.test(text) && !FUTURE.test(text);
 }
 function vehicleOf(text, vehicles = [], ctx = {}) {
+  const flight = TA.flightVehiclesIn(text);
+  if (flight.length) return flight[0]; // an undotted flight vehicle wins over a test tank in the same text
   const ta = TA.firstTestArticle(text);
   if (ta) return ta.key; // S43.1 / Ship 43.1 / B18.1 — never the flight vehicle S43 / B18
   const m = String(text).match(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))(?!\.\d)\b/i);
@@ -192,7 +194,8 @@ function classify(n, ctx0 = {}) {
   if (type === "livestream" && Number.isInteger(ctx0.flight) && vehicle === "starship") vehicle = `F${ctx0.flight}`;
   // Test articles are never a flight-vehicle milestone (a test-tank cryo is not Ship 43 cryo_complete).
   let feedOnly = false;
-  if (TA.isTestArticleKey(vehicle) || TA.firstTestArticle(t)) {
+  // Never demote a real milestone when the text also names an undotted flight vehicle.
+  if ((TA.isTestArticleKey(vehicle) || TA.firstTestArticle(t)) && !TA.flightVehiclesIn(t).length) {
     if (milestone) { milestone = false; type = TA.isTestArticleFeedOnly(t, vehicle) ? ( /cryo/i.test(t) ? "cryo_progress" : "other") : (minorType(t) || "other"); }
     feedOnly = TA.isTestArticleFeedOnly(t, vehicle) || TA.isTestArticleKey(vehicle);
   }
@@ -242,7 +245,8 @@ function decide(n, history, { now = Date.now(), vehicles = [], big = false, flig
     const prev = sent.map((r) => classify(r, { vehicles })).filter((c) => c.type === "launch_date" && c.target).pop();
     if (prev && prev.target === cls.target && !(cls.confirmed && !prev.confirmed)) return { push: false, reason: `launch date ${cls.target} already pushed — not a new event`, cls };
   }
-  if (cls.feedOnly || (TA.isTestArticleKey(cls.vehicle) && TA.isTestArticleFeedOnly(`${n.title || ""} ${n.body || ""}`, cls.vehicle))) {
+  const tAll = `${n.title || ""} ${n.body || ""}`;
+  if ((cls.feedOnly || (TA.isTestArticleKey(cls.vehicle) && TA.isTestArticleFeedOnly(tAll, cls.vehicle))) && !TA.flightVehiclesIn(tAll).length) {
     return { push: false, reason: `minor ${cls.type} — test article (feed only)`, cls };
   }
   if (cls.milestone) return { push: true, reason: `milestone ${cls.type}`, cls };

@@ -1,8 +1,14 @@
 /* A flight's category summaries (latest / log_latest) come only from that flight's own vehicles.
    1 Nov: an untagged "Ship 43 back at Megabay 2." (Flight 16 hardware) became Flight 15's Pad summary.
    inScope(road, entry) → true when the entry may set a summary of road.flight. Pure, no network. */
+const TA = require("./test-article.js");
 const VEH = /\b(?:Booster\s*|B)(\d{1,3})(?!\.\d)\b|\b(?:Ship\s*|S)(\d{1,3})(?!\.\d)\b/gi;
-function named(t) { const out = new Set(); String(t || "").replace(VEH, (_, b, s) => { out.add(b ? "B" + b : "S" + s); return _; }); return [...out]; }
+function named(t) {
+  const out = new Set();
+  String(t || "").replace(VEH, (_, b, s) => { out.add(b ? "B" + b : "S" + s); return _; });
+  for (const d of TA.testArticlesIn(t)) out.add(d.key); // a test tank is a foreign vehicle vs the flight's S43 / B18
+  return [...out];
+}
 function hwKey(hw) { const m = String(hw || "").match(/^\s*(?:Booster\s*|B)(\d+)(?!\.\d)|^\s*(?:Ship\s*|S)(\d+)(?!\.\d)/i); return m ? (m[1] ? "B" + m[1] : "S" + m[2]) : null; }
 function inScope(road, entry) {
   if (!entry) return false;

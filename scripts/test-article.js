@@ -1,14 +1,17 @@
 /* Dotted Starship designators (S43.1, B18.1, Ship 43.1, …) are test articles,
    not flight vehicles. Shared by the news/push classifier and check-road scope.
+   Only an S/Ship/B/Booster prefix counts — a bare "13.30" / "99.9%" is not a tank.
    Pure, no network. */
 "use strict";
 
-// Units that make a bare "43.1" a measurement, not a designator.
-const UNIT_AFTER = /^(?:km|m|cm|mm|mi|miles?|kg|t|tonnes?|lb|lbs|%|percent|hours?|hrs?|h|min(?:utes?)?|sec(?:onds?)?|s|days?|ft|in|meters?|metres?|kph|mph)\b/i;
-// "Flight 12.5", "version 43.1", "Block 3.1" are not vehicle designators.
+// Units after a dotted number (used if a prefixed designator is glued to a unit).
+// (?![A-Za-z]) not \b: "%" / " UTC" are non-word, so a trailing \b would miss them.
+const UNIT_AFTER = /^(?:km|m|cm|mm|mi|miles?|kg|t|tonnes?|tons?|lb|lbs|%|percent|hours?|hrs?|h|min(?:utes?)?|sec(?:onds?)?|s|days?|ft|in|meters?|metres?|kph|mph|utc)(?![A-Za-z])/i;
+// "Flight 12.5", "version 43.1", "Block 3.1" are not vehicle designators (defence in depth).
 const FLIGHT_BEFORE = /(?:flight|version|ver\.?|v|block|chapter|episode|rev(?:ision)?)\s*$/i;
 
-const DOTTED_RE = /\b(?:(Ship|Booster|S|B)\s*)?(\d{2,3})\.(\d+)\b/gi;
+// Prefix is required: "Ship 43.1" / "S43.1" / "Booster 18.1" / "B18.1". No bare \d{2,3}.\d+.
+const DOTTED_RE = /\b(?:(Ship|Booster)\s+|(S|B))(\d{2,3})\.(\d+)(?![A-Za-z])/gi;
 
 function isUnitish(text, end) {
   return UNIT_AFTER.test(String(text).slice(end).trimStart());
@@ -18,17 +21,18 @@ function isFlightish(text, start) {
 }
 
 // Early-return parser for one dotted token at `m` (a match on DOTTED_RE).
-// Returns null when the match is a flight/version decimal or a measurement.
+// Returns null when the match has no prefix, is a flight/version decimal, or is a measurement.
 function dottedFromMatch(text, m) {
-  if (!m) return null;
+  if (!m) return null; // early: no match
+  const prefix = String(m[1] || m[2] || "").toUpperCase();
+  if (!prefix) return null; // early: bare decimal, not a test article
   if (isFlightish(text, m.index)) return null; // e.g. Flight 12.5
-  if (isUnitish(text, m.index + m[0].length)) return null; // e.g. 43.1 km
-  const prefix = (m[1] || "").toUpperCase();
-  const num = `${m[2]}.${m[3]}`;
+  if (isUnitish(text, m.index + m[0].length)) return null; // e.g. S43.1 km
+  const num = `${m[3]}.${m[4]}`;
   let kind, serial;
   if (prefix === "SHIP" || prefix === "S") { kind = "S"; serial = "S" + num; }
   else if (prefix === "BOOSTER" || prefix === "B") { kind = "B"; serial = "B" + num; }
-  else { kind = "S"; serial = "S" + num; } // bare "43.1" → test tank S43.1 (judgement: ships are the usual test tanks)
+  else return null;
   return { kind, serial, num, key: "TA:" + serial, label: "Test tank " + serial, raw: m[0] };
 }
 
@@ -69,10 +73,11 @@ function flightVehiclesIn(text) {
 
 function vehicleKeyFromText(text) {
   if (text == null || String(text).trim() === "") return null; // early: empty
+  const fv = flightVehiclesIn(text);
+  if (fv.length) return fv[0]; // an undotted flight vehicle wins over a test article in the same text
   const ta = firstTestArticle(text);
   if (ta) return ta.key;
-  const fv = flightVehiclesIn(text);
-  return fv[0] || null;
+  return null;
 }
 
 function displayName(keyOrText) {
@@ -85,13 +90,13 @@ function displayName(keyOrText) {
   return k;
 }
 
-// Rewrite "Ship 43.1" / "S43.1" / "Booster 18.1" / bare "43.1" → "Test tank S43.1".
-// Idempotent if the name is already "Test tank S43.1".
+// Rewrite "Ship 43.1" / "S43.1" / "Booster 18.1" → "Test tank S43.1".
+// Idempotent if the name is already "Test tank S43.1". Bare decimals are left alone.
 function rewriteTestTanks(text) {
   const s = String(text || "");
-  if (!s) return s;
-  return s.replace(DOTTED_RE, (raw, prefix, a, b, idx) => {
-    const d = dottedFromMatch(s, { 0: raw, 1: prefix, 2: a, 3: b, index: idx });
+  if (!s) return s; // early: empty
+  return s.replace(DOTTED_RE, (raw, g1, g2, a, b, idx) => {
+    const d = dottedFromMatch(s, { 0: raw, 1: g1, 2: g2, 3: a, 4: b, index: idx });
     if (!d) return raw;
     const before = s.slice(Math.max(0, idx - 11), idx);
     if (/\btest\s+tank\s+$/i.test(before)) return d.serial; // already labelled
@@ -101,12 +106,13 @@ function rewriteTestTanks(text) {
 
 // Scrap / cutting / cryo (and the Massey's "can crusher") of a test article: feed-only, never a phone push.
 function isTestArticleFeedOnly(text, vehicleKey) {
-  if (!(isTestArticleKey(vehicleKey) || firstTestArticle(text))) return false;
+  if (!(isTestArticleKey(vehicleKey) || firstTestArticle(text))) return false; // early: empty / non-TA
+  if (flightVehiclesIn(text).length) return false; // never demote a real flight vehicle in the same text
   return /\b(scrap\w*|cut(?:s|ting| in half)?|can crusher|cryo)\b/i.test(String(text || ""));
 }
 
 module.exports = {
   testArticlesIn, firstTestArticle, isTestArticleKey, flightVehiclesIn,
   vehicleKeyFromText, displayName, rewriteTestTanks, isTestArticleFeedOnly,
-  dottedFromMatch,
+  dottedFromMatch, DOTTED_RE,
 };
