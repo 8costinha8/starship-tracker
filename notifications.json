@@ -3583,6 +3583,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43.1 was cut in half at Massey's.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx5dfzjs-84283d",
+      "url": "https://x.com/RGVaerialphotos/status/2127918750943121637",
+      "at": "2026-12-02T00:12:19.000Z",
+      "sent_at": "2026-12-02T00:45:37.844Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "S43|other|2 Dec",
+      "guard": "G6 (warn): minor update at 00:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
