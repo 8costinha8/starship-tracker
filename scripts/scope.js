@@ -1,7 +1,8 @@
+const TA = require("./test-article.js");
 /* Scope: a Road card's Earlier updates (and the feed items filed to a box) only hold items for the SAME vehicle and flight.
    vehOf("Booster 23 returned…") → ["B23"]; a vehicle's flight comes from road.vehicles (tracked flight) or from
    cards tagged with that hardware and a flight (e.g. B23 → Flight 16). */
-const vehOf = (t) => { const out = new Set(); for (const m of String(t || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) out.add(((m[1] || m[3])[0]).toUpperCase() + (m[2] || m[4])); return [...out]; };
+const vehOf = (t) => { const out = new Set(TA.testArticlesIn(t).map((d) => d.key)); for (const k of TA.flightVehiclesIn(t)) out.add(k); return [...out]; };
 const hwKey = (s) => String(s || "").toUpperCase().replace(/^SHIP\s*/, "S").replace(/^BOOSTER\s*/, "B").replace(/\s+/g, "");
 function flightOfVehicle(road, v) {
   if ((road.vehicles || []).map(hwKey).includes(v)) return road.flight;

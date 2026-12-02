@@ -154,6 +154,7 @@
   "scripts/test-missioncard.js",
   "scripts/test-netpending.js",
   "scripts/test-news.js",
+  "tests/test-article-designator.js",
   "scripts/test-nextflight.js",
   "scripts/test-nov01b.js",
   "scripts/test-nov01c.js",

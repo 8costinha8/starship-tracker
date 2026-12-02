@@ -12,11 +12,11 @@
   const MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
   const line = (h) => String((h && (h.log_text || h.text)) || "");
   const hwOf = (h) => {
-    const m = String((h.milestone && h.milestone.hardware) || h.hardware || "").match(/^\s*(?:Ship\s*|S)(\d+)|^\s*(?:Booster\s*|B)(\d+)/i);
+    const m = String((h.milestone && h.milestone.hardware) || h.hardware || "").match(/^\s*(?:Ship\s*|S)(\d+)(?!\.\d)|^\s*(?:Booster\s*|B)(\d+)(?!\.\d)/i);
     return m ? (m[1] ? "S" + m[1] : "B" + m[2]) : null;
   };
   // vehicles named in a line ("Booster 22", "B22", "Ship 42", "S42")
-  const named = (t) => { const out = new Set(); String(t).replace(/\b(?:Booster\s*|B)(\d{2})\b|\b(?:Ship\s*|S)(\d{2})\b/gi, (_, b, s) => out.add(b ? "B" + b : "S" + s)); return [...out]; };
+  const named = (t) => { const out = new Set(); String(t).replace(/\b(?:Booster\s*|B)(\d{2})(?!\.\d)\b|\b(?:Ship\s*|S)(\d{2})(?!\.\d)\b/gi, (_, b, s) => out.add(b ? "B" + b : "S" + s)); return [...out]; };
   // day as a sortable number (the source's day, never a clock time); year from "at" when present
   function dayNum(h) {
     const d = String(h.log_date || h.date || "").replace(/^.*[–-]\s*/, "").match(/(\d{1,2}) ([A-Z][a-z]{2})/);

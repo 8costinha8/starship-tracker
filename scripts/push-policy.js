@@ -3,6 +3,7 @@
    - Milestones always push (unless deduped). Everything else is a minor update: silent in-app,
      except after a quiet stretch — if NO push of any kind went out in the last QUIET_WINDOW_HOURS,
      the single most significant minor update pushes (then the window resets, so at most 1 per stretch). */
+const TA = require("./test-article.js");
 const MINOR_QUIET_MS = 6 * 3600e3; // PREVIEW p18 (Bernardo via Cypher, 30 Nov 17:58 UK): minor-update quiet window 6 h (was 24 h)
 const QUIET_WINDOW_HOURS = MINOR_QUIET_MS / 3600e3;
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -50,7 +51,9 @@ function pointsElsewhere(text, ctx = {}) {
   return !ctx.live && PAST_OUTCOME.test(text) && !FUTURE.test(text);
 }
 function vehicleOf(text, vehicles = [], ctx = {}) {
-  const m = String(text).match(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))\b/i);
+  const ta = TA.firstTestArticle(text);
+  if (ta) return ta.key; // S43.1 / Ship 43.1 / B18.1 — never the flight vehicle S43 / B18
+  const m = String(text).match(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))(?!\.\d)\b/i);
   if (m) return m[1] ? `B${m[1]}` : `S${m[2]}`;
   const cur = pointsElsewhere(text, ctx) ? [] : (vehicles || []).map(String);
   const f0 = String(text).match(/\bflight (\d+)\b/i);
@@ -96,7 +99,7 @@ function launchDayType(title, body, { vehicles = [], liftoffAt = null, at = null
 function lossQualifies(t, { vehicles = [], liftoffAt = null, at = null } = {}) {
   const cur = new Set((vehicles || []).map((v) => String(v).toUpperCase()));
   if (!cur.size) return false;
-  const named = [...String(t).matchAll(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))\b/gi)].map((m) => (m[1] ? `B${m[1]}` : `S${m[2]}`));
+  const named = TA.flightVehiclesIn(t); // dotted test articles are not flight vehicles
   if (named.some((v) => !cur.has(v))) return false;
   if (!cur.has(vehicleOf(t, vehicles).toUpperCase())) return false;
   // W1: liftoffAt may be one ISO time or a list (recorded liftoff + liftoff push); the loss counts inside ANY anchor's window
@@ -179,7 +182,7 @@ function classify(n, ctx0 = {}) {
     }
     if (!type && ld) type = ld;
   }
-  const milestone = !!type;
+  let milestone = !!type;
   if (!type) type = minorType(t);
   let vehicle = vehicleOf(t, vehicles, ctx0);
   // PREVIEW (full-app) rehearsal fix: the T-60 "📡 Livestream ready" body names no vehicle or flight, so vehicleOf fell back to
@@ -187,8 +190,14 @@ function classify(n, ctx0 = {}) {
   // pushed because of Flight 15's sent 13 Nov row. Key it on the flight it is for (F16|livestream|<day>) when the caller knows it;
   // a repeat for the SAME flight on the same day is still a duplicate. Generic for every flight.
   if (type === "livestream" && Number.isInteger(ctx0.flight) && vehicle === "starship") vehicle = `F${ctx0.flight}`;
+  // Test articles are never a flight-vehicle milestone (a test-tank cryo is not Ship 43 cryo_complete).
+  let feedOnly = false;
+  if (TA.isTestArticleKey(vehicle) || TA.firstTestArticle(t)) {
+    if (milestone) { milestone = false; type = TA.isTestArticleFeedOnly(t, vehicle) ? ( /cryo/i.test(t) ? "cryo_progress" : "other") : (minorType(t) || "other"); }
+    feedOnly = TA.isTestArticleFeedOnly(t, vehicle) || TA.isTestArticleKey(vehicle);
+  }
   const date = ukDay(n.at || n.sent_at);
-  const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}` };
+  const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}`, feedOnly };
   // PREVIEW p16: a hold is deduped by the checker's own key hold:F<n>:<held T-0> (check-flights state.pushKeys). When the caller passes
   // it (hold_key) it is the policy key too; otherwise (check-road's feed path drops extra fields) the key is per push time, never per
   // UK day, so a second hold at a NEW T-0 on the same day is not mistaken for a duplicate.
@@ -232,6 +241,9 @@ function decide(n, history, { now = Date.now(), vehicles = [], big = false, flig
   if (cls.milestone && cls.type === "launch_date" && cls.target) {
     const prev = sent.map((r) => classify(r, { vehicles })).filter((c) => c.type === "launch_date" && c.target).pop();
     if (prev && prev.target === cls.target && !(cls.confirmed && !prev.confirmed)) return { push: false, reason: `launch date ${cls.target} already pushed — not a new event`, cls };
+  }
+  if (cls.feedOnly || (TA.isTestArticleKey(cls.vehicle) && TA.isTestArticleFeedOnly(`${n.title || ""} ${n.body || ""}`, cls.vehicle))) {
+    return { push: false, reason: `minor ${cls.type} — test article (feed only)`, cls };
   }
   if (cls.milestone) return { push: true, reason: `milestone ${cls.type}`, cls };
   if (big) return { push: true, reason: `big news / correction (skips the ${QUIET_WINDOW_HOURS}h quiet window)`, cls };

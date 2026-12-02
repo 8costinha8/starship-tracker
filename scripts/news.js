@@ -14,6 +14,7 @@
    ───────────────────────────────────────────────────────────── */
 
 const pp = require("./push-policy.js");
+const TA = require("./test-article.js");
 const OUTCOME_EVENTS = new Set(["flight_results", "catch", "launch"]);
 const NEWS_DAILY_CAP = 6;
 const NEWS_MAX_ITEMS = 10;     // items per Grok call
@@ -73,10 +74,11 @@ const FINITE = /\b(?:was|were|is|are|had|has|have|did|does|do|could|would|should
 function finishHeadline(s) {
   let t = String(s || "").replace(/\s+/g, " ").trim();
   if (!t) return { ok: false, reason: "empty", text: "" };
+  t = TA.rewriteTestTanks(t); // Ship 43.1 / S43.1 → "Test tank S43.1"; never "Ship 43.1"
   t = t.replace(/\bpad\s+(\d+[a-z]?)\b/gi, (_, p) => `Pad ${p.toUpperCase()}`)
-       .replace(/\bflight\s+(\d+)\b/gi, (_, n) => `Flight ${n}`)
-       .replace(/\bship\s+(\d+)\b/gi, (_, n) => `Ship ${n}`)
-       .replace(/\bbooster\s+(\d+)\b/gi, (_, n) => `Booster ${n}`);
+       .replace(/\bflight\s+(\d+)(?!\.\d)\b/gi, (_, n) => `Flight ${n}`)
+       .replace(/\bship\s+(\d+)(?!\.\d)\b/gi, (_, n) => `Ship ${n}`)
+       .replace(/\bbooster\s+(\d+)(?!\.\d)\b/gi, (_, n) => `Booster ${n}`);
   // common present-tense news verbs → past (only whole-word; keep hedges like "may")
   t = t.replace(/\bundergoes\b(?=\s+(?!a\b|an\b|the\b))/gi, "completed a").replace(/\bundergoes\b/gi, "completed").replace(/\bundergo\b(?=\s+(?!a\b|an\b|the\b))/gi, "complete a").replace(/\bundergo\b/gi, "complete")
        .replace(/\bcompletes\b/gi, "completed").replace(/\bperforms\b/gi, "performed")
@@ -96,7 +98,7 @@ function grounded(headline, text) {
   const h = String(headline || "").toLowerCase(), t = String(text || "").toLowerCase().replace(/’/g, "'");
   if (!h || h.length > 90) return false;
   for (const n of h.match(/\d+/g) || []) if (!new RegExp(`(^|\\D)${n}(\\D|$)`).test(t)) return false;
-  const words = (h.match(/[a-z][a-z']{3,}/g) || []).filter((w) => !["with", "from", "that", "this", "have", "been", "will", "into", "after", "before", "about", "their", "they", "could", "would", "should", "reportedly", "possibly", "starship", "spacex", "flight", "being", "more", "than", "next", "week"].includes(w));
+  const words = (h.match(/[a-z][a-z']{3,}/g) || []).filter((w) => !["with", "from", "that", "this", "have", "been", "will", "into", "after", "before", "about", "their", "they", "could", "would", "should", "reportedly", "possibly", "starship", "spacex", "flight", "being", "more", "than", "next", "week", "test", "tank"].includes(w));
   if (!words.length) return true;
   const hit = words.filter((w) => t.includes(w.slice(0, Math.max(4, w.length - 3)))).length;
   return hit / words.length >= 0.6;
