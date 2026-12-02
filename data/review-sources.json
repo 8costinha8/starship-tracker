@@ -2153,7 +2153,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-02T00:30:54.998Z",
       "flight": 16
+    },
+    {
+      "id": "2127937684199125459",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127937684199125459",
+      "published_utc": "2026-12-02T01:27:33.000Z",
+      "text": "With a lovely sunset as a backdrop, half of the cut-up S43.1 test tank was lifted out of its cage at Massey's today. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight P.S. Thanks to @RocketRanchTX for the views from our Outpost cam!",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T01:30:56.919Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-02T00:30:54.998Z"
+  "updated_at": "2026-12-02T01:30:56.919Z"
 }
