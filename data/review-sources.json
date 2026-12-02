@@ -2164,7 +2164,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-02T01:30:56.919Z",
       "flight": 16
+    },
+    {
+      "id": "2127975367441072305",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127975367441072305",
+      "published_utc": "2026-12-02T03:57:18.000Z",
+      "text": "@SpaceX crews are working overtime in Florida to get LC-39A's Starship pad ready to receive vehicles. Today saw more chopsticks testing, and a bonus after-dark deluge test. 🎥: https://t.co/MzeTxmvuth | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T04:00:55.793Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-02T01:30:56.919Z"
+  "updated_at": "2026-12-02T04:00:55.793Z"
 }
