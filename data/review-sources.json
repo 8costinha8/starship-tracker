@@ -2186,7 +2186,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-02T17:01:05.683Z",
       "flight": 16
+    },
+    {
+      "id": "2128271903232070117",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128271903232070117",
+      "published_utc": "2026-12-02T23:35:37.000Z",
+      "text": "Starbase Xpanded is live in 30 minutes",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T23:45:45.287Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-02T17:01:05.683Z"
+  "updated_at": "2026-12-02T23:45:45.287Z"
 }
