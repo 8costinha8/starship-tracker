@@ -2142,7 +2142,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-02T00:15:59.810Z",
       "flight": 16
+    },
+    {
+      "id": "2127921122377400787",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127921122377400787",
+      "published_utc": "2026-12-02T00:21:45.000Z",
+      "text": "In other news, a ship transport stand that was sent to Florida earlier this year was moved back to the production site last night.",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T00:30:54.998Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-02T00:15:59.810Z"
+  "updated_at": "2026-12-02T00:30:54.998Z"
 }
