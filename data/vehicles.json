@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26T04:15:27.263Z",
+  "updated": "2026-12-02T01:30:39.263Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -448,7 +448,34 @@
         }
       ],
       "first_seen": "2026-11-23T15:55:29.195Z",
-      "events": []
+      "events": [
+        {
+          "id": "fv-511739b807",
+          "key": "S43|build|Massey's|2 Dec",
+          "vehicle": "S43",
+          "type": "build",
+          "milestone": false,
+          "at": "2026-12-02T01:27:33.000Z",
+          "date": "2 Dec",
+          "text": "half of the cut-up S43.1 test tank was lifted out of its cage at Massey's.",
+          "place": "Massey's",
+          "url": "https://x.com/efraser77/status/2127937684199125459",
+          "src": "@efraser77",
+          "tier": 2,
+          "post_id": "2127937684199125459",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2127937684199125459",
+              "url": "https://x.com/efraser77/status/2127937684199125459",
+              "src": "@efraser77",
+              "at": "2026-12-02T01:27:33.000Z"
+            }
+          ]
+        }
+      ]
     },
     "B25": {
       "id": "B25",
