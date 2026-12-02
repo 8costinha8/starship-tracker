@@ -2131,7 +2131,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T22:00:51.071Z",
       "flight": 16
+    },
+    {
+      "id": "2127918750943121637",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127918750943121637",
+      "published_utc": "2026-12-02T00:12:19.000Z",
+      "text": "Ship 43.1 has been cut in half at Massey's",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T00:15:59.810Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-01T22:00:51.071Z"
+  "updated_at": "2026-12-02T00:15:59.810Z"
 }
