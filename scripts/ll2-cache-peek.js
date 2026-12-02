@@ -7,8 +7,11 @@ const LC = require("./ll2-cache.js");
 
 function summarize(state, now) {
   const t = typeof now === "function" ? now() : now;
-  const s = state && typeof state === "object" ? state : null;
-  const calls = s && Array.isArray(s.calls) ? s.calls.length : 0;
+  // Tidy with the provided timestamp (callers pass get()'s decision time) so a call that was
+  // still inside the hour at decision is not dropped because peek ran a moment later.
+  const copy = state && typeof state === "object" ? { ...state, calls: Array.isArray(state.calls) ? state.calls.slice() : [] } : null;
+  const s = LC.tidy(copy, Number.isFinite(t) ? t : Date.now());
+  const calls = Array.isArray(s.calls) ? s.calls.length : 0;
   const entries = s && s.entries && typeof s.entries === "object" ? s.entries : {};
   let lastWrite = null;
   for (const e of Object.values(entries)) {

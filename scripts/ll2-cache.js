@@ -174,16 +174,16 @@ async function get(url, { store, fetchJson, now = Date.now, maxAgeMs = 0, pace =
   if (d.kind === "cap-cache") return cached("cap-cache", !!(pace && !failOpen));
   try {
     const data = await fetchJson(url);
-    await tracked((raw) => { const s2 = tidy(raw, now()); s2.entries[url] = { at: new Date(t).toISOString(), json: JSON.stringify(data) }; s2.backoffUntil = null; return { write: s2, result: { ok: true } }; });
+    await tracked((raw) => { const s2 = tidy(raw, t); s2.entries[url] = { at: new Date(t).toISOString(), json: JSON.stringify(data) }; s2.backoffUntil = null; return { write: s2, result: { ok: true } }; });
     return done("network", { ageMs: 0, written: !failOpen, ret: { data, source: "network", ageMs: 0 } });
   } catch (err) {
     if (err && err.status === 429) {
       const until = new Date(t + retryMs(err)).toISOString();
-      await tracked((raw) => { const s2 = tidy(raw, now()); s2.backoffUntil = until; s2.last429 = new Date(t).toISOString(); return { write: s2, result: { ok: true } }; });
+      await tracked((raw) => { const s2 = tidy(raw, t); s2.backoffUntil = until; s2.last429 = new Date(t).toISOString(); return { write: s2, result: { ok: true } }; });
       return cached("429-cache", !failOpen);
     }
     if (e) return cached("error-cache", false);
     return done("network", { ageMs: 0, written: false, err });
   }
 }
-module.exports = { LL2_CAP_PER_HOUR, CAP_WINDOW_MS, FRESH_OUTSIDE_MS, PACE_RESERVE_AT, PACE_MAX_AGE_MS, maxAgeForCadence, optsFor, DEFAULT_BACKOFF_MS, FAIL_OPEN_TOKENS, failOpenToken, get, memoryStore, fileStore, firestoreStore, liveStore };
+module.exports = { LL2_CAP_PER_HOUR, CAP_WINDOW_MS, FRESH_OUTSIDE_MS, PACE_RESERVE_AT, PACE_MAX_AGE_MS, maxAgeForCadence, optsFor, DEFAULT_BACKOFF_MS, FAIL_OPEN_TOKENS, failOpenToken, tidy, get, memoryStore, fileStore, firestoreStore, liveStore };

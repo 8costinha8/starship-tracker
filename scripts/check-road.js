@@ -773,7 +773,13 @@ const SOURCES = [
       state.ll2At = Date.now();
       const LL2U = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Starship&limit=5&mode=detailed";
       // PREVIEW p19: shared Launch Library cache + cap (ll2-cache.js) when a store is set (live runs); cap / 429 → cached data
-      const j = LL2_CTX.store ? (await require("./ll2-cache.js").get(LL2U, { store: LL2_CTX.store, fetchJson: (u) => fetchJson(u, { tries: 1 }), now: LL2_CTX.now, maxAgeMs: LL2_CTX.maxAgeMs, pace: LL2_CTX.pace || null, log: (m) => console.log(`• ${m}`) })).data : await fetchJson(LL2U);
+      let j;
+      if (LL2_CTX.store) {
+        const ll2Now = typeof LL2_CTX.now === "function" ? LL2_CTX.now() : Date.now();
+        const ll2Clock = () => ll2Now;
+        j = (await require("./ll2-cache.js").get(LL2U, { store: LL2_CTX.store, fetchJson: (u) => fetchJson(u, { tries: 1 }), now: ll2Clock, maxAgeMs: LL2_CTX.maxAgeMs, pace: LL2_CTX.pace || null, log: (m) => console.log(`• ${m}`) })).data;
+        try { await require("./ll2-cache-peek.js").logPeek(LL2_CTX.store, { now: ll2Clock, log: (m) => console.log(`• ${m}`) }); } catch {}
+      } else j = await fetchJson(LL2U);
       const launch = (j.results || []).find((l) => Number((l.name.match(/Flight\s*(\d+)/i) || [])[1]) === road.flight);
       if (launch && (launch.net || launch.status)) state.ll2Next = { n: road.flight, status: launch.status && launch.status.abbrev, date: launch.net, precision: (launch.net_precision && launch.net_precision.abbrev) || "", at: new Date().toISOString() };
       return ((launch && launch.updates) || []).map((u) => {

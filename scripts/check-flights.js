@@ -365,9 +365,11 @@ async function run(deps) {
   // decisions are skipped (status / date changes, slip confirmation, result story) and the saved LL2 fields stay as they were. A 429 / backoff / error keeps the last good data but this
   // run makes no push and saves nothing (same as "Launch Library unavailable").
   const LC = require("./ll2-cache.js");
+  const ll2Now = now(); // freeze the cap-window clock so get's log and the later peek share the decision timestamp
+  const ll2Clock = () => ll2Now;
   const ll2Get = async (url) => {
     if (!deps.ll2Store) return deps.fetchJson(url); // deliberate bypass: no LC.get, so no ll2-cache line and no peek
-    const r = await LC.get(url, { store: deps.ll2Store, fetchJson: deps.ll2FetchOnce || deps.fetchJson, now, ...LC.optsFor(tick.cadence, "check-flights"), log: console.log });
+    const r = await LC.get(url, { store: deps.ll2Store, fetchJson: deps.ll2FetchOnce || deps.fetchJson, now: ll2Clock, ...LC.optsFor(tick.cadence, "check-flights"), log: console.log });
     if (url === LL2_ENDPOINT) ll2Source = r.source;
     if (r.source === "cap-cache") { capStale = true; console.log(`Launch Library cap reached (${LC.LL2_CAP_PER_HOUR}/h) — last good reading (${Math.round(r.ageMs / 1000)} s old); no status / date decisions this tick.`); }
     if (r.source === "429-cache" || r.source === "backoff-cache" || r.source === "error-cache") { const e = new Error(`Launch Library ${r.source} (last good data kept, no push this run)`); e.ll2Cache = r.source; throw e; }
@@ -384,7 +386,7 @@ async function run(deps) {
     return { notification: null };
   } finally {
     // Read-only peek of app-state/ll2-cache, at most once per run, after this run's LC.get. Never throws or blocks.
-    if (deps.ll2Store) { try { await require("./ll2-cache-peek.js").logPeek(deps.ll2Store, { now, log: console.log }); } catch {} }
+    if (deps.ll2Store) { try { await require("./ll2-cache-peek.js").logPeek(deps.ll2Store, { now: ll2Clock, log: console.log }); } catch {} }
   }
   if (deps.health && !capStale) { try { deps.health.noteSource("ll2", true); } catch {} }
   const pick = nextFlight.pickNext(json.results);
