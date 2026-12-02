@@ -2175,7 +2175,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-02T04:00:55.793Z",
       "flight": 16
+    },
+    {
+      "id": "2128172114549014910",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2128172114549014910",
+      "published_utc": "2026-12-02T16:59:06.000Z",
+      "text": "We invest in the communities around us and we're proud to help support the people of Louisiana as we work together to build something truly extraordinary at Starbase Louisiana",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T17:01:05.683Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-02T04:00:55.793Z"
+  "updated_at": "2026-12-02T17:01:05.683Z"
 }
