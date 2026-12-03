@@ -1,11 +1,11 @@
 {
   "scripts": {
     "check-flights": {
-      "at": "2026-12-03T16:40:24.698Z",
+      "at": "2026-12-03T16:45:23.809Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-03T16:40:24.698Z"
+      "last_ok": "2026-12-03T16:45:23.809Z"
     },
     "check-road": {
       "at": "2026-12-03T16:40:28.646Z",
@@ -15,7 +15,7 @@
       "last_ok": "2026-12-03T16:40:28.646Z"
     }
   },
-  "updated": "2026-12-03T16:40:28.646Z",
+  "updated": "2026-12-03T16:45:23.809Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-11-28T19:00:39.132Z",
     "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\""
   },
-  "committed_at": "2026-12-03T16:40:28.646Z",
+  "committed_at": "2026-12-03T16:45:23.809Z",
   "render_check": {
     "at": "2026-12-03T06:01:07.178Z",
     "status": "failed",
@@ -35,11 +35,11 @@
   },
   "sources": {
     "ll2": {
-      "at": "2026-12-03T16:30:51.664Z",
-      "status": "failed",
-      "error": "Launch Library error-cache (last good data kept, no push this run)",
-      "consecutive_failures": 1,
-      "last_ok": "2026-12-03T16:15:25.052Z"
+      "at": "2026-12-03T16:45:23.809Z",
+      "status": "ok",
+      "error": null,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-03T16:45:23.809Z"
     }
   },
   "missed_runs_24h": 0,
