@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "3 Dec",
-  "updatedAt": "2026-12-03T07:15:28.088Z",
+  "updatedAt": "2026-12-03T09:15:30.675Z",
   "categories": [
     {
       "id": "cryo",
@@ -2687,13 +2687,6 @@
             "band": 1
           },
           {
-            "handle": "SpaceBytes",
-            "outlet": "SpaceBytes",
-            "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "RGVaerialphotos",
             "outlet": "RGVaerialphotos",
             "url": "https://x.com/RGVaerialphotos/status/2113136772989456877",
@@ -3754,12 +3747,29 @@
         "source": "NASASpaceFlight.com",
         "kindEvent": "cryo_complete",
         "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
+          "post_url": "https://x.com/Blobifie/status/2113741703119253806",
+          "post_id": "2113741703119253806",
+          "author": "Blobifie",
+          "type": "photo",
+          "image": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg",
+          "crop": "top",
           "fallback": true
+        },
+        "x_post": {
+          "post_id": "2113741703119253806",
+          "url": "https://x.com/Blobifie/status/2113741703119253806",
+          "created_at": "2026-10-23T21:17:48.000Z",
+          "text": "Ship 43 ihas started its first cryo test! https://t.co/5dBXeKzumr https://t.co/DBwmctZEV2",
+          "author": {
+            "name": "Blobifi",
+            "username": "Blobifie"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg"
+            }
+          ]
         }
       },
       {
