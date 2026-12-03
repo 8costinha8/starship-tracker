@@ -2208,7 +2208,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-03T00:15:41.531Z",
       "flight": 16
+    },
+    {
+      "id": "2128511630166327534",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128511630166327534",
+      "published_utc": "2026-12-03T15:28:13.000Z",
+      "text": "Starship Flight 16: NET December 16 with Booster 23 and Ship 43. Likely to see the booster roll to Pad 2 for a Static Fire test in the coming days. Booster 24 will also be heading to Florida in the coming days.",
+      "tier": "2",
+      "retrieved_at": "2026-12-03T15:30:59.849Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-03T00:15:41.531Z"
+  "updated_at": "2026-12-03T15:30:59.849Z"
 }
