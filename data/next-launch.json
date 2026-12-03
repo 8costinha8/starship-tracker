@@ -1,0 +1,14 @@
+{
+  "n": 16,
+  "net": "2026-12-31T00:00:00Z",
+  "precision": "M",
+  "status": "TBD",
+  "window_start": "2026-12-31T00:00:00Z",
+  "window_end": "2026-12-31T00:00:00Z",
+  "pad": null,
+  "vehicles": [
+    "B23",
+    "S43"
+  ],
+  "updatedAt": "2026-12-03T20:15:22.004Z"
+}
