@@ -104,6 +104,16 @@ function rewriteTestTanks(text) {
   });
 }
 
+// Blank out prefixed dotted designators (S43.1 / Ship 43.1 / B18.1 / Booster 18.1) so a vehicle-name regex
+// that runs on the result can never read a test tank as the flight vehicle S43 / B18 ("S43.1" has a word
+// boundary at the dot, so a plain /\bS(\d{2,3})\b/ matches S43). Everything else is returned unchanged.
+// Use this in every code path that PERSISTS a vehicle id (vehicles.json events, road.json journeys, ...).
+function stripTestArticles(text) {
+  const s = String(text == null ? "" : text);
+  if (!s) return s; // early: empty
+  return s.replace(DOTTED_RE, (raw, g1, g2, a, b, idx) => (dottedFromMatch(s, { 0: raw, 1: g1, 2: g2, 3: a, 4: b, index: idx }) ? " " : raw));
+}
+
 // Scrap / cutting / cryo (and the Massey's "can crusher") of a test article: feed-only, never a phone push.
 function isTestArticleFeedOnly(text, vehicleKey) {
   if (!(isTestArticleKey(vehicleKey) || firstTestArticle(text))) return false; // early: empty / non-TA
@@ -113,6 +123,6 @@ function isTestArticleFeedOnly(text, vehicleKey) {
 
 module.exports = {
   testArticlesIn, firstTestArticle, isTestArticleKey, flightVehiclesIn,
-  vehicleKeyFromText, displayName, rewriteTestTanks, isTestArticleFeedOnly,
+  vehicleKeyFromText, displayName, rewriteTestTanks, isTestArticleFeedOnly, stripTestArticles,
   dottedFromMatch, DOTTED_RE,
 };

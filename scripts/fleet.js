@@ -18,6 +18,7 @@
 const crypto = require("crypto");
 const fs = require("fs"), path = require("path");
 const SRC = require("./sources.js");
+const TA = require("./test-article.js");
 
 const FILE = path.join(__dirname, "..", "data", "vehicles.json");
 const STATES = ["build", "cryo", "engines", "static_fire", "stacked", "rollout", "flight", "caught", "expended", "retired", "scrapped"];
@@ -85,10 +86,12 @@ function pairPlaces(clause, ids) {
 }
 
 // vehicle ids in a piece of text (URLs stripped first)
+// A dotted designator (S43.1, Ship 43.1, B18.1, Booster 18.1) is a TEST ARTICLE, never the flight vehicle S43 / B18:
+// scripts/test-article.js owns that rule (prefix-only, as in 0eb2c87); (?!\.\d) also stops "Starship 43.1" / "Booster 24.5".
 function idsIn(text) {
-  const t = clean(text), out = [];
+  const t = TA.stripTestArticles(clean(text)), out = [];
   const add = (id) => { if (!out.includes(id)) out.push(id); };
-  for (const m of t.matchAll(/\b(?:super heavy\s+)?booster\s*(\d{1,3})\b|\b(?:starship|ship)\s+(\d{2,3})\b|\b([BS])-?(\d{2,3})\b/gi)) {
+  for (const m of t.matchAll(/\b(?:super heavy\s+)?booster\s*(\d{1,3})(?!\.\d)\b|\b(?:starship|ship)\s+(\d{2,3})(?!\.\d)\b|\b([BS])-?(\d{2,3})(?!\.\d)\b/gi)) {
     if (m[1]) add(`B${Number(m[1])}`); else if (m[2]) add(`S${Number(m[2])}`); else if (m[3]) add(`${m[3].toUpperCase()}${Number(m[4])}`);
   }
   return out;
