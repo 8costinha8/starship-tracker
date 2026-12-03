@@ -14,13 +14,14 @@
      - strict vehicle match: a post naming only another vehicle, the other vehicle type, or another flight's hardware → null.
    Pure functions; nothing here sends anything. */
 const fs = require("fs"), path = require("path"), TS = require("./text-split.js");
+const TA = require("./test-article.js"); // dotted designators (S43.1) are test tanks, never S43 — journeys are persisted per vehicle
 const PHRASES = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "phrases.json"), "utf8"));
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const rx = (list) => new RegExp(`(?:^|[^a-z0-9])(?:${list.map((p) => esc(p.toLowerCase())).sort((a, b) => b.length - a.length).join("|")})(?![a-z0-9])`, "i");
 const R = Object.fromEntries(Object.entries(PHRASES).filter(([k, v]) => Array.isArray(v)).map(([k, v]) => [k, rx(v)]));
 const LOCS = Object.entries(PHRASES.locations).map(([name, list]) => [name, list]);
 const HEDGED_DONE = /\b(?:appears?|seems?|looks? like|likely|probably|possibly|apparently|may|might|could|should)\b(?:\s+\w+){0,4}?\s+(?:completed?|finished|done)\b/i;
-const vehOf = (t) => { const o = new Set(); for (const m of String(t || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) o.add(((m[1] || m[3])[0]).toUpperCase() + (m[2] || m[4])); return [...o]; };
+const vehOf = (t) => { const o = new Set(); for (const m of TA.stripTestArticles(t).matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) o.add(((m[1] || m[3])[0]).toUpperCase() + (m[2] || m[4])); return [...o]; };
 const nameOf = (v) => (/^S/.test(v) ? `Ship ${v.slice(1)}` : `Booster ${v.slice(1)}`);
 const LABEL = { cryo: "cryo test", static: "static fire", launch: "launch campaign" };
 const JUST_MS = 4 * 864e5; // a test finished within 4 days is "just finished"

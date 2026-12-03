@@ -150,7 +150,7 @@
 
   function namedVehicles(text) {
     const o = new Set();
-    for (const m of String(text || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) {
+    for (const m of String(text || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))(?!\.\d)\b/gi)) {
       const kind = (m[1] || m[3] || "")[0].toUpperCase();
       const n = m[2] || m[4];
       o.add(kind + n);

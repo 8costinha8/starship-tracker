@@ -9,6 +9,7 @@
    CLI: node scripts/self-check.js [--dry]   (no network except caching pbs.twimg images when not --dry) */
 const fs = require("fs"), path = require("path");
 const TS = require("./text-split.js");
+const TA = require("./test-article.js");
 const ROOT = path.join(__dirname, "..");
 const JUDGE_CAP = 5;
 const MON3 = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -17,7 +18,7 @@ const ukDay = (iso) => { const p = uk(iso); return `${p.d} ${MON3[p.m - 1]}`; };
 // whole UK calendar days between two instants (the day-gap rule used by app.js daysBetween)
 const ukDayNum = (iso) => { const p = uk(iso); return Date.UTC(p.y, p.m - 1, p.d) / 86400000; };
 const daysBetweenUK = (a, b) => ukDayNum(b) - ukDayNum(a);
-const vehOf = (t) => { const out = new Set(); for (const m of String(t || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) out.add(((m[1] || m[3])[0]).toUpperCase() + (m[2] || m[4])); return [...out]; };
+const vehOf = (t) => { const out = new Set(); for (const m of TA.stripTestArticles(t).matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)) out.add(((m[1] || m[3])[0]).toUpperCase() + (m[2] || m[4])); return [...out]; };
 const handleOf = (url) => (String(url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) || [])[1] || null;
 const pid = (url) => (String(url || "").match(/status\/(\d+)/) || [])[1] || null;
 let tierOf = () => 3; try { tierOf = require("./road-pick.js").tierOf || tierOf; } catch {}

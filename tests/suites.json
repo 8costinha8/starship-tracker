@@ -56,6 +56,7 @@
   "scripts/test-push-guards.js",
   "scripts/test-push-policy.js",
   "tests/test-article-designator.js",
+  "tests/test-ta-vehicle-registry.js",
   "scripts/test-push-sync-guards.js",
   "scripts/test-push-sync.js",
   "scripts/test-push-tiers.js",

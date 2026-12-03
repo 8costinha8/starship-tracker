@@ -121,7 +121,7 @@
   }
   const vehOf = (h) => { const hw = String((h && h.hardware) || "").toUpperCase().replace(/^SHIP\s*/, "S").replace(/^BOOSTER\s*/, "B"); return /^[SB]\d+$/.test(hw) ? hw : null; };
   const vehName = (v) => (/^S/.test(v) ? `Ship ${v.slice(1)}` : `Booster ${v.slice(1)}`);
-  const names = (s) => [...String(s || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))\b/gi)].map((x) => ((x[1] || x[3])[0]).toUpperCase() + (x[2] || x[4]));
+  const names = (s) => [...String(s || "").matchAll(/\b(?:(B|S)(\d{2,3})|(Booster|Ship)\s+(\d{2,3}))(?!\.\d)\b/gi)].map((x) => ((x[1] || x[3])[0]).toUpperCase() + (x[2] || x[4]));
   // every post of a vehicle: each history entry's own post, its updates, and news posts naming it (combined posts too)
   function postsOf(road, v) {
     const out = [], urls = new Set();

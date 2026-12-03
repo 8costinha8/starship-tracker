@@ -42,6 +42,7 @@ const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
 const purpose = require("./purpose.js");
+const TA = require("./test-article.js");
 const journey = require("./journey.js");
 const { execSync } = require("child_process");
 const os = require("os");
@@ -617,7 +618,7 @@ function relevantSnippet(text, road, max = 1200) {
 let LAST_TERMS = [];
 const longForm = (v) => { const m = v.match(/^([BS])(\d+)$/); return m ? [v, (m[1] === "B" ? "Booster " : "Ship ") + m[2]] : [v]; };
 function dataVehicles(road) {
-  const found = new Set(), add = (x) => { for (const m of String(x || "").matchAll(/\b([BS])(\d{2})\b|\b(Booster|Ship) (\d{2})\b/g)) found.add((m[1] || m[3][0]).toUpperCase() + (m[2] || m[4])); };
+  const found = new Set(), add = (x) => { for (const m of TA.stripTestArticles(x).matchAll(/\b([BS])(\d{2})\b|\b(Booster|Ship) (\d{2})\b/g)) found.add((m[1] || m[3][0]).toUpperCase() + (m[2] || m[4])); };
   for (const k of Object.keys(road.milestones || {})) add(k);
   for (const k of Object.keys(road.archive || {})) { const a = road.archive[k] || {}; (a.vehicles || []).forEach(add); add(a.summary); }
   for (const f of road.feed_items || []) add(f.title);
@@ -643,7 +644,7 @@ function searchVehicleWords(road, ahead = 2) {
 const setLastTerms = (t) => { LAST_TERMS = Array.isArray(t) ? t.slice() : []; };
 function deriveVehicleWords(road, ahead = 2) {
   const re = /\b(?:(?:Booster\s*|B)(\d{2,3})|(?:Ship\s*|S)(\d{2,3}))\b/gi, seen = { B: new Set(), S: new Set() };
-  const add = (t) => String(t || "").replace(re, (_, b, sh) => { seen[b ? "B" : "S"].add(Number(b || sh)); return _; });
+  const add = (t) => TA.stripTestArticles(t).replace(re, (_, b, sh) => { seen[b ? "B" : "S"].add(Number(b || sh)); return _; });
   (road.vehicles || []).forEach(add);
   for (const c of road.categories || []) for (const h of c.history || []) {
     if (h.kind === "check") continue;
