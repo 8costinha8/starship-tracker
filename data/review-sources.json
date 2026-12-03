@@ -2219,7 +2219,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-03T15:30:59.849Z",
       "flight": 16
+    },
+    {
+      "id": "2128634286739747013",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2128634286739747013",
+      "published_utc": "2026-12-03T23:35:36.000Z",
+      "text": "This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities. Boca Chica Beach is not part of the proposed transaction and would remain state-owned and open to the public →",
+      "tier": "2",
+      "retrieved_at": "2026-12-03T23:45:36.501Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-03T15:30:59.849Z"
+  "updated_at": "2026-12-03T23:45:36.501Z"
 }
