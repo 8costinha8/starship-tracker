@@ -2,11 +2,6 @@
   "v": 1,
   "note": "same_event Grok verdicts per (post, card); h = hash of post + card text (an edit re-judges). Written by check-road.js media watch.",
   "entries": {
-    "2116973778219749564|x-2117466177400434911": {
-      "h": "0540024683f80401",
-      "same": false,
-      "at": "2026-11-03T04:45:35.324Z"
-    },
     "2119898461885853731|x-2119899586005536831": {
       "h": "3be1eee79f5a2d05",
       "same": false,
