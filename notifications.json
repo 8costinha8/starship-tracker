@@ -3621,6 +3621,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "The Ship static fire stand was moved inside Megabay 2 just now.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx8ctcbs-da74d5",
+      "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+      "at": "2026-12-04T02:18:01.000Z",
+      "sent_at": "2026-12-04T03:00:50.499Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"The Ship static fire stand was moved inside Mega Bay 2 just now.\" vs push \"The Ship static fire stand was moved inside Megabay 2 just now.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
