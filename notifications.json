@@ -3643,6 +3643,17 @@
       "where": "road",
       "verdict": "blocked: no visible entry ({\"where\":\"road\",\"box\":\"cryo\",\"id\":\"x-2128698729981227308\"})",
       "gate": "second trusted source agrees"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 left Megabay 1 ahead of its first trip to the launch site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx8hnj5s-960b56",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "at": "2026-12-04T04:33:28.000Z",
+      "sent_at": "2026-12-04T04:45:55.282Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"Booster 24 left Mega Bay 1 ahead of its first trip to the launch site.\" vs push \"Booster 24 left Megabay 1 ahead of its first trip to the launch site.\"",
+      "gate": "second trusted source agrees"
     }
   ]
 }
