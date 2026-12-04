@@ -3632,6 +3632,17 @@
       "where": "feed",
       "verdict": "blocked: visible body differs: \"The Ship static fire stand was moved inside Mega Bay 2 just now.\" vs push \"The Ship static fire stand was moved inside Megabay 2 just now.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "❄️ Cryo tests · Flight 16",
+      "body": "TFRs up for high energy testing at Massey's and Launch Site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2128698729981227308",
+      "url": "https://x.com/efraser77/status/2128698729981227308",
+      "at": "2026-12-04T03:51:41.000Z",
+      "sent_at": "2026-12-04T04:01:07.848Z",
+      "where": "road",
+      "verdict": "blocked: no visible entry ({\"where\":\"road\",\"box\":\"cryo\",\"id\":\"x-2128698729981227308\"})",
+      "gate": "second trusted source agrees"
     }
   ]
 }
