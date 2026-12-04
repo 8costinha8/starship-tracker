@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T07:17:18.105Z",
+  "updatedAt": "2026-12-04T07:30:45.855Z",
   "categories": [
     {
       "id": "cryo",
@@ -62,6 +62,17 @@
               "description": "Checkout all the previous flyover videos here: https://www.youtube....",
               "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
             }
+          },
+          "cascade": {
+            "first_at": "2026-12-04T06:47:09.000Z",
+            "sources": [
+              {
+                "post_id": "2128742888226103468",
+                "author": "RGVaerialphotos",
+                "tier": 2,
+                "at": "2026-12-04T06:47:09.000Z"
+              }
+            ]
           }
         },
         {
