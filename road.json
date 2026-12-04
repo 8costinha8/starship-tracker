@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T07:01:17.436Z",
+  "updatedAt": "2026-12-04T07:17:18.105Z",
   "categories": [
     {
       "id": "cryo",
@@ -705,96 +705,25 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 heads to Massey's for engine testing.",
+      "latest": "Ship 43 left Mega Bay 2 heading to…",
       "history": [
         {
-          "id": "x-2128743124046676437",
+          "trust": "trusted",
+          "src": "@Blobifie",
+          "tier": 2,
+          "flight": 16,
           "date": "4 Dec",
           "log_date": "4 Dec",
-          "at": "2026-12-04T06:47:09.000Z",
-          "text": "Ship 43 heads to Massey's for engine testing.",
-          "x_text": "Ship 43 heads to Massey's for engine testing.",
-          "log_text": "Ship 43 heads to Massey's for engine testing.",
-          "status_line": "Ship 43 heading to Massey's.",
-          "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-          "src": "@RGVaerialphotos",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "S43",
-          "flight": 16,
-          "x_post": {
-            "post_id": "2128742888226103468",
-            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "created_at": "2026-12-04T06:47:09.000Z",
-            "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16.\n\nWatch live: https://t.co/dKkcMf32In https://t.co/xiBHvZh8QB",
-            "author": {
-              "name": "RGV Aerial Photography",
-              "username": "RGVaerialphotos",
-              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
-                "w": 3840,
-                "h": 2160
-              }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
-              "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
-              "description": "Checkout all the previous flyover videos here: https://www.youtube....",
-              "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
-            }
-          },
-          "x_posts": [
-            "2128743124046676437",
-            "2128742888226103468"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "post_id": "2128742888226103468",
-            "author": "RGVaerialphotos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "rollout|16|S43",
-            "type": "rollout",
-            "flight": 16,
-            "hardware": "S43",
-            "phase": "progress"
-          },
-          "updates": [
-            {
-              "date": "4 Dec",
-              "log_date": "4 Dec",
-              "at": "2026-12-04T06:48:05.000Z",
-              "text": "Ship 43 left Megabay 2 heading to Massey's for static fire test.",
-              "push_text": "Ship 43 rolling to Massey's for static fire prep.",
-              "card_text": "Ship 43 rolled to Massey's for static fire test.",
-              "log_text": "Ship 43 rolled to Massey's for static fire test.",
-              "url": "https://x.com/Blobifie/status/2128743124046676437",
-              "src": "@Blobifie",
-              "phase": "progress",
-              "tier": 2
-            }
-          ],
-          "push_text": "Ship 43 heads to Massey's for engine testing.",
-          "card_text": "Ship 43 heads to Massey's for engine testing.",
-          "push": {
-            "title": "💥 Static fires: In progress",
-            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "at": "2026-12-04T06:47:09.000Z"
-          },
-          "frameChecked": true,
-          "review_source": "@RGVaerialphotos",
-          "edited_from": "Ship 43 entered Highway 4 heading to Massey's for static fire test.",
-          "edited": true
+          "at": "2026-12-04T06:48:05.000Z",
+          "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
+          "push_text": "Ship 43 rolling to Massey's for static fire prep.",
+          "card_text": "Ship 43 rolled to Massey's for static fire test.",
+          "log_text": "Ship 43 rolled to Massey's for static fire test.",
+          "url": "https://x.com/Blobifie/status/2128743124046676437",
+          "phase": "progress",
+          "id": "x-2128743124046676437-pad",
+          "split_from": "x-2128743124046676437",
+          "review_source": "@Blobifie"
         },
         {
           "id": "x-2125798344182075667",
@@ -854,7 +783,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire campaign started."
+      "log_latest": "Ship 43 heading to Massey's."
     },
     {
       "id": "pad",
@@ -2003,7 +1932,8 @@
       "url": "https://x.com/Blobifie/status/2128743124046676437",
       "at": "2026-12-04T06:48:05.000Z",
       "date": "4 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mx8hnj5s-960b56",
@@ -3752,20 +3682,20 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4 Dec",
-        "text": "Ship 43 entered Highway 4 heading to Massey's for static fire test.",
-        "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+        "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
+        "url": "https://x.com/Blobifie/status/2128743124046676437",
         "links": 1,
         "at": "2026-12-04",
         "endAt": "2026-12-04",
         "sources": [
           {
-            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468"
+            "url": "https://x.com/Blobifie/status/2128743124046676437"
           }
         ],
-        "sourceId": "x-2128743124046676437",
+        "sourceId": "x-2128743124046676437-pad",
         "sourceDate": "4 Dec",
         "cardId": "rtf-static-S43",
-        "beatId": "x-2128743124046676437",
+        "beatId": "x-2128743124046676437-pad",
         "beatDate": "4 Dec"
       },
       {
