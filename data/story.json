@@ -615,6 +615,24 @@
      "beats": [
       "booster"
      ]
+    },
+    "2128949538090025014": {
+     "id": "2128949538090025014",
+     "url": "https://x.com/NASASpaceflight/status/2128949538090025014",
+     "author": "NASASpaceflight",
+     "at": "2026-12-04T20:28:18.000Z",
+     "text": "Booster 24 begins its journey to KSC tonight, rolling to You'll Thank Me Later at Port of Brownsville.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYuMTYHXwAAC4qp.jpg",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
