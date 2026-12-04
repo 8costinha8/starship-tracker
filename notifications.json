@@ -3666,6 +3666,35 @@
       "verdict": "blocked: no visible entry ({\"where\":\"fleet\",\"id\":\"fv-8d00801834\"})",
       "gate": "hold passed (1 run)",
       "fleet_key": "B24|rollout"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43 left Megabay 2 and moved towards Massey's ahead of its static fire test.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx8mgnew-13174a",
+      "url": "https://x.com/Blobifie/status/2128743124046676437",
+      "at": "2026-12-04T06:48:05.000Z",
+      "sent_at": "2026-12-04T07:01:20.177Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.\" vs push \"Ship 43 left Megabay 2 and moved towards Massey's ahead of its static fire test.\"",
+      "gate": "second trusted source agrees"
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Ship 43 heads to Massey's for engine testing.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2128743124046676437",
+      "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+      "at": "2026-12-04T06:47:09.000Z",
+      "sent_at": "2026-12-04T07:01:34.560Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "S43|transport|4 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
