@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T04:45:32.329Z",
+  "updated": "2026-12-04T07:00:47.082Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -465,33 +465,43 @@
           "post_id": "2128675159540466037",
           "flight": 16,
           "image": {
-            "type": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2128675052518559744/img/ZPu25L6mgxdBW-y7.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2128675052518559744/vid/avc1/1290x726/Y8FW8J2FuzALhpYt.mp4",
-            "score": 2
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYrMk-ObAAAaZrb.jpg?name=orig",
+            "score": 3.1
           },
           "x_post": {
-            "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+            "url": "https://x.com/Blobifie/status/2128743124046676437",
             "author": {
-              "username": "RGVaerialphotos"
+              "username": "Blobifie"
             },
             "media": [
               {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2128675052518559744/img/ZPu25L6mgxdBW-y7.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2128675052518559744/vid/avc1/1290x726/Y8FW8J2FuzALhpYt.mp4",
-                "w": 1290,
-                "h": 726
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYrMk-ObAAAaZrb.jpg?name=orig",
+                "w": 1989,
+                "h": 1119
               }
             ]
           },
-          "image_src": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+          "image_src": "https://x.com/Blobifie/status/2128743124046676437",
           "sources": [
             {
               "post_id": "2128675159540466037",
               "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
               "src": "@RGVaerialphotos",
               "at": "2026-12-04T02:18:01.000Z"
+            },
+            {
+              "post_id": "2128742888226103468",
+              "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-04T06:47:09.000Z"
+            },
+            {
+              "post_id": "2128743124046676437",
+              "url": "https://x.com/Blobifie/status/2128743124046676437",
+              "src": "@Blobifie",
+              "at": "2026-12-04T06:48:05.000Z"
             }
           ],
           "candidates": [
@@ -510,6 +520,22 @@
                   "video_url": "https://video.twimg.com/amplify_video/2128675052518559744/vid/avc1/1290x726/Y8FW8J2FuzALhpYt.mp4",
                   "w": 1290,
                   "h": 726
+                }
+              ]
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYrMk-ObAAAaZrb.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2128743124046676437",
+              "author": "Blobifie",
+              "at": "2026-12-04T06:48:05.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYrMk-ObAAAaZrb.jpg?name=orig",
+                  "w": 1989,
+                  "h": 1119
                 }
               ]
             }
