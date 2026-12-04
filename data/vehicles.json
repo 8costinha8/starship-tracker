@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T12:15:44.208Z",
+  "updated": "2026-12-04T17:45:34.964Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -514,6 +514,12 @@
               "url": "https://x.com/LabPadre/status/2128825257628672048",
               "src": "@LabPadre",
               "at": "2026-12-04T12:14:27.000Z"
+            },
+            {
+              "post_id": "2128906113282367642",
+              "url": "https://x.com/Blobifie/status/2128906113282367642",
+              "src": "@Blobifie",
+              "at": "2026-12-04T17:35:45.000Z"
             }
           ],
           "candidates": [
@@ -566,6 +572,22 @@
                   "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
                   "w": 1280,
                   "h": 720
+                }
+              ]
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+              "author": "Blobifie",
+              "at": "2026-12-04T17:35:45.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg?name=orig",
+                  "w": 1989,
+                  "h": 1119
                 }
               ]
             }
