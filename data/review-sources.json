@@ -2362,7 +2362,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T09:00:48.084Z",
       "flight": 16
+    },
+    {
+      "id": "2128825257628672048",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128825257628672048",
+      "published_utc": "2026-12-04T12:14:27.000Z",
+      "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T12:15:53.883Z",
+      "flight": 16
+    },
+    {
+      "id": "2128825157313876233",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128825157313876233",
+      "published_utc": "2026-12-04T12:14:03.000Z",
+      "text": "Ship 43 has moved from Megabay1 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T12:15:53.883Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T09:00:48.084Z"
+  "updated_at": "2026-12-04T12:15:53.883Z"
 }

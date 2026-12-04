@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T07:30:45.855Z",
+  "updatedAt": "2026-12-04T12:15:53.979Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,78 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 left Mega Bay 2 heading to…",
+      "latest": "Ship 43 moved to Massey's for static…",
       "history": [
+        {
+          "id": "x-2128825257628672048",
+          "date": "4 Dec",
+          "log_date": "4 Dec",
+          "at": "2026-12-04T12:14:27.000Z",
+          "text": "Ship 43 moved to Massey's for static fire tests.",
+          "x_text": "Ship 43 moved to Massey's for static fire tests.",
+          "push_text": "Ship 43 heads to Massey's for static fire.",
+          "card_text": "Ship 43 moved to Massey's for static fire tests.",
+          "log_text": "Ship 43 moved to Massey's for static fire tests.",
+          "status_line": "Ship 43 static fire campaign open.",
+          "url": "https://x.com/LabPadre/status/2128825257628672048",
+          "src": "@LabPadre",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "S43",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2128825257628672048",
+            "url": "https://x.com/LabPadre/status/2128825257628672048",
+            "created_at": "2026-12-04T12:14:27.000Z",
+            "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+            "author": {
+              "name": "Avid Space",
+              "username": "LabPadre",
+              "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2128825257628672048",
+            "2128825157313876233"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/LabPadre/status/2128825157313876233",
+            "post_id": "2128825157313876233",
+            "author": "LabPadre",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "rollout|16|S43",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": "S43",
+            "phase": "completed"
+          },
+          "complete": true,
+          "completed_at": "2026-12-04T12:14:03.000Z",
+          "completed_src": "https://x.com/LabPadre/status/2128825157313876233",
+          "push": {
+            "title": "💥 Static fires: In progress",
+            "url": "https://x.com/LabPadre/status/2128825257628672048",
+            "at": "2026-12-04T12:14:27.000Z"
+          },
+          "review_source": "@LabPadre"
+        },
         {
           "trust": "trusted",
           "src": "@Blobifie",
@@ -794,7 +864,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 heading to Massey's."
+      "log_latest": "Ship 43 static fire campaign open."
     },
     {
       "id": "pad",
@@ -1936,6 +2006,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mx8y3ugo-c441c4",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+      "url": "https://x.com/LabPadre/status/2128825157313876233",
+      "at": "2026-12-04T12:14:03.000Z",
+      "date": "4 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mx8mgnew-13174a",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2368,15 +2448,6 @@
       "at": "2026-11-13T23:00:31.652Z",
       "date": "13 Nov",
       "flight": 15
-    },
-    {
-      "id": "flight-mwfivx1x-95ee39",
-      "kind": "flight",
-      "title": "📡 Livestream ready",
-      "body": "Liftoff in 60 min - tap to watch",
-      "at": "2026-11-13T22:02:39.765Z",
-      "date": "13 Nov",
-      "flight": 15
     }
   ],
   "hardware_flights": {
@@ -2511,6 +2582,15 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "flight-mwfivx1x-95ee39",
+      "kind": "flight",
+      "title": "📡 Livestream ready",
+      "body": "Liftoff in 60 min - tap to watch",
+      "at": "2026-11-13T22:02:39.765Z",
+      "date": "13 Nov",
+      "flight": 15
+    },
     {
       "id": "flight-mwfit5i8-ba5006",
       "kind": "flight",
@@ -3693,20 +3773,20 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4 Dec",
-        "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
-        "url": "https://x.com/Blobifie/status/2128743124046676437",
+        "text": "Ship 43 moved to Massey's for static fire tests.",
+        "url": "https://x.com/LabPadre/status/2128825257628672048",
         "links": 1,
         "at": "2026-12-04",
         "endAt": "2026-12-04",
         "sources": [
           {
-            "url": "https://x.com/Blobifie/status/2128743124046676437"
+            "url": "https://x.com/LabPadre/status/2128825257628672048"
           }
         ],
-        "sourceId": "x-2128743124046676437-pad",
+        "sourceId": "x-2128825257628672048",
         "sourceDate": "4 Dec",
         "cardId": "rtf-static-S43",
-        "beatId": "x-2128743124046676437-pad",
+        "beatId": "x-2128825257628672048",
         "beatDate": "4 Dec"
       },
       {

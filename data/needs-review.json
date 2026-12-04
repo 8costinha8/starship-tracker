@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-04T12:15:53.880Z",
+      "type": "summary_long",
+      "item": "x-2128825257628672048",
+      "values": [
+        "Ship 43 moved to Massey's for static fire tests."
+      ],
+      "sources": [
+        "https://x.com/LabPadre/status/2128825257628672048"
+      ],
+      "reason": "card summary is 48 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2128825257628672048: Ship 43 moved to Massey's for static fire tests."
+    },
+    {
       "date": "2026-12-04T07:17:18.036Z",
       "type": "summary_long",
       "item": "x-2128743124046676437-pad",
