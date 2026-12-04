@@ -3754,6 +3754,24 @@
       "verdict": "silent: duplicate S43|other|4 Dec",
       "gate": "hold passed (1 run)",
       "key": "S43|other|4 Dec"
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Static fires: In progress (4 Dec)",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=status-static-progress-2128960149943615834",
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "at": "2026-12-04T21:10:28.000Z",
+      "sent_at": "2026-12-04T21:45:32.478Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "starship|static_fire|4 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
