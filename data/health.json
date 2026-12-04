@@ -25,11 +25,12 @@
   },
   "committed_at": "2026-12-04T05:15:41.741Z",
   "render_check": {
-    "at": "2026-12-03T06:01:07.178Z",
+    "at": "2026-12-04T06:01:11.179Z",
     "status": "failed",
-    "failures": 2,
+    "failures": 3,
     "items": [
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-shorthand] Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ]
   },

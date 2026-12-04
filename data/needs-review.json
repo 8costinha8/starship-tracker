@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "date": "2026-12-04T06:01:11.539Z",
+      "type": "render-shorthand",
+      "item": "Feed news-mx5dfzjs-84283d",
+      "values": [
+        "Test tank S43.1 was cut in half at Massey's."
+      ],
+      "sources": [],
+      "reason": "spell it out (orbital launch mount, ship quick disconnect, Pad 2, Flight 15, Ship 42 …)",
+      "kept": null,
+      "msg": "Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'"
+    },
+    {
       "date": "2026-11-30T06:00:54.106Z",
       "type": "render-mismatch",
       "item": "https://x.com/Blobifie/status/2114673311045353935",

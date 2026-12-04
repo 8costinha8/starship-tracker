@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T04:45:52.748Z",
+  "updatedAt": "2026-12-04T06:01:11.779Z",
   "categories": [
     {
       "id": "cryo",
@@ -1866,7 +1866,8 @@
       "at": "2026-12-04T04:33:28.000Z",
       "date": "4 Dec",
       "flight": 12,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@Blobifie"
     },
     {
       "id": "news-mx8drcv4-7db8a3",
@@ -1876,7 +1877,8 @@
       "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
       "at": "2026-12-04T02:44:28.000Z",
       "date": "4 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mx8ctcbs-da74d5",
@@ -1887,7 +1889,8 @@
       "at": "2026-12-04T02:18:01.000Z",
       "date": "4 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@RGVaerialphotos"
     },
     {
       "id": "news-mx5dfzjs-84283d",
@@ -2374,18 +2377,21 @@
     "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg": "images/cache/media_HYPS7fQasAAlzzP.jpg"
   },
   "self_check": {
-    "at": "2026-12-03T06:01:07.178Z",
-    "fixes": 0,
-    "flags": 2,
-    "counts": {},
+    "at": "2026-12-04T06:01:11.179Z",
+    "fixes": 3,
+    "flags": 3,
+    "counts": {
+      "source-badge": 3
+    },
     "judge_calls": 0,
     "flagged": [
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-shorthand] Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ],
     "render": {
       "status": "failed",
-      "failures": 2
+      "failures": 3
     }
   },
   "mission_updates": {
