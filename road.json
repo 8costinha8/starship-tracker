@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T02:31:08.961Z",
+  "updatedAt": "2026-12-04T02:45:41.796Z",
   "categories": [
     {
       "id": "cryo",
@@ -1858,6 +1858,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mx8drcv4-7db8a3",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX ran dual pre-launch flows for Flights 16 and 17.",
+      "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
+      "at": "2026-12-04T02:44:28.000Z",
+      "date": "4 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mx8ctcbs-da74d5",
       "kind": "news",
       "title": "🚀 Starship",
@@ -1865,7 +1875,8 @@
       "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
       "at": "2026-12-04T02:18:01.000Z",
       "date": "4 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mx5dfzjs-84283d",
@@ -2284,18 +2295,6 @@
       "hidden": true,
       "superseded_by": "flight-mwfivx1x-95ee39",
       "why": "S2 newer reminder replaces it"
-    },
-    {
-      "id": "flight-mwfdg7kn-8cd844",
-      "kind": "flight",
-      "title": "✅ Launch time confirmed",
-      "body": "13 Nov 22:45",
-      "at": "2026-11-13T19:30:28.823Z",
-      "date": "13 Nov",
-      "flight": 15,
-      "hidden": true,
-      "superseded_by": "flight-mwfit5i8-ba5006",
-      "why": "S1 newer date replaces it"
     }
   ],
   "hardware_flights": {
@@ -2427,6 +2426,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "flight-mwfdg7kn-8cd844",
+      "kind": "flight",
+      "title": "✅ Launch time confirmed",
+      "body": "13 Nov 22:45",
+      "at": "2026-11-13T19:30:28.823Z",
+      "date": "13 Nov",
+      "flight": 15,
+      "hidden": true,
+      "superseded_by": "flight-mwfit5i8-ba5006",
+      "why": "S1 newer date replaces it"
+    },
     {
       "id": "news-mweuujoo-85363c",
       "kind": "news",
