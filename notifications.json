@@ -3654,6 +3654,18 @@
       "where": "feed",
       "verdict": "blocked: visible body differs: \"Booster 24 left Mega Bay 1 ahead of its first trip to the launch site.\" vs push \"Booster 24 left Megabay 1 ahead of its first trip to the launch site.\"",
       "gate": "second trusted source agrees"
+    },
+    {
+      "title": "🚚 Booster 24 · rolled out",
+      "body": "Booster 24 rolled out to the launch site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=fv-8d00801834",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "at": "2026-12-04T04:33:28.000Z",
+      "sent_at": "2026-12-04T05:15:40.200Z",
+      "where": "fleet",
+      "verdict": "blocked: no visible entry ({\"where\":\"fleet\",\"id\":\"fv-8d00801834\"})",
+      "gate": "hold passed (1 run)",
+      "fleet_key": "B24|rollout"
     }
   ]
 }
