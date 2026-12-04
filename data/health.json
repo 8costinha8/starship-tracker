@@ -8,14 +8,14 @@
       "last_ok": "2026-12-04T12:45:25.254Z"
     },
     "check-road": {
-      "at": "2026-12-04T12:40:21.900Z",
+      "at": "2026-12-04T13:45:34.146Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-04T12:40:21.900Z"
+      "last_ok": "2026-12-04T13:45:34.146Z"
     }
   },
-  "updated": "2026-12-04T12:45:25.254Z",
+  "updated": "2026-12-04T13:45:34.146Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-11-28T19:00:39.132Z",
     "error": "Command failed: git commit -m \"Auto: Road to Flight 16 — card details updated (no push)\""
   },
-  "committed_at": "2026-12-04T12:45:25.254Z",
+  "committed_at": "2026-12-04T13:45:34.146Z",
   "render_check": {
     "at": "2026-12-04T06:01:11.179Z",
     "status": "failed",
