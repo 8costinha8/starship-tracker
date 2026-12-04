@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T09:00:45.015Z",
+  "updated": "2026-12-04T12:15:44.208Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -502,6 +502,18 @@
               "url": "https://x.com/Blobifie/status/2128743124046676437",
               "src": "@Blobifie",
               "at": "2026-12-04T06:48:05.000Z"
+            },
+            {
+              "post_id": "2128825157313876233",
+              "url": "https://x.com/LabPadre/status/2128825157313876233",
+              "src": "@LabPadre",
+              "at": "2026-12-04T12:14:03.000Z"
+            },
+            {
+              "post_id": "2128825257628672048",
+              "url": "https://x.com/LabPadre/status/2128825257628672048",
+              "src": "@LabPadre",
+              "at": "2026-12-04T12:14:27.000Z"
             }
           ],
           "candidates": [
@@ -536,6 +548,24 @@
                   "url": "https://pbs.twimg.com/media/HYrMk-ObAAAaZrb.jpg?name=orig",
                   "w": 1989,
                   "h": 1119
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+              "score": 2,
+              "post_url": "https://x.com/LabPadre/status/2128825257628672048",
+              "author": "LabPadre",
+              "at": "2026-12-04T12:14:27.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+                  "w": 1280,
+                  "h": 720
                 }
               ]
             }
@@ -1975,6 +2005,18 @@
               "url": "https://x.com/Blobifie/status/2128774947418100111",
               "src": "@Blobifie",
               "at": "2026-12-04T08:54:32.000Z"
+            },
+            {
+              "post_id": "2128825157313876233",
+              "url": "https://x.com/LabPadre/status/2128825157313876233",
+              "src": "@LabPadre",
+              "at": "2026-12-04T12:14:03.000Z"
+            },
+            {
+              "post_id": "2128825257628672048",
+              "url": "https://x.com/LabPadre/status/2128825257628672048",
+              "src": "@LabPadre",
+              "at": "2026-12-04T12:14:27.000Z"
             }
           ],
           "candidates": [
@@ -1991,6 +2033,24 @@
                   "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
                   "w": 1989,
                   "h": 1119
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+              "score": 2,
+              "post_url": "https://x.com/LabPadre/status/2128825257628672048",
+              "author": "LabPadre",
+              "at": "2026-12-04T12:14:27.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+                  "w": 1280,
+                  "h": 720
                 }
               ]
             }
