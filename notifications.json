@@ -3695,6 +3695,35 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Ship 43 rolled to Massey for static fire tests.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2128825257628672048",
+      "url": "https://x.com/LabPadre/status/2128825257628672048",
+      "at": "2026-12-04T12:14:27.000Z",
+      "sent_at": "2026-12-04T12:16:05.798Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "S43|other|4 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43 moved from Megabay 1 to Massey for static fire tests.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx8y3ugo-c441c4",
+      "url": "https://x.com/LabPadre/status/2128825157313876233",
+      "at": "2026-12-04T12:14:03.000Z",
+      "sent_at": "2026-12-04T12:16:06.697Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" vs push \"Ship 43 moved from Megabay 1 to Massey for static fire tests.\"",
+      "gate": "second trusted source agrees"
     }
   ]
 }
