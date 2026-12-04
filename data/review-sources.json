@@ -2406,7 +2406,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T17:45:37.327Z",
       "flight": 16
+    },
+    {
+      "id": "2128949538090025014",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128949538090025014",
+      "published_utc": "2026-12-04T20:28:18.000Z",
+      "text": "Booster 24 begins its journey to KSC tonight, rolling to You'll Thank Me Later at Port of Brownsville.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T20:30:46.947Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T17:45:37.327Z"
+  "updated_at": "2026-12-04T20:30:46.947Z"
 }
