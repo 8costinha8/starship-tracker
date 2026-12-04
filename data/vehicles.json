@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T07:00:47.082Z",
+  "updated": "2026-12-04T09:00:45.015Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1933,6 +1933,68 @@
             "title": "🚚 Booster 24 · rolled out",
             "at": "2026-12-04T04:33:28.000Z"
           }
+        },
+        {
+          "id": "fv-cd8a234e59",
+          "key": "B24|move|the Gigabay|4 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-04T08:54:32.000Z",
+          "date": "4 Dec",
+          "text": "Booster 24 headed to the Gigabay.",
+          "place": "the Gigabay",
+          "url": "https://x.com/Blobifie/status/2128774947418100111",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2128774947418100111",
+          "flight": 17,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2128774947418100111",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+                "w": 1989,
+                "h": 1119
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2128774947418100111",
+          "sources": [
+            {
+              "post_id": "2128774947418100111",
+              "url": "https://x.com/Blobifie/status/2128774947418100111",
+              "src": "@Blobifie",
+              "at": "2026-12-04T08:54:32.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2128774947418100111",
+              "author": "Blobifie",
+              "at": "2026-12-04T08:54:32.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+                  "w": 1989,
+                  "h": 1119
+                }
+              ]
+            }
+          ]
         }
       ],
       "state_at": "2026-12-04T04:33:28.000Z"
