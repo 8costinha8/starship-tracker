@@ -3742,6 +3742,18 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Ship 43 rolled to Massey's for static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2128906113282367642",
+      "url": "https://x.com/Blobifie/status/2128906113282367642",
+      "at": "2026-12-04T17:35:45.000Z",
+      "sent_at": "2026-12-04T18:02:28.494Z",
+      "where": "road",
+      "verdict": "silent: duplicate S43|other|4 Dec",
+      "gate": "hold passed (1 run)",
+      "key": "S43|other|4 Dec"
     }
   ]
 }
