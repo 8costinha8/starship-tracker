@@ -2439,7 +2439,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T21:15:46.501Z",
       "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116439",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "published_utc": "2026-12-04T21:08:03.000Z",
+      "text": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… com . Less than a month after Flight 15 , SpaceX is slated to static-fire Ship 43 for Flight 16 over the next few days and is close to static-firing Booster 23 as well. Flight 16 Ship 43 rolled out to Massey’s for static fire on the night of Dec. While out at Massey’s, Ship 43 should complete two static fires like the past couple of ships. Once the engine testing is completed, SpaceX will roll Ship 43 back to Mega Bay 2 for final checkouts and eventually load its V3 Starlinks. Ship 43’s companion Booster 23 is also slated to complete its static-fire testing soon. However, Booster 23 should move out to Pad 2 in the coming days, with its static fire understood to be scheduled for next week. Once out at the pad, Booster 23 should need only one test: a 33-engine static fire. Starship Flight 16 has been added to the CADENA high profile missions slide with a targeted date of NET December 16 pic.twitter.com/GbeXzDuVcN — SpaceNotices (@SpaceNotices) December 3, 2026 It is not yet known whether Booster 23 will have to return to Mega Bay 1 once the static fire is completed. Currently, based on a recent CADENA sli",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-04T22:01:34.215Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T21:15:46.501Z"
+  "updated_at": "2026-12-04T22:01:34.215Z"
 }
