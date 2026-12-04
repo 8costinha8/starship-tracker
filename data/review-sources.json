@@ -2417,7 +2417,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T20:30:46.947Z",
       "flight": 16
+    },
+    {
+      "id": "2128951412746838376",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128951412746838376",
+      "published_utc": "2026-12-04T20:35:45.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Friday, December 4th 2026 23:59 → 5th 05:00 CST — Production to Port https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T20:45:40.693Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T20:30:46.947Z"
+  "updated_at": "2026-12-04T20:45:40.693Z"
 }
