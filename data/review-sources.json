@@ -2428,7 +2428,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T20:45:40.693Z",
       "flight": 16
+    },
+    {
+      "id": "2128960149943615834",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "published_utc": "2026-12-04T21:10:28.000Z",
+      "text": "We are keeping an eye on two Starship flights at the same time, with Ship 43 static fire testing at Massey's and Booster 24 about to begin its long journey to KSC. By Ryan Weber (@rweb11742).",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T21:15:46.501Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T20:45:40.693Z"
+  "updated_at": "2026-12-04T21:15:46.501Z"
 }

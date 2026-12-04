@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T18:15:27.880Z",
+  "updatedAt": "2026-12-04T21:15:46.580Z",
   "categories": [
     {
       "id": "cryo",
@@ -719,6 +719,35 @@
       "latest": "Ship 43 rolled to Massey's for static…",
       "history": [
         {
+          "id": "status-static-progress-2128960149943615834",
+          "kind": "status",
+          "date": "4 Dec",
+          "at": "2026-12-04T21:10:28.000Z",
+          "text": "Static fires: In progress (4 Dec)",
+          "src": "@NASASpaceflight",
+          "trust": "trusted",
+          "flight": 16,
+          "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+          "cascade": {
+            "first_at": "2026-12-04T21:10:28.000Z",
+            "sources": [
+              {
+                "post_id": "2128960149943615834",
+                "author": "NASASpaceflight",
+                "tier": 2,
+                "at": "2026-12-04T21:10:28.000Z"
+              }
+            ]
+          },
+          "xChecked": true,
+          "push": {
+            "title": "💥 Static fires: In progress",
+            "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+            "at": "2026-12-04T21:10:28.000Z"
+          },
+          "review_source": "NASASpaceFlight.com"
+        },
+        {
           "id": "x-2128906113282367642",
           "date": "4 Dec",
           "log_date": "4 Dec",
@@ -762,7 +791,8 @@
             ]
           },
           "x_posts": [
-            "2128906113282367642"
+            "2128906113282367642",
+            "2128960149943615834"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -1026,7 +1056,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire campaign started."
+      "log_latest": "Ship 43 static fire prep underway."
     },
     {
       "id": "pad",
@@ -2168,6 +2198,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mx9h9okg-fdb386",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 was set for static fire as Booster 24 prepped for KSC.",
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "at": "2026-12-04T21:10:28.000Z",
+      "date": "4 Dec",
+      "flight": 15,
+      "later_flight": true
+    },
+    {
       "id": "news-mx8y3ugo-c441c4",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2574,7 +2615,9 @@
       "date": "14 Nov",
       "flight": 15,
       "src": "@LabPadre",
-      "later_flight": true
+      "later_flight": true,
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mwfn8vp4-3123db",
@@ -2602,15 +2645,6 @@
       "src": "@TrackingTheSB",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "flight-mwfkybz8-c6bb88",
-      "kind": "flight",
-      "title": "🚀 Liftoff!",
-      "body": "Flight 15 is in the air · Watch now",
-      "at": "2026-11-13T23:00:31.652Z",
-      "date": "13 Nov",
-      "flight": 15
     }
   ],
   "hardware_flights": {
@@ -2745,6 +2779,15 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "flight-mwfkybz8-c6bb88",
+      "kind": "flight",
+      "title": "🚀 Liftoff!",
+      "body": "Flight 15 is in the air · Watch now",
+      "at": "2026-11-13T23:00:31.652Z",
+      "date": "13 Nov",
+      "flight": 15
+    },
     {
       "id": "flight-mwfivx1x-95ee39",
       "kind": "flight",
