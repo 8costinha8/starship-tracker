@@ -2241,7 +2241,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T01:45:34.741Z",
       "flight": 16
+    },
+    {
+      "id": "2128675264716755441",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128675264716755441",
+      "published_utc": "2026-12-04T02:18:26.000Z",
+      "text": "Ship 46 got another barrel section earlier today.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T02:31:08.829Z",
+      "flight": 16
+    },
+    {
+      "id": "2128675159540466037",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+      "published_utc": "2026-12-04T02:18:01.000Z",
+      "text": "The Ship static fire stand was moved inside Megabay 2 just now. Looks like Ship 43 is heading to Massey's tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T02:31:08.829Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T01:45:34.741Z"
+  "updated_at": "2026-12-04T02:31:08.829Z"
 }

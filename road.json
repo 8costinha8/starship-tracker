@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "3 Dec",
-  "updatedAt": "2026-12-03T09:15:30.675Z",
+  "updated": "4 Dec",
+  "updatedAt": "2026-12-04T02:31:08.961Z",
   "categories": [
     {
       "id": "cryo",
@@ -1858,6 +1858,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mx8ctcbs-da74d5",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "The Ship static fire stand was moved inside Mega Bay 2 just now.",
+      "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+      "at": "2026-12-04T02:18:01.000Z",
+      "date": "4 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mx5dfzjs-84283d",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2286,19 +2296,6 @@
       "hidden": true,
       "superseded_by": "flight-mwfit5i8-ba5006",
       "why": "S1 newer date replaces it"
-    },
-    {
-      "id": "news-mweuujoo-85363c",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starship Flight 15 was twelve hours from launch as the FAA had not issued a licence.",
-      "url": "https://x.com/Blobifie/status/2121193796138676522",
-      "at": "2026-11-13T10:49:45.000Z",
-      "date": "13 Nov",
-      "flight": 15,
-      "src": "@Blobifie",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -2430,6 +2427,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mweuujoo-85363c",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship Flight 15 was twelve hours from launch as the FAA had not issued a licence.",
+      "url": "https://x.com/Blobifie/status/2121193796138676522",
+      "at": "2026-11-13T10:49:45.000Z",
+      "date": "13 Nov",
+      "flight": 15,
+      "src": "@Blobifie",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwedf26g-01f0ab",
       "kind": "news",
