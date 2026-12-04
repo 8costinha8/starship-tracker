@@ -716,19 +716,19 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 moved to Massey's for static…",
+      "latest": "Ship 43 rolled to Massey for static fire tests.",
       "history": [
         {
           "id": "x-2128825257628672048",
           "date": "4 Dec",
           "log_date": "4 Dec",
           "at": "2026-12-04T12:14:27.000Z",
-          "text": "Ship 43 moved to Massey's for static fire tests.",
-          "x_text": "Ship 43 moved to Massey's for static fire tests.",
-          "push_text": "Ship 43 heads to Massey's for static fire.",
-          "card_text": "Ship 43 moved to Massey's for static fire tests.",
-          "log_text": "Ship 43 moved to Massey's for static fire tests.",
-          "status_line": "Ship 43 static fire campaign open.",
+          "text": "Ship 43 rolled to Massey for static fire tests.",
+          "x_text": "Ship 43 rolled to Massey for static fire tests.",
+          "push_text": "Ship 43 rolled to Massey for static fire tests.",
+          "card_text": "Ship 43 rolled to Massey for static fire tests.",
+          "log_text": "Ship 43 rolled to Massey for static fire tests.",
+          "status_line": "Ship 43 static fire prep underway.",
           "url": "https://x.com/LabPadre/status/2128825257628672048",
           "src": "@LabPadre",
           "trust": "trusted",
@@ -740,7 +740,7 @@
             "post_id": "2128825257628672048",
             "url": "https://x.com/LabPadre/status/2128825257628672048",
             "created_at": "2026-12-04T12:14:27.000Z",
-            "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+            "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight. https://t.co/HDcmsEEshH",
             "author": {
               "name": "Avid Space",
               "username": "LabPadre",
@@ -786,7 +786,9 @@
             "url": "https://x.com/LabPadre/status/2128825257628672048",
             "at": "2026-12-04T12:14:27.000Z"
           },
-          "review_source": "@LabPadre"
+          "review_source": "@LabPadre",
+          "edited_from": "Ship 43 moved to Massey's for static fire tests.",
+          "edited": true
         },
         {
           "trust": "trusted",
