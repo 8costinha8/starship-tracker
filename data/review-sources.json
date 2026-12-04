@@ -2307,7 +2307,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T04:45:52.651Z",
       "flight": 16
+    },
+    {
+      "id": "2128716178076193006",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128716178076193006",
+      "published_utc": "2026-12-04T05:01:01.000Z",
+      "text": "Booster 24 has left megabay 1 and has been moved into the ring yard ahead of being lifted horizontally to be moved to florida!! (i never said anything about static fires... And i totally didnt get B23 and B24 mixed up) https://t.co/x15It41G8U",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T05:15:37.672Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T04:45:52.651Z"
+  "updated_at": "2026-12-04T05:15:37.672Z"
 }
