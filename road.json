@@ -705,17 +705,17 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 left Mega Bay 2 heading to…",
+      "latest": "Ship 43 heads to Massey's for engine testing.",
       "history": [
         {
           "id": "x-2128743124046676437",
           "date": "4 Dec",
           "log_date": "4 Dec",
           "at": "2026-12-04T06:47:09.000Z",
-          "text": "Ship 43 entered Highway 4 heading to Massey's for static fire test.",
-          "x_text": "Ship 43 entered Highway 4 heading to Massey's for static fire test.",
-          "log_text": "Ship 43 rolled to Massey's for static fire test.",
-          "status_line": "Ship 43 static fire campaign started.",
+          "text": "Ship 43 heads to Massey's for engine testing.",
+          "x_text": "Ship 43 heads to Massey's for engine testing.",
+          "log_text": "Ship 43 heads to Massey's for engine testing.",
+          "status_line": "Ship 43 heading to Massey's.",
           "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
@@ -727,7 +727,7 @@
             "post_id": "2128742888226103468",
             "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
             "created_at": "2026-12-04T06:47:09.000Z",
-            "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
+            "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16.\n\nWatch live: https://t.co/dKkcMf32In https://t.co/xiBHvZh8QB",
             "author": {
               "name": "RGV Aerial Photography",
               "username": "RGVaerialphotos",
@@ -784,15 +784,17 @@
               "tier": 2
             }
           ],
-          "push_text": "Ship 43 rolling to Massey's for static fire prep.",
-          "card_text": "Ship 43 rolled to Massey's for static fire test.",
+          "push_text": "Ship 43 heads to Massey's for engine testing.",
+          "card_text": "Ship 43 heads to Massey's for engine testing.",
           "push": {
             "title": "💥 Static fires: In progress",
             "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
             "at": "2026-12-04T06:47:09.000Z"
           },
           "frameChecked": true,
-          "review_source": "@RGVaerialphotos"
+          "review_source": "@RGVaerialphotos",
+          "edited_from": "Ship 43 entered Highway 4 heading to Massey's for static fire test.",
+          "edited": true
         },
         {
           "id": "x-2125798344182075667",
