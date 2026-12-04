@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T17:45:37.457Z",
+  "updatedAt": "2026-12-04T18:15:27.880Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,7 +716,7 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 rolled to Massey's for static fire.",
+      "latest": "Ship 43 rolled to Massey's for static…",
       "history": [
         {
           "id": "x-2128906113282367642",
@@ -3935,8 +3935,8 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "From 4 Dec",
-        "text": "Ship 43 moved to Massey's ahead of static fire.",
+        "label": "Round 1 · 4 Dec",
+        "text": "Ship 43 rolled to Massey's for static fire.",
         "url": "https://x.com/Blobifie/status/2128906113282367642",
         "links": 1,
         "at": "2026-12-04",

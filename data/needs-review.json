@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-04T18:15:27.738Z",
+      "type": "summary_long",
+      "item": "x-2128906113282367642",
+      "values": [
+        "Ship 43 rolled to Massey's for static fire."
+      ],
+      "sources": [
+        "https://x.com/Blobifie/status/2128906113282367642"
+      ],
+      "reason": "card summary is 43 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2128906113282367642: Ship 43 rolled to Massey's for static fire."
+    },
+    {
       "date": "2026-12-04T17:45:37.323Z",
       "type": "summary_long",
       "item": "x-2128906113282367642",
