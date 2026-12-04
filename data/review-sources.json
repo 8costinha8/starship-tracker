@@ -2450,7 +2450,18 @@
       "tier": "trusted",
       "retrieved_at": "2026-12-04T22:01:34.215Z",
       "flight": 16
+    },
+    {
+      "id": "2128974835225153668",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2128974835225153668",
+      "published_utc": "2026-12-04T22:08:49.000Z",
+      "text": "The Booster Horizontal Forward Craddle has been moved in front of the Starbase TX Gigabay and will roll inside soon to shift Super Heavy Booster 24 from vertical to horizontal. This will likely be for transport to the Port of Brownsville tonight for shipment to Florida on \"You'll Thank Me Later\" transport barge. 12/4/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T22:15:38.916Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T22:01:34.215Z"
+  "updated_at": "2026-12-04T22:15:38.916Z"
 }
