@@ -2395,7 +2395,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T14:01:24.209Z",
       "flight": 16
+    },
+    {
+      "id": "2128906113282367642",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128906113282367642",
+      "published_utc": "2026-12-04T17:35:45.000Z",
+      "text": "Ship 43 has been moved to the masseys test site ahead of a static fire either today or tomorrow! https://t.co/LljrGFNZPX",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T17:45:37.327Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T14:01:24.209Z"
+  "updated_at": "2026-12-04T17:45:37.327Z"
 }
