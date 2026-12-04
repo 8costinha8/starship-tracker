@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T12:15:53.979Z",
+  "updatedAt": "2026-12-04T12:30:46.859Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,7 +716,7 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 rolled to Massey for static fire tests.",
+      "latest": "Ship 43 rolled to Massey for static…",
       "history": [
         {
           "id": "x-2128825257628672048",
@@ -2015,7 +2015,8 @@
       "url": "https://x.com/LabPadre/status/2128825157313876233",
       "at": "2026-12-04T12:14:03.000Z",
       "date": "4 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mx8mgnew-13174a",
@@ -3775,7 +3776,7 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4 Dec",
-        "text": "Ship 43 moved to Massey's for static fire tests.",
+        "text": "Ship 43 rolled to Massey for static fire tests.",
         "url": "https://x.com/LabPadre/status/2128825257628672048",
         "links": 1,
         "at": "2026-12-04",
