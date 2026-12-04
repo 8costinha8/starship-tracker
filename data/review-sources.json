@@ -2230,7 +2230,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-03T23:45:36.501Z",
       "flight": 16
+    },
+    {
+      "id": "2128663845464100993",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128663845464100993",
+      "published_utc": "2026-12-04T01:33:04.000Z",
+      "text": "The Gigabay tonight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T01:45:34.741Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-03T23:45:36.501Z"
+  "updated_at": "2026-12-04T01:45:34.741Z"
 }
