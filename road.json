@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T04:01:05.285Z",
+  "updatedAt": "2026-12-04T04:45:52.748Z",
   "categories": [
     {
       "id": "cryo",
@@ -1858,6 +1858,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mx8hnj5s-960b56",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 left Mega Bay 1 ahead of its first trip to the launch site.",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "at": "2026-12-04T04:33:28.000Z",
+      "date": "4 Dec",
+      "flight": 12,
+      "later_flight": true
+    },
+    {
       "id": "news-mx8drcv4-7db8a3",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2283,18 +2294,6 @@
       "at": "2026-11-13T22:00:30.752Z",
       "date": "13 Nov",
       "flight": 15
-    },
-    {
-      "id": "flight-mwfi9kn7-95ee39",
-      "kind": "flight",
-      "title": "📡 Livestream ready",
-      "body": "Liftoff in 60 min - tap to watch",
-      "at": "2026-11-13T21:45:17.251Z",
-      "date": "13 Nov",
-      "flight": 15,
-      "hidden": true,
-      "superseded_by": "flight-mwfivx1x-95ee39",
-      "why": "S2 newer reminder replaces it"
     }
   ],
   "hardware_flights": {
@@ -2426,6 +2425,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "flight-mwfi9kn7-95ee39",
+      "kind": "flight",
+      "title": "📡 Livestream ready",
+      "body": "Liftoff in 60 min - tap to watch",
+      "at": "2026-11-13T21:45:17.251Z",
+      "date": "13 Nov",
+      "flight": 15,
+      "hidden": true,
+      "superseded_by": "flight-mwfivx1x-95ee39",
+      "why": "S2 newer reminder replaces it"
+    },
     {
       "id": "flight-mwfdg7kn-8cd844",
       "kind": "flight",

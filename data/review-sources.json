@@ -2285,7 +2285,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T04:01:05.186Z",
       "flight": 16
+    },
+    {
+      "id": "2128711665260871828",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2128711665260871828",
+      "published_utc": "2026-12-04T04:43:05.000Z",
+      "text": "Booster 24 has come out of Mega Bay 1, and it's sporting attachments that are likely for breaking it over to horizontal where the grid fins would be. The aft horizontal frame is also in the ring yard. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:45:52.651Z",
+      "flight": 16
+    },
+    {
+      "id": "2128709247856984292",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "published_utc": "2026-12-04T04:33:28.000Z",
+      "text": "Booster 24 has left Megabay 1 ahead of its first trip to the launch site! It seems to be missing its aft paint at the moment so it looks like we'll be getting the first paint-less static fire since B19. Also S44 is getting ready to head to masseys soon too! https://t.co/RGaeZ4Yy01",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:45:52.651Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T04:01:05.186Z"
+  "updated_at": "2026-12-04T04:45:52.651Z"
 }
