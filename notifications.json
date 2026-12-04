@@ -3602,6 +3602,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX ran dual pre-launch flows for Flights 16 and 17.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx8drcv4-7db8a3",
+      "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
+      "at": "2026-12-04T02:44:28.000Z",
+      "sent_at": "2026-12-04T02:45:44.499Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|4 Dec",
+      "guard": "G6 (warn): minor update at 02:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
