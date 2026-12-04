@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T02:30:40.700Z",
+  "updated": "2026-12-04T04:45:32.329Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1254,7 +1254,7 @@
       "id": "B24",
       "type": "booster",
       "name": "Booster 24",
-      "state": "cryo",
+      "state": "rollout",
       "flight": 17,
       "flight_history": [
         {
@@ -1841,9 +1841,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "fv-8d00801834",
+          "key": "B24|rollout",
+          "vehicle": "B24",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-12-04T04:33:28.000Z",
+          "date": "4 Dec",
+          "text": "Booster 24 rolled out to the launch site.",
+          "place": "the launch site",
+          "url": "https://x.com/Blobifie/status/2128709247856984292",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2128709247856984292",
+          "flight": 17,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2128709247856984292",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+                "w": 1989,
+                "h": 1119
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2128709247856984292",
+          "sources": [
+            {
+              "post_id": "2128709247856984292",
+              "url": "https://x.com/Blobifie/status/2128709247856984292",
+              "src": "@Blobifie",
+              "at": "2026-12-04T04:33:28.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2128709247856984292",
+              "author": "Blobifie",
+              "at": "2026-12-04T04:33:28.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+                  "w": 1989,
+                  "h": 1119
+                }
+              ]
+            }
+          ],
+          "push": {
+            "title": "🚚 Booster 24 · rolled out",
+            "at": "2026-12-04T04:33:28.000Z"
+          }
         }
       ],
-      "state_at": "2026-11-22T21:16:40.000Z"
+      "state_at": "2026-12-04T04:33:28.000Z"
     },
     "S46": {
       "id": "S46",
@@ -1978,6 +2044,11 @@
       "at": "2026-11-23T15:55:29.195Z",
       "event": "fv-3fd642c695",
       "why": "backfill (seeded, never pushed)"
+    },
+    "B24|rollout": {
+      "at": "2026-12-04T04:45:32.329Z",
+      "event": "fv-8d00801834",
+      "why": "push"
     }
   },
   "coverage": {
