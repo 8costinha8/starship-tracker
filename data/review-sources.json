@@ -2274,7 +2274,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T02:45:41.661Z",
       "flight": 16
+    },
+    {
+      "id": "2128698729981227308",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2128698729981227308",
+      "published_utc": "2026-12-04T03:51:41.000Z",
+      "text": "A pair of TFRs have been issued for Starbase, one for the Launch Site and one for Massey's, for \"high energy testing.\" And there's a delay for tonight from Prod to Massey's, which could be for Ship 43. Watch it roll live at https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:01:05.186Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T02:45:41.661Z"
+  "updated_at": "2026-12-04T04:01:05.186Z"
 }
