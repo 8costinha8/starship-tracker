@@ -2340,7 +2340,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T07:01:17.361Z",
       "flight": 16
+    },
+    {
+      "id": "2128764444461379990",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128764444461379990",
+      "published_utc": "2026-12-04T08:12:48.000Z",
+      "text": "The booster aft break over fixture has been moved into the gigabay and B24 is leaving the ring yeard... https://t.co/fPvAHcblsN",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T08:16:04.764Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T07:01:17.361Z"
+  "updated_at": "2026-12-04T08:16:04.764Z"
 }
