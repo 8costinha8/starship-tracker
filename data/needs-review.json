@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-04T14:45:34.141Z",
+      "type": "summary_long",
+      "item": "x-2128849640670089338",
+      "values": [
+        "TFRs active for potential Flight 16 static fires."
+      ],
+      "sources": [
+        "https://x.com/LabPadre/status/2128849640670089338"
+      ],
+      "reason": "card summary is 49 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2128849640670089338: TFRs active for potential Flight 16 static fires."
+    },
+    {
       "date": "2026-12-04T14:01:24.205Z",
       "type": "summary_long",
       "item": "x-2128849640670089338",
