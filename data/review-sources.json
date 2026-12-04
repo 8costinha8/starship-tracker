@@ -2318,7 +2318,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T05:15:37.672Z",
       "flight": 16
+    },
+    {
+      "id": "2128743124046676437",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128743124046676437",
+      "published_utc": "2026-12-04T06:48:05.000Z",
+      "text": "Ship 43 has left Megabay 2 and is now moving towards masseys ahead of its static fire test! https://t.co/M4CsCcDT92",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T07:01:17.361Z",
+      "flight": 16
+    },
+    {
+      "id": "2128742888226103468",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+      "published_utc": "2026-12-04T06:47:09.000Z",
+      "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T07:01:17.361Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T05:15:37.672Z"
+  "updated_at": "2026-12-04T07:01:17.361Z"
 }
