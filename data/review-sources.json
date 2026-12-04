@@ -2384,7 +2384,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T12:15:53.883Z",
       "flight": 16
+    },
+    {
+      "id": "2128849640670089338",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128849640670089338",
+      "published_utc": "2026-12-04T13:51:21.000Z",
+      "text": "2 new TFRs are in effect between 7am and 11pm every day from today until December 31st...one for the Massey outpost and one for the Launch Complex, likely for static fire testing of both flight 16 vehicles.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T14:01:24.209Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T12:15:53.883Z"
+  "updated_at": "2026-12-04T14:01:24.209Z"
 }

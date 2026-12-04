@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "4 Dec",
-  "updatedAt": "2026-12-04T12:30:46.859Z",
+  "updatedAt": "2026-12-04T14:01:24.288Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,75 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "none",
-      "latest": "Ship 43 rolled to Massey for static…",
+      "latest": "TFRs issued for Massey and launch…",
       "history": [
+        {
+          "id": "x-2128849640670089338",
+          "date": "4 Dec",
+          "log_date": "4 Dec",
+          "at": "2026-12-04T13:51:21.000Z",
+          "text": "TFRs issued for Massey and launch site likely for Flight 16 static fires.",
+          "x_text": "TFRs issued for Massey and launch site likely for Flight 16 static fires.",
+          "push_text": "TFRs active likely for Flight 16 static fire testing.",
+          "card_text": "TFRs issued likely for static fire testing.",
+          "log_text": "TFRs issued likely for static fire testing.",
+          "status_line": "Static fire testing possible soon.",
+          "url": "https://x.com/LabPadre/status/2128849640670089338",
+          "src": "@LabPadre",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": null,
+          "flight": 16,
+          "x_post": {
+            "post_id": "2128849640670089338",
+            "url": "https://x.com/LabPadre/status/2128849640670089338",
+            "created_at": "2026-12-04T13:51:21.000Z",
+            "text": "2 new TFRs are in effect between 7am and 11pm every day from today until December 31st...one for the Massey outpost and one for the Launch Complex, likely for static fire testing of both flight 16 vehicles.",
+            "author": {
+              "name": "Avid Space",
+              "username": "LabPadre",
+              "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+                "w": 768,
+                "h": 431
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+                "w": 1280,
+                "h": 721
+              }
+            ]
+          },
+          "x_posts": [
+            "2128849640670089338"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "tier": 3,
+          "cascade": {
+            "first_at": "2026-12-04T13:51:21.000Z",
+            "sources": [
+              {
+                "post_id": "2128849640670089338",
+                "author": "LabPadre",
+                "tier": 2,
+                "at": "2026-12-04T13:51:21.000Z"
+              }
+            ]
+          },
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/LabPadre/status/2128849640670089338",
+            "at": "2026-12-04T13:51:21.000Z"
+          },
+          "review_source": "@LabPadre"
+        },
         {
           "id": "x-2128825257628672048",
           "date": "4 Dec",
@@ -788,7 +855,21 @@
           },
           "review_source": "@LabPadre",
           "edited_from": "Ship 43 moved to Massey's for static fire tests.",
-          "edited": true
+          "edited": true,
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "type": "video",
+              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
+              "author": "LabPadre"
+            }
+          ]
         },
         {
           "trust": "trusted",
@@ -866,7 +947,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire campaign open."
+      "log_latest": "Static fire testing possible soon."
     },
     {
       "id": "pad",
