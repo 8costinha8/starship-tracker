@@ -2351,7 +2351,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T08:16:04.764Z",
       "flight": 16
+    },
+    {
+      "id": "2128774947418100111",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128774947418100111",
+      "published_utc": "2026-12-04T08:54:32.000Z",
+      "text": "Booster 24 has been moved into the 2nd aisle of the gigabay with Ship 40!! This is the first time a booster has been inside the gigabay and the first time in a long time that both a booster and ship have been inside the same building at once! https://t.co/43pRtXshv6",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T09:00:48.084Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T08:16:04.764Z"
+  "updated_at": "2026-12-04T09:00:48.084Z"
 }
