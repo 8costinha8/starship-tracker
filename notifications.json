@@ -3724,6 +3724,24 @@
       "where": "feed",
       "verdict": "blocked: visible body differs: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" vs push \"Ship 43 moved from Megabay 1 to Massey for static fire tests.\"",
       "gate": "second trusted source agrees"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "TFRs active for potential Flight 16 static fires.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2128849640670089338",
+      "url": "https://x.com/LabPadre/status/2128849640670089338",
+      "at": "2026-12-04T13:51:21.000Z",
+      "sent_at": "2026-12-04T14:30:40.402Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "F16|other|4 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
