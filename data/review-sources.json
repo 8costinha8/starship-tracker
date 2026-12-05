@@ -2538,7 +2538,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T01:01:21.129Z",
       "flight": 16
+    },
+    {
+      "id": "2129022242185162831",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+      "published_utc": "2026-12-05T01:17:12.000Z",
+      "text": "Catching up from last night, Ship 43 went to Massey's and Booster 24 was moved into the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T01:31:01.408Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T01:01:21.129Z"
+  "updated_at": "2026-12-05T01:31:01.408Z"
 }

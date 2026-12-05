@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-05T01:31:01.404Z",
+      "type": "summary_long",
+      "item": "x-2129021485515690174",
+      "values": [
+        "Pad 2 deluge system part-testing completed."
+      ],
+      "sources": [
+        "https://x.com/LabPadre/status/2129021485515690174"
+      ],
+      "reason": "card summary is 43 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 pad x-2129021485515690174: Pad 2 deluge system part-testing completed."
+    },
+    {
       "date": "2026-12-05T00:45:42.162Z",
       "type": "summary_long",
       "item": "x-2129006007086989559",

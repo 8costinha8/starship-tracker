@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T01:15:39.401Z",
+  "updatedAt": "2026-12-05T01:31:01.513Z",
   "categories": [
     {
       "id": "cryo",
@@ -3951,7 +3951,7 @@
         "vehicleId": "PAD",
         "flight": 16,
         "label": "5 Dec",
-        "text": "Deluge system part-tested at Pad 2.",
+        "text": "Pad 2 deluge system part-testing completed.",
         "url": "https://x.com/LabPadre/status/2129021485515690174",
         "links": 1,
         "at": "2026-12-05",
