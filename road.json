@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T18:31:10.806Z",
+  "updatedAt": "2026-12-05T18:45:47.169Z",
   "categories": [
     {
       "id": "cryo",
@@ -768,19 +768,20 @@
             "2129017149859807627",
             "2129248390932275695",
             "2129248360901030299",
-            "2129278621407981867"
+            "2129278621407981867",
+            "2129283095127851485"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-            "post_id": "2129278621407981867",
-            "author": "NASASpaceflight",
+            "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+            "post_id": "2129283095127851485",
+            "author": "LabPadre",
             "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129278566969860096/img/5ut56rp4Nz8wUDHv.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129278566969860096/vid/avc1/1088x608/rwoYn3DrRNeMyeck.mp4"
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129282929461182464/vid/avc1/1280x720/9pPPySq6qz5NXI4X.mp4"
           },
-          "tier": 1,
+          "tier": 2,
           "milestone": {
             "key": "static_fire|16|S43",
             "type": "static_fire",
@@ -827,22 +828,22 @@
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129278566969860096/img/5ut56rp4Nz8wUDHv.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -1159,22 +1160,22 @@
           "edited": true,
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129278566969860096/img/5ut56rp4Nz8wUDHv.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
+              "author": "LabPadre"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -2489,6 +2490,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxar3z28-a81ee1",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a full duration static fire at the Massey outpost.",
+      "url": "https://x.com/LabPadre/status/2129283095127851485",
+      "at": "2026-12-05T18:33:44.000Z",
+      "date": "5 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxam6heg-22b0b9",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2921,17 +2932,6 @@
       "flight": 15,
       "src": "@Blobifie",
       "later_flight": true
-    },
-    {
-      "id": "news-mwfpvcxk-0a40f7",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starship launched on Flight 15 and booster catch was called off.",
-      "url": "https://x.com/SpaceNews_Inc/status/2121412342994858309",
-      "at": "2026-11-14T01:18:11.000Z",
-      "date": "14 Nov",
-      "flight": 15,
-      "src": "@SpaceNews_Inc"
     }
   ],
   "hardware_flights": {
@@ -3080,6 +3080,17 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwfpvcxk-0a40f7",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship launched on Flight 15 and booster catch was called off.",
+      "url": "https://x.com/SpaceNews_Inc/status/2121412342994858309",
+      "at": "2026-11-14T01:18:11.000Z",
+      "date": "14 Nov",
+      "flight": 15,
+      "src": "@SpaceNews_Inc"
+    },
     {
       "id": "news-mwfndx0w-79c0e0",
       "kind": "news",

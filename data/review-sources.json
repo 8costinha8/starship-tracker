@@ -2670,7 +2670,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T18:31:10.715Z",
       "flight": 16
+    },
+    {
+      "id": "2129283095127851485",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129283095127851485",
+      "published_utc": "2026-12-05T18:33:44.000Z",
+      "text": "Ship 43 full duration Static Fire at the Massey outpost.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T18:45:47.026Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T18:31:10.715Z"
+  "updated_at": "2026-12-05T18:45:47.026Z"
 }
