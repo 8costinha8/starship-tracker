@@ -2527,7 +2527,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T00:45:42.165Z",
       "flight": 16
+    },
+    {
+      "id": "2129017149859807627",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+      "published_utc": "2026-12-05T00:56:58.000Z",
+      "text": "Ignition! Ship 43 completed a single-engine static fire at the Massey's test site tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T01:01:21.129Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T00:45:42.165Z"
+  "updated_at": "2026-12-05T01:01:21.129Z"
 }

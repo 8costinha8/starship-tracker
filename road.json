@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T00:45:42.305Z",
+  "updatedAt": "2026-12-05T01:01:21.236Z",
   "categories": [
     {
       "id": "cryo",
@@ -764,17 +764,18 @@
           "x_posts": [
             "2129006007086989559",
             "2129005592698384886",
-            "2129010455108800630"
+            "2129010455108800630",
+            "2129017149859807627"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/Blobifie/status/2129010455108800630",
-            "post_id": "2129010455108800630",
-            "author": "Blobifie",
+            "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+            "post_id": "2129017149859807627",
+            "author": "RGVaerialphotos",
             "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129009763270938624/vid/avc1/1970x1106/WsHy8KDJOMCSOWE0.mp4"
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129016834141847552/vid/avc1/3838x2158/gWK9RfIujLcYXDJG.mp4"
           },
           "tier": 2,
           "milestone": {
@@ -823,16 +824,22 @@
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
+            },
+            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
-              "author": "Blobifie"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
-              "author": "Blobifie"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -851,12 +858,6 @@
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
               "author": "LabPadre"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
-              "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
-              "author": "LabPadre"
             }
           ],
           "edited_from": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
@@ -871,6 +872,12 @@
                 "author": "Blobifie",
                 "tier": 2,
                 "at": "2026-12-05T00:30:22.000Z"
+              },
+              {
+                "post_id": "2129017149859807627",
+                "author": "RGVaerialphotos",
+                "tier": 2,
+                "at": "2026-12-05T00:56:58.000Z"
               }
             ],
             "confirmed": true,
@@ -1116,16 +1123,22 @@
           "edited": true,
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
+            },
+            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
-              "author": "Blobifie"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
-              "author": "Blobifie"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -1143,12 +1156,6 @@
               "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
-              "author": "LabPadre"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
-              "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
               "author": "LabPadre"
             }
           ]
