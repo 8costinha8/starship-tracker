@@ -25,11 +25,17 @@
   },
   "committed_at": "2026-12-05T05:15:26.197Z",
   "render_check": {
-    "at": "2026-12-04T06:01:11.179Z",
+    "at": "2026-12-05T06:00:40.468Z",
     "status": "failed",
-    "failures": 3,
+    "failures": 9,
     "items": [
+      "[render-tense] Road card Static fires · Ship 43: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)",
+      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-duplicate] Static fires · Ship 43: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" and \"Ship 43 rolled to Massey for static fire tests.\" (4 Dec · 12:14) are the same event",
+      "[render-fragment] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" starts with a colon-led fragment ('Static fires:')",
       "[render-shorthand] Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ]

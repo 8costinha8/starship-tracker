@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T01:31:01.513Z",
+  "updatedAt": "2026-12-05T06:00:41.301Z",
   "categories": [
     {
       "id": "cryo",
@@ -912,7 +912,8 @@
             "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
             "at": "2026-12-04T21:10:28.000Z"
           },
-          "review_source": "NASASpaceFlight.com"
+          "review_source": "NASASpaceFlight.com",
+          "card_text": "Static fires: In progress (4 Dec)."
         },
         {
           "id": "x-2128906113282367642",
@@ -979,7 +980,21 @@
           },
           "review_source": "@Blobifie",
           "edited_from": "Ship 43 moved to Massey's ahead of static fire.",
-          "edited": true
+          "edited": true,
+          "updates": [
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T00:15:48.000Z",
+              "text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+              "card_text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+              "url": "https://x.com/Blobifie/status/2129006790058897763",
+              "src": "@Blobifie",
+              "handle": "Blobifie",
+              "phase": "progress",
+              "tier": 2,
+              "self_check": "from feed news-mx9nw0tc-c763d5"
+            }
+          ]
         },
         {
           "id": "x-2128849640670089338",
@@ -1157,6 +1172,20 @@
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
               "author": "LabPadre"
+            }
+          ],
+          "updates": [
+            {
+              "date": "4 Dec",
+              "at": "2026-12-04T12:14:03.000Z",
+              "text": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+              "card_text": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+              "url": "https://x.com/LabPadre/status/2128825157313876233",
+              "src": "@LabPadre",
+              "handle": "LabPadre",
+              "phase": "progress",
+              "tier": 2,
+              "self_check": "from feed news-mx8y3ugo-c441c4"
             }
           ]
         },
@@ -2447,7 +2476,8 @@
       "at": "2026-12-05T00:15:48.000Z",
       "date": "5 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@Blobifie"
     },
     {
       "id": "news-mx9ns0iw-bcd8fa",
@@ -2458,7 +2488,8 @@
       "at": "2026-12-05T00:12:41.000Z",
       "date": "5 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mx9h9okg-fdb386",
@@ -2469,7 +2500,8 @@
       "at": "2026-12-04T21:10:28.000Z",
       "date": "4 Dec",
       "flight": 15,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mx8y3ugo-c441c4",
@@ -2480,7 +2512,8 @@
       "at": "2026-12-04T12:14:03.000Z",
       "date": "4 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mx8mgnew-13174a",
@@ -2491,7 +2524,8 @@
       "at": "2026-12-04T06:48:05.000Z",
       "date": "4 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@Blobifie"
     },
     {
       "id": "news-mx8hnj5s-960b56",
@@ -2958,24 +2992,38 @@
     "https://pbs.twimg.com/media/HUhjfCvWoAAeQ3A.jpg": "images/cache/media_HUhjfCvWoAAeQ3A.jpg",
     "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg": "images/cache/media_HXdeREuXIAAswmd.jpg",
     "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg": "images/cache/media_HYBZR8RXcAAaFs6.jpg",
-    "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg": "images/cache/media_HYPS7fQasAAlzzP.jpg"
+    "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg": "images/cache/media_HYPS7fQasAAlzzP.jpg",
+    "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg": "images/cache/media_HYrQTdEbUAAqip3.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg": "images/cache/amplify_video_thumb_2129016834141847552_img_yuGA7VtxA23yad46.jpg",
+    "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg": "images/cache/media_HYtkoy3b0AA9G9r.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg": "images/cache/amplify_video_thumb_2128823871344181248_img_r_yat1jkQddE41jU.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg"
   },
   "self_check": {
-    "at": "2026-12-04T06:01:11.179Z",
-    "fixes": 3,
-    "flags": 3,
+    "at": "2026-12-05T06:00:40.468Z",
+    "fixes": 13,
+    "flags": 9,
     "counts": {
-      "source-badge": 3
+      "missing-row": 2,
+      "past-tense": 1,
+      "source-badge": 5,
+      "image-cache": 5
     },
     "judge_calls": 0,
     "flagged": [
+      "[render-tense] Road card Static fires · Ship 43: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)",
+      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-duplicate] Static fires · Ship 43: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" and \"Ship 43 rolled to Massey for static fire tests.\" (4 Dec · 12:14) are the same event",
+      "[render-fragment] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" starts with a colon-led fragment ('Static fires:')",
       "[render-shorthand] Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ],
     "render": {
       "status": "failed",
-      "failures": 3
+      "failures": 9
     }
   },
   "mission_updates": {

@@ -1,6 +1,79 @@
 {
   "items": [
     {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-fragment",
+      "item": "Road card Static fires · Ship 43 › 4 Dec · 21:10",
+      "values": [
+        "Static fires: In progress (4 Dec)."
+      ],
+      "sources": [],
+      "reason": "write a full sentence",
+      "kept": null,
+      "msg": "Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" starts with a colon-led fragment ('Static fires:')"
+    },
+    {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-duplicate",
+      "item": "rtf-static-S43",
+      "values": [
+        "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+        "Ship 43 rolled to Massey for static fire tests."
+      ],
+      "sources": [],
+      "reason": "dedupe drawer rows",
+      "kept": null,
+      "msg": "Static fires · Ship 43: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" and \"Ship 43 rolled to Massey for static fire tests.\" (4 Dec · 12:14) are the same event"
+    },
+    {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-tense",
+      "item": "Feed news-mx9nw0tc-c763d5",
+      "values": [
+        "Propellant loading started ahead of Ship 43's potential static fire test."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Ship 43 › 4 Dec · 13:51",
+      "values": [
+        "TFRs active for potential Flight 16 static fires."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Ship 43 › 4 Dec · 21:10",
+      "values": [
+        "Static fires: In progress (4 Dec)."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-12-05T06:00:41.001Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Ship 43",
+      "values": [
+        "Propellant loading started ahead of Ship 43's potential static fire test."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Ship 43: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
       "date": "2026-12-05T01:31:01.404Z",
       "type": "summary_long",
       "item": "x-2129021485515690174",
