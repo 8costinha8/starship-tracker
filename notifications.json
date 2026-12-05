@@ -3790,6 +3790,31 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Ship 43 completed a single-engine static fire at Massey's.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2129006007086989559",
+      "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+      "at": "2026-12-05T00:11:02.000Z",
+      "sent_at": "2026-12-05T00:32:00.859Z",
+      "where": "road",
+      "verdict": "silent: duplicate S43|static_fire|5 Dec",
+      "gate": "second trusted source agrees",
+      "key": "S43|static_fire|5 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Propellant loading started ahead of Ship 43's potential static fire test.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx9nw0tc-c763d5",
+      "url": "https://x.com/Blobifie/status/2129006790058897763",
+      "at": "2026-12-05T00:15:48.000Z",
+      "sent_at": "2026-12-05T00:32:00.954Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 0.3h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "S43|other|5 Dec",
+      "guard": "G6 (warn): minor update at 00:xx UK (held for the app)"
     }
   ]
 }
