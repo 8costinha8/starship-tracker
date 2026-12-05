@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T01:00:53.662Z",
+  "updated": "2026-12-05T01:30:40.513Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -697,6 +697,72 @@
                   "video_url": "https://video.twimg.com/amplify_video/2129016834141847552/vid/avc1/3838x2158/gWK9RfIujLcYXDJG.mp4",
                   "w": 3838,
                   "h": 2158
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fv-ed3d0610d0",
+          "key": "S43|move|Massey's|5 Dec",
+          "vehicle": "S43",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-05T01:17:12.000Z",
+          "date": "5 Dec",
+          "text": "Ship 43 headed to Massey's.",
+          "place": "Massey's",
+          "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2129022242185162831",
+          "flight": 16,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+          "sources": [
+            {
+              "post_id": "2129022242185162831",
+              "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-05T01:17:12.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-05T01:17:12.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+                  "w": 3840,
+                  "h": 2160
                 }
               ]
             }
@@ -2183,6 +2249,72 @@
                   "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
                   "w": 1280,
                   "h": 720
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fv-764b4beb63",
+          "key": "B24|move|Massey's|5 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-05T01:17:12.000Z",
+          "date": "5 Dec",
+          "text": "Booster 24 headed to Massey's.",
+          "place": "Massey's",
+          "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2129022242185162831",
+          "flight": 17,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+          "sources": [
+            {
+              "post_id": "2129022242185162831",
+              "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-05T01:17:12.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-05T01:17:12.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+                  "w": 3840,
+                  "h": 2160
                 }
               ]
             }
