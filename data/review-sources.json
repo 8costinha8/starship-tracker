@@ -2692,7 +2692,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T20:05:22.024Z",
       "flight": 16
+    },
+    {
+      "id": "2129329857956110835",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129329857956110835",
+      "published_utc": "2026-12-05T21:39:33.000Z",
+      "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!! https://t.co/qv3CgHqq5A",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T21:46:01.020Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T20:05:22.024Z"
+  "updated_at": "2026-12-05T21:46:01.020Z"
 }
