@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-05T00:15:39.205Z",
+      "type": "summary_long",
+      "item": "x-2129006007086989559",
+      "values": [
+        "Single engine static fire of Ship 43 complete."
+      ],
+      "sources": [
+        "https://x.com/LabPadre/status/2129006007086989559"
+      ],
+      "reason": "card summary is 46 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2129006007086989559: Single engine static fire of Ship 43 complete."
+    },
+    {
       "date": "2026-12-04T18:15:27.738Z",
       "type": "summary_long",
       "item": "x-2128906113282367642",

@@ -2483,7 +2483,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-04T23:00:59.901Z",
       "flight": 16
+    },
+    {
+      "id": "2129006007086989559",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129006007086989559",
+      "published_utc": "2026-12-05T00:12:41.000Z",
+      "text": "Single engine static fire of Ship 43 complete",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:15:39.211Z",
+      "flight": 16
+    },
+    {
+      "id": "2129005592698384886",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+      "published_utc": "2026-12-05T00:11:02.000Z",
+      "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday. https://t.co/VBQA1b7I3r",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:15:39.211Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-04T23:00:59.901Z"
+  "updated_at": "2026-12-05T00:15:39.211Z"
 }

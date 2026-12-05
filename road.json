@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "4 Dec",
-  "updatedAt": "2026-12-04T22:01:34.350Z",
+  "updated": "5 Dec",
+  "updatedAt": "2026-12-05T00:15:39.271Z",
   "categories": [
     {
       "id": "cryo",
@@ -715,9 +715,132 @@
       "name": "Static fires",
       "color": "#FF9A3D",
       "doneText": "Complete",
-      "status": "none",
-      "latest": "Ship 43 rolled to Massey's for static…",
+      "status": "progress",
+      "latest": "Single engine static fire of Ship 43…",
       "history": [
+        {
+          "id": "x-2129006007086989559",
+          "date": "5 Dec",
+          "log_date": "5 Dec",
+          "at": "2026-12-05T00:11:02.000Z",
+          "text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
+          "x_text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
+          "log_text": "Ship 43 completed single-engine static fire at Massey's.",
+          "status_line": "Ship 43 static fire done.",
+          "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+          "src": "@NASASpaceflight",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "S43",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2129005592698384886",
+            "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+            "created_at": "2026-12-05T00:11:02.000Z",
+            "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday. https://t.co/VBQA1b7I3r",
+            "author": {
+              "name": "NSF - NASASpaceflight.com",
+              "username": "NASASpaceflight",
+              "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129005494488457216/vid/avc1/1168x648/rDK0zeaclnleUyaz.mp4",
+                "w": 1168,
+                "h": 648
+              }
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=u4MxuMttyT4",
+              "title": "Florida Starship - You'll Thank Me When? - The Flame Trench",
+              "description": "Join us for episode 120 of \"The Flame Trench\" 🔗 NSF Store: https:...",
+              "image": "https://pbs.twimg.com/news_img/2128987993902108673/_UhtAtik?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2129006007086989559",
+            "2129005592698384886"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+            "post_id": "2129005592698384886",
+            "author": "NASASpaceflight",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129005494488457216/vid/avc1/1168x648/rDK0zeaclnleUyaz.mp4"
+          },
+          "tier": 1,
+          "milestone": {
+            "key": "static_fire|16|S43",
+            "type": "static_fire",
+            "flight": 16,
+            "hardware": "S43",
+            "phase": "completed"
+          },
+          "complete": true,
+          "updates": [
+            {
+              "date": "5 Dec",
+              "log_date": "5 Dec",
+              "at": "2026-12-05T00:12:41.000Z",
+              "text": "Single engine static fire of Ship 43 complete.",
+              "push_text": "Single engine static fire of Ship 43 complete.",
+              "card_text": "Ship 43 completed a single-engine static fire.",
+              "log_text": "Ship 43 completed a single-engine static fire.",
+              "url": "https://x.com/LabPadre/status/2129006007086989559",
+              "src": "@LabPadre",
+              "phase": "completed",
+              "tier": 2
+            }
+          ],
+          "push_text": "Ship 43 single-engine static fire test at Massey's.",
+          "card_text": "Ship 43 completed single-engine static fire at Massey's.",
+          "completed_at": "2026-12-05T00:11:02.000Z",
+          "completed_src": "https://x.com/NASASpaceflight/status/2129005592698384886",
+          "push": {
+            "title": "💥 Static fires: In progress",
+            "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+            "at": "2026-12-05T00:11:02.000Z"
+          },
+          "review_source": "NASASpaceFlight.com",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+              "author": "NASASpaceflight"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "type": "video",
+              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
+              "author": "LabPadre"
+            }
+          ]
+        },
         {
           "id": "status-static-progress-2128960149943615834",
           "kind": "status",
@@ -955,6 +1078,12 @@
           "edited": true,
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+              "author": "NASASpaceflight"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
               "type": "photo",
               "post_url": "https://x.com/Blobifie/status/2128906113282367642",
@@ -1056,7 +1185,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire prep underway."
+      "log_latest": "Ship 43 static fire done."
     },
     {
       "id": "pad",
@@ -2198,6 +2327,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mx9ns0iw-bcd8fa",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a single engine static fire.",
+      "url": "https://x.com/LabPadre/status/2129006007086989559",
+      "at": "2026-12-05T00:12:41.000Z",
+      "date": "5 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mx9h9okg-fdb386",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2632,19 +2771,6 @@
       "later_flight": true,
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwfn24n4-4a303e",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starship continued flight past Hawaii.",
-      "url": "https://x.com/TrackingTheSB/status/2121392533418786992",
-      "at": "2026-11-13T23:59:28.000Z",
-      "date": "13 Nov",
-      "flight": 15,
-      "src": "@TrackingTheSB",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -2779,6 +2905,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwfn24n4-4a303e",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship continued flight past Hawaii.",
+      "url": "https://x.com/TrackingTheSB/status/2121392533418786992",
+      "at": "2026-11-13T23:59:28.000Z",
+      "date": "13 Nov",
+      "flight": 15,
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "flight-mwfkybz8-c6bb88",
       "kind": "flight",
@@ -3978,22 +4117,22 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 1 · 4 Dec",
-        "text": "Ship 43 rolled to Massey's for static fire.",
-        "url": "https://x.com/Blobifie/status/2128906113282367642",
+        "label": "Round 1 · 4–5 Dec",
+        "text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
+        "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
         "links": 1,
         "at": "2026-12-04",
-        "endAt": "2026-12-04",
+        "endAt": "2026-12-05",
         "sources": [
           {
-            "url": "https://x.com/Blobifie/status/2128906113282367642"
+            "url": "https://x.com/NASASpaceflight/status/2129005592698384886"
           }
         ],
-        "sourceId": "x-2128906113282367642",
-        "sourceDate": "4 Dec",
+        "sourceId": "x-2129006007086989559",
+        "sourceDate": "5 Dec",
         "cardId": "rtf-static-S43",
-        "beatId": "x-2128906113282367642",
-        "beatDate": "4 Dec"
+        "beatId": "x-2129006007086989559",
+        "beatDate": "5 Dec"
       },
       {
         "id": "pill-B23-static-f16-r1",
@@ -4600,5 +4739,18 @@
       "date": "2026-12-16",
       "seen_at": "2026-12-04T21:08:03.000Z"
     }
-  ]
+  ],
+  "milestones": {
+    "S43": {
+      "static_fire": {
+        "count": 1,
+        "dates": [
+          "2026-12-05T00:12:41.000Z"
+        ],
+        "src": [
+          "https://x.com/LabPadre/status/2129006007086989559"
+        ]
+      }
+    }
+  }
 }
