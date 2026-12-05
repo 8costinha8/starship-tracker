@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T19:02:34.613Z",
+  "updatedAt": "2026-12-05T20:05:22.090Z",
   "categories": [
     {
       "id": "cryo",
@@ -769,17 +769,18 @@
             "2129248390932275695",
             "2129248360901030299",
             "2129278621407981867",
-            "2129283095127851485"
+            "2129283095127851485",
+            "2129303008249106546"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-            "post_id": "2129283095127851485",
-            "author": "LabPadre",
+            "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+            "post_id": "2129303008249106546",
+            "author": "RGVaerialphotos",
             "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129282929461182464/vid/avc1/1280x720/9pPPySq6qz5NXI4X.mp4"
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129302836773330944/img/e525D2TetRPRvmHm.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129302836773330944/vid/avc1/3838x2158/eyKbXlTfOvJXpraG.mp4"
           },
           "tier": 2,
           "milestone": {
@@ -828,22 +829,22 @@
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129302836773330944/img/e525D2TetRPRvmHm.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -900,6 +901,12 @@
                 "author": "NASASpaceflight",
                 "tier": 2,
                 "at": "2026-12-05T18:15:58.000Z"
+              },
+              {
+                "post_id": "2129303008249106546",
+                "author": "RGVaerialphotos",
+                "tier": 2,
+                "at": "2026-12-05T19:52:52.000Z"
               }
             ],
             "confirmed": true,
@@ -1160,22 +1167,22 @@
           "edited": true,
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129282929461182464/img/076lHOj_6HsAtI1k.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129302836773330944/img/e525D2TetRPRvmHm.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
               "type": "video",
-              "post_url": "https://x.com/LabPadre/status/2129283095127851485",
-              "author": "LabPadre"
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",

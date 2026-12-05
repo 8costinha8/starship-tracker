@@ -2681,7 +2681,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T18:45:47.026Z",
       "flight": 16
+    },
+    {
+      "id": "2129303008249106546",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+      "published_utc": "2026-12-05T19:52:52.000Z",
+      "text": "Ship 43 has completed a six-engine static fire at Massey's!",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T20:05:22.024Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T18:45:47.026Z"
+  "updated_at": "2026-12-05T20:05:22.024Z"
 }
