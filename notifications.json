@@ -3834,6 +3834,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Super Heavy booster was positioned horizontally in the Starbase Gigabay.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxalk1j4-9ca71f",
+      "url": "https://x.com/SpaceX/status/2129243969599254697",
+      "at": "2026-12-05T15:58:16.000Z",
+      "sent_at": "2026-12-05T16:01:12.389Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "official source",
+      "key": "B23|other|5 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
