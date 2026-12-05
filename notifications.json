@@ -3772,6 +3772,24 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a single engine static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mx9ns0iw-bcd8fa",
+      "url": "https://x.com/LabPadre/status/2129006007086989559",
+      "at": "2026-12-05T00:12:41.000Z",
+      "sent_at": "2026-12-05T00:15:41.380Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "first-of-a-kind milestone S43|static_fire from a trusted source (no hold)",
+      "key": "S43|static_fire|5 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
