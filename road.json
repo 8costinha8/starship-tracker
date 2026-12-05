@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T18:45:47.169Z",
+  "updatedAt": "2026-12-05T19:02:34.613Z",
   "categories": [
     {
       "id": "cryo",
@@ -2497,7 +2497,8 @@
       "url": "https://x.com/LabPadre/status/2129283095127851485",
       "at": "2026-12-05T18:33:44.000Z",
       "date": "5 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxam6heg-22b0b9",
