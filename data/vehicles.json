@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T01:30:40.513Z",
+  "updated": "2026-12-05T04:00:52.247Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2313,6 +2313,67 @@
                   "type": "video",
                   "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
                   "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+                  "w": 3840,
+                  "h": 2160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fv-2813ebe1d8",
+          "key": "B24|move|from the Gigabay|5 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-05T03:56:30.000Z",
+          "date": "5 Dec",
+          "text": "Booster 24 left the Gigabay.",
+          "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2129062331783188788",
+          "flight": 17,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+          "sources": [
+            {
+              "post_id": "2129062331783188788",
+              "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-05T03:56:30.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-05T03:56:30.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
                   "w": 3840,
                   "h": 2160
                 }
