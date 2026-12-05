@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T01:01:21.236Z",
+  "updatedAt": "2026-12-05T01:15:39.401Z",
   "categories": [
     {
       "id": "cryo",
@@ -1244,8 +1244,67 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "progress",
-      "latest": "Pad 2 work has resumed.",
+      "latest": "Deluge system part-tested at Pad 2.",
       "history": [
+        {
+          "id": "x-2129021485515690174",
+          "date": "5 Dec",
+          "log_date": "5 Dec",
+          "at": "2026-12-05T01:14:12.000Z",
+          "text": "Deluge system part-tested at Pad 2.",
+          "x_text": "Deluge system part-tested at Pad 2.",
+          "push_text": "Deluge system tested at Pad 2.",
+          "card_text": "Pad 2 deluge system part-tested.",
+          "log_text": "Pad 2 deluge system part-tested.",
+          "status_line": "Pad 2 deluge system tested.",
+          "url": "https://x.com/LabPadre/status/2129021485515690174",
+          "src": "@LabPadre",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 2",
+          "x_post": {
+            "post_id": "2129021485515690174",
+            "url": "https://x.com/LabPadre/status/2129021485515690174",
+            "created_at": "2026-12-05T01:14:12.000Z",
+            "text": "Part-testing of the deluge system at Pad-2, with just an apex run-through this evening.",
+            "author": {
+              "name": "Avid Space",
+              "username": "LabPadre",
+              "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129021124889509888/vid/avc1/1280x720/bPLjc_MNbR1w01oL.mp4",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2129021485515690174"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/LabPadre/status/2129021485515690174",
+            "post_id": "2129021485515690174",
+            "author": "LabPadre",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129021124889509888/vid/avc1/1280x720/bPLjc_MNbR1w01oL.mp4"
+          },
+          "tier": 2,
+          "push": {
+            "title": "🏗️ Pad activity · Flight 16",
+            "url": "https://x.com/LabPadre/status/2129021485515690174",
+            "at": "2026-12-05T01:14:12.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@LabPadre"
+        },
         {
           "id": "x-2126775393306968158",
           "date": "28 Nov",
@@ -1671,7 +1730,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 2 repairs underway."
+      "log_latest": "Pad 2 deluge system tested."
     },
     {
       "id": "faa",
@@ -3884,12 +3943,35 @@
         "beatDate": ""
       },
       {
+        "id": "pill-PAD-pad-f16-r2",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 16,
+        "label": "5 Dec",
+        "text": "Deluge system part-tested at Pad 2.",
+        "url": "https://x.com/LabPadre/status/2129021485515690174",
+        "links": 1,
+        "at": "2026-12-05",
+        "endAt": "2026-12-05",
+        "sources": [
+          {
+            "url": "https://x.com/LabPadre/status/2129021485515690174"
+          }
+        ],
+        "sourceId": "x-2129021485515690174",
+        "sourceDate": "5 Dec",
+        "cardId": "rtf-pad-pad",
+        "beatId": "x-2129021485515690174",
+        "beatDate": "5 Dec"
+      },
+      {
         "id": "pill-PAD-pad-f16-r1",
         "box": "pad",
         "vehicle": "Pad 2",
         "vehicleId": "PAD",
         "flight": 16,
-        "label": "From 19 Nov",
+        "label": "19 Nov",
         "text": "Pad 2 work has resumed.",
         "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
         "links": 1,
