@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T04:00:52.247Z",
+  "updated": "2026-12-05T13:00:52.861Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2376,6 +2376,68 @@
                   "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
                   "w": 3840,
                   "h": 2160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fv-52dc536405",
+          "key": "B24|move|the Gigabay|5 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-05T12:55:42.000Z",
+          "date": "5 Dec",
+          "text": "Booster 24 headed to the Gigabay.",
+          "place": "the Gigabay",
+          "url": "https://x.com/LabPadre/status/2129198027034210571",
+          "src": "@LabPadre",
+          "tier": 2,
+          "post_id": "2129198027034210571",
+          "flight": 17,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/LabPadre/status/2129198027034210571",
+            "author": {
+              "username": "LabPadre"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "image_src": "https://x.com/LabPadre/status/2129198027034210571",
+          "sources": [
+            {
+              "post_id": "2129198027034210571",
+              "url": "https://x.com/LabPadre/status/2129198027034210571",
+              "src": "@LabPadre",
+              "at": "2026-12-05T12:55:42.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/LabPadre/status/2129198027034210571",
+              "author": "LabPadre",
+              "at": "2026-12-05T12:55:42.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+                  "w": 1920,
+                  "h": 1080
                 }
               ]
             }
