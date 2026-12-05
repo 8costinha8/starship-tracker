@@ -3815,6 +3815,25 @@
       "gate": "second trusted source agrees",
       "key": "S43|other|5 Dec",
       "guard": "G6 (warn): minor update at 00:xx UK (held for the app)"
+    },
+    {
+      "title": "🏗️ Pad activity · Flight 16",
+      "body": "Pad 2 deluge system part-testing completed.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2129021485515690174",
+      "url": "https://x.com/LabPadre/status/2129021485515690174",
+      "at": "2026-12-05T01:14:12.000Z",
+      "sent_at": "2026-12-05T01:15:52.820Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|pad_work|5 Dec",
+      "guard": "G6 (warn): minor update at 01:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 9,
+        "success": 9,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
