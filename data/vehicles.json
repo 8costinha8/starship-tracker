@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T18:30:50.705Z",
+  "updated": "2026-12-05T20:01:03.022Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -663,6 +663,12 @@
               "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
               "src": "@NASASpaceflight",
               "at": "2026-12-05T18:15:58.000Z"
+            },
+            {
+              "post_id": "2129303008249106546",
+              "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-05T19:52:52.000Z"
             }
           ],
           "candidates": [
@@ -733,6 +739,24 @@
                   "video_url": "https://video.twimg.com/amplify_video/2129278566969860096/vid/avc1/1088x608/rwoYn3DrRNeMyeck.mp4",
                   "w": 1088,
                   "h": 608
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129302836773330944/img/e525D2TetRPRvmHm.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129302836773330944/vid/avc1/3838x2158/eyKbXlTfOvJXpraG.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-05T19:52:52.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129302836773330944/img/e525D2TetRPRvmHm.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129302836773330944/vid/avc1/3838x2158/eyKbXlTfOvJXpraG.mp4",
+                  "w": 3838,
+                  "h": 2158
                 }
               ]
             }
