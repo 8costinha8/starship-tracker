@@ -2604,7 +2604,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T04:30:58.163Z",
       "flight": 16
+    },
+    {
+      "id": "2129182820665012359",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129182820665012359",
+      "published_utc": "2026-12-05T11:55:17.000Z",
+      "text": "Booster 24 has been lowered!! https://t.co/4HCaUDJLUp",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T12:00:59.347Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T04:30:58.163Z"
+  "updated_at": "2026-12-05T12:00:59.347Z"
 }
