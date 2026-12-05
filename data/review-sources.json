@@ -2637,7 +2637,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T16:01:09.344Z",
       "flight": 16
+    },
+    {
+      "id": "2129248390932275695",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
+      "published_utc": "2026-12-05T16:15:50.000Z",
+      "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T16:30:49.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2129248360901030299",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+      "published_utc": "2026-12-05T16:15:43.000Z",
+      "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T16:30:49.725Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T16:01:09.344Z"
+  "updated_at": "2026-12-05T16:30:49.725Z"
 }

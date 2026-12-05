@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T16:01:09.492Z",
+  "updatedAt": "2026-12-05T16:30:49.867Z",
   "categories": [
     {
       "id": "cryo",
@@ -765,7 +765,9 @@
             "2129006007086989559",
             "2129005592698384886",
             "2129010455108800630",
-            "2129017149859807627"
+            "2129017149859807627",
+            "2129248390932275695",
+            "2129248360901030299"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -777,7 +779,7 @@
             "image": "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg",
             "video_url": "https://video.twimg.com/amplify_video/2129016834141847552/vid/avc1/3838x2158/gWK9RfIujLcYXDJG.mp4"
           },
-          "tier": 2,
+          "tier": 1,
           "milestone": {
             "key": "static_fire|16|S43",
             "type": "static_fire",
@@ -878,6 +880,18 @@
                 "author": "RGVaerialphotos",
                 "tier": 2,
                 "at": "2026-12-05T00:56:58.000Z"
+              },
+              {
+                "post_id": "2129248390932275695",
+                "author": "NASASpaceflight",
+                "tier": 2,
+                "at": "2026-12-05T16:15:50.000Z"
+              },
+              {
+                "post_id": "2129248360901030299",
+                "author": "NASASpaceflight",
+                "tier": 2,
+                "at": "2026-12-05T16:15:43.000Z"
               }
             ],
             "confirmed": true,
@@ -2468,6 +2482,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxam6heg-22b0b9",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a six-engine static fire of Ship 43.",
+      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+      "at": "2026-12-05T16:15:43.000Z",
+      "date": "5 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxalk1j4-9ca71f",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2900,17 +2924,6 @@
       "date": "14 Nov",
       "flight": 15,
       "src": "@SpaceNews_Inc"
-    },
-    {
-      "id": "news-mwfndx0w-79c0e0",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starship entered a long coast phase around Earth.",
-      "url": "https://x.com/SpaceX/status/2121394839954874797",
-      "at": "2026-11-14T00:08:38.000Z",
-      "date": "14 Nov",
-      "flight": 15,
-      "src": "@SpaceX"
     }
   ],
   "hardware_flights": {
@@ -3059,6 +3072,17 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwfndx0w-79c0e0",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship entered a long coast phase around Earth.",
+      "url": "https://x.com/SpaceX/status/2121394839954874797",
+      "at": "2026-11-14T00:08:38.000Z",
+      "date": "14 Nov",
+      "flight": 15,
+      "src": "@SpaceX"
+    },
     {
       "id": "news-mwfnbr3c-b53f69",
       "kind": "news",
@@ -4948,12 +4972,14 @@
   "milestones": {
     "S43": {
       "static_fire": {
-        "count": 1,
+        "count": 2,
         "dates": [
-          "2026-12-05T00:12:41.000Z"
+          "2026-12-05T00:12:41.000Z",
+          "2026-12-05T16:15:50.000Z"
         ],
         "src": [
-          "https://x.com/LabPadre/status/2129006007086989559"
+          "https://x.com/LabPadre/status/2129006007086989559",
+          "https://x.com/NASASpaceflight/status/2129248390932275695"
         ]
       }
     }
