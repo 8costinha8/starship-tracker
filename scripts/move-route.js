@@ -21,7 +21,7 @@
     ["Pad 1", /\bpad[- ]?1\b/i], ["Pad 2", /\bpad[- ]?2\b/i], ["LC-39A", /\blc-?39a\b/i], ["launch site", /\blaunch (?:site|pad|mount|tower)\b|\bolm\b|\borbital launch mount\b|\bthe pad\b|\bthe tower\b/i]];
   const PAD_PLACES = new Set(["Pad 1", "Pad 2", "LC-39A", "launch site"]);
   const MOVE = /\b(return(?:ed|s|ing)?|rolled|roll(?:s|ing)?(?: out| back)?|moved?|moving|head(?:ed|s|ing)?|left|leav(?:es|ing)|arriv(?:ed|es|ing)|entered|transport(?:ed|ing)?|is (?:now )?at|back (?:at|to|in)|went|parked)\b/i;
-  const REASON = [["cryo", /\bcryo/i], ["static", /\bstatic[- ]?fire|\bspin prime/i], ["raptor", /\b(?:raptors?|engines?)\b/i], ["pad", /\bchopstick|\bcatch (?:tests?|fit)|\bpusher|\bstack(?:ed|ing)?\b|\bwet dress|\bwdr\b|\bqd arm|\bfit check/i]];
+  const REASON = [["cryo", /\bcryo/i], ["static", /\bstatic[- ]?fire|\bspin prime|\bengine test(?:s|ing)?\b/i] /* 5 Dec: "for engine testing" at Massey's is the static fire campaign */, ["raptor", /\b(?:raptors?|engines?)\b/i], ["pad", /\bchopstick|\bcatch (?:tests?|fit)|\bpusher|\bstack(?:ed|ing)?\b|\bwet dress|\bwdr\b|\bqd arm|\bfit check/i]];
   const KIND = (t) => /\breturn|\bback (?:at|to|in)|rolled back|entered/i.test(t) ? "return" : /\bleft\b|\bleav/i.test(t) ? "leave" : /\barriv|\bis (?:now )?at\b/i.test(t) ? "arrive" : "head";
   function placesIn(t) { const hits = []; for (const [n, re] of PLACES) { const m = String(t || "").match(re); if (m && !hits.some((h) => h.n === n || (n === "Mega Bay" && /^Mega Bay \d/.test(h.n)))) hits.push({ n, i: m.index }); } return hits.sort((a, b) => a.i - b.i).map((h) => h.n); }
   function classify(text, type) {
@@ -131,7 +131,8 @@
         if (!h || vehOf(h) !== v || h.feed_hide || h.trust === "unconfirmed") continue;
         out.push({ cid: c.id, entry: h, post: h, own: true, ...tripKind(txt(h)) }); if (h.url) urls.add(h.url);
         for (const s of h.sources || []) if (s && s.url) urls.add(s.url);
-        for (const u of h.updates || []) if (u && u.text) { out.push({ cid: c.id, entry: h, post: u, own: false, ...tripKind(txt(u)) }); if (u.url) urls.add(u.url); for (const m of u.merged || []) if (m && m.url) urls.add(m.url); }
+        for (const u of h.updates || []) if (u && u.text && u.same_event) { if (u.url) urls.add(u.url); } // 5 Dec: a same_event update (scripts/same-claim.js) rides on its row, not a trip post of its own
+        else if (u && u.text) { out.push({ cid: c.id, entry: h, post: u, own: false, ...tripKind(txt(u)) }); if (u.url) urls.add(u.url); for (const m of u.merged || []) if (m && m.url) urls.add(m.url); }
       }
     }
     for (const f of (road && (road.trip_feed || road.feed_items)) || []) {
@@ -211,16 +212,19 @@
     const own = at.filter((p) => p.own && p.cid !== "pad");
     return own.filter((p) => DONE(p.post)).pop() || own.pop() || null; // the (last) completed test, else the latest test entry
   }
-  const rowOf = (e) => ({ text: e.text, ...(e.card_text ? { card_text: e.card_text } : {}), at: e.at, date: e.date, url: e.url, src: e.src,
-    ...((e.sources || []).filter((s) => s && s.url && s.url !== e.url).length ? { merged: e.sources.filter((s) => s && s.url && s.url !== e.url).map((s) => ({ at: s.at, url: s.url, src: s.src })) } : {}) });
+  const sameEvLinks = (e) => (e.updates || []).filter((u) => u && u.same_event && u.text).map((u) => ({ text: u.card_text || u.text, at: u.at, url: u.url, same_event: true }));
+  const rowOf = (e) => { const m = [...(e.sources || []).filter((s) => s && s.url && s.url !== e.url).map((s) => ({ at: s.at, url: s.url, src: s.src })), ...sameEvLinks(e)];
+    return { text: e.text, ...(e.card_text ? { card_text: e.card_text } : {}), at: e.at, date: e.date, url: e.url, src: e.src, ...(m.length ? { merged: m } : {}) }; };
   function applyToRoad(road) {
     if (!road || !Array.isArray(road.categories)) return road;
     const vs = new Set();
     for (const c of road.categories) for (const h of c.history || []) { const v = vehOf(h); if (v && BOXES.includes(c.id)) vs.add(v); }
     let cats = road.categories.map((c) => ({ ...c, history: (c.history || []).slice() }));
     let changed = false;
+    // 5 Dec: a feed item marked later_flight for another flight is not this flight's trip news (same rule as app.js rtfCards feed loop)
+    const tripFeed = (road.trip_feed || road.feed_items || []).filter((f) => !(f && f.later_flight && Number.isInteger(f.flight) && Number.isInteger(road.flight) && f.flight !== road.flight));
     for (const v of vs) {
-      for (const trip of tripsOf(postsOf({ categories: cats, trip_feed: road.trip_feed || road.feed_items }, v))) {
+      for (const trip of tripsOf(postsOf({ categories: cats, trip_feed: tripFeed }, v))) {
         const head = headlineOf(trip);
         if (!head) continue;
         const entries = [...new Set(trip.members.map((p) => p.entry).filter(Boolean))];
@@ -233,7 +237,7 @@
         const rows = [];
         for (const e of fold) {
           if (e !== he || !head.own) rows.push(rowOf(e));
-          for (const u of e.updates || []) if (u && u.text && u !== head.post) rows.push(u);
+          for (const u of e.updates || []) if (u && u.text && u !== head.post && !(u.same_event && e !== he)) rows.push(u); // 5 Dec: same_event updates ride in rowOf(e).merged
         }
         const headUrls = new Set([head.post.url, ...((he.sources || []).map((s) => s && s.url))].filter(Boolean));
         for (const n of news) if (!headUrls.has(n.url)) rows.push(n);

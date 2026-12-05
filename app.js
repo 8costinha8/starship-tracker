@@ -3383,9 +3383,10 @@ function heroLineKind(text) {
 }
 function heroVehicleName(text, road) {
   const t = String(text || "");
-  const sm = t.match(/\bShip\s+(\d+)\b/i) || t.match(/\bS(\d{2,3})\b/);
+  // 5 Dec: (?!\.\d) — a dotted test article ("Ship 43.1", "S43.1", scripts/test-article.js) is not the flight vehicle
+  const sm = t.match(/\bShip\s+(\d+)\b(?!\.\d)/i) || t.match(/\bS(\d{2,3})\b(?!\.\d)/);
   if (sm) return "Ship " + sm[1];
-  const bm = t.match(/\bBooster\s+(\d+)\b/i) || t.match(/\bB(\d{2,3})\b/);
+  const bm = t.match(/\bBooster\s+(\d+)\b(?!\.\d)/i) || t.match(/\bB(\d{2,3})\b(?!\.\d)/);
   if (bm) return "Booster " + bm[1];
   const vs = (road && road.vehicles) || [];
   if (/\bsuper heavy\b/i.test(t)) {
@@ -4315,7 +4316,9 @@ function rtfCards(road) {
   const vs = roadVehicles(road);
   const ship = vs.find((v) => /^S/i.test(v)), boo = vs.find((v) => /^B/i.test(v));
   const vname = (v) => (!isVehId(v) ? "Launch pad" : ship && v === ship ? `Ship ${v.slice(1)}` : boo && v === boo ? `Booster ${v.slice(1)}` : "Launch pad");
-  const mine = (h) => isRealEntry(h) && !h.feed_hide && !(h.flight > road.flight) && flightOf(h, road) === road.flight && h.trust !== "unconfirmed";
+  // 5 Dec (scripts/road-rules.js #10): a status line ("Static fires: In progress (4 Dec)") or a placeholder is never a card row
+  const statusRow = (h) => !!((globalThis.RoadRules || null) && (globalThis.RoadRules || null).isStatusOrPlaceholder && (globalThis.RoadRules || null).isStatusOrPlaceholder(h));
+  const mine = (h) => isRealEntry(h) && !statusRow(h) && !h.feed_hide && !(h.flight > road.flight) && flightOf(h, road) === road.flight && h.trust !== "unconfirmed";
   const bucket = {}, loose = []; // "cid|veh" -> entries
   const put = (cid, v, h) => { (bucket[cid + "|" + v] = bucket[cid + "|" + v] || []).push(h); };
   // 24 Nov (scripts/move-route.js): the same vehicle + move + destination within 3 days, nothing in between = one move; a later repost is not a second item
@@ -4336,6 +4339,7 @@ function rtfCards(road) {
   // Starship news pushes filed to a box (road.json feed_items) are posts too: same text and link as the push
   for (const f of Array.isArray(road.feed_items) ? road.feed_items : []) {
     if (!f || !f.body || f.card_hide || (f.later_flight && f.flight !== road.flight) || !["cryo", "raptor", "static", "pad"].includes(f.box) || (Number.isInteger(f.flight) ? f.flight : road.flight) !== road.flight) continue;
+    if (statusRow({ text: f.body })) continue;
     const h = { id: f.id, date: f.date, at: f.at, text: f.body, url: f.url, src: (String(f.url || "").match(/(?:x|twitter)\.com\/(\w+)\//) || [])[1] ? "@" + String(f.url).match(/(?:x|twitter)\.com\/(\w+)\//)[1] : "", kind: "feed" };
     if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(h, road)) continue;
     const vv = rtfVeh(h.text, road);
@@ -4401,12 +4405,22 @@ function rtfCards(road) {
     const pinned = pinnedEv ? pinnedEv.media_override : null;
     // every post for this vehicle + category except the milestone's own, newest first; text + time + credit only
     const rows = [], seen = new Set([urlOf(main), main.url].filter(Boolean));
-    const add = (u) => { const k = u.url || u.text; if (!u.text || (seen.has(k) && !u.event_row)) return; seen.add(k); rows.push(u); }; // event_row: the completion row (guards.js) shows even when it is the main post
+    const add = (u) => { const k = u.url || u.text; if (!u.text || statusRow(u) || (seen.has(k) && !u.event_row)) return; seen.add(k); rows.push(u); }; // event_row: the completion row (guards.js) shows even when it is the main post
+    // 5 Dec (scripts/same-claim.js): an update marked same_event is the same vehicle + event as its row (a restatement folded
+    // in by the checker): it is one row with it, its link on the row's `merged` list, never a row of its own
+    const sameEvOf = (h) => (h.updates || []).filter((u) => u && u.same_event && u.text).map((u) => ({ url: u.url || "", text: u.card_text || u.text, at: u.at || u.date || "", same_event: true }));
     for (const h of list) {
-      if (h !== main) add({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), /* 24 Nov: the post that states the text */ unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(h) : false, src: h.src, review_source: h.review_source, handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
-      for (const u of h.updates || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (v === "pad" ? !otherVehOnly(u.text, road) : uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) add({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, event_row: u.event_row, ...(u.merged ? { merged: u.merged } : {}) /* test-site trip: same-move posts */, phase: u.phase, unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(u) : false, handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
+      const sev = sameEvOf(h);
+      if (h === main) for (const m of sev) { if (m.url) seen.add(m.url); }
+      if (h !== main) add({ ...(sev.length ? { merged: sev } : {}), id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), /* 24 Nov: the post that states the text */ unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(h) : false, src: h.src, review_source: h.review_source, handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
+      for (const u of h.updates || []) { if (u && u.same_event) continue; if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (v === "pad" ? !otherVehOnly(u.text, road) : uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) add({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, event_row: u.event_row, ...(u.merged ? { merged: u.merged } : {}) /* test-site trip: same-move posts */, phase: u.phase, unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(u) : false, handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
     }
     if (cid === "pad") { for (const u of padPins[v] || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; add(u); } rows.sort((a, b) => (Date.parse(b.at || "") || 0) - (Date.parse(a.at || "") || 0)); } // Flight Log pins: drawer rows
+    // 5 Dec: a post folded in as the same event (a same_event link on a row, or the headline's) is not shown again as its own
+    // row when it also arrives another way (its feed_items news copy, same link)
+    { const sameUrls = new Set(); for (const r of rows) for (const m of r.merged || []) if (m && m.same_event && m.url && m.url !== r.url) sameUrls.add(m.url);
+      for (const h of list) if (h === main) for (const m of sameEvOf(h)) if (m.url) sameUrls.add(m.url);
+      for (let i = rows.length - 1; i >= 0; i--) if (rows[i].url && sameUrls.has(rows[i].url) && !rows[i].event_row) rows.splice(i, 1); }
     // 15 Nov (every flight, every box): the newest post leads the card and Earlier updates are strictly older. A completing
     // post that newer posts followed (Booster 23's 18 Oct cryo return, then 28 Oct back to Massey's) moves into Earlier updates;
     // the card stays complete (doneOne). The picture then follows the leading post's event (road-pick, newest event).
@@ -4498,7 +4512,7 @@ function rtfCards(road) {
       const rawRow = (o) => { if (!o.text || (o.url && shown.has(o.url))) return; shown.add(o.url); raw.push({ ...o, _raw: true }); };
       for (const h of (bucket[cid + "|" + v] || [])) {
         rawRow({ id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), src: h.src, review_source: h.review_source, unverified: RRc.unverified(h), handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (String(h.src || "").startsWith("@") ? h.src : null) });
-        for (const u of h.updates || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) rawRow({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, ...(u.merged ? { merged: u.merged } : {}), unverified: RRc.unverified(u), handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
+        for (const u of h.updates || []) { if (u && u.same_event) { if (u.url) shown.add(u.url); continue; } if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) rawRow({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, ...(u.merged ? { merged: u.merged } : {}), unverified: RRc.unverified(u), handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
       }
       // the headline takes part as a row so a raw post of the headline's claim folds into it (it is never displayed as a row)
       const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: headUrl, review_source: main.review_source || "beat", beat: true, _head: true, ...(main.span_start ? { span_start: main.span_start, span_end: main.span_end, endAt: main.span_end } : {}) };
@@ -4512,7 +4526,15 @@ function rtfCards(road) {
       }
       rows.splice(0, rows.length, ...keep);
     }
-    if (RRc && RRc.condenseRows) { const cr = RRc.condenseRows(rows); rows.splice(0, rows.length, ...cr.rows); rows.sort(byNew); }
+    if (RRc && RRc.condenseRows && !usedReviewBeats) {
+      // 5 Dec (Tusk: "Ship 43 completed a single-engine static fire at Massey's" showed under the same static fire headline):
+      // cards without beats condense with the headline too, like beat cards above; a row of the headline's claim folds into it
+      const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: main.url || urlOf(main), review_source: main.review_source, beat: true, _head: true };
+      const cr = RRc.condenseRows([headRow, ...rows]);
+      const keep = [];
+      for (const u of cr.rows) { const { _head, ...row } = u; if (_head) { for (const m of u.merged || []) covered.push({ ...m, by: main.id || "headline" }); continue; } keep.push(row); }
+      rows.splice(0, rows.length, ...keep); rows.sort(byNew);
+    } else if (RRc && RRc.condenseRows) { const cr = RRc.condenseRows(rows); rows.splice(0, rows.length, ...cr.rows); rows.sort(byNew); }
     const own = headlineOwn(main);
     // 24 Nov: Bernardo's manual pick is the card's picture even when the photo is from another post: photo, credit and
     // View on X stay on that photo's post; the headline post stays on the second credit line (two-link layout). Never a placeholder.

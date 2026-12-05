@@ -1154,7 +1154,7 @@ function applyUpdates(road, items, updates, log, limit) {
       const replace = !otherPadLine && (u.supersedes === true || change.to !== change.from || !box.latest || box.latest === "Nothing reported yet");
       if (box.status === "complete" && change.to === "complete" && change.from !== "complete") { box.latest = doneLabel(box); change.headline = "replaced"; }
       if (want === "complete" && box.status === "complete") entry.complete = true; // the update that finished the stage (green tint in the app)
-      else if (short && replace) { box.latest = short; change.headline = "replaced"; } else change.headline = "kept";
+      else if (short && replace && require("./road-rules.js").latestAllowed(box.id, short)) { box.latest = short; change.headline = "replaced"; } else change.headline = "kept"; // 5 Dec: a TFR line is never the Cryo summary (road-rules #11)
       log(`ADDED [${box.id}] ${line} (${it.src}, ${it.tier})${change.to !== change.from ? ` — status ${change.from} → ${change.to}` : ""} — headline ${change.headline}`);
     }
     const placeholder = (box.history || []).filter(isCheck);
@@ -1501,7 +1501,7 @@ async function run(opts = {}) {
           const tier = entry.official ? "official" : "trusted";
           if (want === "complete" && logText.hasVehicleEntries(box, road)) want = logText.rollupStatus(box, road) === "done" ? "done" : "progress"; // a vehicle section is done only when every vehicle completed
           if (!statusRule(box, want, tier, `@${post.author.username}`, log)) return null;
-          box.status = want; const scoped = require("./summary-scope.js").inScope(road, entry); // summaries only from this flight's vehicles
+          box.status = want; const scoped = require("./summary-scope.js").inScope(road, entry) && require("./road-rules.js").latestAllowed(box.id, entry.text || entry.log_text); // summaries only from this flight's vehicles; 5 Dec: never a TFR line on Cryo (road-rules #11)
           if (want === "complete") box.latest = doneLabel(box); else if (scoped) box.latest = entry.text.slice(0, 160);
           if (scoped && (entry.status_line || entry.log_text)) box.log_latest = entry.status_line || require("./cleanup.js").shortLine(entry.log_text); // overview: short plain state
           if (want === "complete" || want === "done") entry.complete = true;
@@ -1754,6 +1754,16 @@ async function run(opts = {}) {
       if (mw.ran) log(`media watch: ${mw.calls} X call(s), ${mw.swapped.length} swap(s), ${mw.proposals.length} proposal(s)${mw.deferred ? `, ${mw.deferred} deferred to next watch` : ""}`);
       queueCands(mw.candidates, "media watch");
     } catch (e) { log(`media watch failed (${e.message}) — tried again next hour`); }
+  }
+  // 4a-se. Same-claim collapse (5 Dec, scripts/same-claim.js): rows of one box about the same vehicle and the same event (the
+  // same-event cache says so, same claim class, in the claim's window) are ONE row with its updates; the earliest time wins.
+  // Reads the cache only (no Grok, no X call), never a push.
+  if ((!opts.sources && mode === "live") || opts.sameClaimCollapse) {
+    try {
+      const SEC = require("./same-event-cache.js"), seFile = opts.sameEventCacheFile || SEC.FILE;
+      const done = require("./same-claim.js").collapseSameEvent(road, SEC.load(seFile), { log });
+      if (done.length) changed = true;
+    } catch (e) { log(`same-claim collapse skipped (${e.message})`); }
   }
   // 4a-pc. Photo badge credits (scripts/photo-credits.js): the text + handle of each new post whose photo the Road or the
   // fleet registry uses → data/photo-credits.json (the badge credits the photo's original source from it). Never fails the run.

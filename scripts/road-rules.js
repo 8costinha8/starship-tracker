@@ -384,7 +384,27 @@
     return raw;
   }
 
+  // 10. Status and placeholder lines are never history rows (5 Dec, Tusk: "Static fires: In progress (4 Dec)" showed as an
+  //     Earlier-updates row on Static fires · Ship 43). check-road statusLine() writes "<Box name>: <label> (<day>)" entries
+  //     (kind "status") as push link targets; the Road cards never show them, nor a placeholder ("Nothing reported yet").
+  const STATUS_LINE_RE = /^\s*[A-Z][A-Za-z0-9 '’-]{1,30}:\s*(?:not yet|in progress|complete|completed|installed|confirmed|expected|pending|done)(?:\s*\([^)]{1,24}\))?\s*\.?\s*$/i;
+  const PLACEHOLDER_RE = /^\s*(?:nothing reported yet|nothing yet|no updates? yet|no news yet|date to be confirmed|no (?:official )?flight \d+ (?:licen[cs]e|date) yet|tb[ac]|n\/a|[—–-])\s*\.?\s*$/i;
+  function isStatusOrPlaceholder(h) {
+    if (!h) return false;
+    if (h.kind === "status" || h.kind === "check") return true;
+    return [h.text, h.card_text, h.x_text].some((t) => typeof t === "string" && t.trim() && (STATUS_LINE_RE.test(t) || PLACEHOLDER_RE.test(t)));
+  }
+  // 11. A box's summary line stays about that box (5 Dec, Tusk: Cryo tests read "TFRs issued at Starbase."). A TFR / road
+  //     closure notice is static-fire or launch build-up, never the Cryo summary. Callers keep the old line when false.
+  const TFR_RE = /\bTFRs?\b|\btemporary flight restrictions?\b/i;
+  function latestAllowed(boxId, text) {
+    if (!text) return false;
+    if (boxId === "cryo" && TFR_RE.test(String(text))) return false;
+    return true;
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
-    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf };
+    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
+    isStatusOrPlaceholder, latestAllowed, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

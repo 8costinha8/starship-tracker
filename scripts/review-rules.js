@@ -24,6 +24,9 @@
   const STAND_LIFT = /\b(?:lifted|placed) onto the (?:booster )?(?:cryo stand|thrust sim(?:ulator)? stand|thrust sim stand)\b/i;
   const SAME_STAND = /(?:cryo stand|thrust sim(?:ulator)? stand|thrust sim stand)/i;
   const STATIC = /\bstatic[- ]?fire\b/i;
+  // 5 Dec (Tusk: RGV "headed to Massey's for engine testing ahead of Flight 16" filed a Cryo round 2): a roll to Massey's
+  // whose own clause says engine testing is the static fire campaign, like "static fire" (not engine install: that is Raptor)
+  const ENGINE_TEST = /\bengine test(?:s|ing)?\b|\bspin[- ]?prime\b/i;
   const NO_VISIBLE = /\bno visible testing\b|\bdid no visible testing\b|\bseemingly nothing\b|\bunknown testing\b|\bhard to tell how many tests\b|\bsome unknown testing\b|\bcould(?:['’]ve| have) done an ambient\b/i;
   const TWELVE_H = /\b(?:12|twelve)(?:-|\s)?hours?\b|\bextended (?:cryo|proof) test\b/i;
   const MORE_CRYO = /\bmore (?:cryo(?:genic)?(?: proof)? testing|cryo-proof testing)\b|\bfurther cryo\b/i;
@@ -270,7 +273,7 @@
     const t = text || s.text || s.body || "";
     if (isBot(s)) return { drop: true, reason: "bot" };
     if (LOX_ARTICLE.test(t)) {
-      if (!/\b(?:Booster|Ship)\s+\d{2,3}\b/i.test(t)) return { drop: true, reason: "not-vehicle", subject: "lox-test-article" };
+      if (!/\b(?:Booster|Ship)\s+\d{2,3}\b(?!\.\d)/i.test(t)) return { drop: true, reason: "not-vehicle", subject: "lox-test-article" }; // 5 Dec: (?!\.\d) "Ship 43.1" is a test article, not a vehicle
     }
     return { drop: false };
   }
@@ -355,6 +358,7 @@
           f.eventDate = dateNear(clause, hint, s.published_utc || s.at, s.published_uk, fallback);
           f.box = classify(clause, f.kindEvent);
           // A Massey trip in a static-fire campaign is not a new cryo round.
+          if (f.box === "cryo" && f.kindEvent === "pre_move" && v[0] === "S" && ENGINE_TEST.test(clause) && /Massey/i.test(clause)) { f.box = "static"; f.drop = true; f.dropReason = "static-visit"; }
           if (f.box === "cryo" && lastStatic && (f.kindEvent === "pre_move" || f.kindEvent === "return") && STATIC.test(text) && v[0] === "S") {
             if (/static[- ]?fire/i.test(text) && /Massey/i.test(text)) { f.box = "static"; f.kindEvent = f.kindEvent === "return" ? "return" : "pre_move"; f.drop = true; f.dropReason = "static-visit"; }
           }
@@ -1897,7 +1901,7 @@
 
   return {
     applyToRoad, pillsFor, grouped, isCleanText, renderedTexts, saysEnginesInstalled, tidyPadPillText, sourceHandleOf,
-    lastCryoReturnDate, isAwayAtMasseys,
+    lastCryoReturnDate, isAwayAtMasseys, ENGINE_TEST,
     parseEventDate, classify, about: aboutSource, authorityBand, primaryLink, factFromSource, extractClaims,
     isTier1, isStale, isBot, fmtDay, ukDate, carriesMilestone, isMilestoneKind, eventKind,
     RETURN_ENGINES, COMPLETED_CRYO_RE, linkInWindow, namesVehicle, namesOtherFlightOnly,

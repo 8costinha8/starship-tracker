@@ -11,7 +11,8 @@ const UNIT_AFTER = /^(?:km|m|cm|mm|mi|miles?|kg|t|tonnes?|tons?|lb|lbs|%|percent
 const FLIGHT_BEFORE = /(?:flight|version|ver\.?|v|block|chapter|episode|rev(?:ision)?)\s*$/i;
 
 // Prefix is required: "Ship 43.1" / "S43.1" / "Booster 18.1" / "B18.1". No bare \d{2,3}.\d+.
-const DOTTED_RE = /\b(?:(Ship|Booster)\s+|(S|B))(\d{2,3})\.(\d+)(?![A-Za-z])/gi;
+// 5 Dec: "Starship 43.1" is the same test tank as "Ship 43.1".
+const DOTTED_RE = /\b(?:(Starship|Ship|Booster)\s+|(S|B))(\d{2,3})\.(\d+)(?![A-Za-z])/gi;
 
 function isUnitish(text, end) {
   return UNIT_AFTER.test(String(text).slice(end).trimStart());
@@ -30,7 +31,7 @@ function dottedFromMatch(text, m) {
   if (isUnitish(text, m.index + m[0].length)) return null; // e.g. S43.1 km
   const num = `${m[3]}.${m[4]}`;
   let kind, serial;
-  if (prefix === "SHIP" || prefix === "S") { kind = "S"; serial = "S" + num; }
+  if (prefix === "STARSHIP" || prefix === "SHIP" || prefix === "S") { kind = "S"; serial = "S" + num; }
   else if (prefix === "BOOSTER" || prefix === "B") { kind = "B"; serial = "B" + num; }
   else return null;
   return { kind, serial, num, key: "TA:" + serial, label: "Test tank " + serial, raw: m[0] };

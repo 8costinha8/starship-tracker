@@ -132,7 +132,9 @@ function check(road, opts = {}) {
   const texts = []; for (const c of cards) { if (c.cat === "date") continue; texts.push([`Road card ${c.name}`, c.text]); for (const r of c.rows) texts.push([`Road card ${c.name} › ${r.when}`, r.text]); }
   for (const f of road.feed_items || []) if (f && f.body && f.kind === "news" && !f.later_flight) texts.push([`Feed ${f.id}`, f.body]);
   for (const b of Object.values(log)) for (const k of b.cards || []) for (const l of k.lines || []) texts.push([`Flight Log ${b.id} ${k.name} ${l.day}`, l.text]);
-  for (const [w, t] of texts) { const x = String(t || "").trim(); const m = x.match(SHORT);
+  // 5 Dec: a dotted test-article name ("Test tank S43.1", scripts/test-article.js) is a name, not shorthand for Ship 43
+  const TA = require("./test-article.js");
+  for (const [w, t] of texts) { const x = String(t || "").trim(); const m = TA.stripTestArticles(x).match(SHORT);
     if (m) fail("shorthand", `${w}: "${x}" uses shorthand '${m[0]}'`, { item: w, values: [x], reason: "spell it out (orbital launch mount, ship quick disconnect, Pad 2, Flight 15, Ship 42 …)" });
     const c = x.match(/^([^:]{1,40}):\s/); if (c && !/\d:\d/.test(c[0]) && !FINITE.test(c[1])) fail("fragment", `${w}: "${x}" starts with a colon-led fragment ('${c[1]}:')`, { item: w, values: [x], reason: "write a full sentence" }); }
   // 1 Nov: the same event (same source post) reads the same on the Flight Log and on the Road cards and feed: one wording, one time
