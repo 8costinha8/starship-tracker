@@ -716,17 +716,17 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Single engine static fire of Ship 43…",
+      "latest": "Ship 43 completed a single-engine static fire at Massey's.",
       "history": [
         {
           "id": "x-2129006007086989559",
           "date": "5 Dec",
           "log_date": "5 Dec",
           "at": "2026-12-05T00:11:02.000Z",
-          "text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
-          "x_text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
-          "log_text": "Ship 43 completed single-engine static fire at Massey's.",
-          "status_line": "Ship 43 static fire done.",
+          "text": "Ship 43 completed a single-engine static fire at Massey's.",
+          "x_text": "Ship 43 completed a single-engine static fire at Massey's.",
+          "log_text": "Ship 43 completed a single-engine static fire at Massey's.",
+          "status_line": "Ship 43 static fire test ongoing.",
           "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
           "src": "@NASASpaceflight",
           "trust": "trusted",
@@ -738,7 +738,7 @@
             "post_id": "2129005592698384886",
             "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
             "created_at": "2026-12-05T00:11:02.000Z",
-            "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday. https://t.co/VBQA1b7I3r",
+            "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday.\n\nhttps://t.co/VBQA1b7I3r https://t.co/GwCY6hPvCg",
             "author": {
               "name": "NSF - NASASpaceflight.com",
               "username": "NASASpaceflight",
@@ -798,8 +798,8 @@
               "tier": 2
             }
           ],
-          "push_text": "Ship 43 single-engine static fire test at Massey's.",
-          "card_text": "Ship 43 completed single-engine static fire at Massey's.",
+          "push_text": "Ship 43 completed a single-engine static fire at Massey's.",
+          "card_text": "Ship 43 completed a single-engine static fire at Massey's.",
           "completed_at": "2026-12-05T00:11:02.000Z",
           "completed_src": "https://x.com/NASASpaceflight/status/2129005592698384886",
           "push": {
@@ -839,7 +839,9 @@
               "post_url": "https://x.com/LabPadre/status/2128825157313876233",
               "author": "LabPadre"
             }
-          ]
+          ],
+          "edited_from": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
+          "edited": true
         },
         {
           "id": "status-static-progress-2128960149943615834",
