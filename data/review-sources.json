@@ -2560,7 +2560,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T02:45:33.579Z",
       "flight": 16
+    },
+    {
+      "id": "2129052493070123304",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2129052493070123304",
+      "published_utc": "2026-12-05T03:17:24.000Z",
+      "text": "Starship 43 demonstrating a deorbit burn with a single engine static fire",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T03:31:11.846Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T02:45:33.579Z"
+  "updated_at": "2026-12-05T03:31:11.846Z"
 }
