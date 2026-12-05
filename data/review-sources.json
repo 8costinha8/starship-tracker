@@ -2703,7 +2703,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T21:46:01.020Z",
       "flight": 16
+    },
+    {
+      "id": "2129334089073487949",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129334089073487949",
+      "published_utc": "2026-12-05T21:56:22.000Z",
+      "text": "The pad-2 deluge was tested today but it looks like one of the grackles exploded which quickly ended the deluge test. A similar energetic event was seen during the booster landing burn deluge activation on FLT-15 https://t.co/7h4KQssq9O",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:00:45.708Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T21:46:01.020Z"
+  "updated_at": "2026-12-05T22:00:45.708Z"
 }
