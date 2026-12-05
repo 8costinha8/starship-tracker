@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T13:00:52.861Z",
+  "updated": "2026-12-05T16:30:35.703Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -645,6 +645,18 @@
               "url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
               "src": "@RGVaerialphotos",
               "at": "2026-12-05T00:56:58.000Z"
+            },
+            {
+              "post_id": "2129248360901030299",
+              "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-05T16:15:43.000Z"
+            },
+            {
+              "post_id": "2129248390932275695",
+              "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-05T16:15:50.000Z"
             }
           ],
           "candidates": [
