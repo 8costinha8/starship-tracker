@@ -1244,19 +1244,19 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "progress",
-      "latest": "Deluge system part-tested at Pad 2.",
+      "latest": "Pad 2 deluge system part-testing completed.",
       "history": [
         {
           "id": "x-2129021485515690174",
           "date": "5 Dec",
           "log_date": "5 Dec",
           "at": "2026-12-05T01:14:12.000Z",
-          "text": "Deluge system part-tested at Pad 2.",
-          "x_text": "Deluge system part-tested at Pad 2.",
-          "push_text": "Deluge system tested at Pad 2.",
-          "card_text": "Pad 2 deluge system part-tested.",
-          "log_text": "Pad 2 deluge system part-tested.",
-          "status_line": "Pad 2 deluge system tested.",
+          "text": "Pad 2 deluge system part-testing completed.",
+          "x_text": "Pad 2 deluge system part-testing completed.",
+          "push_text": "Pad 2 deluge system part-testing completed.",
+          "card_text": "Pad 2 deluge system part-testing completed.",
+          "log_text": "Pad 2 deluge system part-testing completed.",
+          "status_line": "Pad 2 deluge testing in progress.",
           "url": "https://x.com/LabPadre/status/2129021485515690174",
           "src": "@LabPadre",
           "trust": "trusted",
@@ -1267,7 +1267,7 @@
             "post_id": "2129021485515690174",
             "url": "https://x.com/LabPadre/status/2129021485515690174",
             "created_at": "2026-12-05T01:14:12.000Z",
-            "text": "Part-testing of the deluge system at Pad-2, with just an apex run-through this evening.",
+            "text": "Part-testing of the deluge system at Pad-2, with just an apex run-through this evening. https://t.co/vF4IOlwoo7",
             "author": {
               "name": "Avid Space",
               "username": "LabPadre",
@@ -1303,7 +1303,9 @@
             "at": "2026-12-05T01:14:12.000Z"
           },
           "frameChecked": true,
-          "review_source": "@LabPadre"
+          "review_source": "@LabPadre",
+          "edited_from": "Deluge system part-tested at Pad 2.",
+          "edited": true
         },
         {
           "id": "x-2126775393306968158",
