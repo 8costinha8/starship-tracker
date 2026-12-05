@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T17:45:34.964Z",
+  "updated": "2026-12-05T00:15:29.062Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -438,7 +438,7 @@
       "id": "S43",
       "type": "ship",
       "name": "Ship 43",
-      "state": "build",
+      "state": "static_fire",
       "flight": 16,
       "flight_history": [
         {
@@ -592,8 +592,70 @@
               ]
             }
           ]
+        },
+        {
+          "id": "fv-a58afc7d9c",
+          "key": "S43|static_fire",
+          "vehicle": "S43",
+          "type": "static_fire",
+          "milestone": true,
+          "at": "2026-12-05T00:12:41.000Z",
+          "date": "5 Dec",
+          "text": "Ship 43 completed a static fire.",
+          "url": "https://x.com/LabPadre/status/2129006007086989559",
+          "src": "@LabPadre",
+          "tier": 2,
+          "post_id": "2129006007086989559",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYu_roIW4AATai0.jpg?name=orig",
+            "score": 3
+          },
+          "x_post": {
+            "url": "https://x.com/LabPadre/status/2129006007086989559",
+            "author": {
+              "username": "LabPadre"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYu_roIW4AATai0.jpg?name=orig",
+                "w": 1320,
+                "h": 730
+              }
+            ]
+          },
+          "image_src": "https://x.com/LabPadre/status/2129006007086989559",
+          "sources": [
+            {
+              "post_id": "2129006007086989559",
+              "url": "https://x.com/LabPadre/status/2129006007086989559",
+              "src": "@LabPadre",
+              "at": "2026-12-05T00:12:41.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYu_roIW4AATai0.jpg?name=orig",
+              "score": 3,
+              "post_url": "https://x.com/LabPadre/status/2129006007086989559",
+              "author": "LabPadre",
+              "at": "2026-12-05T00:12:41.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HYu_roIW4AATai0.jpg?name=orig",
+                  "w": 1320,
+                  "h": 730
+                }
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "state_at": "2026-12-05T00:12:41.000Z"
     },
     "B25": {
       "id": "B25",
@@ -2219,6 +2281,11 @@
       "at": "2026-12-04T04:45:32.329Z",
       "event": "fv-8d00801834",
       "why": "push"
+    },
+    "S43|static_fire": {
+      "at": "2026-12-05T00:15:29.062Z",
+      "event": "fv-a58afc7d9c",
+      "why": "tracked-flight vehicle: the Road pipeline pushes it"
     }
   },
   "coverage": {
