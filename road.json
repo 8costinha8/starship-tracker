@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T16:30:49.867Z",
+  "updatedAt": "2026-12-05T16:45:36.561Z",
   "categories": [
     {
       "id": "cryo",
@@ -2489,7 +2489,8 @@
       "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
       "at": "2026-12-05T16:15:43.000Z",
       "date": "5 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxalk1j4-9ca71f",
