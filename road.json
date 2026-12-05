@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T00:31:50.371Z",
+  "updatedAt": "2026-12-05T00:45:42.305Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,65 +716,67 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 completed a single-engine static fire at Massey's.",
+      "latest": "Ship 43 completed a single-engine…",
       "history": [
         {
           "id": "x-2129006007086989559",
           "date": "5 Dec",
           "log_date": "5 Dec",
-          "at": "2026-12-05T00:11:02.000Z",
-          "text": "Ship 43 completed a single-engine static fire at Massey's.",
-          "x_text": "Ship 43 completed a single-engine static fire at Massey's.",
-          "log_text": "Ship 43 completed a single-engine static fire at Massey's.",
-          "status_line": "Ship 43 static fire test ongoing.",
-          "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-          "src": "@NASASpaceflight",
+          "at": "2026-12-05T00:30:22.000Z",
+          "text": "Ship 43 completed its first single engine static fire test.",
+          "x_text": "Ship 43 completed its first single engine static fire test.",
+          "log_text": "Ship 43 completed its first single engine static fire test.",
+          "status_line": "Ship 43 static fire done.",
+          "url": "https://x.com/Blobifie/status/2129010455108800630",
+          "src": "@Blobifie",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "S43",
           "flight": 16,
           "x_post": {
-            "post_id": "2129005592698384886",
-            "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-            "created_at": "2026-12-05T00:11:02.000Z",
-            "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday.\n\nhttps://t.co/VBQA1b7I3r https://t.co/GwCY6hPvCg",
+            "post_id": "2129010455108800630",
+            "url": "https://x.com/Blobifie/status/2129010455108800630",
+            "created_at": "2026-12-05T00:30:22.000Z",
+            "text": "Ship 43 has completed its 1st single engine static fire test!! (The tweet before this was actually the ship being detanked because i suck at my job) https://t.co/Syy5zvJmNl",
             "author": {
-              "name": "NSF - NASASpaceflight.com",
-              "username": "NASASpaceflight",
-              "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
+              "name": "Blobifi",
+              "username": "Blobifie",
+              "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
             },
             "media": [
               {
                 "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2129005494488457216/vid/avc1/1168x648/rDK0zeaclnleUyaz.mp4",
-                "w": 1168,
-                "h": 648
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129009763270938624/vid/avc1/1970x1106/WsHy8KDJOMCSOWE0.mp4",
+                "w": 1970,
+                "h": 1106
+              },
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129010247956406272/vid/avc1/1968x1104/b5T2r5AgWIxfIb8d.mp4",
+                "w": 1968,
+                "h": 1104
               }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=u4MxuMttyT4",
-              "title": "Florida Starship - You'll Thank Me When? - The Flame Trench",
-              "description": "Join us for episode 120 of \"The Flame Trench\" 🔗 NSF Store: https:...",
-              "image": "https://pbs.twimg.com/news_img/2128987993902108673/_UhtAtik?format=jpg&name=orig"
-            }
+            ]
           },
           "x_posts": [
             "2129006007086989559",
-            "2129005592698384886"
+            "2129005592698384886",
+            "2129010455108800630"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-            "post_id": "2129005592698384886",
-            "author": "NASASpaceflight",
+            "post_url": "https://x.com/Blobifie/status/2129010455108800630",
+            "post_id": "2129010455108800630",
+            "author": "Blobifie",
             "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129005494488457216/vid/avc1/1168x648/rDK0zeaclnleUyaz.mp4"
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129009763270938624/vid/avc1/1970x1106/WsHy8KDJOMCSOWE0.mp4"
           },
-          "tier": 1,
+          "tier": 2,
           "milestone": {
             "key": "static_fire|16|S43",
             "type": "static_fire",
@@ -784,6 +786,19 @@
           },
           "complete": true,
           "updates": [
+            {
+              "date": "5 Dec",
+              "log_date": "5 Dec",
+              "at": "2026-12-05T00:11:02.000Z",
+              "text": "Ship 43 completed a single-engine static fire at Massey's.",
+              "push_text": "Ship 43 completed a single-engine static fire at Massey's.",
+              "card_text": "Ship 43 completed a single-engine static fire at Massey's.",
+              "log_text": "Ship 43 completed a single-engine static fire at Massey's.",
+              "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+              "src": "@NASASpaceflight",
+              "phase": "completed",
+              "tier": 1
+            },
             {
               "date": "5 Dec",
               "log_date": "5 Dec",
@@ -798,8 +813,6 @@
               "tier": 2
             }
           ],
-          "push_text": "Ship 43 completed a single-engine static fire at Massey's.",
-          "card_text": "Ship 43 completed a single-engine static fire at Massey's.",
           "completed_at": "2026-12-05T00:11:02.000Z",
           "completed_src": "https://x.com/NASASpaceflight/status/2129005592698384886",
           "push": {
@@ -810,10 +823,16 @@
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+              "type": "video",
+              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
+              "author": "Blobifie"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -841,7 +860,23 @@
             }
           ],
           "edited_from": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
-          "edited": true
+          "edited": true,
+          "push_text": "Ship 43 completes first single engine static fire.",
+          "card_text": "Ship 43 completed its first single engine static fire test.",
+          "cascade": {
+            "first_at": "2026-12-05T00:30:22.000Z",
+            "sources": [
+              {
+                "post_id": "2129010455108800630",
+                "author": "Blobifie",
+                "tier": 2,
+                "at": "2026-12-05T00:30:22.000Z"
+              }
+            ],
+            "confirmed": true,
+            "confirmed_at": "2026-12-05T00:45:33.561Z"
+          },
+          "text_locked": true
         },
         {
           "id": "status-static-progress-2128960149943615834",
@@ -1081,10 +1116,16 @@
           "edited": true,
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129005494488457216/img/rCljzA-x12d4cLVd.jpg",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
               "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-              "author": "NASASpaceflight"
+              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+              "type": "video",
+              "post_url": "https://x.com/Blobifie/status/2129010455108800630",
+              "author": "Blobifie"
             },
             {
               "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
@@ -2337,7 +2378,8 @@
       "url": "https://x.com/Blobifie/status/2129006790058897763",
       "at": "2026-12-05T00:15:48.000Z",
       "date": "5 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mx9ns0iw-bcd8fa",
@@ -4132,14 +4174,14 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4–5 Dec",
-        "text": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
-        "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+        "text": "Ship 43 completed its first single engine static fire test.",
+        "url": "https://x.com/Blobifie/status/2129010455108800630",
         "links": 1,
         "at": "2026-12-04",
         "endAt": "2026-12-05",
         "sources": [
           {
-            "url": "https://x.com/NASASpaceflight/status/2129005592698384886"
+            "url": "https://x.com/Blobifie/status/2129010455108800630"
           }
         ],
         "sourceId": "x-2129006007086989559",

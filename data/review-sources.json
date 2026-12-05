@@ -2516,7 +2516,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T00:31:50.289Z",
       "flight": 16
+    },
+    {
+      "id": "2129010455108800630",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129010455108800630",
+      "published_utc": "2026-12-05T00:30:22.000Z",
+      "text": "Ship 43 has completed its 1st single engine static fire test!! (The tweet before this was actually the ship being detanked because i suck at my job) https://t.co/Syy5zvJmNl",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:45:42.165Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T00:31:50.289Z"
+  "updated_at": "2026-12-05T00:45:42.165Z"
 }
