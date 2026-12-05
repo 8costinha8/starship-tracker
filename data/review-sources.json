@@ -2714,7 +2714,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T22:00:45.708Z",
       "flight": 16
+    },
+    {
+      "id": "2129336345806205011",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129336345806205011",
+      "published_utc": "2026-12-05T22:05:20.000Z",
+      "text": "SpaceX has released some photos of Booster 24 being broken over inside the gigabay!! Also theres a photo of B24 and Ship 40's rotten ass https://t.co/2CNMDspn4a",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:16:20.325Z",
+      "flight": 16
+    },
+    {
+      "id": "2129335574477893936",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129335574477893936",
+      "published_utc": "2026-12-05T22:02:16.000Z",
+      "text": "1) Damn...looks like another testing anomaly for Pad 2's deluge system. This was the first real test of the Apex system since the gas generator RUD during the landing burn on Flight 15. This seems to have been significantly more energetic, but I have a feeling it caused less damage overall. 🎥: @LabPadre 🔊: @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:16:20.325Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T22:00:45.708Z"
+  "updated_at": "2026-12-05T22:16:20.325Z"
 }
