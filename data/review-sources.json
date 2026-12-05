@@ -2549,7 +2549,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T01:31:01.408Z",
       "flight": 16
+    },
+    {
+      "id": "2129042963216904572",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129042963216904572",
+      "published_utc": "2026-12-05T02:39:32.000Z",
+      "text": "We lost a giant in our community today. We’re deeply saddened to share that long-standing 7 year LabPadre member, \"Eagle Eye\" Chuck Fulmer has passed away. A U.S. Air Force Staff Sergeant (E-5) and submarine electronics technician, Chuck served his country with honor. He was a space enthusiast to the end, fulfilling a bucket list dream visiting Boca Chica to witness Starship SN15 launch and land in person. Clear skies and fair winds, Chuck. You’ll be deeply missed. 🚀 The Original crew: Lab, Mrs. Lab, Chuck, Thomas, Mouser, Grandpa Joe, Alex, Austin, Carlos, Nick, Michael, Betty, and John.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T02:45:33.579Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T01:31:01.408Z"
+  "updated_at": "2026-12-05T02:45:33.579Z"
 }
