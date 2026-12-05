@@ -2593,7 +2593,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T04:00:55.437Z",
       "flight": 16
+    },
+    {
+      "id": "2129068559171248302",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129068559171248302",
+      "published_utc": "2026-12-05T04:21:15.000Z",
+      "text": "Timelapse of the BTR leaving and the forward booster cradle heading inside the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:30:58.163Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T04:00:55.437Z"
+  "updated_at": "2026-12-05T04:30:58.163Z"
 }
