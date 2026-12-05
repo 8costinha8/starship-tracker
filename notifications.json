@@ -3865,6 +3865,18 @@
       "verdict": "silent: duplicate S43|static_fire|5 Dec",
       "gate": "hold passed (1 run)",
       "key": "S43|static_fire|5 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a full duration static fire at the Massey outpost.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxar3z28-a81ee1",
+      "url": "https://x.com/LabPadre/status/2129283095127851485",
+      "at": "2026-12-05T18:33:44.000Z",
+      "sent_at": "2026-12-05T18:45:50.629Z",
+      "where": "feed",
+      "verdict": "silent: duplicate S43|static_fire|5 Dec",
+      "gate": "second trusted source agrees",
+      "key": "S43|static_fire|5 Dec"
     }
   ]
 }
