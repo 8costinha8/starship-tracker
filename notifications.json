@@ -3853,6 +3853,18 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a six-engine static fire of Ship 43.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxam6heg-22b0b9",
+      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+      "at": "2026-12-05T16:15:43.000Z",
+      "sent_at": "2026-12-05T17:00:35.247Z",
+      "where": "feed",
+      "verdict": "silent: duplicate S43|static_fire|5 Dec",
+      "gate": "hold passed (1 run)",
+      "key": "S43|static_fire|5 Dec"
     }
   ]
 }
