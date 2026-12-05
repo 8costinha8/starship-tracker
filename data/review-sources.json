@@ -2505,7 +2505,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T00:15:39.211Z",
       "flight": 16
+    },
+    {
+      "id": "2129006790058897763",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129006790058897763",
+      "published_utc": "2026-12-05T00:15:48.000Z",
+      "text": "prop loading has started ahead of S43's potential static fire test! https://t.co/laBAGQgH6Y",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:31:50.289Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T00:15:39.211Z"
+  "updated_at": "2026-12-05T00:31:50.289Z"
 }

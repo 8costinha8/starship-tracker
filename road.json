@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "5 Dec",
-  "updatedAt": "2026-12-05T00:15:39.271Z",
+  "updatedAt": "2026-12-05T00:31:50.371Z",
   "categories": [
     {
       "id": "cryo",
@@ -915,7 +915,8 @@
           },
           "x_posts": [
             "2128906113282367642",
-            "2128960149943615834"
+            "2128960149943615834",
+            "2129006790058897763"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -2327,6 +2328,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mx9nw0tc-c763d5",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Propellant loading started ahead of Ship 43's potential static fire test.",
+      "url": "https://x.com/Blobifie/status/2129006790058897763",
+      "at": "2026-12-05T00:15:48.000Z",
+      "date": "5 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mx9ns0iw-bcd8fa",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2334,7 +2345,8 @@
       "url": "https://x.com/LabPadre/status/2129006007086989559",
       "at": "2026-12-05T00:12:41.000Z",
       "date": "5 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mx9h9okg-fdb386",
@@ -2757,20 +2769,6 @@
       "later_flight": true,
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwfn8vp4-3123db",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 42 passed the first Hawaii return window and will stay in orbit.",
-      "url": "https://x.com/LabPadre/status/2121393857573138712",
-      "at": "2026-11-14T00:04:43.000Z",
-      "date": "14 Nov",
-      "flight": 15,
-      "src": "@LabPadre",
-      "later_flight": true,
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -2905,6 +2903,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwfn8vp4-3123db",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 42 passed the first Hawaii return window and will stay in orbit.",
+      "url": "https://x.com/LabPadre/status/2121393857573138712",
+      "at": "2026-11-14T00:04:43.000Z",
+      "date": "14 Nov",
+      "flight": 15,
+      "src": "@LabPadre",
+      "later_flight": true,
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwfn24n4-4a303e",
       "kind": "news",
