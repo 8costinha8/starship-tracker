@@ -2571,7 +2571,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T03:31:11.846Z",
       "flight": 16
+    },
+    {
+      "id": "2129063041853800679",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129063041853800679",
+      "published_utc": "2026-12-05T03:59:19.000Z",
+      "text": "Booster 24 has been lifted out of its transport stand and has been lowered onto the aft break over pivot structure thing https://t.co/Q7BNp98nkM",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:00:55.437Z",
+      "flight": 16
+    },
+    {
+      "id": "2129062331783188788",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+      "published_utc": "2026-12-05T03:56:30.000Z",
+      "text": "Booster 24 was lifted off of the Booster Transport Ringwall and it left the Gigabay",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:00:55.437Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T03:31:11.846Z"
+  "updated_at": "2026-12-05T04:00:55.437Z"
 }
