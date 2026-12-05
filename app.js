@@ -4408,7 +4408,7 @@ function rtfCards(road) {
     const add = (u) => { const k = u.url || u.text; if (!u.text || statusRow(u) || (seen.has(k) && !u.event_row)) return; seen.add(k); rows.push(u); }; // event_row: the completion row (guards.js) shows even when it is the main post
     // 5 Dec (scripts/same-claim.js): an update marked same_event is the same vehicle + event as its row (a restatement folded
     // in by the checker): it is one row with it, its link on the row's `merged` list, never a row of its own
-    const sameEvOf = (h) => (h.updates || []).filter((u) => u && u.same_event && u.text).map((u) => ({ url: u.url || "", text: u.card_text || u.text, at: u.at || u.date || "", same_event: true }));
+    const sameEvOf = (h) => (h.updates || []).filter((u) => u && u.same_event && u.text && !(u.url && u.url === (h.url || urlOf(h)))).map((u) => ({ url: u.url || "", text: u.card_text || u.text, at: u.at || u.date || "", same_event: true }));
     for (const h of list) {
       const sev = sameEvOf(h);
       if (h === main) for (const m of sev) { if (m.url) seen.add(m.url); }

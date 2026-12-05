@@ -6,7 +6,9 @@
        of claim (road-rules claimKey: a move/roll, a completion …) within that claim's window (move 3 days, done 36 h,
        instant 2 h). A verdict alone never merges a roll with a test, or two rolls a week apart.
      - the kept row: the one carrying a milestone (a milestone is never demoted or dropped; two different milestones never
-       merge), else the best source (road-rules sourceRank), else the earliest. The EARLIEST row's time and day win.
+       merge), else the best source (road-rules sourceRank), else the earliest. Its wording, milestone and picture stay.
+     - the EARLIEST report's time and day win, with that report's link and credit (url, src, x_post), so a row's time is
+       always its link's post time (test-trip-live). The kept row's own post stays as a same_event update (own_post: true).
      - every other row becomes an update of the kept row, whole (text, link, credit, picture), marked same_event: true and
        folded_from: <its id>; its own updates follow it. The kept row's updates that the cache says are the same event (and
        the same claim class) are marked same_event too. The app shows a same_event update as a link on its row, never as a
@@ -98,7 +100,18 @@ function collapseBox(box, entries, log) {
     }
     ups.sort((a, b) => ms(a) - ms(b));
     kept.updates = ups;
-    if (first !== kept) { kept.at = first.at; if (first.date) kept.date = first.date; if (first.log_date) kept.log_date = first.log_date; }
+    if (first !== kept && ms(first) < ms(kept)) {
+      // the kept row's own post stays on the row as a same_event update (its link and credit are not lost)
+      ups.push({ date: kept.date, ...(kept.log_date ? { log_date: kept.log_date } : {}), at: kept.at, text: kept.text, ...(kept.card_text ? { card_text: kept.card_text } : {}),
+        url: kept.url, src: kept.src, ...(kept.x_post ? { x_post: kept.x_post } : {}), ...(kept.tier != null ? { tier: kept.tier } : {}), same_event: true, folded_from: kept.id, own_post: true });
+      ups.sort((a, b) => ms(a) - ms(b));
+      kept.at = first.at; if (first.date) kept.date = first.date; if (first.log_date) kept.log_date = first.log_date;
+      kept.url = first.url; kept.src = first.src; if (first.review_source) kept.review_source = first.review_source;
+      kept.x_posts = [...new Set([...(kept.x_posts || []), ...postIds(first)])];
+      if (first.x_post) kept.x_post = first.x_post; else delete kept.x_post;
+      if (first.time_known !== undefined) kept.time_known = first.time_known;
+      kept.first_report = first.id;
+    }
     kept.folded_rows = [...new Set([...(kept.folded_rows || []), ...others.map((o) => o.id)])];
     const drop = new Set(others);
     box.history = box.history.filter((h) => !drop.has(h));

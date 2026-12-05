@@ -73,10 +73,12 @@ const headOf = (c) => String((c && c.h && (c.h.card_text || c.h.text)) || "");
   const st = cat(road, "static"), kept = st.history.find((h) => h.id === KEPT);
   check(done.length === 1 && done[0].kept === KEPT && done[0].folded.length === 2, "1b: the milestone row (rollout|16|S43) is kept, the other two fold into it");
   check(kept && kept.at === "2026-12-04T06:48:05.000Z" && kept.date === "4 Dec", "1c: the earliest of the three times wins (06:48:05Z, 4 Dec), got " + (kept && kept.at));
+  check(kept && kept.url === "https://x.com/Blobifie/status/2128743124046676437" && kept.text === "Ship 43 rolled to Massey for static fire tests.", "1c2: …with that report's link (time = link's post time); the kept wording stays");
   check(kept && kept.milestone && kept.milestone.key === "rollout|16|S43", "1d: the rollout milestone stays on the kept row");
   check(!st.history.some((h) => h.id === "x-2128743124046676437-pad" || h.id === "x-2128906113282367642"), "1e: the folded rows are no longer separate history rows");
   const se = (kept.updates || []).filter((u) => u.same_event);
-  check(se.length === 3 && se.filter((u) => u.folded_from).length === 2, "1f: two folded rows + the kept row's own same-roll update are same_event updates (got " + se.length + ")");
+  check(se.length === 4 && se.filter((u) => u.folded_from).length === 3 && se.filter((u) => u.own_post && u.url === "https://x.com/LabPadre/status/2128825257628672048").length === 1,
+    "1f: two folded rows, the kept row's own post (own_post) and its same-roll update are same_event updates (got " + se.length + ")");
   const prop = (kept.updates || []).find((u) => /Propellant loading/.test(u.text));
   check(prop && !prop.same_event, "1g: 'Propellant loading started…' (a different event, cache false) stays a normal update");
   const blob = (kept.updates || []).find((u) => u.folded_from === "x-2128906113282367642");
@@ -111,6 +113,9 @@ const headOf = (c) => String((c && c.h && (c.h.card_text || c.h.text)) || "");
   const roll = rows.find((r) => /rolled to Massey/.test(r.text));
   check(roll && roll.at === "2026-12-04T06:47:09.000Z", "1t: the roll row carries the earliest time (06:47 UTC = 06:47 UK)");
   check(!rows.some((r) => /single[- ]engine static fire/i.test(r.text)), "1u: the 5 Dec static fire shows once (headline only, no duplicate row)");
+  const snowT = (url) => { const m = /status\/(\d{15,})/.exec(url || ""); return m ? Number((BigInt(m[1]) >> 22n) + 1288834974657n) : null; };
+  const off = ((c && c.h && c.h.updates) || []).flatMap((u) => [u, ...(u.merged || [])]).filter((u) => u.at && snowT(u.url) != null && Math.abs(Date.parse(u.at) - snowT(u.url)) > 90e3);
+  check(!off.length, "1v: every Static fires · Ship 43 row and link keeps its post's own time (" + (off.map((u) => u.url + " " + u.at).join(", ") || "all match") + ")");
 }
 
 // ── 2. status / placeholder lines ─────────────────────────────────────────────────────────────────────────────────

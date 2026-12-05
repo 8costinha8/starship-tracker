@@ -212,7 +212,7 @@
     const own = at.filter((p) => p.own && p.cid !== "pad");
     return own.filter((p) => DONE(p.post)).pop() || own.pop() || null; // the (last) completed test, else the latest test entry
   }
-  const sameEvLinks = (e) => (e.updates || []).filter((u) => u && u.same_event && u.text).map((u) => ({ text: u.card_text || u.text, at: u.at, url: u.url, same_event: true }));
+  const sameEvLinks = (e) => (e.updates || []).filter((u) => u && u.same_event && u.text && !(u.url && u.url === e.url)).map((u) => ({ text: u.card_text || u.text, at: u.at, url: u.url, same_event: true }));
   const rowOf = (e) => { const m = [...(e.sources || []).filter((s) => s && s.url && s.url !== e.url).map((s) => ({ at: s.at, url: s.url, src: s.src })), ...sameEvLinks(e)];
     return { text: e.text, ...(e.card_text ? { card_text: e.card_text } : {}), at: e.at, date: e.date, url: e.url, src: e.src, ...(m.length ? { merged: m } : {}) }; };
   function applyToRoad(road) {
