@@ -2659,7 +2659,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T16:30:49.725Z",
       "flight": 16
+    },
+    {
+      "id": "2129278621407981867",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+      "published_utc": "2026-12-05T18:15:58.000Z",
+      "text": "STATIC FIRE: Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡️https://t.co/s5mUu1ZqJD https://t.co/q8eWpmwj1C",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T18:31:10.715Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T16:30:49.725Z"
+  "updated_at": "2026-12-05T18:31:10.715Z"
 }
