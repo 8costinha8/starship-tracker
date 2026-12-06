@@ -427,7 +427,7 @@
     [/\bGSE\b/g, "ground equipment"], [/\bLOX\b/g, "liquid oxygen"], [/\bCH4\b/g, "methane"],
     [/\bspin[- ]prime\b/gi, "engine spin-up test"], [/\bprop(?:ellant)? load(?:ing)?\b/gi, "fuelling"],
     [/\bdetank(?:ed|ing)?\b/gi, (m) => /ing$/i.test(m) ? "draining the propellant" : /ed$/i.test(m) ? "drained of propellant" : "drain the propellant"],
-    [/\b(?:the )?Massey(?:'s)? outpost\b/gi, "Massey's"], [/\bMegabay[- ]?(\d)\b/gi, "Mega Bay $1"],
+    [/\b(?:the )?Massey(?:'s)? outpost\b/gi, "Massey's"], [/\bMassey\b(?!['’]s)/g, "Massey's"], [/\bMegabay[- ]?(\d)\b/gi, "Mega Bay $1"],
     [/\bsingle engine\b/gi, "single-engine"], [/\bstatic fire test\b/gi, "static fire"],
   ];
   function plainWords(text) {

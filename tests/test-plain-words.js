@@ -16,6 +16,8 @@ const cases = [
   ["Spin prime on the OLM with the QD arm retracted.", "Engine spin-up test on the launch mount with the fuelling arm retracted."],
   ["Ship 43 fired all six engines in a full-length static fire.", "Ship 43 fired all six engines in a full-length static fire."],
   ["Starlink satellites deployed.", "Starlink satellites deployed."],
+  ["Ship 43 rolled to Massey for static fire tests.", "Ship 43 rolled to Massey's for static fire tests."],
+  ["Back from Massey's.", "Back from Massey's."],
 ];
 for (const [a, b] of cases) ok(RR.plainWords(a) === b, `plainWords("${a}") → "${RR.plainWords(a)}"`);
 const JARGON = /\bTFRs?\b|\bWDR\b|\bSF\b|\bOLM\b|\bQD\b|\bGSE\b|\bLOX\b|detank|Massey outpost|single engine\b|^\s*STATIC FIRE\s*:/i;
