@@ -633,6 +633,30 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2129712366673604954": {
+     "id": "2129712366673604954",
+     "url": "https://x.com/LabPadre/status/2129712366673604954",
+     "author": "LabPadre",
+     "at": "2026-12-06T22:59:31.000Z",
+     "text": "B24 has been maneuvered out of GigaBay and is awaiting its roll to the port later tonight.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg",
+       "w": 1315,
+       "h": 736
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY5CHJaWsAAE34Y.jpg",
+       "w": 1318,
+       "h": 733
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
