@@ -2879,7 +2879,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T22:30:57.164Z",
       "flight": 16
+    },
+    {
+      "id": "2129707476287373592",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129707476287373592",
+      "published_utc": "2026-12-06T22:40:05.000Z",
+      "text": "Booster 24 has completely exited the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:45:37.718Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T22:30:57.164Z"
+  "updated_at": "2026-12-06T22:45:37.718Z"
 }
