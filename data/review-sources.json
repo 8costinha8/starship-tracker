@@ -2813,7 +2813,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T21:01:01.435Z",
       "flight": 16
+    },
+    {
+      "id": "2129686385166807083",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129686385166807083",
+      "published_utc": "2026-12-06T21:16:16.000Z",
+      "text": "Busy day at Starbase right now! Booster 24 is expected to leave the Gigabay soon in prep for its journey to the port, and a @Tesla Roadster 2 is hanging out at the Launch Site! Watch live in partnership with @RocketRanchTX: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T21:30:56.838Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T21:01:01.435Z"
+  "updated_at": "2026-12-06T21:30:56.838Z"
 }
