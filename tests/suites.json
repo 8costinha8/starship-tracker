@@ -122,6 +122,7 @@
   "tests/test-cryo-reopen.js",
   "tests/test-plain-words.js",
   "tests/test-static-v4-live.js",
+  "tests/test-static-pills-rebuild.js",
   "tests/test-upcoming-card-clean.js",
   "tests/test-b23-no-unconfirmed.js",
   "tests/test-b23-no-unconfirmed-gen.js",

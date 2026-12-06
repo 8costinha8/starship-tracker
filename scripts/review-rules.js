@@ -1313,6 +1313,7 @@
     for (const c of road.categories || []) {
       for (const h of c.history || []) {
         if (!h || h.kind === "check" || h.card_hide) continue;
+        if (h.lead_rule === "newest-milestone") continue; // 6 Dec: the lead row has its own pill (syncLeadPills); it never rewrites the earlier round's pill
         const t = tidyPlace(h.text || h.card_text || "");
         if (isLowQualityLine(t)) continue;
         const veh = detectVehicle(h, c.id, road);
@@ -1463,8 +1464,14 @@
           if (!h || !h.id || !histVehOk(p, h)) continue;
           if (p.box === "pad" && RULES.isOtherPad(`${h.text || ""} ${h.card_text || ""}`, road, h.hardware)) continue;
           if (p.flight != null && h.flight != null && Number(h.flight) !== Number(p.flight)) continue;
-          pool.push({ id: h.id, date: h.date, at: h.at, text: h.text || h.card_text, kind: h.kind });
+          pool.push({ id: h.id, date: h.date, at: h.at, text: h.text || h.card_text, kind: h.kind, lead: h.lead_rule === "newest-milestone" });
         }
+      }
+      // 6 Dec: with a newest-milestone lead row the Static card's headline is that row; the earlier round's pill (Round 1) opens the card
+      // there (its own row is an anonymous "Earlier updates" line on Page 2, which has no row id to target)
+      if (!useBeats && p.box === "static" && !p.lead_rule) {
+        const leadRows = pool.filter((x) => x.lead);
+        if (leadRows.length) { pool.length = 0; pool.push(...leadRows); }
       }
       const inWin = pool.filter((x) => inPillWindow(p, x));
       const list = inWin.length ? inWin : pool;
@@ -1696,6 +1703,15 @@
         media_override: b.media_override, x_post: b.x_post, image: b.image, image_src: b.image_src, keep_image: b.keep_image, photo: b.photo
       }))
     };
+    // 6 Dec (Tusk, 18:45 checker run): the review rebuild itself writes the newest-milestone lead pill ("Round 2 · 5 Dec" for the
+    // all-engine firing) next to the earlier round's own pill, so a rebuild never collapses them into one (same-claim.js owns the lead row)
+    if (typeof require === "function") {
+      try {
+        const sbox = (road.categories || []).find((c) => c && c.id === "static");
+        if (sbox && require("./same-claim.js").syncLeadPills(road, sbox)) changed = true;
+        for (const lp of road.review.pills) if (lp && lp.lead_rule === "newest-milestone" && !pills.some((p) => p.id === lp.id)) pills.push(lp);
+      } catch (e) { log(`review: lead pills skipped (${e.message})`); }
+    }
     return { road, changed, pills, beats, facts };
   }
 
