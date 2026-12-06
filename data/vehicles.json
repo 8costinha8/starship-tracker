@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T23:30:35.315Z",
+  "updated": "2026-12-06T23:45:31.687Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2629,6 +2629,18 @@
               "url": "https://x.com/LabPadre/status/2129712366673604954",
               "src": "@LabPadre",
               "at": "2026-12-06T22:59:31.000Z"
+            },
+            {
+              "post_id": "2129722427114660085",
+              "url": "https://x.com/StarshipGazer/status/2129722427114660085",
+              "src": "@StarshipGazer",
+              "at": "2026-12-06T23:39:29.000Z"
+            },
+            {
+              "post_id": "2129723064854441986",
+              "url": "https://x.com/CSI_Starbase/status/2129723064854441986",
+              "src": "@CSI_Starbase",
+              "at": "2026-12-06T23:42:01.000Z"
             }
           ],
           "display": "notify_only",
@@ -2646,6 +2658,24 @@
                   "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg?name=orig",
                   "w": 1315,
                   "h": 736
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129721218139877376/img/X4bWwQLEFYwyW4mK.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129721218139877376/vid/avc1/3840x2160/KtAjGJ0480WK_JER.mp4",
+              "score": 2,
+              "post_url": "https://x.com/StarshipGazer/status/2129722427114660085",
+              "author": "StarshipGazer",
+              "at": "2026-12-06T23:39:29.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129721218139877376/img/X4bWwQLEFYwyW4mK.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129721218139877376/vid/avc1/3840x2160/KtAjGJ0480WK_JER.mp4",
+                  "w": 3840,
+                  "h": 2160
                 }
               ]
             }
