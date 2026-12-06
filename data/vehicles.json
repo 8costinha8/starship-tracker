@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T19:40:00.000Z",
+  "updated": "2026-12-06T22:30:45.040Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2583,6 +2583,32 @@
             "picked_by": "Bernardo",
             "note": "Manual (Bernardo, 6 Dec 18:35 UK, 'for the booster you can use the first photo of the SpaceX post'): the FIRST photo of SpaceX's 5 Dec 15:58 UTC post 'Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida' (media order from the X API: 3_2129243867224420353 = HYyYBBoXMAE55x9). The post does not name the booster; B24 per trackers and our own data. Credit: SpaceX."
           }
+        },
+        {
+          "id": "fv-4785e74010",
+          "key": "B24|move|from the Gigabay|6 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-06T22:28:30.000Z",
+          "date": "6 Dec",
+          "text": "Booster 24 left the Gigabay.",
+          "url": "https://x.com/RGVaerialphotos/status/2129704564307935374",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2129704564307935374",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2129704564307935374",
+              "url": "https://x.com/RGVaerialphotos/status/2129704564307935374",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-06T22:28:30.000Z"
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-04T04:33:28.000Z"
