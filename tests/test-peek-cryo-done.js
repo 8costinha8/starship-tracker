@@ -29,9 +29,10 @@ const out = appFns(["peekCatItems", "roadForFlight", "fleetRoad", "upcomingFligh
   t(st(dots(noB).items, "cryo") === "progress", "booster not finished → cryo stays in progress");
   const noS = clone(reg0); noS.vehicles.S44.events = noS.vehicles.S44.events.filter((e) => e.type !== "cryo_done");
   t(st(dots(noS).items, "cryo") === "progress", "ship not finished → cryo stays in progress");
-  // (3) a second round starting later does not undo a completed test (a completed category stays Complete)
+  // (3) H (6 Dec, Tusk): plain moves keep it complete (case 1 above), but a confirmed NEW test start does reopen the vehicle
+  // (no "stays done forever"). Full cases: tests/test-cryo-reopen.js.
   const r2 = clone(reg0); r2.vehicles.B24.events.push({ ...clone(r2.vehicles.B24.events.find((e) => e.type === "cryo_start")), id: "fv-round2", key: "B24|cryo_start|r2", url: "https://x.com/RGVaerialphotos/status/9999999999999999991", post_id: "9999999999999999991", at: "2026-12-07T08:00:00.000Z", date: "7 Dec", text: "Booster 24 began cryo testing at Massey's (round 2).", sources: [] });
-  t(st(dots(r2).items, "cryo") === "done", "a later 'began round 2' entry does not turn a completed cryo back to in progress");
+  t(st(dots(r2).items, "cryo") === "progress", "a confirmed later 'began cryo testing (round 2)' start reopens the booster → cryo in progress");
   // (4) an unconfirmed completion does not count
   const un = clone(reg0); const fr2 = A.fleetRoad(A.roadForFlight(road0, 17), un, 17);
   for (const c of fr2.categories) for (const h of c.history || []) if (h.hardware === "B24" && h.complete) h.trust = "unconfirmed";

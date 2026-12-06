@@ -2338,16 +2338,56 @@ const logDone = (h) => !!h && ((h.milestone && h.milestone.phase === "completed"
 const ROLLUP_IDS = ["cryo", "raptor", "static"];
 const logGlows = (c, h, road) => ROLLUP_IDS.includes(c.id) && !!logHw(h) && h.trust !== "unconfirmed" && !(h.flight > road.flight) && logDone(h);
 const logHw = (h) => { const m = String((h.milestone && h.milestone.hardware) || h.hardware || "").match(/^\s*(?:Ship\s*|S)(\d+)|^\s*(?:Booster\s*|B)(\d+)/i); return m ? (m[1] ? "S" + m[1] : "B" + m[2]) : null; };
-// Every current-flight vehicle's latest entry in the section is completed → the section is done.
+// H (6 Dec, Tusk, every flight): is each vehicle's test in this section finished? Walk the vehicle's entries oldest → newest.
+// A completed entry finishes it. Plain moves after it ("left Massey's", "is at Mega Bay 2", rollouts, a roll labelled
+// "round 2") never reopen it. Only a confirmed NEW TEST START (the registry's cryo_start, or "began/started … cryo/proof
+// testing") reopens it, and not when it is really the static-fire trip (it names a static fire, or the same vehicle's
+// static fire is reported within 4 days after it). Callers pass trusted entries only (unconfirmed never counts).
+const TEST_START_EVENTS = { cryo: ["cryo_start"] };
+const TEST_START_TEXT = {
+  cryo: /\b(?:began|begins|beginning|started|starts|starting|kicked off|now under ?way|under ?way|in progress)\b[^.]{0,60}\b(?:cryo|proof)|\b(?:cryo|proof)[- ]?(?:test(?:s|ing)?|campaign|round)\b[^.]{0,40}\b(?:began|begins|started|starts|is under ?way|under ?way|in progress)\b/i,
+  raptor: /\b(?:began|started)\b[^.]{0,40}\b(?:removing|swapping|re-?installing)\b[^.]{0,30}\b(?:engines?|raptors?)\b/i,
+  static: /\b(?:began|started)\b[^.]{0,40}\b(?:a new|another|second) (?:round of )?static[- ]fire (?:campaign|testing)\b/i,
+};
+const STATIC_TRIP_TEXT = /\bstatic[- ]?fir(?:e|ed|ing)\b|\bspin[- ]?prime\b|\bengine (?:test|firing)\b|\bfired (?:its|all|one|a)\b/i;
+function staticFireSoonAfter(road, v, at) {
+  const t0 = Date.parse(at || ""); if (!Number.isFinite(t0) || !road || !Array.isArray(road.categories)) return false;
+  const st = road.categories.find((c) => c && c.id === "static");
+  return !!(st && (st.history || []).some((h) => { const t = Date.parse(h && h.at || ""); return logHw(h) === v && Number.isFinite(t) && t >= t0 - 864e5 && t <= t0 + 4 * 864e5 && STATIC_TRIP_TEXT.test(String(h.text || "")); }));
+}
+function testReopens(h, catId, road) {
+  if (!h || logDone(h)) return false;
+  const ev = (h.milestone && h.milestone.event) || h.event_type || null, text = String(h.text || "");
+  const start = (TEST_START_EVENTS[catId] || []).includes(ev) || !!(TEST_START_TEXT[catId] && TEST_START_TEXT[catId].test(text));
+  if (!start) return false; // plain moves, rollouts and "round 2" rolls never reopen
+  if (catId !== "static" && (STATIC_TRIP_TEXT.test(text) || staticFireSoonAfter(road, logHw(h), h.at))) return false; // the static-fire trip
+  return true;
+}
+// own: this section's entries (any order). Returns { S43: true|false, ... } for every vehicle seen.
+function vehicleTestDone(own, catId, road) { return Object.fromEntries(Object.entries(vehicleTestState(own, catId, road)).map(([v, x]) => [v, x.done])); }
+// { S43: { done, reopened } }: reopened = it had finished and a confirmed new test start came after.
+function vehicleTestState(own, catId, road) {
+  const byV = {};
+  for (const h of own) { const v = logHw(h); if (v) (byV[v] = byV[v] || []).push(h); }
+  const out = {};
+  for (const [v, hs] of Object.entries(byV)) {
+    const seq = hs.map((h, i) => ({ h, i, t: Date.parse(h.at || "") })).sort((a, b) => (Number.isFinite(a.t) && Number.isFinite(b.t) ? a.t - b.t : 0) || b.i - a.i); // history is newest-first
+    let done = false, reopened = false;
+    for (const { h } of seq) { if (logDone(h)) { done = true; reopened = false; } else if (done && testReopens(h, catId, road)) { done = false; reopened = true; } }
+    out[v] = { done, reopened };
+  }
+  return out;
+}
+// Every current-flight vehicle finished its test in the section (H rule above) → the section is done.
 function rollupStatus(c, road) {
   if (!c || !ROLLUP_IDS.includes(c.id)) return c && c.status; // per-vehicle test sections only
   const vs = roadVehicles(road).map((v) => v.toUpperCase());
   const own = (c.history || []).filter((h) => h && h.kind !== "check" && !(h.flight > road.flight) && h.trust !== "unconfirmed" && logHw(h));
   if (!vs.length || !own.length) return c.status;
-  const fin = logDone;
-  const last = {};
-  for (const h of own) if (!last[logHw(h)]) last[logHw(h)] = h;
-  return vs.every((v) => last[v] && fin(last[v])) && Object.values(last).every(fin) ? "done" : c.status;
+  const stt = vehicleTestState(own, c.id, road);
+  if (vs.every((v) => stt[v] && stt[v].done) && Object.values(stt).every((x) => x.done)) return "done";
+  if (vs.some((v) => stt[v] && stt[v].reopened)) return "progress"; // a confirmed new round: the stored "done" no longer holds
+  return c.status;
 }
 function boxLatest(m, road) {
   const own = (m.history || []).filter((h) => isRealEntry(h) && !(h.flight > road.flight) && !isLaunched(h.flight) && h.trust !== "unconfirmed");
@@ -4721,11 +4761,9 @@ function peekCatItems(road) {
     let status = "pending";
     if (ROLLUP_IDS.includes(m.id)) {
       const vs = roadVehicles(road).map((v) => v.toUpperCase());
-      // 6 Dec: a vehicle's completed test stays complete. Plain moves ("left Massey's", "is at Mega Bay 2") are filed into the
-      // test box after it, so the vehicle's NEWEST entry is no longer the completion; any completed entry counts (a half-full
-      // cryo dot on a flight whose ship and booster both finished). Still needs every vehicle of the flight.
-      const fin = {};
-      for (const h of own) { const v = logHw(h); if (v && logDone(h)) fin[v] = true; }
+      // 6 Dec + H: a vehicle's completed test stays complete through plain moves filed after it ("left Massey's", "is at
+      // Mega Bay 2", rollouts); a confirmed new test start reopens it (vehicleTestDone). Still needs every vehicle of the flight.
+      const fin = vehicleTestDone(own, m.id, road);
       if (vs.length && vs.every((v) => fin[v])) status = "done";
       else if (own.length) status = "progress";
     } else if (own.some(logDone)) status = "done";
