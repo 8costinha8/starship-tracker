@@ -4573,10 +4573,18 @@ function rtfCards(road) {
       // 5 Dec (Tusk: "Ship 43 completed a single-engine static fire at Massey's" showed under the same static fire headline):
       // cards without beats condense with the headline too, like beat cards above; a row of the headline's claim folds into it
       const headRow = { id: main.id, text: main.text, ...(main.card_text ? { card_text: main.card_text } : {}), at: cardIso(main) || main.at, date: main.date, url: main.url || urlOf(main), review_source: main.review_source, beat: true, _head: true };
-      const cr = RRc.condenseRows([headRow, ...rows]);
+      // 6 Dec (Tusk, B24 Pad card): a row older than the headline with other, different events between the two (B24 headed to the
+      // Gigabay 4 Dec 08:54, then Massey's, then left the Gigabay, then headed to the Gigabay again 5 Dec 12:55) is its own earlier
+      // visit, not the headline's restatement: it stays a row (it only takes part in the normal row condense below)
+      const headMs = Date.parse(headRow.at || "") || 0, ck = (o) => String((RRc.claimKey && RRc.claimKey(o)) || o.card_text || o.text || "");
+      const apart = (r) => { const t = rowT(r); return t > 0 && headMs > 0 && t < headMs && rows.some((o) => o !== r && rowT(o) > t && rowT(o) < headMs && ck(o) !== ck(r)); };
+      const aside = rows.filter(apart), foldable = rows.filter((r) => !apart(r));
+      const cr = RRc.condenseRows([headRow, ...foldable]);
       const keep = [];
       for (const u of cr.rows) { const { _head, ...row } = u; if (_head) { for (const m of u.merged || []) covered.push({ ...m, by: main.id || "headline" }); continue; } keep.push(row); }
-      rows.splice(0, rows.length, ...keep); rows.sort(byNew);
+      rows.splice(0, rows.length, ...keep, ...aside);
+      if (aside.length) { const c2 = RRc.condenseRows(rows); rows.splice(0, rows.length, ...c2.rows); }
+      rows.sort(byNew);
     } else if (RRc && RRc.condenseRows) { const cr = RRc.condenseRows(rows); rows.splice(0, rows.length, ...cr.rows); rows.sort(byNew); }
     const own = headlineOwn(main);
     // 24 Nov: Bernardo's manual pick is the card's picture even when the photo is from another post: photo, credit and

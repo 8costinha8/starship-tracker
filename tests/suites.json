@@ -129,7 +129,8 @@
   "tests/test-from-date-no-repeat.js",
   "tests/test-photo-pick-fallback.js",
   "tests/test-b24-gigabay-pick.js",
-"tests/test-static-fire-dedupe.js"
+"tests/test-static-fire-dedupe.js",
+  "tests/test-b24-gigabay-row.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",
