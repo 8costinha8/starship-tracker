@@ -843,6 +843,23 @@
     const last = items[items.length - 1];
     return last.kind === "pre_move" || last.kind === "arrive" || last.kind === "cryo_test" || last.kind === "cryo_complete";
   }
+  // 6 Dec: Static fires rows (and their folded updates) for a ship = it is at Massey's for static fire from that day,
+  // unless the row says it rolled back. Returns location items for isAwayAtMasseys.
+  function staticVisitItems(road, veh) {
+    const st = ((road && road.categories) || []).find((c) => c && c.id === "static");
+    if (!st) return [];
+    const num = String(veh).slice(1), vre = new RegExp("\\b(?:Ship|S)\\s*" + num + "\\b(?!\\.\\d)", "i");
+    const rows = (st.history || []).flatMap((h) => [h, ...((h && h.updates) || [])]);
+    const out = [];
+    for (const h of rows) {
+      const t = String((h && (h.card_text || h.text)) || "");
+      if (!t || !vre.test(t) || /\bTFRs?\b/.test(t)) continue;
+      const d = ukDate(h.at); if (!d) continue;
+      if (/\b(?:rolled|returned|headed|moved|back)\b[^.]*\b(?:back|to)\s+(?:Mega ?Bay|the (?:production )?site)\b/i.test(t)) out.push({ kind: "return", date: d });
+      else if (/Massey|static[- ]?fire/i.test(t)) out.push({ kind: "pre_move", date: d });
+    }
+    return out;
+  }
   function pillForRaptorRound(round, n, cryoRounds, raptorRounds) {
     const all = round.items.flatMap((it) => it.group);
     const texts = all.map((f) => f.text).join(" ");
@@ -861,7 +878,7 @@
       label: `From ${fmtDay(d)}`,
       text: installed
         ? `All ${round.vehicle[0] === "S" ? 6 : 33} Raptors installed.`
-        : `Engine installation under way since ${fmtDay(d)}.`,
+        : `Engine installation under way.`, // 6 Dec (Tusk): the "From <date>" label already carries the date; never repeat it
       url: linkSrc ? linkSrc.url : "", at: (d && d.iso) || "",
       sources: uniqueSources(all), milestoneKind: mKind, links: 1
     };
@@ -1566,7 +1583,14 @@
     for (const [veh, groups] of Object.entries(byVeh)) {
       const { cryo, raptor } = roundsFromBeats(veh, groups);
       cryo.forEach((r, i) => pills.push(pillForCryoRound(r, i + 1, facts)));
-      raptor.forEach((r, i) => { if (veh !== "S42") { const p = pillForRaptorRound(r, i + 1, cryo, raptor); if (p) pills.push(p); } });
+      // 6 Dec: a Massey's trip for static fire / engine testing (dropped from Cryo as a static-visit) still
+      // puts the vehicle away at Massey's, so no "Engine installation under way" pill while it is there.
+      const visits = facts.filter((f) => f.vehicle === veh && f.dropReason === "static-visit" && f.eventDate)
+        .map((f) => ({ kind: f.kindEvent === "return" ? "return" : "pre_move", date: f.eventDate }));
+      // ...and the stored Static fires rows say so too (after a same-claim collapse the roll lives there, not in Cryo)
+      if (veh[0] === "S") visits.push(...staticVisitItems(road, veh));
+      const cryoLoc = visits.length ? [...cryo, { items: visits }] : cryo;
+      raptor.forEach((r, i) => { if (veh !== "S42") { const p = pillForRaptorRound(r, i + 1, cryoLoc, raptor); if (p) pills.push(p); } });
       for (const g of groups) {
         const kind = beatKind(g);
         const r = cryo.find((rr) => rr.items.some((it) => it.group === g)) || raptor.find((rr) => rr.items.some((it) => it.group === g));

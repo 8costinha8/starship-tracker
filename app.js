@@ -2566,7 +2566,9 @@ function ReviewPills({ road, box, vehicles, flight, empty, onJump }) {
           <div className="rev-veh-name">{g.vehicle}</div>
           {g.items.map((p) => {
             const pillText = ((typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.shortStatusText) ? globalThis.RoadRules.shortStatusText(p.text, p.vehicle || p.vehicleId) : p.text);
-            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{friendlyUnconfirmed(pillText)}</span></>;
+            const RRp = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
+            const pillText2 = RRp && RRp.noRepeatFromDate ? RRp.noRepeatFromDate(p.label, pillText) : pillText; // 6 Dec: "From <date>" never repeated
+            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{friendlyUnconfirmed(pillText2)}</span></>;
             // Page 1 pills never open X/NSF: they jump to the Page 2 beat (production glow highlight).
             return p.beatId && onJump
               ? <button type="button" key={p.id} className="rev-pill" data-beat={p.beatId} onClick={() => jump(p)}>{body}</button>
@@ -4463,8 +4465,9 @@ function rtfCards(road) {
         const pill = RR8.newestPillForCard((road.review && road.review.pills) || [], cardId, road.flight);
         let nextText = null, dateSpan = null, fromPill = false, fromRow = null;
         if (pill && RR8.pillHeadlineOk(pill, main)) {
-          const pillText = friendlyUnconfirmed(String(pill.text || "").trim()); // 6 Dec: no "(unconfirmed)" bracket
           dateSpan = RR8.pillDateSpan(pill);
+          // 6 Dec: a "From <date>" date line is never repeated in the text
+          const pillText = friendlyUnconfirmed(RR8.noRepeatFromDate ? RR8.noRepeatFromDate(dateSpan || pill.label, String(pill.text || "").trim()) : String(pill.text || "").trim()); // + no "(unconfirmed)" bracket
           if (RR8.sameClaimText && RR8.sameClaimText(shownNow, pillText)) {
             // already matches (Static · B23 tense, Pad · Launch pad): keep wording and date line unchanged
           } else {

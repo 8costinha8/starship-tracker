@@ -121,7 +121,8 @@
   "tests/test-peek-cryo-done.js",
   "tests/test-upcoming-card-clean.js",
   "tests/test-b23-no-unconfirmed.js",
-  "tests/test-static-fires-card.js"
+  "tests/test-static-fires-card.js",
+  "tests/test-from-date-no-repeat.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",

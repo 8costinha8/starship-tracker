@@ -103,8 +103,14 @@ for (const b of beats) {
 }
 const s43Raptor = pills.filter((p) => p.vehicleId === "S43" && p.box === "raptor");
 check(s43Raptor.length === 1, "G: S43 has one raptor pill (got " + s43Raptor.length + ")");
-check(s43Raptor[0] && /From 26 Oct/.test(s43Raptor[0].label) && /Engine installation under way since 26 Oct/.test(s43Raptor[0].text),
-  "G: S43 raptor pill From 26 Oct · Engine installation under way since 26 Oct.");
+// 6 Dec (Tusk): a "From <date>" label never has its date repeated in the text; while S43 is away at Massey's for
+// static fire the 26 Oct raptor pill stays exactly as live ("Due to receive all six Raptor 3 engines at Mega Bay 2.")
+{
+  const p0 = s43Raptor[0] || {}, fm = String(p0.label || "").match(/From\s+(\d{1,2} [A-Z][a-z]{2})/);
+  check(p0.text && (!fm || !String(p0.text).includes(fm[1])),
+    "G: S43 raptor pill never repeats its From date (got " + p0.label + " | " + p0.text + ")");
+  check(/26 Oct/.test(String(p0.label || "")), "G: S43 raptor pill is dated 26 Oct (got " + p0.label + ")");
+}
 const s43_26 = s43Beats.filter((b) => b.date === "26 Oct");
 for (const b of s43_26) {
   check(!/2115409771495133347/.test(b.url || ""), "D: S43 26 Oct must not link Blobifie 28 Oct recap");

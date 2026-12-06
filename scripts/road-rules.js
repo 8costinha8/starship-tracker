@@ -403,8 +403,20 @@
     return true;
   }
 
+  // 6 Dec (Tusk): a headline whose date line is "From <date>" never repeats that date in its text
+  // ("From 26 Oct | Engine installation under way since 26 Oct." -> "... under way."). General rule.
+  function noRepeatFromDate(label, text) {
+    const t = String(text || "");
+    const m = String(label || "").match(/(?:^|·\s*)From\s+(\d{1,2}\s+[A-Z][a-z]{2})\b/);
+    if (!m || !t) return t;
+    const d = m[1].replace(/\s+/, "\\s+");
+    const re = new RegExp("\\s*(?:,\\s*)?(?:\\(\\s*)?\\b(?:since|from|on)\\s+" + d + "\\b(?:\\s*\\))?", "i");
+    const out = t.replace(re, "").replace(/\s+([.,;!?])/g, "$1").trim();
+    return out || t;
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });
