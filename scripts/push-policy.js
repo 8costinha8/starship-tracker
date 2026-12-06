@@ -61,7 +61,11 @@ const SF_PAST_HEDGE = /\b(?:scrub\w*|abort\w*|attempt\w*|delay\w*|stood down|sta
 const SP_RE = /\bspin[- ]?prim(?:e|ed|ing)\b/i;
 const SP_HEDGE = /\b(?:ahead of|for|before|potential|planned|expected|could|may|might|preparing|ready for|road closed?|closure)\s+(?:a |an |its |the )?(?:potential |possible )?spin[- ]?prime|\bspin[- ]?prime (?:is |was )?(?:planned|expected|scheduled|possible|tomorrow|tonight)\b|\b(?:after|following|since)\s+(?:its |the |a |yesterday's )?spin[- ]?prime\b/i;
 const isSpinPrime = (t) => SP_RE.test(t) && (SF_DONE.test(t) || /\bspin[- ]?primed\b/i.test(t)) && !SP_HEDGE.test(t);
-const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !SF_FIRE_HEDGE.test(t) && !SF_HEDGE.test(t);
+// Scripto 18:38 UK: a past-tense firing verb (lit / fired / ignited) with an engine count or "Raptors"
+// names a completed firing. "for a static fire" after it is a purpose phrase, not a hedge; hedging
+// applies only when there is no such verb ("preparing for a static fire", "will fire tomorrow" stay minor).
+const hasCompletedFiringVerb = (t) => SF_FIRE_LANG.test(t) && /\b(?:fired|lit|ignited|test[- ]fired|hot[- ]?fired)\b/i.test(t);
+const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && (hasCompletedFiringVerb(t) || (!SF_FIRE_HEDGE.test(t) && !SF_HEDGE.test(t)));
 const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t);
 /* Follow-up 3 (Scripto rulings, 6 Dec 18:16 UK), LOCAL CANDIDATE:
    G3 one post naming a spin prime for one vehicle and a static fire for ANOTHER ("Booster 19 completed a spin prime and Ship 44
@@ -288,7 +292,7 @@ function classify(n, ctx0 = {}) {
     if (ld === "vehicle_lost") type = ld; // before "launch" / "catch": "Ship 42 was lost after liftoff"
     if (!type && LIVESTREAM_TITLE.test(title) && COUNTDOWN.test(`${title} ${t}`)) type = "livestream"; // milestone, as before, but its own key
     if (!type && isSpinPrime(t)) { split = splitSpinAndFire(t, vehicles); type = split ? "static_fire" : "spin_prime"; } // R4 (G3: other vehicle's static fire wins)
-    if (!type && !/\bstatic[- ]?fir/i.test(t) && isFiringLang(t)) type = "static_fire"; // R1
+    if (!type && isFiringLang(t)) type = "static_fire"; // R1 (18:38: also when the text already names "static fire"; a purpose "for a static fire" after a completed firing verb is not a hedge)
     if (!type && isPastFiring(t)) type = "static_fire"; // R2
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;

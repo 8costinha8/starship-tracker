@@ -306,6 +306,15 @@ if (require.main === module) (async () => {
   check(d.push && d.cls.key === "S42|static_fire|7 Dec|multi", `R1 verb-second: 'All six Raptors fired on Ship 42' after a single alert → S42 multi alert (${d.cls.key})`);
   check(["Booster 23 ignited 13 engines during boostback.", "All 33 engines ignited at liftoff on Flight 16.", "Ship 43 fired its Raptors during the deorbit burn."].every((t) => C(t).type !== "static_fire"), "R1 verb-second negatives: boostback / liftoff / deorbit burn are never static fires");
 
+  // Scripto 18:38 UK: 'for a static fire' after a past-tense firing verb is a purpose phrase, not a hedge (Proof V2b)
+  check(C("Six Raptors lit on Ship 43 for a static fire", V43, "2026-12-11T12:00Z").key === "S43|static_fire|11 Dec", `V2b: 'Six Raptors lit on Ship 43 for a static fire' is S43|static_fire (${C("Six Raptors lit on Ship 43 for a static fire", V43, "2026-12-11T12:00Z").key})`);
+  d = pp.decide({ title: "t", body: "Six Raptors lit on Ship 43 for a static fire", at: "2026-12-11T12:00Z" }, [], { now: Date.parse("2026-12-11T12:10Z"), vehicles: V43 });
+  check(d.push && d.cls.key === "S43|static_fire|11 Dec|multi", `V2b decide: alerts as multi (${d.cls.key})`);
+  check(C("Six engines were lit on Ship 43 for a static fire").type === "static_fire", "V2b verb-second 'were lit … for a static fire' is a firing");
+  check(C("Ship 43 lit its engines for a static fire").type === "static_fire", "V2b 'lit its engines for a static fire' is a firing");
+  check(["Ship 43 is preparing for a static fire", "All six Raptors will fire tomorrow", "Propellant loading started ahead of Ship 43's potential static fire test."].every((t) => !C(t).milestone && !/static_fire|spin_prime|launch_date/.test(C(t).key)), "V6: 'preparing for a static fire' / 'will fire tomorrow' / hedged potential stay minor (no completed firing verb)");
+  check(C("All six Raptors fired at liftoff").type !== "static_fire", "V5: 'fired at liftoff' is still not a static fire");
+
   console.log(`\n${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
