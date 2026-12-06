@@ -2566,7 +2566,7 @@ function ReviewPills({ road, box, vehicles, flight, empty, onJump }) {
           <div className="rev-veh-name">{g.vehicle}</div>
           {g.items.map((p) => {
             const pillText = ((typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.shortStatusText) ? globalThis.RoadRules.shortStatusText(p.text, p.vehicle || p.vehicleId) : p.text);
-            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{pillText}</span></>;
+            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{friendlyUnconfirmed(pillText)}</span></>;
             // Page 1 pills never open X/NSF: they jump to the Page 2 beat (production glow highlight).
             return p.beatId && onJump
               ? <button type="button" key={p.id} className="rev-pill" data-beat={p.beatId} onClick={() => jump(p)}>{body}</button>
@@ -3278,6 +3278,12 @@ function cleanHeroNote(note) {
   t = upcomingNoBrackets(t);
   t = t.replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])/g, "$1").trim();
   return heroNoteFit(t);
+}
+// 6 Dec (Bernardo, call via Cypher): "(unconfirmed)" in brackets looks bad to users. The Booster 23 cryo line
+// "…'s second visit to Massey's had no visible testing (unconfirmed)." reads "…showed no visible testing." Display-only;
+// it applies to whatever the stored line says, so it stays right with no manual upkeep.
+function friendlyUnconfirmed(text) {
+  return String(text == null ? "" : text).replace(/\bhad no visible testing\s*\(\s*unconfirmed\s*\)/gi, "showed no visible testing");
 }
 // 6 Dec (Bernardo, call via Cypher): the upcoming card carries no brackets, references or source attributions,
 // unless it is a big prediction from a major source (Elon Musk / SpaceX). Display-only; the data is untouched.
@@ -4443,7 +4449,7 @@ function rtfCards(road) {
         const pill = RR8.newestPillForCard((road.review && road.review.pills) || [], cardId, road.flight);
         let nextText = null, dateSpan = null, fromPill = false, fromRow = null;
         if (pill && RR8.pillHeadlineOk(pill, main)) {
-          const pillText = String(pill.text || "").trim();
+          const pillText = friendlyUnconfirmed(String(pill.text || "").trim()); // 6 Dec: no "(unconfirmed)" bracket
           dateSpan = RR8.pillDateSpan(pill);
           if (RR8.sameClaimText && RR8.sameClaimText(shownNow, pillText)) {
             // already matches (Static · B23 tense, Pad · Launch pad): keep wording and date line unchanged
