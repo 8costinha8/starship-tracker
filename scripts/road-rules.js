@@ -431,11 +431,19 @@
     [/\bsingle engine\b/gi, "single-engine"], [/\bstatic fire test\b/gi, "static fire"],
   ];
   function plainWords(text) {
-    let t = String(text == null ? "" : text);
+    const original = String(text == null ? "" : text);
+    let t = original;
     if (!t) return t;
     for (const [re, to] of PLAIN_SUBS) t = t.replace(re, to);
     t = t.replace(/\s{2,}/g, " ").trim();
-    return t ? t[0].toUpperCase() + t.slice(1) : t;
+    t = t ? t[0].toUpperCase() + t.slice(1) : t;
+    // Doubled trailing "!!" is tidied when it is our wording (we rewrote the line, or we introduced the bangs).
+    // A verbatim source quote that already ended with "!!" is left as it is.
+    if (/!{2,}\s*$/.test(t)) {
+      const stem = (x) => x.replace(/!+\s*$/, "").trim();
+      if (stem(t) !== stem(original) || !/!{2,}\s*$/.test(original)) t = t.replace(/!{2,}\s*$/, ".");
+    }
+    return t;
   }
 
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
