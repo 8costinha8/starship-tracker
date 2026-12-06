@@ -4661,9 +4661,12 @@ function peekCatItems(road) {
     let status = "pending";
     if (ROLLUP_IDS.includes(m.id)) {
       const vs = roadVehicles(road).map((v) => v.toUpperCase());
-      const last = {};
-      for (const h of own) { const v = logHw(h); if (v && !last[v]) last[v] = h; }
-      if (vs.length && vs.every((v) => last[v] && logDone(last[v]))) status = "done";
+      // 6 Dec: a vehicle's completed test stays complete. Plain moves ("left Massey's", "is at Mega Bay 2") are filed into the
+      // test box after it, so the vehicle's NEWEST entry is no longer the completion; any completed entry counts (a half-full
+      // cryo dot on a flight whose ship and booster both finished). Still needs every vehicle of the flight.
+      const fin = {};
+      for (const h of own) { const v = logHw(h); if (v && logDone(h)) fin[v] = true; }
+      if (vs.length && vs.every((v) => fin[v])) status = "done";
       else if (own.length) status = "progress";
     } else if (own.some(logDone)) status = "done";
     else if (own.length) status = "progress";

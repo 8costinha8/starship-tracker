@@ -1,0 +1,1621 @@
+{
+ "version": 1,
+ "updated": "2026-12-05T21:45:42.305Z",
+ "vehicles": {
+  "S44": {
+   "id": "S44",
+   "type": "ship",
+   "name": "Ship 44",
+   "state": "cryo",
+   "flight": 17,
+   "flight_history": [
+    {
+     "flight": 17,
+     "at": "2026-11-19T19:52:50.000Z",
+     "src": "https://x.com/NASASpaceflight/status/2123504795092975747"
+    }
+   ],
+   "first_seen": "2026-11-18T02:00:00.000Z",
+   "first_src": "https://x.com/RGVaerialphotos/status/2122872418037600574",
+   "events": [
+    {
+     "id": "fv-28207b57d7",
+     "key": "S44|move|Massey's|19 Nov",
+     "vehicle": "S44",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-19T18:19:07.000Z",
+     "date": "19 Nov",
+     "text": "Ship 44 headed to Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/RGVaerialphotos/status/2123481210752315451",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2123481210752315451",
+     "flight": null,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXge4cxXMAAUSbz.jpg?name=orig",
+      "score": 3
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2123481210752315451",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXge4cxXMAAUSbz.jpg?name=orig"
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2123481210752315451",
+     "sources": [
+      {
+       "post_id": "2123481210752315451",
+       "url": "https://x.com/RGVaerialphotos/status/2123481210752315451",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-19T18:19:07.000Z"
+      },
+      {
+       "post_id": "2123504795092975747",
+       "url": "https://x.com/NASASpaceflight/status/2123504795092975747",
+       "src": "@NASASpaceflight",
+       "at": "2026-11-19T19:52:50.000Z"
+      },
+      {
+       "post_id": "2123522565675335767",
+       "url": "https://x.com/Blobifie/status/2123522565675335767",
+       "src": "@Blobifie",
+       "at": "2026-11-19T21:03:27.000Z"
+      },
+      {
+       "post_id": "2123527777483894958",
+       "url": "https://x.com/LabPadre/status/2123527777483894958",
+       "src": "@LabPadre",
+       "at": "2026-11-19T21:24:10.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXge4cxXMAAUSbz.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/RGVaerialphotos/status/2123481210752315451",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-19T18:19:07.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXge4cxXMAAUSbz.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123504665597804545/img/cQ8Vf3kSlc_Y8kBj.jpg",
+       "score": 2,
+       "post_url": "https://x.com/NASASpaceflight/status/2123504795092975747",
+       "author": "NASASpaceflight",
+       "at": "2026-11-19T19:52:50.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123504665597804545/img/cQ8Vf3kSlc_Y8kBj.jpg"
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXhEPuWacAAsQzU.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/Blobifie/status/2123522565675335767",
+       "author": "Blobifie",
+       "at": "2026-11-19T21:03:27.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXhEPuWacAAsQzU.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123527663750885376/img/kDvofQsx95KiYO-K.jpg",
+       "score": 2,
+       "post_url": "https://x.com/LabPadre/status/2123527777483894958",
+       "author": "LabPadre",
+       "at": "2026-11-19T21:24:10.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123527663750885376/img/kDvofQsx95KiYO-K.jpg"
+        }
+       ]
+      }
+     ],
+     "image_checked": true
+    },
+    {
+     "id": "fv-d82c1de2a5",
+     "key": "S44|move|Massey's|20 Nov",
+     "vehicle": "S44",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-20T13:44:56.000Z",
+     "date": "20 Nov",
+     "text": "Ship 44 is at Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+     "src": "@NASASpaceflight",
+     "tier": 1,
+     "post_id": "2123774597967540724",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/efraser77/status/2123894391177949549",
+      "author": {
+       "username": "efraser77"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg"
+       }
+      ]
+     },
+     "image_src": "https://x.com/efraser77/status/2123894391177949549",
+     "sources": [
+      {
+       "post_id": "2123774597967540724",
+       "url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+       "src": "@NASASpaceflight",
+       "at": "2026-11-20T13:44:56.000Z"
+      },
+      {
+       "post_id": "2123871167119569323",
+       "url": "https://x.com/Blobifie/status/2123871167119569323",
+       "src": "@Blobifie",
+       "at": "2026-11-20T20:08:40.000Z"
+      },
+      {
+       "post_id": "2123894391177949549",
+       "url": "https://x.com/efraser77/status/2123894391177949549",
+       "src": "@efraser77",
+       "at": "2026-11-20T21:40:57.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123774530841608192/img/Kbup5Eplln0sr01o.jpg",
+       "score": 2,
+       "post_url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+       "author": "NASASpaceflight",
+       "at": "2026-11-20T13:44:56.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123774530841608192/img/Kbup5Eplln0sr01o.jpg"
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXmA6RvbQAARMus.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/Blobifie/status/2123871167119569323",
+       "author": "Blobifie",
+       "at": "2026-11-20T20:08:40.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXmA6RvbQAARMus.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg",
+       "score": 2,
+       "post_url": "https://x.com/efraser77/status/2123894391177949549",
+       "author": "efraser77",
+       "at": "2026-11-20T21:40:57.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg"
+        }
+       ]
+      }
+     ],
+     "image_checked": true
+    },
+    {
+     "id": "fv-0ce4b1fb08",
+     "key": "S44|cryo_start",
+     "vehicle": "S44",
+     "type": "cryo_start",
+     "milestone": true,
+     "at": "2026-11-20T21:40:57.000Z",
+     "date": "20 Nov",
+     "text": "Ship 44 began cryo testing at Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/efraser77/status/2123894391177949549",
+     "src": "@efraser77",
+     "tier": 2,
+     "post_id": "2123894391177949549",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HX1rvC_aUAA5OEe.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2124973115566633088",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX1rvC_aUAA5OEe.jpg?name=orig",
+        "w": 1989,
+        "h": 1119
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2124973115566633088",
+     "sources": [
+      {
+       "post_id": "2123894391177949549",
+       "url": "https://x.com/efraser77/status/2123894391177949549",
+       "src": "@efraser77",
+       "at": "2026-11-20T21:40:57.000Z"
+      },
+      {
+       "post_id": "2123898258842157512",
+       "url": "https://x.com/RGVaerialphotos/status/2123898258842157512",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-20T21:56:19.000Z"
+      },
+      {
+       "post_id": "2123906558115418275",
+       "url": "https://x.com/TrackingTheSB/status/2123906558115418275",
+       "src": "@TrackingTheSB",
+       "at": "2026-11-20T22:29:18.000Z"
+      },
+      {
+       "post_id": "2124022121466876147",
+       "url": "https://x.com/Blobifie/status/2124022121466876147",
+       "src": "@Blobifie",
+       "at": "2026-11-21T06:08:30.000Z"
+      },
+      {
+       "post_id": "2124973115566633088",
+       "url": "https://x.com/Blobifie/status/2124973115566633088",
+       "src": "@Blobifie",
+       "at": "2026-11-23T21:07:25.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg",
+       "score": 2,
+       "post_url": "https://x.com/efraser77/status/2123894391177949549",
+       "author": "efraser77",
+       "at": "2026-11-20T21:40:57.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg"
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXmhnKqWQAAQlyd.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/TrackingTheSB/status/2123906558115418275",
+       "author": "TrackingTheSB",
+       "at": "2026-11-20T22:29:18.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXmhnKqWQAAQlyd.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXoKvXxa0AAC8kH.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/Blobifie/status/2124022121466876147",
+       "author": "Blobifie",
+       "at": "2026-11-21T06:08:30.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXoKvXxa0AAC8kH.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HX1rvC_aUAA5OEe.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/Blobifie/status/2124973115566633088",
+       "author": "Blobifie",
+       "at": "2026-11-23T21:07:25.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HX1rvC_aUAA5OEe.jpg?name=orig",
+         "w": 1989,
+         "h": 1119
+        }
+       ]
+      }
+     ],
+     "photo_gate": {
+      "image": "https://pbs.twimg.com/media/HX1rvC_aUAA5OEe.jpg?name=orig",
+      "ok": false,
+      "reasons": [
+       "livestream ticker band (red bottom band 0.72)"
+      ],
+      "checked": "2026-11-24"
+     }
+    },
+    {
+     "id": "fv-d82809339b",
+     "key": "S44|cryo_done",
+     "vehicle": "S44",
+     "type": "cryo_done",
+     "milestone": true,
+     "at": "2026-11-21T10:00:44.000Z",
+     "date": "21 Nov",
+     "text": "Ship 44 completed cryo testing.",
+     "url": "https://x.com/Blobifie/status/2124080565272117476",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2124080565272117476",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2124265195992440832/img/iKqB-vmKXQVQk3TQ.jpg",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2124265745681117187",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2124265195992440832/img/iKqB-vmKXQVQk3TQ.jpg"
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2124265745681117187",
+     "sources": [
+      {
+       "post_id": "2124080565272117476",
+       "url": "https://x.com/Blobifie/status/2124080565272117476",
+       "src": "@Blobifie",
+       "at": "2026-11-21T10:00:44.000Z"
+      },
+      {
+       "post_id": "2124265745681117187",
+       "url": "https://x.com/RGVaerialphotos/status/2124265745681117187",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-21T22:16:35.000Z"
+      },
+      {
+       "post_id": "2124613486315790767",
+       "url": "https://x.com/efraser77/status/2124613486315790767",
+       "src": "@efraser77",
+       "at": "2026-11-22T21:18:23.000Z"
+      },
+      {
+       "post_id": "2125122247467663651",
+       "url": "https://x.com/RGVaerialphotos/status/2125122247467663651",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-24T07:00:01.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXo_seObYAAubHQ.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/Blobifie/status/2124080565272117476",
+       "author": "Blobifie",
+       "at": "2026-11-21T10:00:44.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXo_seObYAAubHQ.jpg?name=orig"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2124265195992440832/img/iKqB-vmKXQVQk3TQ.jpg",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2124265745681117187",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-21T22:16:35.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2124265195992440832/img/iKqB-vmKXQVQk3TQ.jpg"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2125113384828121088/img/qr4LFYBA47UpHnZp.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2125113384828121088/vid/avc1/3840x2160/DtYi6FnOFvWTu3S9.mp4",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2125122247467663651",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-24T07:00:01.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2125113384828121088/img/qr4LFYBA47UpHnZp.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2125113384828121088/vid/avc1/3840x2160/DtYi6FnOFvWTu3S9.mp4",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      }
+     ],
+     "image_checked": true,
+     "media_override": {
+      "image": "images/s44-cryo-nsf-grok-fill.jpg",
+      "type": "photo",
+      "post_url": "https://x.com/Blobifie/status/2124080565272117476",
+      "post_id": "2124080565272117476",
+      "author": "Blobifie",
+      "keep_image": true,
+      "crop": "top",
+      "photo_date": "21 Nov",
+      "picked_by": "Bernardo",
+      "note": "Manual (Bernardo, 24 Nov 16:27 UK via Tusk, option 2): Ship 44 at Massey's on the day it completed cryo testing, NSF Starbase Live still posted by @Blobifie (21 Nov 10:00 UK, photo HXo_uhaawAE-GOI); Grok fill (outpaint, no bars) approved by Bernardo 24 Nov 17:44 UK; recorded in road-media.json."
+     }
+    },
+    {
+     "id": "fv-70e2d4a17b",
+     "key": "S44|move|from Massey's|24 Nov",
+     "vehicle": "S44",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-24T06:40:04.000Z",
+     "date": "24 Nov",
+     "text": "Ship 44 left Massey's.",
+     "url": "https://x.com/efraser77/status/2125117229482279118",
+     "src": "@efraser77",
+     "tier": 2,
+     "post_id": "2125117229482279118",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+        "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     },
+     "sources": [
+      {
+       "post_id": "2125117229482279118",
+       "url": "https://x.com/efraser77/status/2125117229482279118",
+       "src": "@efraser77",
+       "at": "2026-11-24T06:40:04.000Z"
+      },
+      {
+       "post_id": "2125263549853483483",
+       "url": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-24T16:21:30.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-24T16:21:30.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      }
+     ],
+     "image_src": "https://x.com/RGVaerialphotos/status/2125263549853483483"
+    },
+    {
+     "id": "fv-9f41e9129c",
+     "key": "S44|move|Mega Bay 2|24 Nov",
+     "vehicle": "S44",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-24T13:36:59.000Z",
+     "date": "24 Nov",
+     "text": "Ship 44 is at Mega Bay 2.",
+     "place": "Mega Bay 2",
+     "url": "https://x.com/Blobifie/status/2125222150252675155",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2125222150252675155",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2125222150252675155",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+        "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2125222150252675155",
+     "sources": [
+      {
+       "post_id": "2125222150252675155",
+       "url": "https://x.com/Blobifie/status/2125222150252675155",
+       "src": "@Blobifie",
+       "at": "2026-11-24T13:36:59.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+       "score": 2,
+       "post_url": "https://x.com/Blobifie/status/2125222150252675155",
+       "author": "Blobifie",
+       "at": "2026-11-24T13:36:59.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+         "w": 1920,
+         "h": 1080
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "state_at": "2026-11-20T21:40:57.000Z"
+  },
+  "B24": {
+   "id": "B24",
+   "type": "booster",
+   "name": "Booster 24",
+   "state": "rollout",
+   "flight": 17,
+   "flight_history": [
+    {
+     "flight": 17,
+     "at": "2026-11-20T13:44:56.000Z",
+     "src": "https://x.com/NASASpaceflight/status/2123774597967540724"
+    }
+   ],
+   "first_seen": "2026-11-20T06:05:11.000Z",
+   "first_src": "https://x.com/TrackingTheSB/status/2123658897949159619",
+   "events": [
+    {
+     "id": "fv-edb506bfcb",
+     "key": "B24|move|Massey's|20 Nov",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-20T06:05:11.000Z",
+     "date": "20 Nov",
+     "text": "Booster 24 headed to Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/TrackingTheSB/status/2123658897949159619",
+     "src": "@TrackingTheSB",
+     "tier": 2,
+     "post_id": "2123658897949159619",
+     "flight": null,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2123662812962750464/img/ovA0QnDhaVHHIPLv.jpg",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2123663091074584938",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2123662812962750464/img/ovA0QnDhaVHHIPLv.jpg"
+       }
+      ]
+     },
+     "sources": [
+      {
+       "post_id": "2123658897949159619",
+       "url": "https://x.com/TrackingTheSB/status/2123658897949159619",
+       "src": "@TrackingTheSB",
+       "at": "2026-11-20T06:05:11.000Z"
+      },
+      {
+       "post_id": "2123663091074584938",
+       "url": "https://x.com/RGVaerialphotos/status/2123663091074584938",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-20T06:21:51.000Z"
+      },
+      {
+       "post_id": "2123774597967540724",
+       "url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+       "src": "@NASASpaceflight",
+       "at": "2026-11-20T13:44:56.000Z"
+      },
+      {
+       "post_id": "2123894391177949549",
+       "url": "https://x.com/efraser77/status/2123894391177949549",
+       "src": "@efraser77",
+       "at": "2026-11-20T21:40:57.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123662812962750464/img/ovA0QnDhaVHHIPLv.jpg",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2123663091074584938",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-20T06:21:51.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123662812962750464/img/ovA0QnDhaVHHIPLv.jpg"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123774530841608192/img/Kbup5Eplln0sr01o.jpg",
+       "score": 2,
+       "post_url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+       "author": "NASASpaceflight",
+       "at": "2026-11-20T13:44:56.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123774530841608192/img/Kbup5Eplln0sr01o.jpg"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg",
+       "score": 2,
+       "post_url": "https://x.com/efraser77/status/2123894391177949549",
+       "author": "efraser77",
+       "at": "2026-11-20T21:40:57.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2123894070829559808/img/fBDA16Mj6GuEouvs.jpg"
+        }
+       ]
+      }
+     ],
+     "image_src": "https://x.com/RGVaerialphotos/status/2123663091074584938",
+     "image_checked": true
+    },
+    {
+     "id": "fv-58425c64c0",
+     "key": "B24|move|from Mega Bay 1|20 Nov",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-20T20:08:40.000Z",
+     "date": "20 Nov",
+     "text": "Booster 24 left Mega Bay 1.",
+     "url": "https://x.com/Blobifie/status/2123871167119569323",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2123871167119569323",
+     "flight": 17,
+     "image": null,
+     "x_post": null,
+     "sources": [
+      {
+       "post_id": "2123871167119569323",
+       "url": "https://x.com/Blobifie/status/2123871167119569323",
+       "src": "@Blobifie",
+       "at": "2026-11-20T20:08:40.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXmA6RvbQAARMus.jpg?name=orig",
+       "score": 3,
+       "post_url": "https://x.com/Blobifie/status/2123871167119569323",
+       "author": "Blobifie",
+       "at": "2026-11-20T20:08:40.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXmA6RvbQAARMus.jpg?name=orig"
+        }
+       ]
+      }
+     ],
+     "image_checked": true
+    },
+    {
+     "id": "fv-9a5287fc82",
+     "key": "B24|cryo_start",
+     "vehicle": "B24",
+     "type": "cryo_start",
+     "milestone": true,
+     "at": "2026-11-22T21:16:40.000Z",
+     "date": "22 Nov",
+     "text": "Booster 24 began cryo testing at Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/RGVaerialphotos/status/2124613056231817244",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2124613056231817244",
+     "flight": 17,
+     "image": null,
+     "x_post": null,
+     "sources": [
+      {
+       "post_id": "2124613056231817244",
+       "url": "https://x.com/RGVaerialphotos/status/2124613056231817244",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-22T21:16:40.000Z"
+      },
+      {
+       "post_id": "2124613515197731225",
+       "url": "https://x.com/TrackingTheSB/status/2124613515197731225",
+       "src": "@TrackingTheSB",
+       "at": "2026-11-22T21:18:30.000Z"
+      },
+      {
+       "post_id": "2124616503740010820",
+       "url": "https://x.com/Blobifie/status/2124616503740010820",
+       "src": "@Blobifie",
+       "at": "2026-11-22T21:30:22.000Z"
+      },
+      {
+       "post_id": "2124625181880770645",
+       "url": "https://x.com/RGVaerialphotos/status/2124625181880770645",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-22T22:04:51.000Z"
+      },
+      {
+       "post_id": "2124637434797346916",
+       "url": "https://x.com/NASASpaceflight/status/2124637434797346916",
+       "src": "@NASASpaceflight",
+       "at": "2026-11-22T22:53:32.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2124616410307661825/img/5LIQobAiVmgl-_R3.jpg",
+       "score": 2,
+       "post_url": "https://x.com/Blobifie/status/2124616503740010820",
+       "author": "Blobifie",
+       "at": "2026-11-22T21:30:22.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2124616410307661825/img/5LIQobAiVmgl-_R3.jpg"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2124637386990596096/img/15tAxeZWMULG48IM.jpg",
+       "score": 2,
+       "post_url": "https://x.com/NASASpaceflight/status/2124637434797346916",
+       "author": "NASASpaceflight",
+       "at": "2026-11-22T22:53:32.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2124637386990596096/img/15tAxeZWMULG48IM.jpg"
+        }
+       ]
+      }
+     ],
+     "image_checked": true
+    },
+    {
+     "id": "fv-3fd642c695",
+     "key": "B24|cryo_done",
+     "vehicle": "B24",
+     "type": "cryo_done",
+     "milestone": true,
+     "at": "2026-11-23T07:22:05.000Z",
+     "date": "23 Nov",
+     "text": "Booster 24 completed its first round of cryo testing at Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/RGVaerialphotos/status/2124765411627643131",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2124765411627643131",
+     "flight": 17,
+     "media_override": {
+      "image": "images/b24-cryo-blobifie-nsf-clean.jpg",
+      "type": "photo",
+      "post_url": "https://x.com/Blobifie/status/2124725822909219049",
+      "post_id": "2124725822909219049",
+      "author": "Blobifie",
+      "keep_image": true,
+      "crop": "top",
+      "photo_date": "23 Nov",
+      "picked_by": "Bernardo",
+      "note": "Manual (Bernardo, 24 Nov 14:46 UK, option 3): NSF Starbase Live still posted by @Blobifie; recorded in road-media.json."
+     },
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2124764895292133376/img/OZnACetsr9Q5nFho.jpg",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2124765411627643131",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2124764895292133376/img/OZnACetsr9Q5nFho.jpg"
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2124765411627643131",
+     "sources": [
+      {
+       "post_id": "2124765411627643131",
+       "url": "https://x.com/RGVaerialphotos/status/2124765411627643131",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-23T07:22:05.000Z"
+      },
+      {
+       "post_id": "2124844557808644231",
+       "url": "https://x.com/Blobifie/status/2124844557808644231",
+       "src": "@Blobifie",
+       "at": "2026-11-23T12:36:34.000Z"
+      }
+     ],
+     "backfill": true,
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2124764895292133376/img/OZnACetsr9Q5nFho.jpg",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2124765411627643131",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-23T07:22:05.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2124764895292133376/img/OZnACetsr9Q5nFho.jpg"
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2124844269978718209/img/Lp-WwuJa454Y_wt4.jpg",
+       "score": 2,
+       "post_url": "https://x.com/Blobifie/status/2124844557808644231",
+       "author": "Blobifie",
+       "at": "2026-11-23T12:36:34.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2124844269978718209/img/Lp-WwuJa454Y_wt4.jpg"
+        }
+       ]
+      }
+     ],
+     "image_checked": true
+    },
+    {
+     "id": "fv-768cebc29b",
+     "key": "B24|move|from Massey's|24 Nov",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-24T06:30:42.000Z",
+     "date": "24 Nov",
+     "text": "Booster 24 left Massey's.",
+     "url": "https://x.com/Blobifie/status/2125114870563762434",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2125114870563762434",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HX3sqLlaUAAWG6V.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2125114870563762434",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3sqLlaUAAWG6V.jpg?name=orig",
+        "w": 1989,
+        "h": 1119
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2125114870563762434",
+     "sources": [
+      {
+       "post_id": "2125104765050974276",
+       "url": "https://x.com/RGVaerialphotos/status/2125104765050974276",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-24T05:50:33.000Z"
+      },
+      {
+       "post_id": "2125114870563762434",
+       "url": "https://x.com/Blobifie/status/2125114870563762434",
+       "src": "@Blobifie",
+       "at": "2026-11-24T06:30:42.000Z"
+      },
+      {
+       "post_id": "2125117229482279118",
+       "url": "https://x.com/efraser77/status/2125117229482279118",
+       "src": "@efraser77",
+       "at": "2026-11-24T06:40:04.000Z"
+      },
+      {
+       "post_id": "2125263549853483483",
+       "url": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-24T16:21:30.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HX3jgWpbIAAlCVD.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/RGVaerialphotos/status/2125104765050974276",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-24T05:50:33.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HX3jgWpbIAAlCVD.jpg?name=orig",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HX3sqLlaUAAWG6V.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/Blobifie/status/2125114870563762434",
+       "author": "Blobifie",
+       "at": "2026-11-24T06:30:42.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HX3sqLlaUAAWG6V.jpg?name=orig",
+         "w": 1989,
+         "h": 1119
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-24T16:21:30.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2125262869587722240/img/uangdYp18zlAiL9j.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2125262869587722240/vid/avc1/3840x2160/mqJHLu9plPrn9KWf.mp4",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      }
+     ],
+     "photo_gate": {
+      "image": "https://pbs.twimg.com/media/HX3sqLlaUAAWG6V.jpg?name=orig",
+      "ok": false,
+      "reasons": [
+       "livestream ticker band (red bottom band 0.72)"
+      ],
+      "checked": "2026-11-24"
+     },
+     "corrected": {
+      "at": "2026-11-24",
+      "why": "RGV 05:50 'left the cryo station and moved to the Massey's exit' had been rewritten as a separate 'Booster 24 headed to Massey's' (direction flip); that event is removed and the RGV post kept as a source of this same move. Picture: the Blobifie NSF grab stays gated off (photo_gate); candidates in needs-review, no swap."
+     }
+    },
+    {
+     "id": "fv-a312197789",
+     "key": "B24|move|Mega Bay 1|24 Nov",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-24T13:36:59.000Z",
+     "date": "24 Nov",
+     "text": "Booster 24 is at Mega Bay 1.",
+     "place": "Mega Bay 1",
+     "url": "https://x.com/Blobifie/status/2125222150252675155",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2125222150252675155",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2125222150252675155",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+        "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2125222150252675155",
+     "sources": [
+      {
+       "post_id": "2125222150252675155",
+       "url": "https://x.com/Blobifie/status/2125222150252675155",
+       "src": "@Blobifie",
+       "at": "2026-11-24T13:36:59.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+       "score": 2,
+       "post_url": "https://x.com/Blobifie/status/2125222150252675155",
+       "author": "Blobifie",
+       "at": "2026-11-24T13:36:59.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2125221992588816384/img/-O9edRhQ2f3cSP-A.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2125221992588816384/vid/avc1/1920x1080/CkXZ6m50oHG7jNcq.mp4",
+         "w": 1920,
+         "h": 1080
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fv-03ef1c0db1",
+     "key": "B24|move|Mega Bay 1|26 Nov",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-11-26T03:46:35.000Z",
+     "date": "26 Nov",
+     "text": "Booster 24 is at Mega Bay 1.",
+     "place": "Mega Bay 1",
+     "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2125798344182075667",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg?name=orig",
+        "w": 4096,
+        "h": 2729
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+     "sources": [
+      {
+       "post_id": "2125798344182075667",
+       "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+       "src": "@RGVaerialphotos",
+       "at": "2026-11-26T03:46:35.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+       "author": "RGVaerialphotos",
+       "at": "2026-11-26T03:46:35.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg?name=orig",
+         "w": 4096,
+         "h": 2729
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fv-8d00801834",
+     "key": "B24|rollout",
+     "vehicle": "B24",
+     "type": "rollout",
+     "milestone": true,
+     "at": "2026-12-04T04:33:28.000Z",
+     "date": "4 Dec",
+     "text": "Booster 24 rolled out to the launch site.",
+     "place": "the launch site",
+     "url": "https://x.com/Blobifie/status/2128709247856984292",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2128709247856984292",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+        "w": 1989,
+        "h": 1119
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2128709247856984292",
+     "sources": [
+      {
+       "post_id": "2128709247856984292",
+       "url": "https://x.com/Blobifie/status/2128709247856984292",
+       "src": "@Blobifie",
+       "at": "2026-12-04T04:33:28.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/Blobifie/status/2128709247856984292",
+       "author": "Blobifie",
+       "at": "2026-12-04T04:33:28.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYqxeHdaQAAZvNI.jpg?name=orig",
+         "w": 1989,
+         "h": 1119
+        }
+       ]
+      }
+     ],
+     "push": {
+      "title": "🚚 Booster 24 · rolled out",
+      "at": "2026-12-04T04:33:28.000Z"
+     }
+    },
+    {
+     "id": "fv-cd8a234e59",
+     "key": "B24|move|the Gigabay|4 Dec",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-12-04T08:54:32.000Z",
+     "date": "4 Dec",
+     "text": "Booster 24 headed to the Gigabay.",
+     "place": "the Gigabay",
+     "url": "https://x.com/Blobifie/status/2128774947418100111",
+     "src": "@Blobifie",
+     "tier": 2,
+     "post_id": "2128774947418100111",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/Blobifie/status/2128774947418100111",
+      "author": {
+       "username": "Blobifie"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+        "w": 1989,
+        "h": 1119
+       }
+      ]
+     },
+     "image_src": "https://x.com/Blobifie/status/2128774947418100111",
+     "sources": [
+      {
+       "post_id": "2128774947418100111",
+       "url": "https://x.com/Blobifie/status/2128774947418100111",
+       "src": "@Blobifie",
+       "at": "2026-12-04T08:54:32.000Z"
+      },
+      {
+       "post_id": "2128825157313876233",
+       "url": "https://x.com/LabPadre/status/2128825157313876233",
+       "src": "@LabPadre",
+       "at": "2026-12-04T12:14:03.000Z"
+      },
+      {
+       "post_id": "2128825257628672048",
+       "url": "https://x.com/LabPadre/status/2128825257628672048",
+       "src": "@LabPadre",
+       "at": "2026-12-04T12:14:27.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/Blobifie/status/2128774947418100111",
+       "author": "Blobifie",
+       "at": "2026-12-04T08:54:32.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYrptoEb0AAlrl2.jpg?name=orig",
+         "w": 1989,
+         "h": 1119
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+       "score": 2,
+       "post_url": "https://x.com/LabPadre/status/2128825257628672048",
+       "author": "LabPadre",
+       "at": "2026-12-04T12:14:27.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+         "w": 1280,
+         "h": 720
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fv-764b4beb63",
+     "key": "B24|move|Massey's|5 Dec",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-12-05T01:17:12.000Z",
+     "date": "5 Dec",
+     "text": "Booster 24 headed to Massey's.",
+     "place": "Massey's",
+     "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2129022242185162831",
+     "flight": 17,
+     "image": {
+      "type": "video",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+      "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+      "score": 2
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "video",
+        "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+        "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+     "sources": [
+      {
+       "post_id": "2129022242185162831",
+       "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+       "src": "@RGVaerialphotos",
+       "at": "2026-12-05T01:17:12.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "video",
+       "url": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+       "score": 2,
+       "post_url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+       "author": "RGVaerialphotos",
+       "at": "2026-12-05T01:17:12.000Z",
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2129019889545551872/img/tt259Fm5_DcvSgt_.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2129019889545551872/vid/avc1/3840x2160/oJ1vpatOUkVxwlbz.mp4",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fv-2813ebe1d8",
+     "key": "B24|move|from the Gigabay|5 Dec",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-12-05T03:56:30.000Z",
+     "date": "5 Dec",
+     "text": "Booster 24 left the Gigabay.",
+     "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+     "src": "@RGVaerialphotos",
+     "tier": 2,
+     "post_id": "2129062331783188788",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+      "author": {
+       "username": "RGVaerialphotos"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     },
+     "image_src": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+     "sources": [
+      {
+       "post_id": "2129062331783188788",
+       "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+       "src": "@RGVaerialphotos",
+       "at": "2026-12-05T03:56:30.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+       "author": "RGVaerialphotos",
+       "at": "2026-12-05T03:56:30.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYvy44kbEAA6fmO.jpg?name=orig",
+         "w": 3840,
+         "h": 2160
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fv-52dc536405",
+     "key": "B24|move|the Gigabay|5 Dec",
+     "vehicle": "B24",
+     "type": "move",
+     "milestone": false,
+     "at": "2026-12-05T12:55:42.000Z",
+     "date": "5 Dec",
+     "text": "Booster 24 headed to the Gigabay.",
+     "place": "the Gigabay",
+     "url": "https://x.com/LabPadre/status/2129198027034210571",
+     "src": "@LabPadre",
+     "tier": 2,
+     "post_id": "2129198027034210571",
+     "flight": 17,
+     "image": {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+      "score": 3.1
+     },
+     "x_post": {
+      "url": "https://x.com/LabPadre/status/2129198027034210571",
+      "author": {
+       "username": "LabPadre"
+      },
+      "media": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     },
+     "image_src": "https://x.com/LabPadre/status/2129198027034210571",
+     "sources": [
+      {
+       "post_id": "2129198027034210571",
+       "url": "https://x.com/LabPadre/status/2129198027034210571",
+       "src": "@LabPadre",
+       "at": "2026-12-05T12:55:42.000Z"
+      }
+     ],
+     "candidates": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+       "score": 3.1,
+       "post_url": "https://x.com/LabPadre/status/2129198027034210571",
+       "author": "LabPadre",
+       "at": "2026-12-05T12:55:42.000Z",
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+         "w": 1920,
+         "h": 1080
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "state_at": "2026-12-04T04:33:28.000Z"
+  }
+ },
+ "pads": {},
+ "pushed": {
+  "S44|cryo_start": {
+   "at": "2026-11-23T15:55:29.195Z",
+   "event": "fv-0ce4b1fb08",
+   "why": "backfill (seeded, never pushed)"
+  },
+  "S44|cryo_done": {
+   "at": "2026-11-23T15:55:29.195Z",
+   "event": "fv-d82809339b",
+   "why": "backfill (seeded, never pushed)"
+  },
+  "B24|cryo_start": {
+   "at": "2026-11-23T15:55:29.195Z",
+   "event": "fv-9a5287fc82",
+   "why": "backfill (seeded, never pushed)"
+  },
+  "B24|cryo_done": {
+   "at": "2026-11-23T15:55:29.195Z",
+   "event": "fv-3fd642c695",
+   "why": "backfill (seeded, never pushed)"
+  },
+  "B24|rollout": {
+   "at": "2026-12-04T04:45:32.329Z",
+   "event": "fv-8d00801834",
+   "why": "push"
+  },
+  "S43|static_fire": {
+   "at": "2026-12-05T00:15:29.062Z",
+   "event": "fv-a58afc7d9c",
+   "why": "tracked-flight vehicle: the Road pipeline pushes it"
+  }
+ },
+ "coverage": {
+  "at": "2026-12-06T17:15:23.192Z",
+  "ok": false,
+  "error": "X search HTTP 402",
+  "gaps": []
+ }
+}
