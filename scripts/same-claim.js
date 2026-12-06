@@ -135,7 +135,7 @@ function collapseSameEvent(road, cache, opts = {}) {
 // with event_card = that row), so the card still led with the single-engine test. Rule (every vehicle, every flight):
 //   - reports in the Static box (row updates, feed items, and review sources passed in) of a DIFFERENT firing class than
 //     their row (single vs all-engine), newer than it and within 4 days, are ONE new event row of their own;
-//   - the event's time/day is the earliest report's; its link and credit are the strongest source's (SpaceX first, then a
+//   - the event's time/day is the earliest report's; its link and credit are the earliest report's (a row's time is its link's time); the strongest source (SpaceX first, then a
 //     tier-1 outlet, then the rest; the earliest wins a tie); every report is kept as a same_event update;
 //   - the row carries the same milestone (never a new push key), so the history's newest-first order makes it lead and the
 //     older firing becomes an earlier row. Idempotent: a second pass finds the row by id and only adds missing reports.
@@ -181,7 +181,7 @@ function leadNewestMilestone(road, opts = {}) {
     let ev = box.history.find((h) => h && h.id === id), changed = false;
     if (!ev) { changed = true;
       ev = { id, date: ukDay(first.at), log_date: ukDay(first.at), at: first.at, time_known: true, text, card_text: text, log_text: text, x_text: text,
-        status_line: `${vName(veh)} static fire done.`, url: lead.url, src: lead.src, trust: "trusted", stage: "static", hardware: veh, flight: row.flight,
+        status_line: `${vName(veh)} static fire done.`, url: first.url, src: first.src, best_source: { url: lead.url, src: lead.src }, trust: "trusted", stage: "static", hardware: veh, flight: row.flight, // the row's time is its link's post time (test-trip-live); the strongest source (SpaceX) is best_source
         milestone: { ...row.milestone, phase: "completed", firing: rc === "single" ? "multi" : "single" }, complete: true,
         first_report: first.url, split_from: row.id, lead_rule: "newest-milestone", no_push: true, updates: [] };
       box.history.push(ev);
@@ -194,8 +194,8 @@ function leadNewestMilestone(road, opts = {}) {
     if (keep.length !== (row.updates || []).length) { row.updates = keep; changed = true; }
     for (const f of feed) if (reps.some((r) => r.feed_id === f.id) && f.event_card !== ev.id) { f.event_card = ev.id; changed = true; }
     if (!changed) continue;
-    out.push({ box: "static", vehicle: veh, lead: ev.id, from: row.id, reports: reps.length, link: lead.url });
-    log(`newest milestone: [static] ${ev.id} (${text}) leads ${veh}; ${reps.length} report(s), link ${lead.url}; ${row.id} becomes an earlier row`);
+    out.push({ box: "static", vehicle: veh, lead: ev.id, from: row.id, reports: reps.length, link: ev.url, best: lead.url });
+    log(`newest milestone: [static] ${ev.id} (${text}) leads ${veh}; ${reps.length} report(s), link ${ev.url}, strongest ${lead.url}; ${row.id} becomes an earlier row`);
   }
   if (out.length) box.history.sort((a, b) => ms(b) - ms(a));
   syncLeadPills(road, box);

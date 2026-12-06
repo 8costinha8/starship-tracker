@@ -107,7 +107,7 @@ const headOf = (c) => String((c && c.h && (c.h.card_text || c.h.text)) || "");
   check(d2.length === 1 && d2[0].kept === KEPT && d2[0].folded.length === 3 && d2[0].at.to === "2026-12-04T06:47:09.000Z",
     "1p: with the Cryo roll refiled, its 06:47:09Z RGV report joins the group and its time wins");
   const c = card(r2, "rtf-static-S43"), rows = rowsOf(c);
-  check(c && /completed its first single engine static fire test/.test(headOf(c)), "1q: Static fires · Ship 43 headline is the 5 Dec static fire");
+  check(c && /completed its first single[- ]engine static fire/.test(headOf(c)) /* F: plain words on display */, "1q: Static fires · Ship 43 headline is the 5 Dec static fire");
   check(rows.length === 3, "1r: Static fires · Ship 43 shows exactly 3 Earlier rows (got " + rows.length + ": " + JSON.stringify(rows.map((r) => r.text)) + ")");
   check(rows.filter((r) => /\b(?:rolled|left Mega Bay|moved from Mega Bay|moved towards)\b/.test(r.text)).length === 1, "1s: the S43 roll to Massey's is ONE row");
   const roll = rows.find((r) => /rolled to Massey/.test(r.text));

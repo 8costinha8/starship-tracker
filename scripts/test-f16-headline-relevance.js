@@ -79,14 +79,14 @@ check(!cards.some((c) => headOf(c) === BOX_LINE) && !/Both vehicles done/.test(c
 // ---------- 2. Raptor "since" date: last back at Mega Bay from latest cryo ----------
 const b23RapPill = applied.pills.find((p) => p.vehicleId === "B23" && p.box === "raptor");
 const s43RapPill = applied.pills.find((p) => p.vehicleId === "S43" && p.box === "raptor");
-check(b23RapPill && /From 30 Oct/.test(b23RapPill.label) && /since 30 Oct/.test(b23RapPill.text) && !/18 Oct/.test(b23RapPill.label + b23RapPill.text),
+check(b23RapPill && /From 30 Oct/.test(b23RapPill.label) && !/since \d/.test(b23RapPill.text) /* 6 Dec (A): the date lives on the "From" line, never repeated */ && !/18 Oct/.test(b23RapPill.label + b23RapPill.text),
   "B23 raptor Page 1 pill is \"since 30 Oct\", not 18 Oct (got " + (b23RapPill && b23RapPill.label + " | " + b23RapPill.text) + ")");
-check(/since 30 Oct/.test(headOf(b23r)) && !/since 18 Oct/.test(headOf(b23r)) && /30 Oct/.test(dateOf(b23r)) && !/18 Oct/.test(dateOf(b23r)),
+check(!/since \d/.test(headOf(b23r)) && /30 Oct/.test(dateOf(b23r)) && !/18 Oct/.test(dateOf(b23r)),
   "B23 raptor Page 2 text and date use since 30 Oct, not 18 Oct (got " + dateOf(b23r) + " | " + headOf(b23r) + ")");
 check(headOf(b23r) === b23RapPill.text, "B23 raptor Page 2 text matches its Page 1 pill");
-check(s43RapPill && /From 26 Oct/.test(s43RapPill.label) && /since 26 Oct/.test(s43RapPill.text),
+check(s43RapPill && /From 26 Oct/.test(s43RapPill.label) && !/since \d/.test(s43RapPill.text),
   "S43 raptor Page 1 pill stays 26 Oct (already after its latest cryo) (got " + (s43RapPill && s43RapPill.label + " | " + s43RapPill.text) + ")");
-check(/since 26 Oct/.test(headOf(s43r)) && /26 Oct/.test(dateOf(s43r)),
+check(!/since \d/.test(headOf(s43r)) && /26 Oct/.test(dateOf(s43r)),
   "S43 raptor Page 2 stays 26 Oct (got " + dateOf(s43r) + " | " + headOf(s43r) + ")");
 check(RR.lastCryoReturnDate, "lastCryoReturnDate is exported");
 const dB23 = RR.lastCryoReturnDate ? "helpers-exported" : "";
@@ -188,7 +188,7 @@ check(baseS43c && s43c.h.media_override.image === baseS43c.h.media_override.imag
   const s44 = byId(sc, "rtf-cryo-S44"), b24r = byId(sc, "rtf-raptor-B24"), pS44 = byId(sc, "rtf-pad-S44");
   check(headOf(s44) === S43_PILL.replace(/Ship 43/g, "Ship 44").replace(/23 Oct/, "23 Oct") && !/overnight roll/.test(headOf(s44)),
     "shifted Flight 17: S44 cryo top text is the pill, not the Mega Bay return (got " + headOf(s44).slice(0, 80) + ")");
-  check(/since 30 Oct/.test(headOf(b24r)) && !/since 18 Oct/.test(headOf(b24r)),
+  check(!/since 18 Oct/.test(headOf(b24r)) && !/since \d/.test(headOf(b24r)) && /30 Oct/.test(dateOf(b24r)),
     "shifted Flight 17: B24 raptor uses since 30 Oct, not 18 Oct (got " + headOf(b24r) + ")");
   check(headOf(pS44) === "Ship 44 lifted on the chopsticks at Pad 2.",
     "shifted Flight 17: Pad · Ship 44 stays the current (PENDING) headline (got " + headOf(pS44) + ")");

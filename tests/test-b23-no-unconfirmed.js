@@ -23,6 +23,6 @@ const R = appFns(["rtfCards", "friendlyUnconfirmed"], (F) => {
 check(R.a === "Booster 23's second visit to Massey's showed no visible testing.", "friendlyUnconfirmed rewrites the line");
 check(R.b === "Ship 43 completed two cryo proof tests at Massey's.", "other lines are untouched");
 check(R.head === "Booster 23's second visit to Massey's showed no visible testing.", "Page 2 B23 cryo headline has no bracket (got " + R.head + ")");
-check(/className="rev-pill-text">\{friendlyUnconfirmed\(pillText2?\)\}/.test(app), "Page 1 review pill text goes through friendlyUnconfirmed");
+check(/className="rev-pill-text">\{(?:plainText\()?friendlyUnconfirmed\(pillText2?\)\)?\}/.test(app), "Page 1 review pill text goes through friendlyUnconfirmed");
 console.log(`\n${n - fails}/${n} passed`);
 process.exit(fails ? 1 : 0);

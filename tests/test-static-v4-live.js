@@ -39,7 +39,7 @@ const st = regen.categories.find((c) => c.id === "static");
 const lead = st.history.find((h) => h.hardware === "S43" && /all six engines/.test(h.text || ""));
 ok(led.length === 1 && lead, `4a one lead row created (${led.map((l) => l.lead).join()})`);
 ok(lead && lead.text === "Ship 43 fired all six engines in a full-length static fire.", `4b plain lead text: "${lead && lead.text}"`);
-ok(lead && lead.url === "https://x.com/SpaceX/status/2129625872361525345", `4c strongest source is SpaceX's own post (${lead && lead.url})`);
+ok(lead && lead.best_source && lead.best_source.url === "https://x.com/SpaceX/status/2129625872361525345" && /NASASpaceflight/.test(lead.url), `4c strongest source kept as SpaceX's own post (${lead && lead.best_source && lead.best_source.url}); the row's link is the earliest report's, so its time is its link's post time (${lead && lead.url})`);
 ok(lead && lead.at === "2026-12-05T16:15:43.000Z", `4d time is the earliest report's (NSF 16:15 UTC): ${lead && lead.at}`);
 const reps = (lead && lead.updates || []).filter((u) => u.same_event);
 ok(reps.length === 7 && reps.some((u) => /LabPadre/i.test(u.src || u.url || "")) && reps.some((u) => /NASASpaceflight|NSF/i.test((u.src || "") + (u.url || ""))), `4e the reports are ONE event's updates (${reps.length}: ${reps.map((u) => u.src).join(", ")})`);
