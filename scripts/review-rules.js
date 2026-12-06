@@ -799,7 +799,7 @@
     // 29 Nov: short Flight 17 "Vehicle + status" style. Dates stay on the pill label, not in the line.
     if (fl.noVisible && !fl.completed) {
       const nWord = n === 1 ? "visit" : n === 2 ? "second visit" : `visit ${n}`;
-      text = `${who}'s ${nWord} to Massey's had no visible testing (unconfirmed).`;
+      text = `${who}'s ${nWord} to Massey's showed no visible testing.`; // 6 Dec (Bernardo): no "(unconfirmed)" bracket on the card
     } else if (fl.thirdTest) {
       label = `Round ${n} · ${span}`;
       text = `${who} completed a third cryo proof test after its engines were removed.`;

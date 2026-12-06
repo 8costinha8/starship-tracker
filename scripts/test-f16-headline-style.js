@@ -39,7 +39,7 @@ const S43_NSF = "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-
 const S43_HEAD = "Ship 43 completed two cryo proof tests at Massey's.";
 const S43_AT_MB = "Ship 43 is at Mega Bay 2.";
 const S43_ROLL = "Ship 43 rolled out to Massey's.";
-const B23_HEAD = "Booster 23's second visit to Massey's had no visible testing (unconfirmed).";
+const B23_HEAD = "Booster 23's second visit to Massey's showed no visible testing."; // 6 Dec: no "(unconfirmed)" bracket
 
 function cardsOf(road, flight) {
   const f = (typeof flight === "number") ? A.roadForFlight(road, flight) : road;

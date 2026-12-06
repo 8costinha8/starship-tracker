@@ -47,7 +47,7 @@ check(raptorCat && !/nothing reported yet/i.test(raptorCat.latest || ""),
 check(!(raptorCat.history || []).some((h) => /B23|Booster 23/.test(h.hardware || h.text || "") && /rolled back to the production site after its cryo/.test(h.text || "")),
   "3: live 'rolled back after cryo' line no longer sits in the wrong filing as-is if refiled");
 const r2 = b23CryoPills.find((p) => /Round 2/.test(p.label));
-check(r2 && /28–30 Oct/.test(r2.label) && /Booster 23's second visit to Massey's had no visible testing \(unconfirmed\)/.test(r2.text),
+check(r2 && /28–30 Oct/.test(r2.label) && /Booster 23's second visit to Massey's showed no visible testing\.$/.test(r2.text),
   "4: B23 Round 2 · 28–30 Oct, short unconfirmed second-visit line");
 const b30 = b23Beats.find((b) => b.date === "30 Oct");
 check(b30 && /^Booster 23 left Massey's\.$/.test(b30.text) && !/ambient pressure test is unconfirmed/.test(b30.text),

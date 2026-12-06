@@ -335,7 +335,7 @@
       || (/visit to Massey's/i.test(raw) && /unconfirmed/i.test(raw) && !/left Massey's/i.test(raw));
     if (visitLead || (/no visible testing/i.test(raw) && !/left Massey's/i.test(raw))) {
       const n = /second visit/i.test(raw) ? "second visit" : (/visit\s+(\d+)/i.test(raw) ? ("visit " + RegExp.$1) : "visit");
-      return V + "'s " + n + " to Massey's had no visible testing (unconfirmed).";
+      return V + "'s " + n + " to Massey's showed no visible testing."; // 6 Dec (Bernardo): no "(unconfirmed)" bracket
     }
     if (/two cryo proof tests|NSF reports two tests|two tests that day/i.test(raw)) {
       return V + " completed two cryo proof tests at Massey's.";
