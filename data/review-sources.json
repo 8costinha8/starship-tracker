@@ -2736,7 +2736,62 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T22:16:20.325Z",
       "flight": 16
+    },
+    {
+      "id": "2129625872361525345",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2129625872361525345",
+      "published_utc": "2026-12-06T17:15:49.000Z",
+      "text": "Full duration six-engine static fire with Starship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129618868159279297",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129618868159279297",
+      "published_utc": "2026-12-06T16:47:59.000Z",
+      "text": "A pair of road delays has dropped for tonight. Not sure exactly what order things will roll in but there's a Massey's to Prod delay (likely for S43), and the Prod to Port delay for B24. Keep up with it all at https://t.co/U5mmqMAp4x @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129614674140504512",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129614674140504512",
+      "published_utc": "2026-12-06T16:31:19.000Z",
+      "text": "What are the odds B24 comes out looking like this?",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129605734081974658",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129605734081974658",
+      "published_utc": "2026-12-06T15:55:47.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Sunday, December 6th 2026 21:30 → 7th 01:30 CST — Masseys to Production Sunday, December 6th 2026 23:30 → 7th 04:30 CST — Production to Port https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129590375400493408",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129590375400493408",
+      "published_utc": "2026-12-06T14:54:46.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Sunday, December 6th 2026 21:30 → 7th 01:30 CST — Masseys to Production https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-05T22:16:20.325Z"
+  "updated_at": "2026-12-06T17:31:27.388Z"
 }
