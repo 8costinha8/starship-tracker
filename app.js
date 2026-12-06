@@ -6600,6 +6600,39 @@ html.v-rm .road-list-inner, html.v-rm .next .road-list-inner { transform: none !
 .dot.dot-progress[data-cat="raptor"] { background: linear-gradient(90deg,#0E0F11 50%,transparent 50%); border-color: #000 !important; box-shadow: 0 0 8px rgba(201,206,214,.35); }
 .dot.dot-done[data-cat="raptor"], .dot.dot-complete[data-cat="raptor"] { background: #0E0F11; border-color: #0E0F11 !important; box-shadow: 0 0 3px rgba(226,232,240,.35), 0 0 10px 1px rgba(74,80,89,.9); }
 
+
+/* ═════════ Direction B · minimal launch-day hero (Bernardo, 6 Dec 2026: "Go with Direction B") ═════════
+   Visual only, hero card (.next) + header pill colour. Spec: DaVinci's direction-B.png / DIRECTIONS.md (hex values below).
+   Smaller, quieter pills; orange stays ONLY on the Watch live button, the "STARSHIP FLIGHT" label and the Road dots.
+   Behaviour, copy, countdown/T+/result/handoff logic, the header tab pill SIZE, photos and past-flight cards are untouched.
+   44 pt tap targets: the visual shrinks, the hit area does not (an invisible ::after pads the Watch live button and the Road bar to 44 px). */
+.next .cd { font-size: 12px; border-radius: 9px; box-shadow: none; }
+.next .cd-tag, .next .cd-inflight .cd-tag-live { padding: 4px 8px; font-size: 12px; background-image: none !important; background: rgba(255,255,255,.12) !important; color: #FFD3C0 !important; }
+.next .cd-inflight .cd-tag-live { animation: inflight-pulse-b 1.4s ease-in-out infinite; }
+@keyframes inflight-pulse-b { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.18); } }
+.next .cd-val { padding: 4px 9px; font-size: 12.5px; }
+.next .cd-val:not(.cd-tbc) { background: #E6E9F2; }
+.next a.watch-badge-live, .next .watch-badge { position: relative; font-size: 11.5px; padding: 3px 9px; min-height: 32px; gap: 6px; border-radius: 10px; }
+.next a.watch-badge-live { background-image: linear-gradient(135deg, #B0462B 0%, #9E3A4A 100%) !important; border-color: rgba(255,130,100,.5); box-shadow: 0 0 0 0 rgba(235,100,80,.28); animation: v-live-b 1.6s ease-out infinite; }
+@keyframes v-live-b { 0% { box-shadow: 0 0 0 0 rgba(235,100,80,.28); } 100% { box-shadow: 0 0 0 9px rgba(235,100,80,0); } }
+.next a.watch-badge::after, .next .road-head::after { content: ""; position: absolute; left: 0; right: 0; top: -7px; bottom: -7px; }
+.next .road-head::after { top: -5px; bottom: -5px; }
+.next .watch-dot { width: 5px; height: 5px; }
+.hdr-pill { background-image: none !important; background: rgba(255,255,255,.10) !important; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10) !important; }
+section.next { border-color: rgba(255,255,255,.08); padding: 22px 20px 22px; box-shadow: 0 30px 60px -34px rgba(255,90,50,.22), inset 0 1px 0 rgba(255,255,255,.05); }
+.next::before { opacity: .4; }
+@keyframes v-edge-b { 0%, 100% { box-shadow: 0 30px 60px -34px rgba(255,90,50,.22), 0 0 0 0 rgba(255,255,255,0), inset 0 1px 0 rgba(255,255,255,.05); } 50% { box-shadow: 0 30px 60px -34px rgba(255,90,50,.22), 0 0 0 4px rgba(255,255,255,.05), inset 0 1px 0 rgba(255,255,255,.05); } }
+.next[data-v-live] { animation: v-edge-b 2.4s ease-in-out infinite; }
+.next .next-title { margin: 20px 0 18px; }
+.next .next-title .t-word { color: #E9AE55; }
+.next .facts { gap: 9px 16px; margin-bottom: 18px; }
+.next .next-note { margin-bottom: 2px; }
+.next .road-head { position: relative; min-height: 34px; padding: 4px 12px 4px 13px; border: 0; background: rgba(255,255,255,.05); }
+.next .road-head .road-title h2 { font-size: 12px; font-weight: 600; }
+.next .road-head .dot { width: 8px; height: 8px; }
+.chev, .next .road-chev { color: #8A93AE; }
+.gap-line.dashed { border-left-color: rgba(138,147,174,.4); }
+
 `;
 
 
