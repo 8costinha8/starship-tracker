@@ -1,0 +1,2000 @@
+{
+ "source": "frozen copy of origin/main 2028a38b80bad7c97dcdfc0b8d769a070e8d4f9a notifications.json rows 25-28 (S42 27-28 Oct) and 316-328 (S43 4-5 Dec), plus road.json flight/vehicles/categories/journeys/hardware_flights; never live data at test time",
+ "rows": [
+  {
+   "row": 25,
+   "title": "💥 Static fires · Flight 15",
+   "body": "Ship 42 completed both its single- and six-engine static fire tests at Massey's.",
+   "at": "2026-10-27T21:45:25.000Z",
+   "verdict": "silent: backfill (no push)",
+   "key": "S42|static_fire|27 Oct",
+   "dedupe_only": true,
+   "url": "https://x.com/NASASpaceflight/status/2115231900961005856"
+  },
+  {
+   "row": 26,
+   "title": "💥 Static fires: Completed",
+   "body": "Ship 42 completed both static fires.",
+   "at": "2026-10-27T23:59:18.000Z",
+   "sent_at": "2026-10-28T13:36:21.171Z",
+   "verdict": "silent: duplicate S42|static_fire|27 Oct",
+   "key": "S42|static_fire|27 Oct",
+   "url": "https://x.com/NASASpaceflight/status/2115231900961005856"
+  },
+  {
+   "row": 27,
+   "title": "🚀 Starship",
+   "body": "Ship 43 has returned to the production site from chopstick tests",
+   "at": "2026-10-28T04:24:49.000Z",
+   "sent_at": "2026-10-28T13:36:21.174Z",
+   "verdict": "sent",
+   "key": "S43|other|28 Oct",
+   "url": "https://x.com/NASASpaceflight/status/2115298718035370428"
+  },
+  {
+   "row": 28,
+   "title": "🚀 Starship",
+   "body": "Ship 42 completes full duration six-engine static fire and deorbit burn simulation",
+   "at": "2026-10-28T16:10:27.000Z",
+   "sent_at": "2026-10-28T16:17:51.715Z",
+   "verdict": "sent",
+   "key": "S42|static_fire|28 Oct",
+   "url": "https://x.com/SpaceX/status/2115476295169814978"
+  },
+  {
+   "row": 316,
+   "title": "💥 Static fires: In progress",
+   "body": "Ship 43 heads to Massey's for engine testing.",
+   "at": "2026-12-04T06:47:09.000Z",
+   "sent_at": "2026-12-04T07:01:34.560Z",
+   "verdict": "sent",
+   "key": "S43|transport|4 Dec",
+   "url": "https://x.com/RGVaerialphotos/status/2128742888226103468"
+  },
+  {
+   "row": 317,
+   "title": "💥 Static fires: In progress",
+   "body": "Ship 43 rolled to Massey for static fire tests.",
+   "at": "2026-12-04T12:14:27.000Z",
+   "sent_at": "2026-12-04T12:16:05.798Z",
+   "verdict": "sent",
+   "key": "S43|other|4 Dec",
+   "url": "https://x.com/LabPadre/status/2128825257628672048"
+  },
+  {
+   "row": 318,
+   "title": "🚀 Starship",
+   "body": "Ship 43 moved from Megabay 1 to Massey for static fire tests.",
+   "at": "2026-12-04T12:14:03.000Z",
+   "sent_at": "2026-12-04T12:16:06.697Z",
+   "verdict": "blocked: visible body differs: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" vs push \"Ship 43 moved from Megabay 1 to Massey for static fire tests.\"",
+   "url": "https://x.com/LabPadre/status/2128825157313876233"
+  },
+  {
+   "row": 319,
+   "title": "💥 Static fires · Flight 16",
+   "body": "TFRs active for potential Flight 16 static fires.",
+   "at": "2026-12-04T13:51:21.000Z",
+   "sent_at": "2026-12-04T14:30:40.402Z",
+   "verdict": "sent",
+   "key": "F16|other|4 Dec",
+   "url": "https://x.com/LabPadre/status/2128849640670089338"
+  },
+  {
+   "row": 320,
+   "title": "💥 Static fires: In progress",
+   "body": "Ship 43 rolled to Massey's for static fire.",
+   "at": "2026-12-04T17:35:45.000Z",
+   "sent_at": "2026-12-04T18:02:28.494Z",
+   "verdict": "silent: duplicate S43|other|4 Dec",
+   "key": "S43|other|4 Dec",
+   "url": "https://x.com/Blobifie/status/2128906113282367642"
+  },
+  {
+   "row": 321,
+   "title": "💥 Static fires: In progress",
+   "body": "Static fires: In progress (4 Dec)",
+   "at": "2026-12-04T21:10:28.000Z",
+   "sent_at": "2026-12-04T21:45:32.478Z",
+   "verdict": "sent",
+   "key": "starship|static_fire|4 Dec",
+   "url": "https://x.com/NASASpaceflight/status/2128960149943615834"
+  },
+  {
+   "row": 322,
+   "title": "🚀 Starship",
+   "body": "Ship 43 completed a single engine static fire.",
+   "at": "2026-12-05T00:12:41.000Z",
+   "sent_at": "2026-12-05T00:15:41.380Z",
+   "verdict": "sent",
+   "key": "S43|static_fire|5 Dec",
+   "url": "https://x.com/LabPadre/status/2129006007086989559"
+  },
+  {
+   "row": 323,
+   "title": "💥 Static fires: In progress",
+   "body": "Ship 43 completed a single-engine static fire at Massey's.",
+   "at": "2026-12-05T00:11:02.000Z",
+   "sent_at": "2026-12-05T00:32:00.859Z",
+   "verdict": "silent: duplicate S43|static_fire|5 Dec",
+   "key": "S43|static_fire|5 Dec",
+   "url": "https://x.com/NASASpaceflight/status/2129005592698384886"
+  },
+  {
+   "row": 324,
+   "title": "🚀 Starship",
+   "body": "Propellant loading started ahead of Ship 43's potential static fire test.",
+   "at": "2026-12-05T00:15:48.000Z",
+   "sent_at": "2026-12-05T00:32:00.954Z",
+   "verdict": "silent: minor other — a push went out 0.3h ago (quiet window 6h)",
+   "key": "S43|other|5 Dec",
+   "url": "https://x.com/Blobifie/status/2129006790058897763"
+  },
+  {
+   "row": 325,
+   "title": "🏗️ Pad activity · Flight 16",
+   "body": "Pad 2 deluge system part-testing completed.",
+   "at": "2026-12-05T01:14:12.000Z",
+   "sent_at": "2026-12-05T01:15:52.820Z",
+   "verdict": "sent",
+   "key": "starship|pad_work|5 Dec",
+   "url": "https://x.com/LabPadre/status/2129021485515690174"
+  },
+  {
+   "row": 326,
+   "title": "🚀 Starship",
+   "body": "Super Heavy booster was positioned horizontally in the Starbase Gigabay.",
+   "at": "2026-12-05T15:58:16.000Z",
+   "sent_at": "2026-12-05T16:01:12.389Z",
+   "verdict": "sent",
+   "key": "B23|other|5 Dec",
+   "url": "https://x.com/SpaceX/status/2129243969599254697"
+  },
+  {
+   "row": 327,
+   "title": "🚀 Starship",
+   "body": "SpaceX conducted a six-engine static fire of Ship 43.",
+   "at": "2026-12-05T16:15:43.000Z",
+   "sent_at": "2026-12-05T17:00:35.247Z",
+   "verdict": "silent: duplicate S43|static_fire|5 Dec",
+   "key": "S43|static_fire|5 Dec",
+   "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
+  },
+  {
+   "row": 328,
+   "title": "🚀 Starship",
+   "body": "Ship 43 completed a full duration static fire at the Massey outpost.",
+   "at": "2026-12-05T18:33:44.000Z",
+   "sent_at": "2026-12-05T18:45:50.629Z",
+   "verdict": "silent: duplicate S43|static_fire|5 Dec",
+   "key": "S43|static_fire|5 Dec",
+   "url": "https://x.com/LabPadre/status/2129283095127851485"
+  }
+ ],
+ "road": {
+  "flight": 16,
+  "vehicles": [
+   "B23",
+   "S43"
+  ],
+  "categories": [
+   {
+    "id": "cryo",
+    "icon": "❄️",
+    "name": "Cryo tests",
+    "color": "#BFE6FF",
+    "status": "done",
+    "latest": "TFRs issued at Starbase.",
+    "history": [
+     {
+      "id": "review-2128742888226103468",
+      "date": "4 Dec",
+      "at": "2026-12-04T06:47:09.000Z",
+      "time_known": true,
+      "text": "Ship 43 rolled out to Massey's (round 2).",
+      "x_text": "Ship 43 rolled out to Massey's (round 2).",
+      "src": "@RGVaerialphotos",
+      "source": "@RGVaerialphotos",
+      "review_source": "@RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+      "trust": "trusted",
+      "no_push": true,
+      "tier": 2,
+      "hardware": "S43",
+      "stage": "cryo",
+      "media_override": {
+       "post_url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+       "post_id": "2128742888226103468",
+       "author": "RGVaerialphotos",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg"
+      },
+      "x_post": {
+       "post_id": "2128742888226103468",
+       "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+       "created_at": "2026-12-04T06:47:09.000Z",
+       "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
+       "author": {
+        "name": "RGV Aerial Photography",
+        "username": "RGVaerialphotos",
+        "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
+         "w": 3840,
+         "h": 2160
+        }
+       ],
+       "link": {
+        "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
+        "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
+        "description": "Checkout all the previous flyover videos here: https://www.youtube....",
+        "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
+       }
+      },
+      "cascade": {
+       "first_at": "2026-12-04T06:47:09.000Z",
+       "sources": [
+        {
+         "post_id": "2128742888226103468",
+         "author": "RGVaerialphotos",
+         "tier": 2,
+         "at": "2026-12-04T06:47:09.000Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": "review-2116198873345544505",
+      "date": "30 Oct",
+      "at": "2026-10-30T16:01:43.000Z",
+      "time_known": true,
+      "text": "Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
+      "x_text": "Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
+      "src": "@YouTubeify",
+      "source": "@YouTubeify",
+      "review_source": "@YouTubeify",
+      "url": "https://x.com/YouTubeify/status/2116198873345544505",
+      "trust": "trusted",
+      "no_push": true,
+      "tier": 2,
+      "hardware": "B23",
+      "stage": "cryo",
+      "media_override": {
+       "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
+       "post_id": "2110889490336350574",
+       "author": "StarshipGazer",
+       "type": "photo",
+       "image": "images/b23-cryo-starshipgazer-clean.jpg",
+       "keep_image": true,
+       "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
+       "fallback": true
+      }
+     },
+     {
+      "id": "f16-b23-2115312218590126505",
+      "date": "28 Oct",
+      "at": "2026-10-28T05:18:28.000Z",
+      "text": "Rolled out to Massey's for Booster 23 cryo testing (round 2).",
+      "x_text": "Rolled out to Massey's for Booster 23 cryo testing (round 2).",
+      "src": "@RGVaerialphotos",
+      "source": "RGVaerialphotos",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "cryo",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "B23",
+      "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2115312218590126505",
+       "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+       "created_at": "2026-10-28T05:18:28.000Z",
+       "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
+       "author": {
+        "name": "RGV Aerial Photography",
+        "username": "RGVaerialphotos"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2115312114298654720/img/45WwvTRmJ8YoB0Fq.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2115312114298654720/vid/avc1/2560x1440/2XDWZkt8oomLY6OC.mp4"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "28 Oct",
+        "at": "2026-10-28T03:01:41.000Z",
+        "text": "Booster 23 placed on the cryo stand again.",
+        "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+        "src": "@TrackingTheSB",
+        "handle": "TrackingTheSB",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "28 Oct",
+        "at": "2026-10-28T03:15:40.000Z",
+        "text": "Booster 23 lifted onto the booster cryo stand.",
+        "url": "https://x.com/Blobifie/status/2115281317588009460",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "28 Oct",
+        "at": "2026-10-28T08:02:57.000Z",
+        "text": "Booster 23 arrived at Massey's.",
+        "url": "https://x.com/TrackingTheSB/status/2115353615561064723",
+        "src": "@TrackingTheSB",
+        "handle": "TrackingTheSB",
+        "phase": "progress",
+        "tier": 2,
+        "unverified": true,
+        "note": "single source"
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
+       "post_id": "2110889490336350574",
+       "author": "StarshipGazer",
+       "type": "photo",
+       "image": "images/b23-cryo-starshipgazer-clean.jpg",
+       "keep_image": true,
+       "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card."
+      },
+      "review_source": "@TrackingTheSB",
+      "cascade": {
+       "first_at": "2026-10-28T05:18:28.000Z",
+       "sources": [
+        {
+         "post_id": "2115312218590126505",
+         "author": "RGVaerialphotos",
+         "tier": 2,
+         "at": "2026-10-28T05:18:28.000Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": "f16-s43-2114757145245671915",
+      "date": "26 Oct",
+      "at": "2026-10-26T16:32:48.000Z",
+      "text": "Back inside Mega Bay 2 after an overnight roll from Massey's.",
+      "x_text": "Back inside Mega Bay 2 after an overnight roll from Massey's.",
+      "src": "@LabPadre",
+      "source": "LabPadre",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "cryo",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/LabPadre/status/2114757145245671915",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2114757145245671915",
+       "url": "https://x.com/LabPadre/status/2114757145245671915",
+       "created_at": "2026-10-26T16:32:48.000Z",
+       "text": "It was a busy night last night. B22 was lifted from the pad, S42 left Megabay-2, S43 returned to the bay, following cryo testing. S42 then departed for the Massey outpost, for static fire testing, along with a barrel section and B22 returned.\n@SpaceX logistics at its best. https://t.co/j1gE923DRO",
+       "author": {
+        "name": "Avid Space",
+        "username": "LabPadre"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2114755310996901888/img/xXXdVirUtQa3phNk.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2114755310996901888/vid/avc1/1280x720/OczQ0aJVm1uu4_18.mp4"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "26 Oct",
+        "at": "2026-10-26T04:01:52.000Z",
+        "text": "Ship 43 returning from Massey's.",
+        "card_text": "Ship 43 headed back from Massey's.",
+        "url": "https://x.com/NASASpaceflight/status/2114568166651428965",
+        "src": "@NASASpaceflight",
+        "handle": "NASASpaceflight",
+        "phase": "completed",
+        "tier": 1
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/FelixSchlang/status/2114533727514640403",
+       "post_id": "2114533727514640403",
+       "author": "FelixSchlang",
+       "type": "photo",
+       "image": "images/s43-cryo-wai-clean.jpg",
+       "keep_image": true,
+       "crop": "top",
+       "note": "Manual (Bernardo, 24 Nov): Ship 43 on the Massey cryo stand, photo 23 Oct by Jordan Guidry / WAI Media, posted by @FelixSchlang."
+      },
+      "review_source": "@LabPadre"
+     },
+     {
+      "id": "f16-s43-2113741703119253806",
+      "date": "23 Oct",
+      "at": "2026-10-23T21:17:48.000Z",
+      "text": "Cryo proof testing completed at Massey's. NSF reports two tests that day. SpaceX has not stated a result.",
+      "x_text": "Cryo proof testing completed at Massey's. NSF reports two tests that day. SpaceX has not stated a result.",
+      "src": "@Blobifie",
+      "source": "Blobifie",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "cryo",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/Blobifie/status/2113741703119253806",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2113741703119253806",
+       "url": "https://x.com/Blobifie/status/2113741703119253806",
+       "created_at": "2026-10-23T21:17:48.000Z",
+       "text": "Ship 43 ihas started its first cryo test! https://t.co/5dBXeKzumr https://t.co/DBwmctZEV2",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "23 Oct",
+        "at": "2026-10-23T20:51:07.000Z",
+        "text": "Ship 43's first cryo proof test is under way.",
+        "url": "https://x.com/Flight2Starship/status/2113734988831277242",
+        "src": "@Flight2Starship",
+        "handle": "Flight2Starship",
+        "phase": "progress",
+        "tier": 2,
+        "card_text": "Ship 43's first cryo proof test was under way."
+       },
+       {
+        "date": "24 Oct",
+        "at": "2026-10-24T15:53:57.000Z",
+        "text": "Ship 43 completed two cryo proof tests.",
+        "url": "https://x.com/Blobifie/status/2114022592189493492",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "completed",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/Blobifie/status/2113741703119253806",
+       "post_id": "2113741703119253806",
+       "author": "Blobifie",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg",
+       "crop": "top"
+      },
+      "photo_gate": {
+       "image": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg",
+       "ok": false,
+       "reasons": [
+        "livestream ticker band (red bottom band 0.68)"
+       ],
+       "checked": "2026-11-24"
+      },
+      "time_known": false,
+      "complete": true,
+      "review_source": "NASASpaceFlight.com",
+      "cascade": {
+       "first_at": "2026-10-23T21:17:48.000Z",
+       "sources": [
+        {
+         "post_id": "2113741703119253806",
+         "author": "Blobifie",
+         "tier": 2,
+         "at": "2026-10-23T21:17:48.000Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": "review-2113152244635861491",
+      "date": "22 Oct",
+      "at": "2026-10-22T06:15:30.000Z",
+      "time_known": true,
+      "text": "Rolled out to Massey's for Ship 43 cryo testing (round 1).",
+      "x_text": "Rolled out to Massey's for Ship 43 cryo testing (round 1).",
+      "src": "@Flight2Starship",
+      "source": "@Flight2Starship",
+      "review_source": "@Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2113152244635861491",
+      "trust": "trusted",
+      "no_push": true,
+      "tier": 2,
+      "hardware": "S43",
+      "stage": "cryo",
+      "media_override": {
+       "post_url": "https://x.com/Bettybronxton/status/2113350505065836569",
+       "post_id": "2113350505065836569",
+       "author": "Bettybronxton",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
+       "crop": "top",
+       "fallback": true
+      },
+      "x_post": {
+       "post_id": "2113350505065836569",
+       "url": "https://x.com/Bettybronxton/status/2113350505065836569",
+       "created_at": "2026-10-22T19:23:19.000Z",
+       "text": "Ship 43 has departed Production and is on the way to the Massey outpost for initial cryo testing.\n\nvia @LabPadre https://t.co/9BLp1JFu0D",
+       "author": {
+        "name": "Paper",
+        "username": "Bettybronxton"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
+        }
+       ]
+      },
+      "cascade": {
+       "first_at": "2026-10-22T06:15:30.000Z",
+       "sources": [
+        {
+         "post_id": "2113350505065836569",
+         "author": "Flight2Starship",
+         "tier": 3,
+         "at": "2026-10-22T06:15:30.000Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-2110889490336350574",
+      "date": "15 Oct",
+      "at": "2026-10-15",
+      "text": "Booster 23 completed one extended cryo proof test at Massey's.",
+      "x_text": "Booster 23 completed one extended cryo proof test at Massey's.",
+      "src": "@StarshipGazer",
+      "source": "StarshipGazer",
+      "trust": "trusted",
+      "manual": true,
+      "flight": 16,
+      "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+      "x_post": {
+       "post_id": "2110889490336350574",
+       "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+       "created_at": "2026-10-16T00:24:07.000Z",
+       "text": "Super heavy booster 23 during cryogenic proof testing at Starbase, TX Massey's test site today. \n\n10/15/26",
+       "author": {
+        "name": "Starship Gazer",
+        "username": "StarshipGazer",
+        "avatar": "https://pbs.twimg.com/profile_images/1399199605200502785/Gp68mncc_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUtiVIybkAAu4_E.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
+       "post_id": "2110889490336350574",
+       "author": "StarshipGazer",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HUtiVIybkAAu4_E.jpg"
+      },
+      "tier": 2,
+      "milestone": {
+       "key": "cryo_test|16|B23",
+       "type": "cryo_test",
+       "flight": 16,
+       "hardware": "B23",
+       "phase": "completed",
+       "migrated": true
+      },
+      "complete": true,
+      "log_text": "Booster 23 completed a cryo proof test at Massey's.",
+      "cascade": {
+       "first_at": "2026-10-16T00:24:07.000Z",
+       "sources": [
+        {
+         "post_id": "2110889490336350574",
+         "author": "StarshipGazer",
+         "tier": 2,
+         "at": "2026-10-16T00:24:07.000Z"
+        }
+       ]
+      },
+      "hardware": "B23",
+      "stage": "cryo",
+      "data_fix": "30 Oct audit: hardware/stage were empty (B23 cryo proof test, 15 Oct BST); 22 Nov reliability-b1 data fix: one wording on Flight Log + Road, date = UK day of the StarshipGazer post (16 Oct 01:24 UK; 15 Oct in Texas)",
+      "time_known": false,
+      "review_source": "NASASpaceFlight.com"
+     },
+     {
+      "id": "f16-b23-2109929503925625050",
+      "date": "13 Oct",
+      "at": "2026-10-13T08:49:28.000Z",
+      "text": "Rolled out to Massey's for Booster 23 cryo testing (round 1).",
+      "x_text": "Rolled out to Massey's for Booster 23 cryo testing (round 1).",
+      "src": "@StarshipGazer",
+      "source": "StarshipGazer",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "cryo",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "B23",
+      "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2109929503925625050",
+       "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+       "created_at": "2026-10-13T08:49:28.000Z",
+       "text": "Super heavy booster 23 rolled out to Starbase TX Massey's test site for initial cryogenic proof testing.\n\n10/13/26 https://t.co/vJxWKEidCF",
+       "author": {
+        "name": "Starship Gazer",
+        "username": "StarshipGazer"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUf3gx6acAAlglM.jpg"
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUf3jjDbUAAXlbZ.jpg"
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUf5GcwaIAAqOT9.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "13 Oct",
+        "at": "2026-10-13T05:06:44.000Z",
+        "text": "Booster 23 entered Highway 4 for Massey's.",
+        "url": "https://x.com/TrackingTheSB/status/2109873448583573703",
+        "src": "@TrackingTheSB",
+        "handle": "TrackingTheSB",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "13 Oct",
+        "at": "2026-10-13T09:58:10.000Z",
+        "text": "Booster 23 moved to Massey's.",
+        "url": "https://x.com/Blobifie/status/2109946789524857269",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/StarshipGazer/status/2109929503925625050",
+       "post_id": "2109929503925625050",
+       "author": "StarshipGazer",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HUf3gx6acAAlglM.jpg",
+       "crop": "top"
+      },
+      "cascade": {
+       "first_at": "2026-10-13T08:49:28.000Z",
+       "sources": [
+        {
+         "post_id": "2109929503925625050",
+         "author": "StarshipGazer",
+         "tier": 2,
+         "at": "2026-10-13T08:49:28.000Z"
+        }
+       ]
+      },
+      "review_source": "@StarshipGazer"
+     },
+     {
+      "id": "f16-b23-2109745968048668966",
+      "date": "12 Oct",
+      "at": "2026-10-12T20:40:10.000Z",
+      "text": "Lifted onto the booster cryo stand at Mega Bay 1 ahead of the trip.",
+      "x_text": "Lifted onto the booster cryo stand at Mega Bay 1 ahead of the trip.",
+      "src": "@Blobifie",
+      "source": "Blobifie",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "cryo",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "B23",
+      "url": "https://x.com/Blobifie/status/2109745968048668966",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2109745968048668966",
+       "url": "https://x.com/Blobifie/status/2109745968048668966",
+       "created_at": "2026-10-12T20:40:10.000Z",
+       "text": "Booster 23 has been lifted onto the cryo stand! https://t.co/wLPp9cu2Mg https://t.co/XCnlnxpN4v",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUdSuq2a8AAAfgu.jpg"
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HUdSvQqb0AEoSWy.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "12 Oct",
+        "at": "2026-10-12T22:33:18.000Z",
+        "text": "Booster 23 placed on the thrust simulator stand.",
+        "url": "https://x.com/LabPadre/status/2109774440041259378",
+        "src": "@LabPadre",
+        "handle": "LabPadre",
+        "phase": "progress",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/Blobifie/status/2109745968048668966",
+       "post_id": "2109745968048668966",
+       "author": "Blobifie",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HUdSuq2a8AAAfgu.jpg",
+       "crop": "top"
+      },
+      "photo_gate": {
+       "image": "https://pbs.twimg.com/media/HUdSuq2a8AAAfgu.jpg",
+       "ok": false,
+       "reasons": [
+        "livestream ticker band (red bottom band 0.72)"
+       ],
+       "checked": "2026-11-24"
+      },
+      "review_source": "@LabPadre"
+     }
+    ],
+    "log_latest": "Ship 43 possible cryo test at Massey's."
+   },
+   {
+    "id": "raptor",
+    "icon": "🔥",
+    "name": "Raptor engines",
+    "color": "#0E0F11",
+    "status": "progress",
+    "latest": "Engine installation under way.",
+    "history": [
+     {
+      "id": "review-2114673311045353935",
+      "date": "26 Oct",
+      "at": "2026-10-26T10:59:40.000Z",
+      "time_known": true,
+      "text": "Due to receive all six Raptor 3 engines at Mega Bay 2.",
+      "x_text": "Due to receive all six Raptor 3 engines at Mega Bay 2.",
+      "src": "@Blobifie",
+      "source": "@Blobifie",
+      "review_source": "@Blobifie",
+      "url": "https://x.com/Blobifie/status/2114673311045353935",
+      "trust": "trusted",
+      "no_push": true,
+      "tier": 2,
+      "hardware": "S43",
+      "stage": "raptor",
+      "media_override": {
+       "image": "images/ship-raptor-default.jpg",
+       "author": "SpaceX",
+       "post_url": "https://x.com/SpaceX/status/1543289714022678528",
+       "crop": "center",
+       "default_photo": true,
+       "fallback": true
+      }
+     },
+     {
+      "id": "x-2111681468724601021",
+      "date": "18 Oct",
+      "at": "2026-10-18T04:51:09.000Z",
+      "text": "Booster 23 returned to Mega Bay 1 for engine installation.",
+      "x_text": "Booster 23 returned to Mega Bay 1 for engine installation.",
+      "src": "@TrackingTheSB",
+      "source": "TrackingTheSB",
+      "trust": "trusted",
+      "manual": true,
+      "backfill": "2026-10-19",
+      "flight": 16,
+      "stage": "cryo",
+      "hardware": "B23",
+      "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+      "x_post": {
+       "post_id": "2111681468724601021",
+       "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+       "created_at": "2026-10-18T04:51:09.000Z",
+       "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
+       "author": {
+        "name": "Tracking The Starbase",
+        "username": "TrackingTheSB"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+       "post_id": "2111681468724601021",
+       "author": "TrackingTheSB",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
+      },
+      "tier": 2,
+      "log_text": "Booster 23 rolled back to the production site after cryo testing.",
+      "data_fix": "22 Nov reliability-b1 data fix: was a second 'completed' record for cryo_test|16|B23 (milestone {\"key\": \"cryo_test|16|B23\", \"type\": \"cryo_test\", \"flight\": 16, \"hardware\": \"B23\", \"phase\": \"completed\", \"migrated\": true}); the completion is the 16 Oct StarshipGazer cryo proof test, this is the rollback after it",
+      "time_known": false,
+      "review_source": "NASASpaceFlight.com"
+     }
+    ],
+    "log_latest": "Engine installation under way."
+   },
+   {
+    "id": "static",
+    "icon": "💥",
+    "name": "Static fires",
+    "color": "#FF9A3D",
+    "doneText": "Complete",
+    "status": "progress",
+    "latest": "Ship 43 completed a single-engine…",
+    "history": [
+     {
+      "id": "x-2129006007086989559",
+      "date": "5 Dec",
+      "log_date": "5 Dec",
+      "at": "2026-12-05T00:30:22.000Z",
+      "text": "Ship 43 completed its first single engine static fire test.",
+      "x_text": "Ship 43 completed its first single engine static fire test.",
+      "log_text": "Ship 43 completed its first single engine static fire test.",
+      "status_line": "Ship 43 static fire done.",
+      "url": "https://x.com/Blobifie/status/2129010455108800630",
+      "src": "@Blobifie",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "static",
+      "hardware": "S43",
+      "flight": 16,
+      "x_post": {
+       "post_id": "2129010455108800630",
+       "url": "https://x.com/Blobifie/status/2129010455108800630",
+       "created_at": "2026-12-05T00:30:22.000Z",
+       "text": "Ship 43 has completed its 1st single engine static fire test!! (The tweet before this was actually the ship being detanked because i suck at my job) https://t.co/Syy5zvJmNl",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie",
+        "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2129009763270938624/vid/avc1/1970x1106/WsHy8KDJOMCSOWE0.mp4",
+         "w": 1970,
+         "h": 1106
+        },
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2129010247956406272/vid/avc1/1968x1104/b5T2r5AgWIxfIb8d.mp4",
+         "w": 1968,
+         "h": 1104
+        }
+       ]
+      },
+      "x_posts": [
+       "2129006007086989559",
+       "2129005592698384886",
+       "2129010455108800630",
+       "2129017149859807627",
+       "2129248390932275695",
+       "2129248360901030299",
+       "2129278621407981867",
+       "2129283095127851485",
+       "2129303008249106546",
+       "2129329857956110835"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+       "post_id": "2129329857956110835",
+       "author": "Blobifie",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129329740519784449/vid/avc1/1920x1080/lVGTCERGtjBfebt5.mp4"
+      },
+      "tier": 2,
+      "milestone": {
+       "key": "static_fire|16|S43",
+       "type": "static_fire",
+       "flight": 16,
+       "hardware": "S43",
+       "phase": "completed"
+      },
+      "complete": true,
+      "updates": [
+       {
+        "date": "5 Dec",
+        "log_date": "5 Dec",
+        "at": "2026-12-05T00:11:02.000Z",
+        "text": "Ship 43 completed a single-engine static fire at Massey's.",
+        "push_text": "Ship 43 completed a single-engine static fire at Massey's.",
+        "card_text": "Ship 43 completed a single-engine static fire at Massey's.",
+        "log_text": "Ship 43 completed a single-engine static fire at Massey's.",
+        "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+        "src": "@NASASpaceflight",
+        "phase": "completed",
+        "tier": 1
+       },
+       {
+        "date": "5 Dec",
+        "log_date": "5 Dec",
+        "at": "2026-12-05T00:12:41.000Z",
+        "text": "Single engine static fire of Ship 43 complete.",
+        "push_text": "Single engine static fire of Ship 43 complete.",
+        "card_text": "Ship 43 completed a single-engine static fire.",
+        "log_text": "Ship 43 completed a single-engine static fire.",
+        "url": "https://x.com/LabPadre/status/2129006007086989559",
+        "src": "@LabPadre",
+        "phase": "completed",
+        "tier": 2
+       }
+      ],
+      "completed_at": "2026-12-05T00:11:02.000Z",
+      "completed_src": "https://x.com/NASASpaceflight/status/2129005592698384886",
+      "push": {
+       "title": "💥 Static fires: In progress",
+       "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+       "at": "2026-12-05T00:11:02.000Z"
+      },
+      "review_source": "NASASpaceFlight.com",
+      "photo_alternatives": [
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+        "author": "LabPadre"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+        "author": "LabPadre"
+       }
+      ],
+      "edited_from": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
+      "edited": true,
+      "push_text": "Ship 43 completes first single engine static fire.",
+      "card_text": "Ship 43 completed its first single engine static fire test.",
+      "cascade": {
+       "first_at": "2026-12-05T00:30:22.000Z",
+       "sources": [
+        {
+         "post_id": "2129010455108800630",
+         "author": "Blobifie",
+         "tier": 2,
+         "at": "2026-12-05T00:30:22.000Z"
+        },
+        {
+         "post_id": "2129017149859807627",
+         "author": "RGVaerialphotos",
+         "tier": 2,
+         "at": "2026-12-05T00:56:58.000Z"
+        },
+        {
+         "post_id": "2129248390932275695",
+         "author": "NASASpaceflight",
+         "tier": 2,
+         "at": "2026-12-05T16:15:50.000Z"
+        },
+        {
+         "post_id": "2129248360901030299",
+         "author": "NASASpaceflight",
+         "tier": 2,
+         "at": "2026-12-05T16:15:43.000Z"
+        },
+        {
+         "post_id": "2129278621407981867",
+         "author": "NASASpaceflight",
+         "tier": 2,
+         "at": "2026-12-05T18:15:58.000Z"
+        },
+        {
+         "post_id": "2129303008249106546",
+         "author": "RGVaerialphotos",
+         "tier": 2,
+         "at": "2026-12-05T19:52:52.000Z"
+        },
+        {
+         "post_id": "2129329857956110835",
+         "author": "Blobifie",
+         "tier": 2,
+         "at": "2026-12-05T21:39:33.000Z"
+        }
+       ],
+       "confirmed": true,
+       "confirmed_at": "2026-12-05T00:45:33.561Z"
+      },
+      "text_locked": true
+     },
+     {
+      "id": "status-static-progress-2128960149943615834",
+      "kind": "status",
+      "date": "4 Dec",
+      "at": "2026-12-04T21:10:28.000Z",
+      "text": "Static fires: In progress (4 Dec)",
+      "src": "@NASASpaceflight",
+      "trust": "trusted",
+      "flight": 16,
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "cascade": {
+       "first_at": "2026-12-04T21:10:28.000Z",
+       "sources": [
+        {
+         "post_id": "2128960149943615834",
+         "author": "NASASpaceflight",
+         "tier": 2,
+         "at": "2026-12-04T21:10:28.000Z"
+        }
+       ]
+      },
+      "xChecked": true,
+      "push": {
+       "title": "💥 Static fires: In progress",
+       "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+       "at": "2026-12-04T21:10:28.000Z"
+      },
+      "review_source": "NASASpaceFlight.com",
+      "card_text": "Static fires: In progress (4 Dec)."
+     },
+     {
+      "id": "x-2128906113282367642",
+      "date": "4 Dec",
+      "log_date": "4 Dec",
+      "at": "2026-12-04T17:35:45.000Z",
+      "text": "Ship 43 rolled to Massey's for static fire.",
+      "x_text": "Ship 43 rolled to Massey's for static fire.",
+      "push_text": "Ship 43 rolled to Massey's for static fire.",
+      "card_text": "Ship 43 rolled to Massey's for static fire.",
+      "log_text": "Ship 43 rolled to Massey's for static fire.",
+      "status_line": "Ship 43 static fire prep underway.",
+      "url": "https://x.com/Blobifie/status/2128906113282367642",
+      "src": "@Blobifie",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "static",
+      "hardware": "S43",
+      "flight": 16,
+      "x_post": {
+       "post_id": "2128906113282367642",
+       "url": "https://x.com/Blobifie/status/2128906113282367642",
+       "created_at": "2026-12-04T17:35:45.000Z",
+       "text": "Ship 43 has been moved to the masseys test site ahead of a static fire either today or tomorrow! https://t.co/LljrGFNZPX https://t.co/F1dYo3hWaL",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie",
+        "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg",
+         "w": 1989,
+         "h": 1119
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
+         "w": 1989,
+         "h": 1119
+        }
+       ]
+      },
+      "x_posts": [
+       "2128906113282367642",
+       "2128960149943615834",
+       "2129006790058897763"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+       "post_id": "2128906113282367642",
+       "author": "Blobifie",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg"
+      },
+      "tier": 2,
+      "push": {
+       "title": "💥 Static fires: In progress",
+       "url": "https://x.com/Blobifie/status/2128906113282367642",
+       "at": "2026-12-04T17:35:45.000Z"
+      },
+      "review_source": "@Blobifie",
+      "edited_from": "Ship 43 moved to Massey's ahead of static fire.",
+      "edited": true,
+      "updates": [
+       {
+        "date": "5 Dec",
+        "at": "2026-12-05T00:15:48.000Z",
+        "text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+        "card_text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+        "url": "https://x.com/Blobifie/status/2129006790058897763",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2,
+        "self_check": "from feed news-mx9nw0tc-c763d5"
+       }
+      ]
+     },
+     {
+      "id": "x-2128849640670089338",
+      "date": "4 Dec",
+      "log_date": "4 Dec",
+      "at": "2026-12-04T13:51:21.000Z",
+      "text": "TFRs active for potential Flight 16 static fires.",
+      "x_text": "TFRs active for potential Flight 16 static fires.",
+      "push_text": "TFRs active for potential Flight 16 static fires.",
+      "card_text": "TFRs active for potential Flight 16 static fires.",
+      "log_text": "TFRs active for potential Flight 16 static fires.",
+      "status_line": "Static fire testing possible soon.",
+      "url": "https://x.com/LabPadre/status/2128849640670089338",
+      "src": "@LabPadre",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "static",
+      "hardware": null,
+      "flight": 16,
+      "x_post": {
+       "post_id": "2128849640670089338",
+       "url": "https://x.com/LabPadre/status/2128849640670089338",
+       "created_at": "2026-12-04T13:51:21.000Z",
+       "text": "2 new TFRs are in effect between 7am and 11pm every day from today until December 31st...one for the Massey outpost and one for the Launch Complex, likely for static fire testing of both flight 16 vehicles. https://t.co/7krnQTEsKO",
+       "author": {
+        "name": "Avid Space",
+        "username": "LabPadre",
+        "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+         "w": 768,
+         "h": 431
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+         "w": 1280,
+         "h": 721
+        }
+       ]
+      },
+      "x_posts": [
+       "2128849640670089338"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 3,
+      "cascade": {
+       "first_at": "2026-12-04T13:51:21.000Z",
+       "sources": [
+        {
+         "post_id": "2128849640670089338",
+         "author": "LabPadre",
+         "tier": 2,
+         "at": "2026-12-04T13:51:21.000Z"
+        }
+       ]
+      },
+      "push": {
+       "title": "💥 Static fires · Flight 16",
+       "url": "https://x.com/LabPadre/status/2128849640670089338",
+       "at": "2026-12-04T13:51:21.000Z"
+      },
+      "review_source": "@LabPadre",
+      "edited_from": "TFRs issued for Massey and launch site likely for Flight 16 static fires.",
+      "edited": true
+     },
+     {
+      "id": "x-2128825257628672048",
+      "date": "4 Dec",
+      "log_date": "4 Dec",
+      "at": "2026-12-04T12:14:27.000Z",
+      "text": "Ship 43 rolled to Massey for static fire tests.",
+      "x_text": "Ship 43 rolled to Massey for static fire tests.",
+      "push_text": "Ship 43 rolled to Massey for static fire tests.",
+      "card_text": "Ship 43 rolled to Massey for static fire tests.",
+      "log_text": "Ship 43 rolled to Massey for static fire tests.",
+      "status_line": "Ship 43 static fire prep underway.",
+      "url": "https://x.com/LabPadre/status/2128825257628672048",
+      "src": "@LabPadre",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "static",
+      "hardware": "S43",
+      "flight": 16,
+      "x_post": {
+       "post_id": "2128825257628672048",
+       "url": "https://x.com/LabPadre/status/2128825257628672048",
+       "created_at": "2026-12-04T12:14:27.000Z",
+       "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight. https://t.co/HDcmsEEshH",
+       "author": {
+        "name": "Avid Space",
+        "username": "LabPadre",
+        "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+         "w": 1280,
+         "h": 720
+        }
+       ]
+      },
+      "x_posts": [
+       "2128825257628672048",
+       "2128825157313876233"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/LabPadre/status/2128825157313876233",
+       "post_id": "2128825157313876233",
+       "author": "LabPadre",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4"
+      },
+      "tier": 2,
+      "milestone": {
+       "key": "rollout|16|S43",
+       "type": "rollout",
+       "flight": 16,
+       "hardware": "S43",
+       "phase": "completed"
+      },
+      "complete": true,
+      "completed_at": "2026-12-04T12:14:03.000Z",
+      "completed_src": "https://x.com/LabPadre/status/2128825157313876233",
+      "push": {
+       "title": "💥 Static fires: In progress",
+       "url": "https://x.com/LabPadre/status/2128825257628672048",
+       "at": "2026-12-04T12:14:27.000Z"
+      },
+      "review_source": "@LabPadre",
+      "edited_from": "Ship 43 moved to Massey's for static fire tests.",
+      "edited": true,
+      "photo_alternatives": [
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+        "type": "video",
+        "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+        "author": "Blobifie"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+        "author": "LabPadre"
+       },
+       {
+        "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+        "type": "photo",
+        "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+        "author": "LabPadre"
+       }
+      ],
+      "updates": [
+       {
+        "date": "4 Dec",
+        "at": "2026-12-04T12:14:03.000Z",
+        "text": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+        "card_text": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+        "url": "https://x.com/LabPadre/status/2128825157313876233",
+        "src": "@LabPadre",
+        "handle": "LabPadre",
+        "phase": "progress",
+        "tier": 2,
+        "self_check": "from feed news-mx8y3ugo-c441c4"
+       }
+      ]
+     },
+     {
+      "trust": "trusted",
+      "src": "@Blobifie",
+      "tier": 2,
+      "flight": 16,
+      "date": "4 Dec",
+      "log_date": "4 Dec",
+      "at": "2026-12-04T06:48:05.000Z",
+      "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
+      "push_text": "Ship 43 rolling to Massey's for static fire prep.",
+      "card_text": "Ship 43 rolled to Massey's for static fire test.",
+      "log_text": "Ship 43 rolled to Massey's for static fire test.",
+      "url": "https://x.com/Blobifie/status/2128743124046676437",
+      "phase": "progress",
+      "id": "x-2128743124046676437-pad",
+      "split_from": "x-2128743124046676437",
+      "review_source": "@Blobifie"
+     },
+     {
+      "id": "x-2125798344182075667",
+      "date": "26 Nov",
+      "log_date": "26 Nov",
+      "at": "2026-11-26T03:46:35.000Z",
+      "text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
+      "x_text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
+      "push_text": "Booster 23 preparing for static fire at Megabay.",
+      "card_text": "Booster 23 was preparing for static fire testing ahead of Flight 16.",
+      "log_text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
+      "status_line": "Booster 23 static fire prep under way.",
+      "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+      "src": "@RGVaerialphotos",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "static",
+      "hardware": "B23",
+      "flight": 16,
+      "x_post": {
+       "post_id": "2125798344182075667",
+       "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+       "created_at": "2026-11-26T03:46:35.000Z",
+       "text": "Megabay 1 today In the center stand you can see Booster 24 which just returned from Massey's after some cryogenic proof testing. Not visible but to the left of it is Booster 23 which is preparing for static fire testing ahead of Flight 16. On the front left turntable would be Booster 25's LOX tank which was completed a few days ago. On the right turntable is its CH4 tank which needs one more section until the two tanks can make the booster whole.",
+       "author": {
+        "name": "RGV Aerial Photography",
+        "username": "RGVaerialphotos",
+        "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg",
+         "w": 4096,
+         "h": 2729
+        }
+       ]
+      },
+      "x_posts": [
+       "2125798344182075667"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "push": {
+       "title": "💥 Static fires: In progress",
+       "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+       "at": "2026-11-26T03:46:35.000Z"
+      },
+      "media_override": {
+       "image": "https://pbs.twimg.com/media/HYBZR8RXcAAaFs6.jpg",
+       "post_url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
+       "author": "RGVaerialphotos",
+       "type": "photo",
+       "needs_fill": true
+      },
+      "review_source": "@RGVaerialphotos"
+     }
+    ],
+    "log_latest": "Ship 43 static fire done."
+   },
+   {
+    "id": "pad",
+    "icon": "🏗️",
+    "name": "Pad activity",
+    "color": "#A88BFF",
+    "status": "progress",
+    "latest": "Pad 2 deluge system part-testing completed.",
+    "history": [
+     {
+      "id": "x-2129021485515690174",
+      "date": "5 Dec",
+      "log_date": "5 Dec",
+      "at": "2026-12-05T01:14:12.000Z",
+      "text": "Pad 2 deluge system part-testing completed.",
+      "x_text": "Pad 2 deluge system part-testing completed.",
+      "push_text": "Pad 2 deluge system part-testing completed.",
+      "card_text": "Pad 2 deluge system part-testing completed.",
+      "log_text": "Pad 2 deluge system part-testing completed.",
+      "status_line": "Pad 2 deluge testing in progress.",
+      "url": "https://x.com/LabPadre/status/2129021485515690174",
+      "src": "@LabPadre",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "pad",
+      "hardware": "Pad 2",
+      "x_post": {
+       "post_id": "2129021485515690174",
+       "url": "https://x.com/LabPadre/status/2129021485515690174",
+       "created_at": "2026-12-05T01:14:12.000Z",
+       "text": "Part-testing of the deluge system at Pad-2, with just an apex run-through this evening. https://t.co/vF4IOlwoo7",
+       "author": {
+        "name": "Avid Space",
+        "username": "LabPadre",
+        "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2129021124889509888/vid/avc1/1280x720/bPLjc_MNbR1w01oL.mp4",
+         "w": 1280,
+         "h": 720
+        }
+       ]
+      },
+      "x_posts": [
+       "2129021485515690174"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/LabPadre/status/2129021485515690174",
+       "post_id": "2129021485515690174",
+       "author": "LabPadre",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129021124889509888/vid/avc1/1280x720/bPLjc_MNbR1w01oL.mp4"
+      },
+      "tier": 2,
+      "push": {
+       "title": "🏗️ Pad activity · Flight 16",
+       "url": "https://x.com/LabPadre/status/2129021485515690174",
+       "at": "2026-12-05T01:14:12.000Z"
+      },
+      "frameChecked": true,
+      "review_source": "@LabPadre",
+      "edited_from": "Deluge system part-tested at Pad 2.",
+      "edited": true
+     },
+     {
+      "id": "x-2126775393306968158",
+      "date": "28 Nov",
+      "log_date": "28 Nov",
+      "at": "2026-11-28T20:29:01.000Z",
+      "text": "Work continued on Pad 1.",
+      "x_text": "Work continued on Pad 1.",
+      "push_text": "Work continued on Pad 1.",
+      "card_text": "Work continued on Pad 1.",
+      "log_text": "Work continued on Pad 1.",
+      "status_line": "Pad 1 work in progress.",
+      "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+      "src": "@RGVaerialphotos",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "pad",
+      "hardware": "Pad 1",
+      "x_post": {
+       "post_id": "2126775393306968158",
+       "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+       "created_at": "2026-11-28T20:29:01.000Z",
+       "text": "Work continues on Pad 1 https://t.co/BUDSkXjRKa",
+       "author": {
+        "name": "RGV Aerial Photography",
+        "username": "RGVaerialphotos",
+        "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg",
+         "w": 4096,
+         "h": 2731
+        }
+       ]
+      },
+      "x_posts": [
+       "2126775393306968158"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+       "post_id": "2126775393306968158",
+       "author": "RGVaerialphotos",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg"
+      },
+      "tier": 2,
+      "milestone": {
+       "key": "pad_work|16|PAD1",
+       "type": "pad_work",
+       "flight": 16,
+       "hardware": "PAD1",
+       "phase": "progress"
+      },
+      "push": {
+       "title": "🏗️ Pad activity · Flight 16",
+       "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+       "at": "2026-11-28T20:29:01.000Z"
+      },
+      "frameChecked": true,
+      "review_source": "@RGVaerialphotos",
+      "edited_from": "Work continues on Pad 1.",
+      "edited": true
+     },
+     {
+      "id": "x-2123269690457780726",
+      "date": "19 Nov",
+      "log_date": "19 Nov",
+      "at": "2026-11-19T04:18:37.000Z",
+      "text": "Pad 2 work has resumed.",
+      "x_text": "Pad 2 work has resumed.",
+      "push_text": "Pad 2 work has resumed.",
+      "card_text": "Pad 2 work has resumed.",
+      "log_text": "Pad 2 work has resumed.",
+      "status_line": "Pad 2 repairs underway.",
+      "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+      "src": "@TrackingTheSB",
+      "trust": "trusted",
+      "x_first": true,
+      "stage": "pad",
+      "hardware": "Pad 2",
+      "x_post": {
+       "post_id": "2123269690457780726",
+       "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+       "created_at": "2026-11-19T04:18:37.000Z",
+       "text": "Crews are quickly back at work on Pad 2 following Starship Flight 15.\n\nFollow Our Journey: https://t.co/b1ZNQAwhGM \n\n📸Casper Harris | Starship Tracking  \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/jLoTTI2H4v",
+       "author": {
+        "name": "StarshipTracking",
+        "username": "TrackingTheSB",
+        "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg"
+        }
+       ],
+       "link": {
+        "url": "https://starship-tracking.com",
+        "title": "Starship Tracking",
+        "description": "Starship Tracking follows SpaceX Starship activity across LC-39A, Starbase Texas, and Starbase Louisiana.",
+        "image": "https://pbs.twimg.com/news_img/2123269739740852224/qvs2jWvA?format=jpg&name=orig"
+       }
+      },
+      "x_posts": [
+       "2123269690457780726"
+      ],
+      "xChecked": true,
+      "imageChecked2": true,
+      "media_override": {
+       "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+       "post_id": "2123269690457780726",
+       "author": "TrackingTheSB",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg"
+      },
+      "tier": 2,
+      "milestone": {
+       "key": "pad_work|16|PAD2",
+       "type": "pad_work",
+       "flight": 16,
+       "hardware": "PAD2",
+       "phase": "progress"
+      },
+      "push": {
+       "title": "🏗️ Pad activity: In progress",
+       "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+       "at": "2026-11-19T04:18:37.000Z"
+      },
+      "frameChecked": true,
+      "edited_from": "Crews resume work on Pad 2 after Flight 15.",
+      "edited": true,
+      "review_source": "@TrackingTheSB"
+     },
+     {
+      "id": "f16-s43-2115315741709001123",
+      "date": "28 Oct",
+      "at": "2026-10-28T05:32:28.000Z",
+      "text": "Ship 43 returned to Mega Bay 2.",
+      "x_text": "Ship 43 returned to Megabay 2.",
+      "src": "@TrackingTheSB",
+      "source": "TrackingTheSB",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "pad",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2115315741709001123",
+       "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+       "created_at": "2026-10-28T05:32:28.000Z",
+       "text": "Ship 43 has entered Megabay 2. Booster 23 left on its way to Massey's shortly after.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk \n\n📷NSF | Starbase Live | https://t.co/PX4wBcpee0  \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/V7yd5XDEWy",
+       "author": {
+        "name": "StarshipTracking",
+        "username": "TrackingTheSB"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HVsYHvSaQAAzZ3c.jpg"
+        },
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HVsYHvZaUAAwut1.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "28 Oct",
+        "at": "2026-10-28T03:14:13.000Z",
+        "text": "Ship 43 headed back to the build site.",
+        "url": "https://x.com/Blobifie/status/2115280953019080989",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "28 Oct",
+        "at": "2026-10-28T04:32:19.000Z",
+        "text": "Ship 43 arrived back at the production site.",
+        "url": "https://x.com/RGVaerialphotos/status/2115300604247671193",
+        "src": "@RGVaerialphotos",
+        "handle": "RGVaerialphotos",
+        "phase": "completed",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+       "post_id": "2115315741709001123",
+       "author": "TrackingTheSB",
+       "type": "photo",
+       "image": "https://pbs.twimg.com/media/HVsYHvSaQAAzZ3c.jpg",
+       "keep_image": true,
+       "crop": "top"
+      },
+      "review_source": "@TrackingTheSB"
+     },
+     {
+      "id": "f16-s43-2115205843880992791",
+      "date": "27 Oct",
+      "at": "2026-10-27T22:15:46.000Z",
+      "text": "SpaceX completed pusher testing with Ship 43, much smoother than with Ship 42.",
+      "x_text": "SpaceX completed pusher testing with Ship 43, much smoother than with Ship 42.",
+      "src": "@Blobifie",
+      "source": "Blobifie",
+      "trust": "unconfirmed",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "pad",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/Blobifie/status/2115205843880992791",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2115205843880992791",
+       "url": "https://x.com/Blobifie/status/2115205843880992791",
+       "created_at": "2026-10-27T22:15:46.000Z",
+       "text": "SpaceX completed post catch pusher testing with S43 with this test going much smoother than when it was done with S42! https://t.co/V1cEQFgYyr https://t.co/IJW6ci41Rx",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2115205652226445312/img/waES-njaUObm4rp_.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2115205652226445312/vid/avc1/1280x720/Oe5olZITpg_HJSUj.mp4?tag=14"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "27 Oct",
+        "at": "2026-10-27T16:31:59.000Z",
+        "text": "Ship 43 moved to the middle of the chopsticks and lifted.",
+        "url": "https://x.com/Blobifie/status/2115119326319771766",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/Blobifie/status/2115205843880992791",
+       "post_id": "2115205843880992791",
+       "author": "Blobifie",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2115205652226445312/img/waES-njaUObm4rp_.jpg",
+       "keep_image": true,
+       "crop": "top"
+      },
+      "unverified": true,
+      "note": "one author (Blobifie ×2)",
+      "card_text": "SpaceX completed pusher testing with Ship 43, much smoother than with Ship 42.",
+      "review_source": "@Blobifie"
+     },
+     {
+      "id": "f16-s43-2114880263264346277",
+      "date": "27 Oct",
+      "at": "2026-10-27T00:42:01.000Z",
+      "text": "The chopsticks lifted Ship 43 to the top of the tower.",
+      "x_text": "The chopsticks lifted Ship 43 to the top of the tower.",
+      "src": "@Blobifie",
+      "source": "Blobifie",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "pad",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/Blobifie/status/2114880263264346277",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2114880263264346277",
+       "url": "https://x.com/Blobifie/status/2114880263264346277",
+       "created_at": "2026-10-27T00:42:01.000Z",
+       "text": "Ship 43 has been lifted to the top of the tower! https://t.co/K7EGJGdN95 https://t.co/dt5HQyFpDh",
+       "author": {
+        "name": "Blobifi",
+        "username": "Blobifie"
+       },
+       "media": [
+        {
+         "type": "photo",
+         "url": "https://pbs.twimg.com/media/HVmQW1fbIAA2hgT.jpg"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 2,
+      "updates": [
+       {
+        "date": "27 Oct",
+        "at": "2026-10-27T00:00:14.000Z",
+        "text": "Ship 43 lifted above its transport stand.",
+        "url": "https://x.com/Blobifie/status/2114869747624112210",
+        "src": "@Blobifie",
+        "handle": "Blobifie",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "27 Oct",
+        "at": "2026-10-27T00:22:19.000Z",
+        "text": "Ship 43 airborne on the chopsticks.",
+        "card_text": "Ship 43 hung from the chopsticks.",
+        "url": "https://x.com/RGVaerialphotos/status/2114875305244369184",
+        "src": "@RGVaerialphotos",
+        "handle": "RGVaerialphotos",
+        "phase": "progress",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/mymatrixplug/status/2114815133700731141",
+       "post_id": "2114815133700731141",
+       "author": "mymatrixplug",
+       "type": "photo",
+       "image": "images/s43-pad-mymatrixplug-clean.jpg",
+       "keep_image": true,
+       "picked_by": "Bernardo",
+       "note": "Manual (Bernardo, 24 Nov 13:56 UK, option 5): Ship 43 on the Pad 2 chopsticks, photo by Amy Doehring / WAI Media, posted by @mymatrixplug; WAI watermark cropped out (bottom 166 px of 926, vehicle untouched)."
+      },
+      "review_source": "@Blobifie"
+     },
+     {
+      "id": "f16-s43-2114798577293635905",
+      "date": "26 Oct",
+      "at": "2026-10-26T19:17:26.000Z",
+      "text": "Ship 43 rolled to Pad 2 for chopstick tests.",
+      "x_text": "Ship 43 rolled to Pad 2 for chopstick tests.",
+      "src": "@NASASpaceflight",
+      "source": "NASASpaceflight",
+      "trust": "trusted",
+      "manual": true,
+      "audit": "vehicle-journeys-2026-10-28 (verified against the cited posts)",
+      "flight": 16,
+      "stage": "pad",
+      "refiled_pin": "audit 28 Oct filing",
+      "hardware": "S43",
+      "url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+      "no_push": true,
+      "x_post": {
+       "post_id": "2114798577293635905",
+       "url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+       "created_at": "2026-10-26T19:17:26.000Z",
+       "text": "Starship Flight 16: Ship 43's going to Pad 2, likely for some catch tests with the chopsticks.\n\nhttps://t.co/HSumkyMfYU https://t.co/RYM1gUQhxw",
+       "author": {
+        "name": "NSF - NASASpaceflight.com",
+        "username": "NASASpaceflight"
+       },
+       "media": [
+        {
+         "type": "video",
+         "poster": "https://pbs.twimg.com/amplify_video_thumb/2114798512785215489/img/LstBkhCTiy2Xrbok.jpg",
+         "video_url": "https://video.twimg.com/amplify_video/2114798512785215489/vid/avc1/1104x620/qh40t8DN1qWegbxF.mp4"
+        }
+       ]
+      },
+      "xChecked": true,
+      "imageChecked2": true,
+      "tier": 1,
+      "updates": [
+       {
+        "date": "26 Oct",
+        "at": "2026-10-26T19:39:35.000Z",
+        "text": "Ship 43 headed to Pad 2.",
+        "url": "https://x.com/LabPadre/status/2114804150693429509",
+        "src": "@LabPadre",
+        "handle": "LabPadre",
+        "phase": "progress",
+        "tier": 2
+       },
+       {
+        "date": "26 Oct",
+        "at": "2026-10-26T21:01:05.000Z",
+        "text": "Ship 43 arrived at the pad.",
+        "url": "https://x.com/colleenadastra/status/2114824660571537495",
+        "src": "@colleenadastra",
+        "handle": "colleenadastra",
+        "phase": "completed",
+        "tier": 2
+       }
+      ],
+      "media_override": {
+       "post_url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+       "post_id": "2114798577293635905",
+       "author": "NASASpaceflight",
+       "type": "video",
+       "image": "https://pbs.twimg.com/amplify_video_thumb/2114798512785215489/img/LstBkhCTiy2Xrbok.jpg",
+       "keep_image": true,
+       "crop": "top"
+      },
+      "cascade": {
+       "first_at": "2026-10-26T19:17:26.000Z",
+       "sources": [
+        {
+         "post_id": "2114798577293635905",
+         "author": "NASASpaceflight",
+         "tier": 2,
+         "at": "2026-10-26T19:17:26.000Z"
+        }
+       ]
+      },
+      "review_source": "NASASpaceFlight.com"
+     }
+    ],
+    "log_latest": "Pad 2 deluge system tested."
+   },
+   {
+    "id": "faa",
+    "icon": "📜",
+    "name": "FAA licence",
+    "color": "#2FD3B0",
+    "status": "none",
+    "latest": "No Flight 16 licence yet.",
+    "history": [],
+    "log_latest": "No Flight 16 licence yet."
+   },
+   {
+    "id": "date",
+    "icon": "🗓️",
+    "name": "Launch date",
+    "color": "#FFC93D",
+    "doneText": "Confirmed",
+    "status": "none",
+    "latest": "No official Flight 16 date yet.",
+    "history": [],
+    "log_latest": "No official Flight 16 date yet."
+   }
+  ],
+  "hardware_flights": {
+   "B23": 16,
+   "S43": 16
+  }
+ }
+}

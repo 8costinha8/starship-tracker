@@ -264,6 +264,43 @@ if (require.main === module) (async () => {
   check(sfWording.every((t) => !/launch_date/.test(C(t).key)), `INVARIANT: no static-fire wording classifies to launch_date (${sfWording.length} texts)`);
   check([...firingTexts, g3a, g3b, g3c].every((t) => !/\|other\|/.test(C(t, [], g3T).key)), "INVARIANT: no actual firing (incl. G3 posts) classifies to |other| (non-firing news may)");
 
+  // ---- Tusk HOLD fixes (Scripto 18:21 UK), on a FROZEN copy of live main 2028a38 rows (never live data) ----
+  const LH = JSON.parse(require("fs").readFileSync(path.join(__dirname, "fixtures", "static-fire-dedupe", "live-history-2028a38.json"), "utf8"));
+  const liveRows = LH.rows.map(({ row, ...r }) => r), s43Live = LH.rows.filter((r) => r.row >= 316).map(({ row, ...r }) => r);
+  check(s43Live.length === 13 && /^silent: duplicate/.test(s43Live.find((r) => /six-engine static fire of Ship 43/.test(r.body)).verdict), "LIVE fixture: the real 16:15 six-engine row is 'silent: duplicate' (live-history shape)");
+  const run = async (body, at, hist, V, flight) => { const now0 = Date.parse(at) + 15 * 60000; let now = now0, g = await gate.evaluate({ title: "🚀 Starship", body, at, url: "https://x.com/SpaceX/status/1", source_text: body, author: "SpaceX" }, { history: hist, state: { pending: [] }, now, seenPosts: [], vehicles: V, flight }), h = 0;
+    while (g.action === "hold" && h < 3) { h++; now += 15 * 60000; g = await gate.evaluate({ title: "🚀 Starship", body, at, url: "https://x.com/SpaceX/status/1", source_text: body, author: "SpaceX" }, { history: hist, state: { pending: [] }, now, seenPosts: [], vehicles: V, flight }); }
+    if (g.action !== "send") return { push: false, reason: `stale — ${g.reason}` }; const dd = pp.decide(g.n, hist, { now, vehicles: V, big: !!g.big, flight }); return { push: dd.push, reason: dd.reason, key: dd.cls.key }; };
+  const spxRecap = "Full duration six-engine static fire with Starship 43";
+  for (const day of ["2026-12-06T17:15:49Z", "2026-12-07T10:00:00Z", "2026-12-08T10:00:00Z"]) { const o = await run(spxRecap, day, s43Live, V43, 16); check(!o.push && /stale/.test(o.reason), `E3b LIVE: SpaceX recap ${day.slice(0, 10)} is stale against the silent-duplicate 5 Dec six-engine row (${o.reason})`); }
+  let o = await run("Ship 43 completed another six-engine static fire at Massey's.", "2026-12-07T10:00:00Z", s43Live, V43, 16);
+  check(o.push && o.key === "S43|static_fire|7 Dec|multi", `E3b LIVE: 'another six-engine' on 7 Dec still alerts (${o.key} ${o.reason})`);
+  const r28 = LH.rows.find((r) => r.row === 28), s42Hist = LH.rows.filter((r) => r.row < 28).map(({ row, ...r }) => r);
+  st = gate.staleCheck({ body: r28.body, at: r28.at }, s42Hist, { vehicles: V42 });
+  check(!st.stale, "E3b LIVE: the real S42 28 Oct alert is NOT stale (dedupe_only back-fill row 25 is not counted; row 26 silent dup '…both static fires' does not cover it)");
+  st = gate.staleCheck({ body: spxRecap, at: "2026-12-06T17:15:49Z" }, s43Live.map((r) => (/six-engine static fire of Ship 43/.test(r.body) ? { ...r, dedupe_only: true } : r)), { vehicles: V43 });
+  check(!st.stale, `E3b: the same 16:15 row marked dedupe_only is NOT counted (only a plain 'silent: duplicate' row is) (${st.reason || "not stale"})`);
+  st = gate.staleCheck({ body: "Ship 43 rolled to Massey's for static fire.", at: "2026-12-06T10:00Z" }, s43Live, { vehicles: V43 });
+  check(!st.cls.milestone || st.cls.type !== "static_fire", "E3b scope: only static_fire candidates read silent-duplicate rows (a rollout/minor is unaffected)");
+  // Test tanks: "Starship 43.1" is TA:S43.1, never an alert (base was silent; 26fdb90 regressed to starship|static_fire)
+  const ta = C("Starship 43.1 completed a full duration static fire", V43, "2026-12-07T12:00Z");
+  check(!ta.milestone && /^TA:S43\.1\|/.test(ta.key), `TEST TANK: 'Starship 43.1 … full duration static fire' is a feed-only test article, never a milestone (${ta.key})`);
+  o = await run("Starship 43.1 completed a full duration static fire", "2026-12-07T12:00:00Z", s43Live, V43, 16);
+  check(!o.push, `TEST TANK LIVE: 'Starship 43.1' never alerts (${o.reason})`);
+  check(C("Ship 43.1 completed a static fire").milestone === false && C("S43.1 completed a static fire").milestone === false, "TEST TANK: Ship 43.1 / S43.1 still never milestones");
+  check(C("Full duration six-engine static fire with Starship 43", V43, "2026-12-06T17:15Z").vehicle === "S43", "Starship 43 (undotted) is still S43 in push-policy");
+  // x-first: "Starship NN" = SNN in the same-sentence guard (x-first.js), dotted test tanks excluded
+  const xf = require(path.join(S, "x-first.js"));
+  const xv = { kind: "road", stage: "static", event: "static_fire", hardware: "S43", phase: "completed", status: "done", text: "Ship 43 completed a full duration six-engine static fire." };
+  const xg = (text) => xf.guardPost(LH.road, { post_id: "2129625872361525345", author: "SpaceX", text, created_at: "2026-12-06T17:15:49Z" }, xv);
+  check(!/not in the same sentence/.test(xg(spxRecap).skip || ""), `X-FIRST: SpaceX 'static fire with Starship 43' is no longer skipped as 'not in the same sentence' (${xg(spxRecap).skip || "no skip"})`);
+  check(/not in the same sentence/.test(xg("Full duration static fire with Starship 43.1").skip || ""), "X-FIRST: dotted 'Starship 43.1' is NOT read as S43 (test tank)");
+  check(!xg("Full duration six-engine static fire with Ship 43").skip, "X-FIRST: 'Ship 43' unchanged");
+  // Future wording is not a firing (Proof v4 case wanted by Scripto)
+  for (const t of ["Ship 43 will conduct a six-engine static fire tomorrow.", "Ship 43 is set to perform its first static fire tonight.", "SpaceX plans to conduct a static fire of Ship 43 on Thursday."]) { const c = C(t); check(!c.milestone && !/static_fire|spin_prime|launch_date/.test(c.key), `FUTURE "${t}" → ${c.key} (not a firing)`); }
+  check(C("Booster 19 completed a spin prime and Ship 44 will conduct a static fire tomorrow.", [], g3T).type === "spin_prime", "FUTURE: a planned other-vehicle static fire does not take over a completed spin prime (G3 split skips future clauses)");
+  check(C("Ship 43 completed a static fire and will roll back to the Megabay tomorrow.").type === "static_fire", "FUTURE negative: 'completed … and will roll back tomorrow' is still a firing");
+
   console.log(`\n${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
