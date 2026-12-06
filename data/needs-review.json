@@ -1,47 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-06T18:23:23.175Z",
-      "type": "photo_pick",
-      "card_id": "fv-52dc536405",
-      "vehicle": "B24",
-      "text": "Booster 24 headed to the Gigabay.",
-      "removed_image": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
-      "reason": "fleet image check: B24 move picture removed (webcam / livestream frame (labpadre 1920x1080 still)); pick a photo",
-      "options": [
-        {
-          "image_url": "https://pbs.twimg.com/media/HYyYBBoXMAE55x9.jpg?name=orig",
-          "post_url": "https://x.com/SpaceX/status/2129243969599254697",
-          "author": "SpaceX",
-          "attribution": "SpaceX's post (5 Dec 15:58 UTC) says only 'Super Heavy booster … in the Starbase Gigabay in preparation for its transport to Florida'; it does not name the booster. B24 per trackers (@Kisalay_, @XploraSpace) and our own data (B24 to the Gigabay 4–5 Dec); not confirmed by SpaceX."
-        },
-        {
-          "image_url": "https://pbs.twimg.com/media/HYyYC_KXMAATQz0.jpg?name=orig",
-          "post_url": "https://x.com/SpaceX/status/2129243969599254697",
-          "author": "SpaceX",
-          "attribution": "SpaceX's post (5 Dec 15:58 UTC) says only 'Super Heavy booster … in the Starbase Gigabay in preparation for its transport to Florida'; it does not name the booster. B24 per trackers (@Kisalay_, @XploraSpace) and our own data (B24 to the Gigabay 4–5 Dec); not confirmed by SpaceX."
-        },
-        {
-          "image_url": "https://pbs.twimg.com/media/HYyYEmcXQAEbjnJ.jpg?name=orig",
-          "post_url": "https://x.com/SpaceX/status/2129243969599254697",
-          "author": "SpaceX",
-          "attribution": "SpaceX's post (5 Dec 15:58 UTC) says only 'Super Heavy booster … in the Starbase Gigabay in preparation for its transport to Florida'; it does not name the booster. B24 per trackers (@Kisalay_, @XploraSpace) and our own data (B24 to the Gigabay 4–5 Dec); not confirmed by SpaceX."
-        }
-      ],
-      "item": "fv-52dc536405",
-      "values": [
-        "https://pbs.twimg.com/media/HYyYBBoXMAE55x9.jpg?name=orig",
-        "https://pbs.twimg.com/media/HYyYC_KXMAATQz0.jpg?name=orig",
-        "https://pbs.twimg.com/media/HYyYEmcXQAEbjnJ.jpg?name=orig"
-      ],
-      "sources": [
-        "https://x.com/SpaceX/status/2129243969599254697",
-        "https://x.com/SpaceX/status/2129243969599254697",
-        "https://x.com/SpaceX/status/2129243969599254697"
-      ],
-      "msg": "photo_pick fv-52dc536405: picture removed (https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig); 3 option(s)"
-    },
-    {
       "date": "2026-12-06T06:00:45.556Z",
       "type": "render-tense",
       "item": "Road card Static fires · Ship 43 › 5 Dec · 00:15",

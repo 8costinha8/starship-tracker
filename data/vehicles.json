@@ -2508,15 +2508,18 @@
               ]
             }
           ],
-          "photo_gate": {
-            "image": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
-            "ok": false,
-            "reasons": [
-              "webcam / livestream frame (labpadre 1920x1080 still)"
-            ],
-            "checked": "2026-12-06"
-          },
-          "image_checked": true
+          "image_checked": true,
+          "media_override": {
+            "image": "images/b24-gigabay-spacex.jpg",
+            "type": "photo",
+            "post_url": "https://x.com/SpaceX/status/2129243969599254697",
+            "post_id": "2129243969599254697",
+            "author": "SpaceX",
+            "keep_image": true,
+            "photo_date": "5 Dec",
+            "picked_by": "Bernardo",
+            "note": "Manual (Bernardo, 6 Dec 18:35 UK, 'for the booster you can use the first photo of the SpaceX post'): the FIRST photo of SpaceX's 5 Dec 15:58 UTC post 'Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida' (media order from the X API: 3_2129243867224420353 = HYyYBBoXMAE55x9). The post does not name the booster; B24 per trackers and our own data. Credit: SpaceX."
+          }
         }
       ],
       "state_at": "2026-12-04T04:33:28.000Z"
