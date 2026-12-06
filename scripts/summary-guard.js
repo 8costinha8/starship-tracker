@@ -87,7 +87,10 @@ function vehiclesFor(road, flight, fleet) {
   return [...vs];
 }
 // The newest update that is newer than the entry itself (the app promotes it to the card's headline line).
-function newerUpdate(h) { const t = Date.parse(h.at || 0) || 0; return (h.updates || []).filter((u) => u && typeof u.text === "string" && (Date.parse(u.at || 0) || 0) > t).sort((a, b) => Date.parse(b.at) - Date.parse(a.at))[0] || null; }
+// 6 Dec: a same_event recap (e.g. the SpaceX 6 Dec 17:15 recap already folded into the Static lead row) is not a new
+// headline. The Page 2 card skips those rows, so the guard must not flag them as summary_long (that re-added needs-review
+// item x-2129248360901030299 on every checker run).
+function newerUpdate(h) { const t = Date.parse(h.at || 0) || 0; return (h.updates || []).filter((u) => u && typeof u.text === "string" && !u.same_event && (Date.parse(u.at || 0) || 0) > t).sort((a, b) => Date.parse(b.at) - Date.parse(a.at))[0] || null; }
 function mineEntry(h, road) { return h && (!Number.isInteger(h.flight) || h.flight === road.flight) && !h.feed_hide && !require("./road-rules.js").PENDING.has(h.id); } // PENDING: S43 Pad card left as is (Bernardo deciding)
 /* Apply to the current flight's cards. Off-topic lines that cannot be fixed are NOT published: the entry keeps its post but
    gets feed_hide + summary_hold (the card disappears until a human fixes it) and a needs-review item; a category line falls
@@ -113,7 +116,9 @@ function guardRoad(road, { fleet = null, max = SUMMARY_MAX, now = new Date().toI
           continue; // a side field (log/push/status) that can't be fixed is left; the card itself is gated on text/card_text
         }
         if (g.changed) { res.changed.push({ cat: c.id, id: h.id, field: f, from: h[f], to: g.text }); h[f] = g.text; }
-        if (g.flag && (f === "text" || f === "card_text") && h === head && !newerUpdate(h)) { // only the line the Page 1 row shows is flagged res.flagged.push({ cat: c.id, id: h.id, field: f, text: g.text });
+        // 6 Dec: a newest-milestone lead's own sentence is the card headline (the same_event recaps under it are not). Do not
+        // flag that sentence as summary_long or the same needs-review id comes back with the lead text once recaps are skipped.
+        if (g.flag && (f === "text" || f === "card_text") && h === head && !newerUpdate(h) && h.lead_rule !== "newest-milestone") { // only the line the Page 1 row shows is flagged res.flagged.push({ cat: c.id, id: h.id, field: f, text: g.text });
           res.review.push({ type: "summary_long", flight: road.flight, cat: c.id, id: h.id || null, field: f, text: g.text, chars: g.text.length, max, url: h.url || null, at: now }); }
       }
     }
@@ -122,6 +127,7 @@ function guardRoad(road, { fleet = null, max = SUMMARY_MAX, now = new Date().toI
       const keep = [];
       for (const u of h.updates) {
         if (!u || typeof u.text !== "string") { keep.push(u); continue; }
+        if (u.same_event) { keep.push(u); continue; } // not shown on the card; never a summary_long / offtopic flag
         const g = guardSummary(u.text, { ...ctx, max: 1e9 });
         if (!g.ok) { res.held.push({ cat: c.id, id: h.id, field: "updates", text: u.text, issues: g.issues });
           res.review.push({ type: "summary_offtopic", flight: road.flight, cat: c.id, id: h.id || null, field: "updates", text: u.text, issues: g.issues, url: u.url || null, at: now }); continue; }

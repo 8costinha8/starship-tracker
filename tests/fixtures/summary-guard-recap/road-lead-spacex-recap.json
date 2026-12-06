@@ -1,0 +1,93 @@
+{
+  "flight": 16,
+  "vehicles": [
+    "B23",
+    "S43"
+  ],
+  "updated": "6 Dec",
+  "categories": [
+    {
+      "id": "static",
+      "latest": "Ship 43 fired all six engines.",
+      "history": [
+        {
+          "id": "x-2129248360901030299",
+          "date": "5 Dec",
+          "at": "2026-12-05T16:15:43.000Z",
+          "text": "Ship 43 fired all six engines in a full-length static fire.",
+          "card_text": "Ship 43 fired all six engines in a full-length static fire.",
+          "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+          "src": "@NASASpaceflight",
+          "hardware": "S43",
+          "flight": 16,
+          "lead_rule": "newest-milestone",
+          "updates": [
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T16:15:43.000Z",
+              "text": "SpaceX conducted a six-engine static fire of Ship 43.",
+              "card_text": "SpaceX conducted a six-engine static fire of Ship 43.",
+              "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+              "src": "@NASASpaceflight",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T16:15:50.000Z",
+              "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+              "card_text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+              "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
+              "src": "@NASASpaceflight",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T18:15:58.000Z",
+              "text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. \u27a1",
+              "card_text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. \u27a1",
+              "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+              "src": "@NASASpaceflight",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T18:33:44.000Z",
+              "text": "Ship 43 completed a full duration static fire at the Massey outpost.",
+              "card_text": "Ship 43 completed a full duration static fire at the Massey outpost.",
+              "url": "https://x.com/LabPadre/status/2129283095127851485",
+              "src": "@LabPadre",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T19:52:52.000Z",
+              "text": "Ship 43 has completed a six-engine static fire at Massey's!",
+              "card_text": "Ship 43 has completed a six-engine static fire at Massey's!",
+              "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "src": "@RGVaerialphotos",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T21:39:33.000Z",
+              "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
+              "card_text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
+              "url": "https://x.com/Blobifie/status/2129329857956110835",
+              "src": "@Blobifie",
+              "same_event": true
+            },
+            {
+              "date": "6 Dec",
+              "at": "2026-12-06T17:15:49.000Z",
+              "text": "Full duration six-engine static fire with Starship 43",
+              "card_text": "Full duration six-engine static fire with Starship 43",
+              "url": "https://x.com/SpaceX/status/2129625872361525345",
+              "src": "@SpaceX",
+              "same_event": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
