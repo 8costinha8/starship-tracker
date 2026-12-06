@@ -10,8 +10,8 @@ const UNIT_AFTER = /^(?:km|m|cm|mm|mi|miles?|kg|t|tonnes?|tons?|lb|lbs|%|percent
 // "Flight 12.5", "version 43.1", "Block 3.1" are not vehicle designators (defence in depth).
 const FLIGHT_BEFORE = /(?:flight|version|ver\.?|v|block|chapter|episode|rev(?:ision)?)\s*$/i;
 
-// Prefix is required: "Ship 43.1" / "S43.1" / "Booster 18.1" / "B18.1". No bare \d{2,3}.\d+.
-// 5 Dec: "Starship 43.1" is the same test tank as "Ship 43.1".
+// Prefix is required: "Ship 43.1" / "Starship 43.1" / "S43.1" / "Booster 18.1" / "B18.1". No bare \d{2,3}.\d+.
+// 5 Dec / Tusk HOLD 18:21 UK: "Starship 43.1" (SpaceX naming) is the same test tank as "Ship 43.1"; it must never alert as a flight vehicle.
 const DOTTED_RE = /\b(?:(Starship|Ship|Booster)\s+|(S|B))(\d{2,3})\.(\d+)(?![A-Za-z])/gi;
 
 function isUnitish(text, end) {

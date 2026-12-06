@@ -43,7 +43,7 @@ const isRecap = (n) => RECAP.test(`${n.source_text || ""} ${n.title_src || ""}`)
 const OUTCOME_EVENTS = new Set(["flight_results", "catch", "launch"]);
 // an outcome claim ("splashed down", "caught", "launched") that names only an OLDER flight is a recap of it, whoever posts it
 const olderFlightOutcome = (cls, n, flight) => { if (!Number.isInteger(flight) || !OUTCOME_EVENTS.has(cls.type)) return null; const nums = pp.FLIGHT_NUMS(textOf(n)); return nums.length && !nums.includes(flight) && Math.max(...nums) < flight ? Math.max(...nums) : null; };
-// B. stale: milestone already pushed on an earlier UK day (sent rows only; a silent backfill only blocks its own day)
+// B. stale: milestone already pushed on an earlier UK day (sent rows; for static fires also earlier-day 'silent: duplicate' rows; a silent backfill only blocks its own day)
 function staleCheck(n, history, { vehicles = [], flight = undefined } = {}) {
   const cls = pp.classify(n, { vehicles, flight });
   const recap = isRecap(n);
@@ -54,8 +54,11 @@ function staleCheck(n, history, { vehicles = [], flight = undefined } = {}) {
   // firing (single → six-engine) on a later day is news. A generic / unresolved ("any") static fire keeps the old rule (any earlier day).
   const sf = cls.type === "static_fire" ? pp.resolveStaticFire(n, cls, history, { vehicles }) : null;
   if (sf) cls.date = sf.day;
-  const earlier = (history || []).filter((r) => r && r.verdict === "sent" && !r.retracted).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles }) }))
-    .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); if (!(v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at) < ms(n.at || n.sent_at) + 3600000)) return false;
+  // E3b (Tusk HOLD, Scripto 18:21 UK): for static fires an earlier-day row silenced as "silent: duplicate" is a KNOWN firing too (live 5 Dec
+  // 16:15 six-engine row), so a later recap of it is stale. Never dedupe_only back-fill rows (they would break the real S42 28 Oct alert).
+  const known = (r) => r.verdict === "sent" || (cls.type === "static_fire" && r.dedupe_only !== true && /^silent: duplicate\b/.test(r.verdict || ""));
+  const earlier = (history || []).filter((r) => r && !r.retracted && known(r)).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles }) }))
+    .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); if (!(v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at || r.at) < ms(n.at || n.sent_at) + 3600000)) return false;
       if (sf && sf.bareFull) return false; // R5 (Scripto 18:06 UK): a bare full duration is that event day's multi firing — never stale against a previous day's firing
       if (!sf || sf.variants.includes("any")) return true; const row = pp.sfRow(r, vehicles); return !!row && sf.variants.every((x) => pp.sfCovers(row, x)); });
   if (earlier && !NEW_TEST.test(n.body || "")) return { stale: true, reason: `already pushed ${earlier.c.key.split("|")[2]} (${cls.vehicle} ${cls.type})${recap ? " — recap" : ""}`, cls, media_only: !!n.has_media && !recap };

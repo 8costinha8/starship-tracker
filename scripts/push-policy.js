@@ -73,6 +73,8 @@ const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !S
 const SF_SCRUB = /\b(?:scrub\w*|abort\w*|stood down|stand(?:s|ing)? down|called off|call(?:s|ing)? off|postpon\w*|delay\w*|attempt\w*)\b/i;
 const SF_VERB_BEFORE = /\b(?:complet\w*|conduct\w*|perform\w*|carried out|fired)\b[^.;]{0,60}\bstatic[- ]?fir/i; // "completed a static fire after an earlier scrub" is still a firing
 const SF_LAUNCH_WORDS = /\b(?:launch(?:es|ed|ing)?\b(?! (?:site|pad|mount|tower))|lift ?off|liftoff|flight \d+)/i; // a real launch-date post that also mentions a static fire keeps its launch_date
+// Tusk HOLD 18:21 UK: "Ship 43 will conduct a six-engine static fire tomorrow" is a plan, not a firing (SF_DONE matched "conduct")
+const SF_FUTURE = /\b(?:will|set to|scheduled to|plans? to|planning to|aims? to|going to|expected to|ready to|preparing to|about to)\s+(?:\w+\s+)?(?:conduct|perform|attempt|carry out|do|fire|undergo|complete|test[- ]fire|hot[- ]fire|light)\b/i;
 const isSfScrub = (t) => /\bstatic[- ]?fir/i.test(t) && SF_SCRUB.test(t) && !SF_VERB_BEFORE.test(t);
 // G3: per-clause events — each firing / spin-prime verb with its subject (last vehicle before it in the sentence); the clause after the
 // verb stops at the next vehicle mention, so "B19 completed a spin prime and Ship 44 completed … static fire" gives two clauses.
@@ -90,6 +92,7 @@ function clauseEvents(text, vehicles = []) {
     const type = SP_RE.test(after) ? "spin_prime" : SF_NOUN.test(after) ? "static_fire" : null;
     if (!type) continue;
     const sentStart = Math.max(t.lastIndexOf(".", m.index - 1), t.lastIndexOf(";", m.index - 1)) + 1;
+    if (SF_FUTURE.test(t.slice(Math.max(sentStart, m.index - 30), m.index + m[0].length))) continue; // "Ship 44 will conduct …" is not a firing clause
     const before = mentions.filter((x) => x.end <= m.index && x.i >= sentStart);
     out.push({ type, vehicle: before.length ? before[before.length - 1].v : null });
   }
@@ -289,7 +292,7 @@ function classify(n, ctx0 = {}) {
     if (!type && isPastFiring(t)) type = "static_fire"; // R2
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
-      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t)) { type = k; break; } continue; }
+      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t)) { type = k; break; } continue; }
       if (mode === true && HEDGE.test(t)) continue;
       type = k; break;
     }
@@ -432,4 +435,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { MINOR_QUIET_MS, sfVariants, firingSubject, isSpinPrime, isFiringLang, clauseEvents, splitSpinAndFire, isSfScrub, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { MINOR_QUIET_MS, sfVariants, firingSubject, isSpinPrime, isFiringLang, clauseEvents, splitSpinAndFire, isSfScrub, SF_FUTURE, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };

@@ -386,7 +386,10 @@ function guardPostInner(road, post, v) {
   // (2) vehicle and event from the SAME sentence of the post
   if (type && hw && EVENT_WORDS[type]) {
     const key = hwKey(hw), ss = sentences(text);
-    const has = (s) => normIds(s).includes(key.replace(/^PAD/, "P"));
+    // "Starship 43" (SpaceX's own name) = S43 for this guard (Tusk HOLD 18:21 UK: SpaceX 6 Dec 17:15 was skipped here); a dotted
+    // "Starship 43.1" is a test tank, never S43.
+    const starIds = (s) => [...String(s || "").matchAll(/\bStarship[\s-]?(\d{2,3})(?![.\d])\b/gi)].map((m) => "S" + Number(m[1]));
+    const has = (s) => [...normIds(s), ...starIds(s)].includes(key.replace(/^PAD/, "P"));
     if (ss.some((s) => EVENT_WORDS[type].test(s)) && !ss.some((s) => has(s) && EVENT_WORDS[type].test(s))) return { skip: `vehicle ${hw} and ${type} are not in the same sentence of the post` };
   }
   // (3) a vehicle that already completed this section: no card, no push — unless a Tier 1 source explicitly says a new test
