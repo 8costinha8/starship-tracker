@@ -2923,7 +2923,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T23:01:14.602Z",
       "flight": 16
+    },
+    {
+      "id": "2129719197135712334",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129719197135712334",
+      "published_utc": "2026-12-06T23:26:39.000Z",
+      "text": "Booster 24 was moved outside of the Gigabay after being broken over ahead of its journey to the Port of Brownsville later tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:30:37.948Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T23:01:14.602Z"
+  "updated_at": "2026-12-06T23:30:37.948Z"
 }
