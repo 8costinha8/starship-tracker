@@ -103,7 +103,7 @@ function cardChecks(road, label, names) {
     check(!texts.some((t) => ORPHAN.test(t)), `${label}: ${name} no orphan reports/said/says in Earlier text`);
     // nothing silently lost: every raw post for this card is a row, merged on a row, the headline, or on covered
     const have = new Set([c.h.url, ...rows.flatMap((u) => [u.url, ...(u.merged || []).map((m) => m && m.url)]), ...(c.h.covered || []).map((x) => x.url)].filter(Boolean));
-    for (const u of (/^Cryo/.test(name) && CASES.raw_pools[name.replace(/^.*· /, "") + " cryo"] || {}).rows || []) if (u.url && !/^beat-/.test(u.id || "") && label === "fixture road")
+    for (const u of (/^Cryo/.test(name) && CASES.raw_pools[name.replace(/^.*· /, "") + " cryo"] || {}).rows || []) if (u.url && !/^beat-/.test(u.id || "") && label === "fixture road" && !RR.isLocationOnly(u.text, true)) // location-only moves are hidden by design (kept in the data)
       check(have.has(u.url), `${label}: ${name} raw post kept as link (${u.url.slice(-19)} ${String(u.text).slice(0, 30)})`);
     // single-source label: every unverified row shows it
     for (const u of rows) if (u.unverified || u.trust === "unconfirmed" || u.single_source) check(A.rowSingle(u), `${label}: ${name} unverified row is labelled Single source (${String(u.text).slice(0, 30)})`);
@@ -111,7 +111,9 @@ function cardChecks(road, label, names) {
   return cards;
 }
 // B23 Earlier is 5 after the 29 Nov headline-relevance rule (30 Oct return demoted under the Round 2 pill).
-const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 2, "Cryo tests · Booster 23": 5, "Pad activity · Ship 43": 7 });
+// 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): the move rows (rolled out to / left / returned to / is at) are
+// notify_only, kept in the data and hidden, so the counts below are the status milestones only: S43 cryo 0 (its only rows were moves), B23 cryo 2, S43 Pad 3.
+const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 0, "Cryo tests · Booster 23": 2, "Pad activity · Ship 43": 3 });
 { const s43 = card(fixCards, "Cryo tests · Ship 43");
   const earlier = (s43.h.updates || []).map((u) => A.rtfRowText(u));
   const folded = [...(s43.h.covered || []), ...(s43.h.updates || []).flatMap((u) => u.merged || [])].map((m) => String((m && (m.text || m.card_text)) || ""));
@@ -162,7 +164,7 @@ check(A.rowSingle({ text: "x", unverified: true }) && A.rowSingle({ text: "x", t
   for (const f of r.feed_items || []) if (f.flight === 16) f.flight = 17;
   if (r.review) for (const k of ["beats", "pills"]) for (const b of r.review[k] || []) if (b.flight === 16) b.flight = 17;
   if (r.flightlog_pins && Number(r.flightlog_pins.flight) === 16) r.flightlog_pins.flight = 17;
-  cardChecks(r, "shifted to Flight 17", { "Cryo tests · Ship 44": 2, "Cryo tests · Booster 24": 5, "Pad activity · Ship 44": 7 }); }
+  cardChecks(r, "shifted to Flight 17", { "Cryo tests · Ship 44": 0, "Cryo tests · Booster 24": 2, "Pad activity · Ship 44": 3 }); }
 
 console.log(`\n${n - fails}/${n} checks passed`);
 if (fails) { console.error(fails + " failure(s)"); process.exit(1); }

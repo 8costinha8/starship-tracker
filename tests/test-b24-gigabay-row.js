@@ -1,6 +1,6 @@
-// 6 Dec (Tusk VERIFY.md fix-forward 2): the Page 2 Pad · Booster 24 card keeps its real earlier row
-// "4 Dec 08:54 Booster 24 headed to the Gigabay." (B24 went to the Gigabay on 4 Dec, to Massey's and back out on 5 Dec, then to the
-// Gigabay again at 12:55: two visits, not one restated event). FROZEN fixtures only (live road.json + data/vehicles.json at 08102ce).
+// 6 Dec (Tusk VERIFY.md fix-forward 2): the real 4 Dec 08:54 event "Booster 24 headed to the Gigabay." (fv-cd8a234e59) stays in the data.
+// 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): it is classified notify_only, so it is kept in
+// data/vehicles.json but no longer rendered. This test now asserts "kept in data, hidden on the card" (lead + rows are milestones only). FROZEN fixtures only (live road.json + data/vehicles.json at 08102ce).
 // node tests/test-b24-gigabay-row.js
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), FX = path.join(__dirname, "fixtures", "b24-gigabay-row");
@@ -15,24 +15,21 @@ appFns(["rtfCards", "roadForFlight", "fleetRoad", "upcomingFlight"], (A) => {
   const cards = A.rtfCards(A.fleetRoad(A.roadForFlight(road0, 17), reg0, 17)).filter((p) => p && !p.empty && p.h);
   const pad = cards.find((p) => p.cat.name === "Pad activity · Booster 24");
   const ups = ((pad && pad.h.updates) || []).map((u) => `${u.date} ${String(u.at || "").slice(11, 16)} ${u.card_text || u.text}`);
-  ok(pad && /headed to the Gigabay/.test(pad.h.card_text || pad.h.text) && pad.h.date === "5 Dec", `B24 Pad headline is the 5 Dec head: "${pad && pad.h.date} · ${pad && (pad.h.card_text || pad.h.text)}"`);
-  ok(ups.includes("4 Dec 08:54 Booster 24 headed to the Gigabay."), `the real 4 Dec 08:54 row is kept (${ups.join(" | ")})`);
-  // Tusk: that row lives in data/vehicles.json (fv-cd8a234e59), not road.json. The live Page 2 path is
-  // upcomingFlight → fleetRoad(roadForFlight(road, n), fleet, n) → rtfRows/rtfCards. Prove both.
-  const row = ((pad && pad.h.updates) || []).find((u) => /headed to the Gigabay/.test(u.card_text || u.text) && u.date === "4 Dec" && String(u.at || "").slice(11, 16) === "08:54");
-  ok(row && row.id === "fv-cd8a234e59", `the 4 Dec 08:54 row is the vehicles.json event fv-cd8a234e59 (got ${row && row.id})`);
+  ok(pad && !/headed to the Gigabay/.test(pad.h.card_text || pad.h.text), `B24 Pad headline is no longer a 'headed to' move: "${pad && pad.h.date} · ${pad && (pad.h.card_text || pad.h.text)}"`);
+  ok(!ups.some((t) => /headed to the Gigabay|left the Gigabay|headed to Massey/.test(t)), `the 4 Dec 08:54 row (and the other Gigabay / Massey's moves) are hidden from the card (${ups.join(" | ")})`);
+  // that row lives in data/vehicles.json (fv-cd8a234e59), not road.json: still there, tagged notify_only, never deleted
+  const ev = ((reg0.vehicles.B24 || {}).events || []).find((e) => e.id === "fv-cd8a234e59");
+  ok(ev && ev.text === "Booster 24 headed to the Gigabay." && ev.at === "2026-12-04T08:54:32.000Z" && globalThis.RoadRules.classify(ev) === "notify_only", "the 4 Dec 08:54 event fv-cd8a234e59 is kept in data/vehicles.json and classifies notify_only");
   const noFleet = A.rtfCards(A.roadForFlight(road0, 17)).filter((p) => p && !p.empty && p.h);
   const pad0 = noFleet.find((p) => p.cat.name === "Pad activity · Booster 24");
-  const ups0 = ((pad0 && pad0.h.updates) || []).map((u) => `${u.date} ${String(u.at || "").slice(11, 16)} ${u.card_text || u.text}`);
-  ok(!ups0.includes("4 Dec 08:54 Booster 24 headed to the Gigabay."), "without vehicles.json (no fleetRoad) the 4 Dec 08:54 row is absent — it is not in road.json");
+  ok(!pad0 || !((pad0.h.updates || []).some((u) => /headed to the Gigabay/.test(u.card_text || u.text))), "without vehicles.json the row is absent too (it is not in road.json)");
   const peek = A.upcomingFlight(road0, 17, reg0);
   const livePad = (peek.posts || []).find((p) => p && p.cat && p.cat.name === "Pad activity · Booster 24");
   const liveUps = ((livePad && livePad.h && livePad.h.updates) || []).map((u) => `${u.date} ${String(u.at || "").slice(11, 16)} ${u.card_text || u.text}`);
-  ok(liveUps.includes("4 Dec 08:54 Booster 24 headed to the Gigabay."), `upcomingFlight (the live Page 2 path) keeps the 4 Dec 08:54 row (${liveUps.join(" | ")})`);
-  ok(ups.length === 4, `B24 Pad shows its 4 earlier rows (got ${ups.length})`);
-  // no other flight-17 card lost a row to the change: Cryo B24 and S44 keep their stored rows
+  ok(livePad && !liveUps.some((t) => /headed to the Gigabay/.test(t)), `upcomingFlight (the live Page 2 path) hides it too (${liveUps.join(" | ")})`);
+  ok(pad && /rolled out to the launch site/.test(pad.h.card_text || pad.h.text), "on the frozen 08102ce data (no SpaceX state event yet) the B24 Pad lead is the 4 Dec rollout, the newest milestone");
   const cryo = cards.find((p) => p.cat.name === "Cryo tests · Booster 24");
-  ok(cryo && (cryo.h.updates || []).length === 4, `Cryo · Booster 24 still has 4 earlier rows (${cryo && (cryo.h.updates || []).length})`);
+  ok(cryo && (cryo.h.updates || []).length >= 1 && !(cryo.h.updates || []).some((u) => /\b(left|is at|headed to) /.test(u.card_text || u.text)), `Cryo · Booster 24 keeps its cryo rows and no location moves (${cryo && (cryo.h.updates || []).length})`);
   // the condense rule still folds a restatement of the headline when nothing happened in between (Flight 16 Static · Ship 43)
   const f16 = A.rtfCards(A.roadForFlight(road0, 16)).filter((p) => p && !p.empty && p.h);
   const st = f16.find((p) => p.cat.name === "Static fires · Ship 43");

@@ -28,7 +28,7 @@ const MILESTONES = ["cryo_start", "cryo_done", "static_fire", "engines_installed
 const MILESTONE_STATE = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "engines", static_fire: "static_fire", stacked: "stacked", rollout: "rollout" };
 const PUSH_LABEL = { cryo_start: "cryo test started", cryo_done: "cryo test complete", static_fire: "static fire", engines_installed: "engines installed", stacked: "stacked", rollout: "rolled out" };
 const PUSH_ICON = { cryo_start: "❄️", cryo_done: "❄️", static_fire: "💥", engines_installed: "🔧", stacked: "🏗️", rollout: "🚚" };
-const BOX_OF = { cryo_start: "cryo", cryo_done: "cryo", static_fire: "static", engines_installed: "raptor", stacked: "pad", rollout: "pad", move: "pad", build: "pad" };
+const BOX_OF = { cryo_start: "cryo", cryo_done: "cryo", static_fire: "static", engines_installed: "raptor", stacked: "pad", rollout: "pad", move: "pad", build: "pad", status: "pad" };
 
 // ── text helpers ─────────────────────────────────────────────
 // 24 Nov v6: X returns post text HTML-escaped ("Megabay 2 &amp; 1"); the ";" of an entity must not split a clause
@@ -218,12 +218,45 @@ function textFor(id, ev, sentence, flight) {
     case "stacked": return `${N} was stacked${at}.`;
     case "rollout": return `${N} rolled out to ${ev.place}.`;
     case "move": if (!ev.place && ev.from) return `${N} left ${ev.from}.`; return /\b(arriv\w*|joining|together at|at (?:the )?massey|stands?|returned to|back (?:in|at|inside))\b/i.test(sentence) ? `${N} is at ${ev.place}.` : `${N} headed to ${ev.place}.`;
-    default: { const s = clean(sentence).replace(/\s*(?:yesterday|today|tonight|this morning)\b/gi, "").replace(/[!]+/g, ".").replace(/\s+\./g, ".").trim(); return /[.]$/.test(s) ? s : `${s}.`; }
+    default: { const s = RRs().stripBrackets(clean(sentence)).replace(/\s*(?:yesterday|today|tonight|this morning)\b/gi, "").replace(/[!]+/g, ".").replace(/\s+\./g, ".").trim(); return /[.]$/.test(s) ? s : `${s}.`; }
   }
+}
+
+// 6 Dec (Bernardo 19:27): an OFFICIAL account's post that states a vehicle's STATE or a milestone in plain words (positioned or
+// lifted horizontally, transport / shipping to a site, rolled back, destacked) becomes that vehicle's card lead, near-verbatim.
+// It is a "status" event: never a milestone for the push registry (no push, no alert change), always display "card".
+function RRs() { return require("./road-rules.js"); }
+const GENERIC_SUBJECT = /\b(super heavy(?: booster)?|booster|starship|ship)\b(?!\s*-?\d)/i;
+const loadTies = (file = path.join(__dirname, "..", "road-media.json")) => { // post_id -> Bernardo's recorded pick that names the vehicle
+  const out = {}; try { for (const k of JSON.parse(fs.readFileSync(file, "utf8")).picks || []) if (k && k.post_id && k.vehicle) out[String(k.post_id)] = k; } catch { /* no picks file */ }
+  return out;
+};
+function stateText(id, sentence) {
+  let t = RRs().stripBrackets(clean(sentence)).replace(/[.!\s]+$/, "");
+  const N = nameOf(id), ship = typeOf(id) === "ship";
+  if (!idsIn(t).includes(id)) t = t.replace(ship ? /\b(?:starship|ship)\b(?!\s*-?\d)/i : /\b(?:super heavy(?: booster)?|booster)\b(?!\s*-?\d)/i, N);
+  t = t.replace(/^the\s+/i, "").replace(/(?<!,)\s+(in preparation for|ahead of|prior to)\b/i, ", $1");
+  return t ? `${t[0].toUpperCase()}${t.slice(1)}.` : t;
+}
+// official-state events of one post → [{ id, kind, sentence }] and needs-review items when the vehicle cannot be tied
+function stateEventsIn(p, ties) {
+  const out = [], review = [];
+  for (const s of sentences(p.text)) {
+    const kind = RRs().stateKindOf(s); if (!kind) continue;
+    let ids = idsIn(s);
+    if (!ids.length) {
+      const m = s.match(GENERIC_SUBJECT); if (!m) continue;
+      const tie = (ties || {})[String(p.post_id)], want = /^ship|^starship/i.test(m[1]) ? "ship" : "booster";
+      if (tie && tie.vehicle && typeOf(tie.vehicle) === want) ids = [tie.vehicle];
+      else { review.push({ type: "state_unmapped", vehicle: m[1], post: p.url, source: clean(s).slice(0, 200), rewrite: "", at: p.created_at, reason: `official post states a vehicle state (${kind}) but neither the post nor a recorded photo pick names the vehicle` }); continue; }
+    }
+    if (ids.length === 1) out.push({ id: ids[0], kind, sentence: s });
+  }
+  return { events: out, review };
 }
 /* ingest(reg, posts, ctx) — posts in the x-first card shape { post_id, url, text, created_at, author:{username}, media:[] }.
    ctx: { road, now, backfill, log }. Returns { events: [new events], updated: [events that got a source], pushes: [push decisions], added: [new vehicles], assigned: [...] } */
-function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log = () => {}, maxPushAgeH = 6 } = {}) {
+function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log = () => {}, maxPushAgeH = 6, ties = null } = {}) {
   const res = { events: [], updated: [], pushes: [], added: [], assigned: [], ignored: [] };
   const cur = new Set((road.vehicles || []).map(String));
   const V = reg.vehicles;
@@ -233,6 +266,26 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
     const tier = trustedTier(handle);
     if (tier > 2) continue; // trusted accounts only (sources.js); everything else is never a registry fact
     if (isRecap(p.text)) { res.ignored.push(`${p.post_id}: recap / weekly round-up (not a new event)`); continue; }
+    { // official state posts (positioned horizontally, transport to a site, rolled back, destacked): the post's own caption leads the card
+      const acct = srcAcct(p);
+      if (acct && acct.official) {
+        const st = stateEventsIn(p, ties || (ties = loadTies()));
+        for (const r of st.review) { (res.review = res.review || []).push(r); log(`fleet: official state post ${p.post_id} held for review — ${r.reason}`); }
+        for (const x of st.events) {
+          const v = V[x.id]; if (!v || stateIdx(v.state) >= stateIdx("flight")) continue;
+          const key = `${x.id}|status|${x.kind}|${ukDay(p.created_at)}`;
+          if (v.events.some((e) => e.key === key)) continue;
+          const pick = (ties || {})[String(p.post_id)], img = bestImage(p), text = stateText(x.id, x.sentence);
+          const e = { id: evId(key), key, vehicle: x.id, type: "status", state_kind: x.kind, official_state: true, display: "card", milestone: false, at: p.created_at, date: ukDay(p.created_at), text,
+            url: p.url, src: `@${handle}`, tier, post_id: p.post_id, flight: Number.isInteger(v.flight) ? v.flight : null, image: img, x_post: img ? xCard(p, img) : null, ...(img ? { image_src: p.url } : {}),
+            sources: [{ post_id: p.post_id, url: p.url, src: `@${handle}`, at: p.created_at }], ...(backfill ? { backfill: true } : {}),
+            ...(pick && pick.image && pick.keep_image && pick.vehicle === x.id ? { media_override: { image: pick.image, type: pick.media_type || "photo", post_url: pick.post_url || p.url, post_id: String(p.post_id), author: pick.author || handle, keep_image: true, photo_date: pick.date || ukDay(p.created_at), picked_by: pick.picked_by, note: pick.note } } : {}) };
+          if (img) addCandidate(e, p, img);
+          v.events.push(e); res.events.push(e);
+          log(`fleet: ${x.id} status (${x.kind}) — "${e.text}" (@${handle} ${p.post_id})${backfill ? " [backfill]" : ""}`);
+        }
+      }
+    }
     for (const s of sentences(p.text)) {
       const ids = idsIn(s);
       if (!ids.length) continue;
@@ -292,6 +345,7 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
             url: p.url, src: `@${handle}`, tier, post_id: p.post_id, flight: Number.isInteger(v.flight) ? v.flight : null, image: img, x_post: img ? xCard(p, img) : null, ...(img ? { image_src: p.url } : {}),
             sources: [{ post_id: p.post_id, url: p.url, src: `@${handle}`, at: p.created_at }], ...(backfill ? { backfill: true } : {}) };
           if (img) addCandidate(e, p, img);
+          e.display = RRs().classify(e); // card | notify_only (a location-only move: tag only, nothing about sending changes)
           v.events.push(e); res.events.push(e);
           if (milestone && stateIdx(MILESTONE_STATE[ev.type]) > stateIdx(v.state) && !TERMINAL.has(v.state) && v.state !== "flight") { v.state = MILESTONE_STATE[ev.type]; v.state_at = p.created_at; }
           log(`fleet: ${id} ${ev.type}${ev.place ? ` @ ${ev.place}` : ""} — "${e.text}" (@${handle} ${p.post_id})${backfill ? " [backfill]" : ""}`);
@@ -316,6 +370,8 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
   return res;
 }
 // the card shows ONE picture: the chosen one, credited to its own post (which may be a later source of the same event)
+// tag every registry event once (existing ones too): card | notify_only | history_only. Never edits text; returns the number of tags set.
+function tagRegistry(reg) { let n = 0; for (const v of Object.values((reg && reg.vehicles) || {})) n += RRs().tagDisplay(v.events || []); return n; }
 function xCard(p, img) { const m = (p.media || []).find((x) => (img.type === "photo" ? baseUrl(x.url) === baseUrl(img.url) : x.poster === img.url)); return { url: p.url, author: { username: (p.author || {}).username || "" }, media: m ? [img.type === "photo" ? { ...m, url: img.url } : m] : [] }; }
 // existing pictures → original resolution (re-resolved through the same picture check on the next run)
 function upgradeOrig(reg) {
@@ -446,7 +502,7 @@ async function runCoverage(reg, { token, fetchFn = fetch, road = {}, postCard, n
 /* Registry → Road. ROAD_BOX: which Road box a registry event counts in (Page 2 stage ticks and the rollover move);
    production ("build") events are shown as cards but are not Road progress. DONE: events that complete their box
    step for that vehicle (the app's logDone reads milestone.phase / complete). Pad entries are progress only. */
-const ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad" };
+const ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad" };
 const DONE = new Set(["cryo_done", "engines_installed", "static_fire"]);
 function roadEntry(e, v) {
   const box = ROAD_BOX[e.type]; if (!box) return null;
@@ -491,4 +547,4 @@ function unmappedEvents(reg) {
   }
   return out;
 }
-module.exports = { pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };
+module.exports = { tagRegistry, stateEventsIn, stateText, loadTies, pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };

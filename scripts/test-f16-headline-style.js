@@ -116,15 +116,14 @@ const b23c = byId(cards, "rtf-cryo-B23");
   check(!/then returned|on 23 Oct|overnight roll/.test(headOf(s43c)),
     "S43 cryo headline is not the long narrative (return stays in Earlier)");
   const earlier = earlierOf(s43c);
-  check(earlier.length === 2, "S43 cryo has 2 Earlier rows, no invented beats (got " + earlier.length + ": " + earlier.join(" | ") + ")");
-  check(earlier[0] === S43_AT_MB && earlier[1] === S43_ROLL,
-    "S43 cryo Earlier is newest-first short status: \"" + S43_AT_MB + "\" then \"" + S43_ROLL + "\" (got " + earlier.join(" | ") + ")");
+  check(earlier.length === 0, "S43 cryo has 0 Earlier rows: 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): its two rows (is at Mega Bay 2, rolled out to Massey's) are location moves, kept in the data (got " + earlier.length + ": " + earlier.join(" | ") + ")");
+  check(!earlier.includes(S43_AT_MB) && !earlier.includes(S43_ROLL),
+    "S43 cryo Earlier no longer lists \"" + S43_AT_MB + "\" or \"" + S43_ROLL + "\" (location moves are notify_only)");
   check(!earlier.includes(S43_HEAD), "S43 cryo Earlier does not duplicate the headline");
   check(A.cardDate(s43c.h) === "22–26 Oct", "S43 cryo date line stays 22–26 Oct (got " + A.cardDate(s43c.h) + ")");
   const at0 = (s43c.h.updates[0] && (s43c.h.updates[0].at || s43c.h.updates[0].date)) || "";
   const at1 = (s43c.h.updates[1] && (s43c.h.updates[1].at || s43c.h.updates[1].date)) || "";
-  check(/2026-10-26|26 Oct/.test(at0) && /2026-10-22|22 Oct/.test(at1),
-    "S43 cryo Earlier keeps its dates (26 Oct, 22 Oct) (got " + at0 + " | " + at1 + ")");
+  check(at0 === "" && at1 === "", "S43 cryo has no Earlier rows left, so no dates to keep (got " + at0 + " | " + at1 + ")");
 }
 
 {
@@ -139,7 +138,7 @@ const b23c = byId(cards, "rtf-cryo-B23");
   check(!/\(unconfirmed\)/.test(headOf(b23c)) && /no visible testing/i.test(headOf(b23c)),
     "B23 cryo keeps the second-visit fact, said shortly, with no '(unconfirmed)' bracket");
   const earlier = earlierOf(b23c);
-  check(earlier.length === 5, "B23 cryo has 5 Earlier rows, no invented beats (got " + earlier.length + ": " + earlier.join(" | ") + ")");
+  check(earlier.length === 2, "B23 cryo has 2 Earlier rows, the status milestones only (its 3 location moves are hidden) (got " + earlier.length + ": " + earlier.join(" | ") + ")");
   const long = /then returned|after an overnight|NSF reports|most likely a pass|SpaceX has not stated a result|of about 12 hours|ahead of the trip|Left Massey's for Mega Bay 1\.|the purpose is unconfirmed/;
   check(earlier.every((t) => /^Booster 23 /.test(t) && !long.test(t)),
     "B23 cryo Earlier rows are short \"Booster 23 + status\" lines with no stacked caveats (got " + earlier.join(" | ") + ")");

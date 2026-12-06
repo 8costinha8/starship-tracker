@@ -4354,6 +4354,9 @@ function cardFaceOrFallback(own, list, cid, done) {
 // section (scripts/move-route.js applyToRoad, the same rule module as the move routing; display copy only, road.json and
 // the registry are untouched).
 const padTripsOf = (road) => { const P = (typeof window !== "undefined" && window.RoadMoveRoute) || (typeof globalThis !== "undefined" && globalThis.RoadMoveRoute); return P && P.applyToRoad ? P.applyToRoad(road) : road; };
+// 6 Dec (Bernardo): ONE classification per update (scripts/road-rules.js classify): card rows render; notify_only (location moves
+// "headed to / left / is at X") and history_only (duplicates) stay in the data and never render as card rows or leads.
+function onCardRow(h, vehicleCard) { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null; return !h || !RR || !RR.classify || RR.classify(h, { vehicle: !!vehicleCard }) === "card"; }
 function rtfCards(road) {
   road = padTripsOf(road);
   const cats = Object.fromEntries((road.categories || []).map((c) => [c.id, c]));
@@ -4456,8 +4459,8 @@ function rtfCards(road) {
     for (const h of list) {
       const sev = sameEvOf(h);
       if (h === main) for (const m of sev) { if (m.url) seen.add(m.url); }
-      if (h !== main) add({ ...(sev.length ? { merged: sev } : {}), id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), /* 24 Nov: the post that states the text */ unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(h) : false, src: h.src, review_source: h.review_source, handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
-      for (const u of h.updates || []) { if (u && u.same_event) continue; if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (v === "pad" ? !otherVehOnly(u.text, road) : uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) add({ text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, event_row: u.event_row, ...(u.merged ? { merged: u.merged } : {}) /* test-site trip: same-move posts */, phase: u.phase, unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(u) : false, handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
+      if (h !== main) add({ ...(sev.length ? { merged: sev } : {}), ...(h.display ? { display: h.display } : {}), id: h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: cardIso(h) || h.at, date: h.date, url: h.url || urlOf(h), /* 24 Nov: the post that states the text */ unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(h) : false, src: h.src, review_source: h.review_source, handle: (h.x_post && h.x_post.author && h.x_post.author.username) || (h.media_override && h.media_override.author) || (String(h.src || "").startsWith("@") ? h.src : null) });
+      for (const u of h.updates || []) { if (u && u.same_event) continue; if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; const uv = rtfVeh(u.text, road); if (v === "pad" ? !otherVehOnly(u.text, road) : uv.length ? uv.includes(v) : !otherVehOnly(u.text, road)) add({ ...(u.display ? { display: u.display } : {}), text: u.text, ...(u.card_text ? { card_text: u.card_text } : {}), at: u.at, date: u.date, url: u.url, src: u.src, event_row: u.event_row, ...(u.merged ? { merged: u.merged } : {}) /* test-site trip: same-move posts */, phase: u.phase, unverified: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).unverified(u) : false, handle: u.handle || (String(u.src || "").startsWith("@") ? u.src : null) }); }
     }
     if (cid === "pad") { for (const u of padPins[v] || []) { if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(u, road)) continue; add(u); } rows.sort((a, b) => (Date.parse(b.at || "") || 0) - (Date.parse(a.at || "") || 0)); } // Flight Log pins: drawer rows
     // 5 Dec: a post folded in as the same event (a same_event link on a row, or the headline's) is not shown again as its own
@@ -4506,7 +4509,7 @@ function rtfCards(road) {
         const shownNow = String(main.card_text || main.text || "");
         const pill = RR8.newestPillForCard((road.review && road.review.pills) || [], cardId, road.flight);
         let nextText = null, dateSpan = null, fromPill = false, fromRow = null;
-        if (pill && RR8.pillHeadlineOk(pill, main)) {
+        if (pill && onCardRow({ text: pill.text }) && RR8.pillHeadlineOk(pill, main)) {
           dateSpan = RR8.pillDateSpan(pill);
           // 6 Dec: a "From <date>" date line is never repeated in the text
           const pillText = friendlyUnconfirmed(RR8.noRepeatFromDate ? RR8.noRepeatFromDate(dateSpan || pill.label, String(pill.text || "").trim()) : String(pill.text || "").trim()); // + no "(unconfirmed)" bracket
@@ -4588,6 +4591,17 @@ function rtfCards(road) {
       if (aside.length) { const c2 = RRc.condenseRows(rows); rows.splice(0, rows.length, ...c2.rows); }
       rows.sort(byNew);
     } else if (RRc && RRc.condenseRows) { const cr = RRc.condenseRows(rows); rows.splice(0, rows.length, ...cr.rows); rows.sort(byNew); }
+    // 6 Dec (Bernardo): only `display: card` updates are card rows or leads. Everything above ran on the full set (so a pill, a date
+    // span or a same-move merge behaves exactly as before); a location-only move (notify_only) or a duplicate (history_only) is dropped
+    // here, and when it was the lead the newest card row takes the lead. A card left with nothing but moves has no card.
+    for (let i = rows.length - 1; i >= 0; i--) if (!onCardRow(rows[i], v !== "pad")) rows.splice(i, 1);
+    if (!onCardRow(main, v !== "pad")) {
+      const nx = rows.slice().sort(byNew)[0];
+      if (!nx) { out.push({ empty: true, cat, v, name: vname(v) }); continue; }
+      rows.splice(rows.indexOf(nx), 1);
+      const shown = nx.card_text || nx.text;
+      main = { ...main, text: nx.text, card_text: shown, x_text: shown, log_text: undefined, test_trip: undefined, pad_trip: undefined, at: nx.at, completed_at: undefined, time_known: undefined, publishedAt: undefined, date: nx.date, url: nx.url, src: nx.src, handle: nx.handle, x_post: undefined, media_override: undefined, date_span: undefined, span_start: undefined, span_end: undefined, pill_headline: undefined, beatId: nx.id || main.beatId };
+    }
     const own = headlineOwn(main);
     // 24 Nov: Bernardo's manual pick is the card's picture even when the photo is from another post: photo, credit and
     // View on X stay on that photo's post; the headline post stays on the second credit line (two-link layout). Never a placeholder.
@@ -4619,7 +4633,7 @@ function rtfCards(road) {
         };
         const ht = RR.shortStatusText(h.card_text || h.text, who);
         if (ht) { h.text = ht; h.card_text = ht; }
-        h.updates = (h.updates || []).map(sh);
+        h.updates = (h.updates || []).map(sh).filter((u) => onCardRow({ text: u.card_text || u.text, display: u.display }, v !== "pad")); // 6 Dec: judged again on the words the card shows (a long beat shortens to a plain move)
       }
     }
     out.push({ h, cat: { ...cat, name: `${cat.name} · ${vname(v)}` }, ci: 0, hi: 0, id: h.id, flight: road.flight, done: !!doneOne });
@@ -4925,7 +4939,7 @@ const FLEET_TERMINAL = ["caught", "expended", "retired", "scrapped"];
 // Registry events as Road entries (same mapping as scripts/fleet.js ROAD_BOX / roadEntry): cryo / engines / static fire,
 // and stacked / rollout / move → Pad activity for that vehicle. Production events (build) are not Road progress and
 // any unknown event type stays out of the page (scripts/check-road.js lists it in needs-review as "unmapped").
-const FLEET_ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad" };
+const FLEET_ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad" };
 const FLEET_DONE = ["cryo_done", "engines_installed", "static_fire"];
 function fleetRoad(r, fleet, n) {
   if (!r || !fleet || !Number.isInteger(n) || !Array.isArray(r.categories)) return r;
@@ -4940,7 +4954,7 @@ function fleetRoad(r, fleet, n) {
     const rr = route[e.id]; if (rr && rr.dupOf) continue;
     const box = e.type === "move" && rr && rr.box ? rr.box : FLEET_ROAD_BOX[e.type]; if (!box || !e.id || !e.text || seen.has(e.url)) continue;
     const done = FLEET_DONE.includes(e.type);
-    (add[box] = add[box] || []).push({ id: e.id, date: e.date, at: e.at, text: e.text, x_text: e.text, src: e.src, url: e.url, trust: "trusted", ...(Array.isArray(e.sources) && e.sources.length ? { sources: e.sources } : {}), /* same-event posts: merged rows in a test-site trip */ flight: n, hardware: v.id, kind: "fleet", no_push: true,
+    (add[box] = add[box] || []).push({ id: e.id, date: e.date, at: e.at, text: e.text, x_text: e.text, src: e.src, url: e.url, trust: "trusted", ...(Array.isArray(e.sources) && e.sources.length ? { sources: e.sources } : {}), /* same-event posts: merged rows in a test-site trip */ flight: n, hardware: v.id, kind: "fleet", no_push: true, ...(e.official_state ? { official_state: true, state_kind: e.state_kind } : {}), ...(e.display ? { display: e.display } : {}),
       ...(e.x_post && (e.x_post.media || []).length && (!(globalThis.RoadRules || null) || (globalThis.RoadRules || null).photoFits(e, v.events, e.x_post.url)) ? { x_post: e.x_post, photo_date: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).photoIso(e.x_post.url) : null } : {}), /* the picture keeps its own post (credit + link); 24 Nov #2: only a post within 36 h of the event and before the next milestone, dated by its own post */
       ...(e.photo_gate ? { photo_gate: e.photo_gate } : {}),
       ...(e.media_override && e.media_override.image && e.media_override.keep_image && /\bBernardo\b/.test(String(e.media_override.picked_by || "") + " " + String(e.media_override.note || "")) ? { media_override: e.media_override } : {}), /* 24 Nov v6: Bernardo's recorded pick on a registry event (road-media.json) is that card's picture */

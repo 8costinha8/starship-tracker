@@ -63,7 +63,10 @@ const checks = appFns(["upcomingFlight", "rtfRows", "roadForFlight", "fleetRoad"
   // 28 Oct Megabay 2 return (f16-s43-2115315741709001123) stays on that card (merged into the return row), never on Cryo
   const s43pad = f16.find((p) => p.cat.id === "pad" && /Ship 43/.test(p.cat.name));
   const onCard = (id) => s43pad && [s43pad.h, ...(s43pad.h.updates || [])].some((u) => (u.url || "").includes(id) || (u.merged || []).some((m) => (m.url || "").includes(id)));
-  o(s43pad && /lifted on the chopsticks at Pad 2/.test(s43pad.h.text) && onCard("2115315741709001123") && !f16.some((p) => p.cat.id === "cryo" && JSON.stringify(p.h).includes("2115315741709001123")), "f16-s43-2115315741709001123 stays on the F16 Pad card (one pad trip, led by the chopstick lift), not on Cryo");
+  // 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): that 28 Oct return is a location move, so it is
+  // notify_only: still in road.json (data kept), no longer a row on the Pad card, and still never on Cryo.
+  const inData = road0.categories.some((c) => (c.history || []).some((h) => JSON.stringify(h).includes("2115315741709001123")));
+  o(s43pad && /lifted on the chopsticks at Pad 2/.test(s43pad.h.text) && !onCard("2115315741709001123") && inData && !f16.some((p) => p.cat.id === "cryo" && JSON.stringify(p.h).includes("2115315741709001123")), "f16-s43-2115315741709001123 (28 Oct return, a location move) is kept in the data, hidden from the F16 Pad card (led by the chopstick lift), and not on Cryo");
   // #5 one mapping: Pad progress in data is In progress on the hero, not "Not yet"
   const m = A.decorateFlogItem({ id: "pad", status: "progress" }, { status: "none", statusText: "Not yet", cards: [] }, clone(road0));
   o(m.status === "progress" && m.flog.statusText === "In progress", `#5 hero Pad: data 'progress' + Flight Log 'none' → In progress (got ${m.status} / ${m.flog && m.flog.statusText})`);

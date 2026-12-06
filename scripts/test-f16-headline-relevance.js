@@ -70,9 +70,9 @@ check(headOf(s43c) !== S43_MOVE && !/overnight roll from Massey's/.test(headOf(s
 check(dateOf(s43c) === "22–26 Oct", "S43 cryo date line is the pill span 22–26 Oct (got " + dateOf(s43c) + ")");
 check(!earlierOf(s43c).some((t) => t === S43_PILL) && !earlierOf(s43c).some((t) => /Cryo proof testing completed at Massey's/.test(t)),
   "S43 cryo: the pill claim (and the 23 Oct \"Cryo proof testing completed…\" beat) does not also appear in Earlier updates");
-check(earlierOf(s43c).some((t) => t === S43_MOVE),
-  "S43 cryo: the demoted return is the short Earlier row \"Ship 43 is at Mega Bay 2.\"");
-check(earlierOf(s43c).length === 2, "S43 cryo has 2 Earlier rows (got " + earlierOf(s43c).length + ": " + earlierOf(s43c).map((t) => t.slice(0, 40)).join(" | ") + ")");
+check(!earlierOf(s43c).some((t) => t === S43_MOVE),
+  "S43 cryo: 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): the demoted return \"Ship 43 is at Mega Bay 2.\" is notify_only: kept in the data, no longer an Earlier row");
+check(earlierOf(s43c).length === 0, "S43 cryo has 0 Earlier rows, its only rows were location moves (got " + earlierOf(s43c).length + ": " + earlierOf(s43c).map((t) => t.slice(0, 40)).join(" | ") + ")");
 check(!cards.some((c) => headOf(c) === BOX_LINE) && !/Both vehicles done/.test(cards.map(headOf).join("\n")),
   "Page 2 never uses the category box line \"Both vehicles done.\"");
 
@@ -128,8 +128,8 @@ const baseCards = cardsOf(fix, 16); // original committed pills/headlines (befor
 const bPadS = byId(baseCards, "rtf-pad-S43"), bStat = byId(baseCards, "rtf-static-B23"), bPadP = byId(baseCards, "rtf-pad-pad");
 check(headOf(padS) === "Ship 43 lifted on the chopsticks at Pad 2.",
   "Pad · Ship 43 keeps the current headline (pill is single-source / PENDING Bernardo) (got " + headOf(padS) + ")");
-check(dateOf(padS) === dateOf(bPadS) && earlierOf(padS).length === 7,
-  "Pad · Ship 43 date and 7 Earlier rows stay unchanged (date " + dateOf(padS) + ", rows " + earlierOf(padS).length + ")");
+check(dateOf(padS) === dateOf(bPadS) && earlierOf(padS).length === 3,
+  "Pad · Ship 43 date unchanged and 3 Earlier rows (the 4 location moves are hidden) (date " + dateOf(padS) + ", rows " + earlierOf(padS).length + ")");
 check(headOf(stat) === headOf(bStat) && dateOf(stat) === dateOf(bStat),
   "Static · B23 wording and date stay unchanged (got " + dateOf(stat) + " | " + headOf(stat) + ")");
 check(headOf(padP) === "Pad 2 work has resumed." && dateOf(padP) === dateOf(bPadP),

@@ -37,6 +37,7 @@ const WANT = ["rtfCards", "fleetRoad", "roadForFlight", "rtfRows"], EXTRA = [];
 let A = load(WANT);
 // names referenced lazily inside the functions surface only when called: load them and call again
 const app = new Proxy({}, { get: (_, k) => (...args) => { for (let i = 0; i < 200; i++) { try { return A[k](...args); } catch (e) { const m = e instanceof ReferenceError && String(e.message).match(/^(\w+) is not defined/); if (!m || EXTRA.includes(m[1])) throw e; EXTRA.push(m[1]); A = load([...WANT, ...EXTRA]); } } } });
+const RRd = require(path.join(SC, "road-rules.js"));
 const road = JSON.parse(fs.readFileSync(path.join(FX, "road.json"), "utf8"));
 let fleet = null; try { fleet = JSON.parse(fs.readFileSync(path.join(FX, "vehicles.json"), "utf8")); } catch {}
 let fails = 0, n = 0; const check = (ok, m) => { n++; if (!ok) { console.log("❌ " + m); fails++; } };
@@ -57,7 +58,9 @@ for (const fl of flights) {
       const lead = vc.find((c) => sid(c.h.url) === id && !c.h.test_trip);
       check(!lead, `no standalone move card: ${what} leads ${lead && lead.h.id}`);
       const onCard = vc.some((c) => (c.h.updates || []).some((u) => sid(u.url) === id || (u.merged || []).some((x) => sid(x.url) === id)) || sid(c.h.url) === id || (c.h.covered || []).some((x) => sid(x.url) === id)); // 29 Nov Option A: a raw post behind a review-beat card is kept on that card's `covered` list (link + text), not as a duplicate row
-      check(onCard, `the move stays on its test's card: ${what}`);
+      // 6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): a trip move that is a plain location move is kept in the data
+      // (notify_only) and hidden; any other trip member must still be on its test's card
+      check(RRd.isLocationOnly(m.post.text, true) ? !lead : onCard, `the move stays on its test's card, or is a location-only move hidden by design: ${what}`);
     }
     const tc = vc.find((c) => c.h.test_trip && c.h.test_trip.start === new Date(t.start).toISOString());
     if (tc) { const st = (tc.h.updates || []).slice().sort((a, b) => Date.parse(a.at) - Date.parse(b.at)).map((u) => P.stepOf(u)).filter((x) => x != null && x !== 3);
@@ -76,7 +79,9 @@ if (fleet && fleet.vehicles && fleet.vehicles.B24) {
   check(b.length === 1 && !!cryo, `Booster 24 has ONE card, its cryo card (got ${b.map((c) => c.h.id).join(", ")})`);
   const all = cryo ? [cryo.h, ...(cryo.h.updates || [])].flatMap((u) => [sid(u.url), ...(u.merged || []).map((x) => sid(x.url)), ...((u.sources || []).map((x) => sid(x.url)))]) : [];
   for (const id of ["2123658897949159619", "2123774597967540724", "2124637434797346916", "2124765411627643131", "2125104765050974276", "2125115713677594697", "2125117229482279118", "2125222150252675155"])
-    check(all.includes(id), `B24 cryo card covers post ${id}`);
+    { const pool = [...(fleet.vehicles.B24.events || []), ...raw.categories.flatMap((c) => (c.history || []).flatMap((h) => [h, ...(h.updates || [])])), ...(road.feed_items || []).map((f) => ({ ...f, text: f.body }))];
+      const ev = pool.find((e) => sid(e.url) === id || (e.sources || []).some((x) => sid(x.url) === id) || (e.merged || []).some((x) => sid(x.url) === id));
+      check(all.includes(id) || (ev && RRd.classify(ev, { vehicle: true }) === "notify_only"), `B24 cryo card covers post ${id}, or it is a location move kept in the data (hidden by design)`); }
   check(!cards.some((c) => c.h.id !== "rtf-cryo-B24" && sid(c.h.url) === "2125114870563762434"), "fv-768cebc29b (B24 left Massey's) is not its own card");
 }
 console.log(`${n - fails}/${n} checks passed (${flights.length} flights, ${trips} trips, ${moves} trip moves, ${cardsN} cards)`);

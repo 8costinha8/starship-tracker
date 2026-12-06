@@ -1524,6 +1524,7 @@ async function run(opts = {}) {
       for (const c of fleetMod.seed(fleetReg, { road, appJsText, now: clock() })) log(`fleet seed: ${c}`);
       if (xf && (xf.posts || []).length) {
         const fr = fleetMod.ingest(fleetReg, xf.posts, { road, now: clock(), log });
+        { const tg = fleetMod.tagRegistry(fleetReg); if (tg) log(`fleet: ${tg} update(s) classified (card / notify_only / history_only; tags only)`); }
         fleetPushes = fr.pushes.filter((d) => d.push).map((d) => d.n);
         for (const d of fr.pushes.filter((x) => !x.push)) log(`fleet: no push ${d.key} — ${d.reason}`);
         let fleetCands = [], fleetPicks = [];
@@ -1532,7 +1533,7 @@ async function run(opts = {}) {
           const nr = path.join(path.dirname(fleetPath), "needs-review.json");
           if (save && fleetCands.length) { const n = require("./photo-candidates.js").writeCandidates(nr, fleetCands, clock()); if (n) { fleetNRDirty = true; log(`fleet: ${n} photo candidate(s) queued for review`); } }
           if (save && fleetPicks.length) { const n = require("./photo-candidates.js").writePicks(nr, fleetPicks, clock()); if (n) { fleetNRDirty = true; log(`fleet: ${n} photo pick(s) asked for (picture removed, no swap)`); } } // 6 Dec
-          if (save && (fr.review || []).length) { const n = require("./self-check.js").writeReview(fr.review.map((r) => ({ type: r.type, item: `${r.vehicle} ${r.post}`, values: [r.rewrite], sources: [r.post], reason: `rewrite flips the source's direction ("${r.source}")`, msg: `move_direction ${r.vehicle}: "${r.rewrite}" vs source "${r.source}"` })), nr, clock()); if (n) fleetNRDirty = true; }
+          if (save && (fr.review || []).length) { const n = require("./self-check.js").writeReview(fr.review.map((r) => ({ type: r.type, item: `${r.vehicle} ${r.post}`, values: [r.rewrite], sources: [r.post], reason: r.reason || `rewrite flips the source's direction ("${r.source}")`, msg: r.reason ? `${r.type} ${r.vehicle}: ${r.reason}` : `move_direction ${r.vehicle}: "${r.rewrite}" vs source "${r.source}"` })), nr, clock()); if (n) fleetNRDirty = true; }
         } catch (e) { log(`fleet review queue skipped: ${e.message}`); }
         const cur = new Set((road.vehicles || []).map(String)), owned = new Set();
         for (const e of [...fr.events, ...fr.updated]) if (e && e.vehicle && !cur.has(e.vehicle)) for (const s0 of e.sources || []) owned.add(`x:${s0.post_id}`);

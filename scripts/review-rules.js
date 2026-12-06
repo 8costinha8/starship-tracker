@@ -1538,6 +1538,7 @@
     } catch (e) { /* preview flag is best-effort; tests still assert needs_fill on the override */ }
   }
 
+  const noBrackets = (t) => (typeof t === "string" && typeof require === "function" ? require("./road-rules.js").stripBrackets(t) : t);
   function applyToRoad(road, opts = {}) {
     const log = opts.log || (() => {});
     const livePhotos = indexLivePhotos(road);
@@ -1696,10 +1697,11 @@
     road.review = {
       generated: true,
       base: "live-production-road+extra-sources",
-      pills: pills.map((p) => ({ ...p, links: 1 })),
+      // 6 Dec (Bernardo): no brackets in any caption or card text, so the pipeline never writes one into a pill or beat
+      pills: pills.map((p) => ({ ...p, ...(typeof p.text === "string" ? { text: noBrackets(p.text) } : {}), links: 1 })),
       beats: beats.map((b) => ({
         id: b.id, box: b.box, vehicle: b.vehicle, vehicleId: b.vehicleId, flight: b.flight,
-        date: b.date, at: b.at, time_known: b.time_known, text: b.text, url: b.url, source: b.source, kindEvent: b.kindEvent,
+        date: b.date, at: b.at, time_known: b.time_known, text: noBrackets(b.text), url: b.url, source: b.source, kindEvent: b.kindEvent,
         media_override: b.media_override, x_post: b.x_post, image: b.image, image_src: b.image_src, keep_image: b.keep_image, photo: b.photo
       }))
     };

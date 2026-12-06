@@ -1,0 +1,16 @@
+{
+ "_about": "frozen: the SpaceX 5 Dec 15:58 UTC post from data/review-sources.json at 66f7d22",
+ "sources": [
+  {
+   "id": "2129243969599254697",
+   "kind": "x_post",
+   "handle_or_outlet": "SpaceX",
+   "url": "https://x.com/SpaceX/status/2129243969599254697",
+   "published_utc": "2026-12-05T15:58:16.000Z",
+   "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
+   "tier": "2",
+   "retrieved_at": "2026-12-05T16:01:09.344Z",
+   "flight": 16
+  }
+ ]
+}

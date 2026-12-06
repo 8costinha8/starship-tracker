@@ -436,6 +436,7 @@
     let t = original;
     if (!t) return t;
     for (const [re, to] of PLAIN_SUBS) t = t.replace(re, to);
+    t = stripBrackets(t); // 6 Dec (Bernardo): no brackets in any card text
     t = t.replace(/\s{2,}/g, " ").trim();
     t = t ? t[0].toUpperCase() + t.slice(1) : t;
     // Doubled trailing "!!" is tidied when it is our wording (we rewrote the line, or we introduced the bangs).
@@ -469,8 +470,66 @@
     return plainWords(t);
   }
 
+
+  // ── 6 Dec (Bernardo, 19:27–19:31 UK): ONE classification per update, stored as `display` ─────────────────────────────
+  //   card         a status milestone: easy-to-read progress that stays on its category card
+  //                (cryo start/done, static fire, rollout to the launch site, stacked/destacked, positioned horizontally,
+  //                transport or shipping, Raptors installed, lifts, catches, FAA / launch date …)
+  //   notify_only  a location-only move ("headed to X", "left X", "is at X", "rolled to a site"): kept in the data and as a
+  //                notification, never a card row. TAG ONLY: nothing about what is sent changes (push-policy / push-gate untouched)
+  //   history_only a duplicate of a card row (same vehicle + same claim): kept in the data, never a second row
+  // Display only; stored text is never edited here. Brackets never reach a card (stripBrackets).
+  const VEH_RE = /\b(?:(?:super heavy\s+)?booster|ship|starship|[BS])\s?-?\d{1,3}\b/i;
+  const MOTION_RE = /\b(?:head(?:ed|ing)|left|leaves?|leaving|(?:is|are|was|were) (?:now )?(?:at|in|inside|outside)|moved?|moving|enter(?:ed|ing|s)|together (?:at|in)|arriv(?:ed|es|ing)|return(?:ed|s|ing)|roll(?:ed|ing|s)?|went|goes|back (?:at|in|to|inside)|towed|relocated|transferred|taken (?:to|back)|spotted (?:at|in|outside))\b/i;
+  const MILESTONE_RE = /\b(?:cryo\w*|proof tests?|static[- ]?fir\w*|raptors?|engines? (?:installed|fitted)|(?:de|un)?stack\w*|horizontal\w*|transport\w*|shipp\w*|rolled out to (?:the )?(?:launch|pad|lc)|rolled back|launch (?:site|mount)|lifted|lifts?|caught|catch|chopsticks?|fired|ignit\w*|complet\w*|began|started|licen[cs]e|approved|net\b|tested|testing|passed|failed|splash\w*|stacked)\b/i;
+  const stripPurpose = (t) => String(t || "").replace(/\s+(?:for|ahead of|before|in preparation for|prior to|to (?:prepare|begin|start|undergo|conduct))\b[^.]*\.?\s*$/i, "");
+  function isLocationOnly(text, inVehicleCard) { // inVehicleCard: the row sits on a vehicle's own card, so it need not repeat the vehicle's name
+    const t0 = String(text || "").trim();
+    if (!t0 || (!inVehicleCard && !VEH_RE.test(t0.slice(0, 40)))) return false;      // starts with a vehicle (pad work and posts about no vehicle are never "location only")
+    const t = stripPurpose(t0);
+    if (!MOTION_RE.test(t)) return false;
+    if (/\brolled out to (?:the )?(?:launch|pad|lc)/i.test(t)) return false;
+    return !MILESTONE_RE.test(t.replace(/\b(?:massey'?s?(?: exit)?|mega ?bay|pad ?\d|production|build site|cryo (?:station|stand)|launch (?:site|pad|mount))\b/gi, "X"));
+  }
+  // positioned horizontally / transport / rollback / destack: a vehicle STATE or milestone the official account words in plain text
+  const STATE_KINDS = [
+    ["horizontal", /\b(?:position(?:ed)?|laid|lay(?:ing)?|lifted|placed|rotated|tilted|moved|taken|put)\b[^.]{0,40}\bhorizontal\w*|\bhorizontal(?:ly)?\b/i],
+    ["transport", /\b(?:transport|shipp(?:ed|ing)|ship(?:ped)?)\b[^.]{0,40}\b(?:to )?(?:florida|ksc|kennedy|lc-?39a|the cape|cape canaveral)\b|\btransport(?:ed|ing)? (?:to|from)\b/i],
+    ["rollback", /\broll(?:ed|ing)? back\b/i],
+    ["destack", /\b(?:de|un)stack\w*/i],
+  ];
+  const stateKindOf = (t) => { const s = String(t || ""); for (const [k, re] of STATE_KINDS) if (re.test(s)) return k; return null; };
+  function stripBrackets(text) {
+    let t = String(text == null ? "" : text);
+    if (!/[()\[\]]/.test(t)) return t;
+    for (let i = 0; i < 4 && /[(\[][^()\[\]]*[)\]]/.test(t); i++) t = t.replace(/\s*[(\[][^()\[\]]*[)\]]/g, "");
+    t = t.replace(/[()\[\]]/g, "").replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])/g, "$1").trim();
+    return t;
+  }
+  const stripLeadId = (u) => String((u && (u.vehicle || u.hardware || u.vehicleId)) || "");
+  // classify one update: an explicit stored `display` wins; official state posts (official_state) are always cards
+  function classify(u, opts) {
+    if (u && typeof u === "object" && ["card", "notify_only", "history_only"].includes(u.display)) return u.display;
+    if (u && typeof u === "object" && u.official_state) return "card";
+    const t = typeof u === "string" ? u : textOf(u);
+    return isLocationOnly(t, opts && opts.vehicle) ? "notify_only" : "card";
+  }
+  // tag a list of one vehicle's updates (registry events or Road entries): classify each, then mark later same-claim card
+  // rows as history_only (the earliest report stays). Returns the number of tags changed. Never edits text.
+  function tagDisplay(list) {
+    let n = 0; const seen = new Map();
+    const arr = (list || []).filter((u) => u && typeof u === "object").slice().sort((a, b) => (Date.parse(a.at || "") || 0) - (Date.parse(b.at || "") || 0));
+    for (const u of arr) {
+      let d = classify({ ...u, display: undefined });
+      if (d === "card") { const k = `${stripLeadId(u)}|${normText(stripBrackets(textOf(u)))}`; if (normText(textOf(u)) && seen.has(k)) d = "history_only"; else seen.set(k, true); }
+      if (u.display !== d) { u.display = d; n++; }
+    }
+    return n;
+  }
+  const onCard = (u, opts) => classify(u, opts) === "card";
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

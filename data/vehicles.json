@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T21:45:42.305Z",
+  "updated": "2026-12-06T19:40:00.000Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -591,7 +591,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-a58afc7d9c",
@@ -784,7 +785,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "card"
         },
         {
           "id": "fv-ed3d0610d0",
@@ -850,7 +852,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-05T00:12:41.000Z"
@@ -890,7 +893,8 @@
               "at": "2026-11-17T03:23:38.000Z"
             }
           ],
-          "backfill": true
+          "backfill": true,
+          "display": "card"
         },
         {
           "id": "fv-eaaad20a32",
@@ -950,7 +954,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "notify_only"
         }
       ]
     },
@@ -1088,7 +1093,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "notify_only"
         },
         {
           "id": "fv-d82c1de2a5",
@@ -1188,7 +1194,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "notify_only"
         },
         {
           "id": "fv-0ce4b1fb08",
@@ -1325,7 +1332,8 @@
               "livestream ticker band (red bottom band 0.72)"
             ],
             "checked": "2026-11-24"
-          }
+          },
+          "display": "card"
         },
         {
           "id": "fv-d82809339b",
@@ -1446,7 +1454,8 @@
             "photo_date": "21 Nov",
             "picked_by": "Bernardo",
             "note": "Manual (Bernardo, 24 Nov 16:27 UK via Tusk, option 2): Ship 44 at Massey's on the day it completed cryo testing, NSF Starbase Live still posted by @Blobifie (21 Nov 10:00 UK, photo HXo_uhaawAE-GOI); Grok fill (outpaint, no bars) approved by Bernardo 24 Nov 17:44 UK; recorded in road-media.json."
-          }
+          },
+          "display": "card"
         },
         {
           "id": "fv-70e2d4a17b",
@@ -1517,7 +1526,8 @@
               ]
             }
           ],
-          "image_src": "https://x.com/RGVaerialphotos/status/2125263549853483483"
+          "image_src": "https://x.com/RGVaerialphotos/status/2125263549853483483",
+          "display": "notify_only"
         },
         {
           "id": "fv-9f41e9129c",
@@ -1583,7 +1593,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-11-20T21:40:57.000Z"
@@ -1708,7 +1719,8 @@
             }
           ],
           "image_src": "https://x.com/RGVaerialphotos/status/2123663091074584938",
-          "image_checked": true
+          "image_checked": true,
+          "display": "notify_only"
         },
         {
           "id": "fv-58425c64c0",
@@ -1751,7 +1763,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "notify_only"
         },
         {
           "id": "fv-9a5287fc82",
@@ -1833,7 +1846,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "card"
         },
         {
           "id": "fv-3fd642c695",
@@ -1925,7 +1939,8 @@
               ]
             }
           ],
-          "image_checked": true
+          "image_checked": true,
+          "display": "card"
         },
         {
           "id": "fv-768cebc29b",
@@ -2050,7 +2065,8 @@
           "corrected": {
             "at": "2026-11-24",
             "why": "RGV 05:50 'left the cryo station and moved to the Massey's exit' had been rewritten as a separate 'Booster 24 headed to Massey's' (direction flip); that event is removed and the RGV post kept as a source of this same move. Picture: the Blobifie NSF grab stays gated off (photo_gate); candidates in needs-review, no swap."
-          }
+          },
+          "display": "notify_only"
         },
         {
           "id": "fv-a312197789",
@@ -2116,7 +2132,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-03ef1c0db1",
@@ -2178,7 +2195,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-8d00801834",
@@ -2244,7 +2262,8 @@
           "push": {
             "title": "🚚 Booster 24 · rolled out",
             "at": "2026-12-04T04:33:28.000Z"
-          }
+          },
+          "display": "card"
         },
         {
           "id": "fv-cd8a234e59",
@@ -2336,7 +2355,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-764b4beb63",
@@ -2402,7 +2422,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-2813ebe1d8",
@@ -2463,7 +2484,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         },
         {
           "id": "fv-52dc536405",
@@ -2509,6 +2531,47 @@
             }
           ],
           "image_checked": true,
+          "media_override": {
+            "image": "images/b24-gigabay-spacex.jpg",
+            "type": "photo",
+            "post_url": "https://x.com/SpaceX/status/2129243969599254697",
+            "post_id": "2129243969599254697",
+            "author": "SpaceX",
+            "keep_image": true,
+            "photo_date": "5 Dec",
+            "picked_by": "Bernardo",
+            "note": "Manual (Bernardo, 6 Dec 18:35 UK, 'for the booster you can use the first photo of the SpaceX post'): the FIRST photo of SpaceX's 5 Dec 15:58 UTC post 'Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida' (media order from the X API: 3_2129243867224420353 = HYyYBBoXMAE55x9). The post does not name the booster; B24 per trackers and our own data. Credit: SpaceX."
+          },
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-7aaea4a524",
+          "key": "B24|status|horizontal|5 Dec",
+          "vehicle": "B24",
+          "type": "status",
+          "state_kind": "horizontal",
+          "official_state": true,
+          "display": "card",
+          "milestone": false,
+          "at": "2026-12-05T15:58:16.000Z",
+          "date": "5 Dec",
+          "text": "Booster 24 positioned horizontally in the Starbase Gigabay, in preparation for its transport to Florida.",
+          "url": "https://x.com/SpaceX/status/2129243969599254697",
+          "src": "@SpaceX",
+          "tier": 1,
+          "post_id": "2129243969599254697",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2129243969599254697",
+              "url": "https://x.com/SpaceX/status/2129243969599254697",
+              "src": "@SpaceX",
+              "at": "2026-12-05T15:58:16.000Z"
+            }
+          ],
+          "backfill": true,
           "media_override": {
             "image": "images/b24-gigabay-spacex.jpg",
             "type": "photo",
@@ -2598,7 +2661,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "display": "notify_only"
         }
       ]
     }
