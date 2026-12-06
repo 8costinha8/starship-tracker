@@ -56,6 +56,7 @@ function staleCheck(n, history, { vehicles = [], flight = undefined } = {}) {
   if (sf) cls.date = sf.day;
   const earlier = (history || []).filter((r) => r && r.verdict === "sent" && !r.retracted).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles }) }))
     .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); if (!(v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at) < ms(n.at || n.sent_at) + 3600000)) return false;
+      if (sf && sf.bareFull) return false; // R5 (Scripto 18:06 UK): a bare full duration is that event day's multi firing — never stale against a previous day's firing
       if (!sf || sf.variants.includes("any")) return true; const row = pp.sfRow(r, vehicles); return !!row && sf.variants.every((x) => pp.sfCovers(row, x)); });
   if (earlier && !NEW_TEST.test(n.body || "")) return { stale: true, reason: `already pushed ${earlier.c.key.split("|")[2]} (${cls.vehicle} ${cls.type})${recap ? " — recap" : ""}`, cls, media_only: !!n.has_media && !recap };
   if (recap) return { stale: true, reason: "recap of a known milestone", cls };

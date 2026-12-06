@@ -43,7 +43,43 @@ const SF_DONE = /\b(conduct\w*|complet\w*|perform\w*|fired|fires|lit up|lights u
    variant, so the recap of the same firing is stale and a DIFFERENT firing on a later day is not. */
 const SF_SINGLE = /\b(?:single|one|1)(?:[- ]engine\b|-(?=\s+and\b))|\b(?:a single|one|1) raptor\b|\bsingle[- ]raptor\b/i;
 const SF_MULTI = /\b(?:two|three|six|2|3|6|multi)[- ]engines?\b|\b(?:all )?(?:two|three|six|2|3|6) raptors\b|\ball (?:six|6|three|3) (?:engines|raptors)\b/i;
-const SF_BOOSTER = /\b(?:33|thirty[- ]three)[- ]engines?\b|\ball 33\b|\b33 raptors\b|\bspin[- ]?prime\b/i;
+const SF_BOOSTER = /\b(?:33|thirty[- ]three)[- ]engines?\b|\ball 33\b|\b33 raptors\b/i; // spin prime is its own event type (spin_prime), never a static-fire variant
+/* Follow-up (Scripto rulings, 6 Dec 18:03 UK), LOCAL CANDIDATE:
+   R1 firing language without the words "static fire" ("fired all six Raptors", "fired 1 Raptor", "six-engine firing", "lit its engines")
+      is a static fire, never "other" — unless the text is about a launch / flight / landing / in-flight burn (SF_FLIGHT_CTX) or hedged.
+   R2 a past-tense mention ("Yesterday's six-engine static fire of Ship 43 … was another step toward Flight 16") is a known firing,
+      so it dedupes / goes stale against that firing instead of slipping out as a minor update.
+   R3 the vehicle is the SUBJECT of the firing verb ("After Ship 42's static fires…, Ship 43 completed…" → S43).
+   R4 spin prime is its own milestone type: vehicle|spin_prime|EVENT day, alerts once, never static_fire, never "other".
+   R5 full duration with no engine count = a multi-engine firing (ships): it never folds into single. */
+const SF_FIRE_LANG = /\b(?:fired|lit|ignited|test[- ]fired|hot[- ]?fired)\s+(?:up\s+)?(?:all\s+)?(?:(?:its|her|the|both)\s+)?(?:\d{1,2}\s+|one\s+|a single\s+|single\s+|two\s+|three\s+|six\s+|thirty[- ]three\s+)?(?:sea[- ]level\s+|vacuum\s+)?(?:raptors?|engines?|rvacs?)\b|\b(?:single|one|1|two|three|six|2|3|6|33|multi)[- ]engine (?:firing|test[- ]fire|hot[- ]?fire)\b|\bhot[- ]?fire(?:d)?\b/i;
+const SF_FLIGHT_CTX = /\b(?:launch\w*|lift(?:s|ed)?[- ]?off|liftoff|in[- ]flight|during (?:the |its )?flight|in space|orbit\w*|re-?entry|deorbit|boost-?back|landing|landed|lands|splash\w*|catch\w*|caught|ascent|flip|relight|relit|burn\w*)\b/i;
+const SF_FIRE_HEDGE = /\b(?:will|plans?|planned|set to|scheduled|expected|could|may|might|potential\w*|preparing|ready to|aims? to|going to|attempt\w*|scrub\w*|abort\w*|stood down|stand down|tomorrow)\b|\bahead of (?:its |a |the )?(?:potential )?(?:static|fir|test)/i;
+// R2: "Yesterday's / today's / last night's … static fire" or "the static fire was a success" = it happened
+const SF_PAST = /\b(?:yesterday's|today's|tonight's|last night's|this (?:morning|afternoon|evening)'s|(?:mon|tues|wednes|thurs|fri|satur|sun)day's)\b(?=[^.]*\bstatic[- ]?fir)|\bstatic[- ]?fire (?:was|is) (?:a success|successful|done)\b/i;
+const SF_PAST_HEDGE = /\b(?:scrub\w*|abort\w*|attempt\w*|delay\w*|stood down|stand down|called off|postponed|upcoming|planned|tomorrow)\b/i;
+const SP_RE = /\bspin[- ]?prim(?:e|ed|ing)\b/i;
+const SP_HEDGE = /\b(?:ahead of|for|before|potential|planned|expected|could|may|might|preparing|ready for|road closed?|closure)\s+(?:a |an |its |the )?(?:potential |possible )?spin[- ]?prime|\bspin[- ]?prime (?:is |was )?(?:planned|expected|scheduled|possible|tomorrow|tonight)\b|\b(?:after|following|since)\s+(?:its |the |a |yesterday's )?spin[- ]?prime\b/i;
+const isSpinPrime = (t) => SP_RE.test(t) && (SF_DONE.test(t) || /\bspin[- ]?primed\b/i.test(t)) && !SP_HEDGE.test(t);
+const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !SF_FIRE_HEDGE.test(t) && !SF_HEDGE.test(t);
+const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t);
+// R3: the vehicle that fired = the last vehicle named before the firing verb, in the same sentence; null if none (caller keeps vehicleOf)
+function firingSubject(text, vehicles = []) {
+  const t = String(text || "");
+  const VERB = /\b(?:conduct\w*|complet\w*|perform\w*|fired|lit|ignited|test[- ]fired|hot[- ]?fired|carried out)\b/gi;
+  const NOUN = /\b(?:static[- ]?fir\w*|spin[- ]?prim\w*|raptors?|engines?|rvacs?|hot[- ]?fire)\b/i;
+  const VEH = /\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3})|Starship\s+(\d{2,3}))(?!\.\d)\b/gi;
+  const tracked = (vehicles || []).map(String);
+  const mentions = [...t.matchAll(VEH)].map((m) => ({ i: m.index, end: m.index + m[0].length, v: m[1] ? `B${m[1]}` : m[2] ? `S${m[2]}` : tracked.includes(`S${m[3]}`) ? `S${m[3]}` : null })).filter((x) => x.v);
+  for (const m of t.matchAll(VERB)) {
+    const after = t.slice(m.index, m.index + 80).split(/[.;]/)[0];
+    if (!NOUN.test(after)) continue; // not the firing verb
+    const sentStart = Math.max(t.lastIndexOf(".", m.index - 1), t.lastIndexOf(";", m.index - 1)) + 1;
+    const before = mentions.filter((x) => x.end <= m.index && x.i >= sentStart);
+    if (before.length) return before[before.length - 1].v;
+  }
+  return null;
+}
 const SF_FULL = /\bfull[- ]duration\b/i;
 const SF_YESTERDAY = /\b(?:yesterday|last night)\b/i;
 // = push-guards.js G2 "source post is > 6 h old" (push-guards.js:71). Same value, used ONLY to stop the new per-variant split from
@@ -209,6 +245,9 @@ function classify(n, ctx0 = {}) {
     if (fr) { const date = ukDay(n.at || n.sent_at); return { vehicle: `F${fr[1]}`, type: "flight_result", milestone: true, rank: 100, date, key: `F${fr[1]}|flight_result|${date}`, flight: Number(fr[1]), outcome: fr[2] }; }
     if (ld === "vehicle_lost") type = ld; // before "launch" / "catch": "Ship 42 was lost after liftoff"
     if (!type && LIVESTREAM_TITLE.test(title) && COUNTDOWN.test(`${title} ${t}`)) type = "livestream"; // milestone, as before, but its own key
+    if (!type && isSpinPrime(t)) type = "spin_prime"; // R4: before static_fire ("spin prime static fire" is a spin prime)
+    if (!type && !/\bstatic[- ]?fir/i.test(t) && isFiringLang(t)) type = "static_fire"; // R1
+    if (!type && isPastFiring(t)) type = "static_fire"; // R2
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
       if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t)) { type = k; break; } continue; }
@@ -220,6 +259,7 @@ function classify(n, ctx0 = {}) {
   let milestone = !!type;
   if (!type) type = minorType(t);
   let vehicle = vehicleOf(t, vehicles, ctx0);
+  if (milestone && (type === "static_fire" || type === "spin_prime") && /^[BS]\d+$/.test(vehicle)) { const subj = firingSubject(t, vehicles); if (subj && subj !== vehicle) vehicle = subj; } // R3
   // PREVIEW (full-app) rehearsal fix: the T-60 "📡 Livestream ready" body names no vehicle or flight, so vehicleOf fell back to
   // "starship" and every flight shared one key (starship|livestream|<day>). staleCheck then treated Flight 16's alert as already
   // pushed because of Flight 15's sent 13 Nov row. Key it on the flight it is for (F16|livestream|<day>) when the caller knows it;
@@ -232,7 +272,8 @@ function classify(n, ctx0 = {}) {
     if (milestone) { milestone = false; type = TA.isTestArticleFeedOnly(t, vehicle) ? ( /cryo/i.test(t) ? "cryo_progress" : "other") : (minorType(t) || "other"); }
     feedOnly = TA.isTestArticleFeedOnly(t, vehicle) || TA.isTestArticleKey(vehicle);
   }
-  const date = ukDay(n.at || n.sent_at);
+  let date = ukDay(n.at || n.sent_at);
+  if (type === "spin_prime" && milestone) date = Number.isFinite(Date.parse(n.event_at || "")) ? ukDay(n.event_at) : SF_YESTERDAY.test(t) ? prevUkDay(n.at || n.sent_at) : date; // R4: event day
   const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}`, feedOnly };
   // PREVIEW p16: a hold is deduped by the checker's own key hold:F<n>:<held T-0> (check-flights state.pushKeys). When the caller passes
   // it (hold_key) it is the policy key too; otherwise (check-road's feed path drops extra fields) the key is per push time, never per
@@ -273,12 +314,14 @@ function resolveStaticFire(n, cls, history, { vehicles = [] } = {}) {
   if (!how && SF_YESTERDAY.test(n.body || "")) how = "yesterday";
   let variants = sfVariants(n.body, cls.vehicle), inherited = null;
   const specific = (x) => !x.variants.includes("any");
+  let bareFull = false;
+  if (!variants.length && SF_FULL.test(n.body || "")) { variants = ["multi"]; bareFull = true; } // R5: full duration, no count = the multi-engine firing (never single)
   if (!variants.length) {
     const src = rows.filter((x) => x.day === day && specific(x)).sort((a, b) => Date.parse(a.at) - Date.parse(b.at)).pop();
     if (src) { variants = src.variants.slice(); inherited = src; } else variants = ["any"];
   }
   if (!eventAt) eventAt = how === "yesterday" ? null : at;
-  return { variants, day, eventAt, how, inherited, rows, key: `${cls.vehicle}|static_fire|${day}|${variants.join("+")}` };
+  return { variants, day, eventAt, how, inherited, bareFull, rows, key: `${cls.vehicle}|static_fire|${day}|${variants.join("+")}` };
 }
 // history: earlier log rows (notifications.json + this run). now: ms. Returns { push, reason, cls }
 // big: SpaceX / Elon Flight N milestone or a correction (push-gate.js) → skips the quiet window (dedupe still applies)
@@ -344,4 +387,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { MINOR_QUIET_MS, sfVariants, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { MINOR_QUIET_MS, sfVariants, firingSubject, isSpinPrime, isFiringLang, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
