@@ -2802,9 +2802,11 @@
     }
   },
   "coverage": {
-    "at": "2026-12-06T17:15:23.192Z",
-    "ok": false,
-    "error": "X search HTTP 402",
-    "gaps": []
+    "at": "2026-12-06T23:15:30.839Z",
+    "ok": true,
+    "calls": 1,
+    "read": 50,
+    "gaps": [],
+    "query_len": 379
   }
 }
