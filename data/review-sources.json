@@ -2934,7 +2934,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T23:30:37.948Z",
       "flight": 16
+    },
+    {
+      "id": "2129723064854441986",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129723064854441986",
+      "published_utc": "2026-12-06T23:42:01.000Z",
+      "text": "Timelapse of B24 rolling out of the Gigabay on the horizontal transport stand. This is INSANE seeing it in from this perspective....I wish I could have been there! 🎥: @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:45:51.987Z",
+      "flight": 16
+    },
+    {
+      "id": "2129722427114660085",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2129722427114660085",
+      "published_utc": "2026-12-06T23:39:29.000Z",
+      "text": "Super Heavy Booster 24 has rolled out of the Starbase TX gigabay today for transport later tonight to the Port of Brownsville. 12/6/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:45:51.987Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T23:30:37.948Z"
+  "updated_at": "2026-12-06T23:45:51.987Z"
 }
