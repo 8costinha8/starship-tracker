@@ -47,9 +47,9 @@
     for (const h of (c && c.history) || []) {
       if (!h || h.kind === "check" || h.trust === "unconfirmed" || (Number.isInteger(h.flight) && h.flight !== road.flight)) continue;
       out.push({ h, card: h });
-      for (const u of h.updates || []) if (u && u.text && u.trust !== "unconfirmed") out.push({ h: u, card: h });
+      for (const u of h.updates || []) if (u && u.text && u.trust !== "unconfirmed") out.push({ h: u, card: h, rec: !!u.same_event });
     }
-    return out.map(({ h, card }) => ({ text: txt(h), day: dayOf(h) || ukDay(h.at || h.publishedAt), time: h.log_time || "", at: h.at || h.publishedAt || "", url: h.url || "", hw: hw(h) || hw(card), card }));
+    return out.map(({ h, card, rec }) => ({ ...(rec ? { _rec: true } : {}), text: txt(h), day: dayOf(h) || ukDay(h.at || h.publishedAt), time: h.log_time || "", at: h.at || h.publishedAt || "", url: h.url || "", hw: hw(h) || hw(card), card }));
   };
   const vehicleOf = (l, vs) => { const n = C.named(l.text).filter((v) => vs.includes(v)); const other = C.named(l.text).filter((v) => !vs.includes(v)); if (other.length && !n.length) return null; return n.length === 1 ? n[0] : !n.length ? l.hw : null; };
   const isDone = (l, sec) => ENGINE_EVENT[sec].test(l.text) && /\b(complet\w*|conduct\w*|perform\w*|finish\w*|fired)\b/i.test(l.text) && !FORECAST.test(l.text) && !/\bboth\b/i.test(l.text);
@@ -62,9 +62,13 @@
   function collapse(lines) { // one completion per day per engine count (several posts about the same test)
     const out = [];
     for (const l of lines) {
-      const k = (l.text.match(/\b\d+\b(?=[- ](?:engine|Raptor))|\ball \d+\b|\b\d+ Raptors?\b/i) || [""])[0].replace(/\D/g, "");
+      // 6 Dec (Tusk VERIFY fix-forward 4): "all six engines" and "6 engine" are the same engine count, so the lead line is not
+      // replaced by a recap post of the same firing (the Flight Log static line showed the detank recap, not the six-engine firing)
+      const words = l.text.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/gi, (w) => ({ one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 })[w.toLowerCase()]);
+      const k = (words.match(/\b\d+\b(?=[- ](?:engine|Raptor))|\ball \d+\b|\b\d+ Raptors?\b/i) || [""])[0].replace(/\D/g, "");
       const same = out.findIndex((o) => o.day.split("–").pop() === l.day.split("–").pop() && (o._k === k || !o._k || !k));
-      if (same < 0) out.push({ ...l, _k: k }); else if (!out[same]._k && k) out[same] = { ...l, _k: k };
+      // the row itself (the lead event) beats a restatement post folded into it (_rec: a same_event update); then the line that knows its engine count
+      if (same < 0) out.push({ ...l, _k: k }); else if ((out[same]._rec && !l._rec) || (!!out[same]._rec === !!l._rec && !out[same]._k && k)) out[same] = { ...l, _k: k };
     }
     return out.map(({ _k, ...l }) => l);
   }
@@ -141,7 +145,7 @@ function boxes(road, today = ukDay(new Date(typeof globalThis !== "undefined" &&
         const p = pinned ? ((pinned.cards || []).find((k) => k.vehicle === v) || { lines: [] }).lines.map((l) => fromRecord(road, l)) : null;
         const extra = (auto[v] || []).filter((l) => !p || sortKey(l) > asOf + 86400000);
         const all = dedupe(newestFirst([...(p || []), ...extra]));
-        return id === "cryo" || id === "static" ? collapse(all) : all;
+        return (id === "cryo" || id === "static" ? collapse(all) : all).map(({ _rec, ...l }) => l);
       };
       let cards, status, statusText, latest;
       if (id === "faa" || id === "date") {
