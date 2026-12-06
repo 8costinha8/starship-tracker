@@ -320,7 +320,8 @@
     return h;
   }
   function shortStatusText(text, vehicleHint) {
-    const raw = String(text || "").replace(/[’']/g, "'").trim();
+    const raw = String(text || "").replace(/[’']/g, "'").trim()
+      .replace(/\bhad no visible testing \(unconfirmed\)/i, "showed no visible testing"); // 6 Dec: stored lines lose the bracket too
     if (!raw) return raw;
     const V = vehicleNameOf(raw, vehicleHint);
     const stacked = /\bthen\b|\bafter an overnight\b|\bNSF reports\b|\bmost likely\b|\bSpaceX has not\b|\bof about 12 hours\b|\bahead of the trip\b|\bthe purpose is unconfirmed\b|\ban ambient pressure test is unconfirmed\b|\bfor (?:Ship|Booster) \d+ cryo testing/i.test(raw)
