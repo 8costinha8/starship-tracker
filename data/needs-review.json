@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "date": "2026-12-06T18:45:30.901Z",
-      "type": "summary_long",
-      "item": "x-2129248360901030299",
-      "values": [
-        "Full duration six-engine static fire with Starship 43"
-      ],
-      "sources": [
-        "https://x.com/SpaceX/status/2129625872361525345"
-      ],
-      "reason": "card summary is 53 chars (one-line limit 38); shown clamped",
-      "kept": null,
-      "msg": "summary_long F16 static x-2129248360901030299: Full duration six-engine static fire with Starship 43"
-    },
-    {
       "date": "2026-12-06T06:00:45.556Z",
       "type": "render-tense",
       "item": "Road card Static fires · Ship 43 › 5 Dec · 00:15",
