@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T21:01:01.519Z",
+  "updatedAt": "2026-12-06T22:30:57.310Z",
   "categories": [
     {
       "id": "cryo",
@@ -2701,6 +2701,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mxcertlc-215a5a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled out of Gigabay to start its journey to Florida.",
+      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+      "at": "2026-12-06T22:23:54.000Z",
+      "date": "6 Dec",
+      "flight": 17,
+      "later_flight": true
+    },
+    {
       "id": "launch_date-mxcbt8mm-6d6098",
       "kind": "launch_date",
       "title": "📅 Flight 16",
@@ -3139,15 +3150,6 @@
       "at": "2026-11-14T21:31:40.000Z",
       "date": "14 Nov",
       "flight": 16
-    },
-    {
-      "id": "flight-mwgx6mtf-7296a4",
-      "kind": "flight",
-      "title": "🏁 Flight 15 — Success",
-      "body": "The story's up in the app.",
-      "at": "2026-11-14T21:30:40.515Z",
-      "date": "14 Nov",
-      "flight": 15
     }
   ],
   "hardware_flights": {
@@ -3296,6 +3298,15 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "flight-mwgx6mtf-7296a4",
+      "kind": "flight",
+      "title": "🏁 Flight 15 — Success",
+      "body": "The story's up in the app.",
+      "at": "2026-11-14T21:30:40.515Z",
+      "date": "14 Nov",
+      "flight": 15
+    },
     {
       "id": "news-mwfrawn4-bdc159",
       "kind": "news",

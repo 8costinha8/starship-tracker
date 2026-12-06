@@ -2835,7 +2835,51 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T22:01:11.587Z",
       "flight": 16
+    },
+    {
+      "id": "2129704564307935374",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129704564307935374",
+      "published_utc": "2026-12-06T22:28:30.000Z",
+      "text": "Booster 24 is leaving the Gigabay! Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129703403655737779",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+      "published_utc": "2026-12-06T22:23:54.000Z",
+      "text": "Starship Flight 17 (39A) Booster 24 rollout of Gigabay to start its journey to Florida. https://t.co/hKC397YPcn",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129703016949219771",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129703016949219771",
+      "published_utc": "2026-12-06T22:22:21.000Z",
+      "text": "SpaceX Booster 24 departs Gigabay for trip to KSC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129702996476874862",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129702996476874862",
+      "published_utc": "2026-12-06T22:22:16.000Z",
+      "text": "SpaceX Booster 24 departs Gigabay for trip to KSC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T22:01:11.587Z"
+  "updated_at": "2026-12-06T22:30:57.164Z"
 }
