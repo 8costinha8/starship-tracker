@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T19:15:33.521Z",
+  "updatedAt": "2026-12-06T19:30:31.233Z",
   "categories": [
     {
       "id": "cryo",
@@ -4559,17 +4559,17 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4–5 Dec",
-        "text": "Ship 43 fired all six engines in a full-length static fire.",
-        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+        "text": "Ship 43 completed its first single engine static fire test.",
+        "url": "https://x.com/Blobifie/status/2129010455108800630",
         "links": 1,
         "at": "2026-12-04",
         "endAt": "2026-12-05",
         "sources": [
           {
-            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
+            "url": "https://x.com/Blobifie/status/2129010455108800630"
           }
         ],
-        "sourceId": "x-2129248360901030299",
+        "sourceId": "x-2129006007086989559",
         "sourceDate": "5 Dec",
         "cardId": "rtf-static-S43",
         "beatId": "x-2129248360901030299",
@@ -4641,6 +4641,30 @@
         "cardId": "rtf-static-B22",
         "beatId": "rtf-static-B22",
         "beatDate": ""
+      },
+      {
+        "id": "pill-S43-static-f16-lead-x-2129248360901030299",
+        "box": "static",
+        "vehicle": "Ship 43",
+        "vehicleId": "S43",
+        "flight": 16,
+        "label": "Round 2 · 5 Dec",
+        "text": "Ship 43 fired all six engines in a full-length static fire.",
+        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+        "links": 1,
+        "at": "2026-12-05T16:15:43.000Z",
+        "endAt": "2026-12-05T16:15:43.000Z",
+        "sources": [
+          {
+            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
+          }
+        ],
+        "sourceId": "x-2129248360901030299",
+        "sourceDate": "5 Dec",
+        "cardId": "rtf-static-S43",
+        "beatId": "x-2129248360901030299",
+        "beatDate": "5 Dec",
+        "lead_rule": "newest-milestone"
       }
     ],
     "beats": [
