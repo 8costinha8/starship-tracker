@@ -416,8 +416,30 @@
     return out || t;
   }
 
+  // F (6 Dec, Bernardo via Tusk, every Road card): plain words, no jargon. Display only; the stored text is untouched.
+  // Abbreviations become words, "STATIC FIRE:"-style shouting prefixes go, test-site nicknames read naturally.
+  const PLAIN_SUBS = [
+    [/^\s*(?:STATIC FIRE|CRYO(?: TEST)?|ROLLOUT|UPDATE|BREAKING|NEW)\s*[:!-]+\s*/i, ""],
+    [/\bTFRs\b/g, "airspace closures"], [/\bTFR\b/g, "airspace closure"],
+    [/\bWDRs?\b/g, "fuelling rehearsal"], [/\bwet dress rehearsal\b/gi, "fuelling rehearsal"],
+    [/\bSFs\b/g, "static fires"], [/\bSF\b/g, "static fire"],
+    [/\bOLM\b/g, "launch mount"], [/\bOLP\b/g, "launch pad"], [/\bQD arm\b/gi, "fuelling arm"], [/\bQD\b/g, "fuelling arm"],
+    [/\bGSE\b/g, "ground equipment"], [/\bLOX\b/g, "liquid oxygen"], [/\bCH4\b/g, "methane"],
+    [/\bspin[- ]prime\b/gi, "engine spin-up test"], [/\bprop(?:ellant)? load(?:ing)?\b/gi, "fuelling"],
+    [/\bdetank(?:ed|ing)?\b/gi, (m) => /ing$/i.test(m) ? "draining the propellant" : /ed$/i.test(m) ? "drained of propellant" : "drain the propellant"],
+    [/\b(?:the )?Massey(?:'s)? outpost\b/gi, "Massey's"], [/\bMegabay[- ]?(\d)\b/gi, "Mega Bay $1"],
+    [/\bsingle engine\b/gi, "single-engine"], [/\bstatic fire test\b/gi, "static fire"],
+  ];
+  function plainWords(text) {
+    let t = String(text == null ? "" : text);
+    if (!t) return t;
+    for (const [re, to] of PLAIN_SUBS) t = t.replace(re, to);
+    t = t.replace(/\s{2,}/g, " ").trim();
+    return t ? t[0].toUpperCase() + t.slice(1) : t;
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

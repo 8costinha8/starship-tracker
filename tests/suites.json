@@ -120,6 +120,7 @@
   "tests/test-push-gate-minor-contradiction.js",
   "tests/test-peek-cryo-done.js",
   "tests/test-cryo-reopen.js",
+  "tests/test-plain-words.js",
   "tests/test-upcoming-card-clean.js",
   "tests/test-b23-no-unconfirmed.js",
   "tests/test-b23-no-unconfirmed-gen.js",

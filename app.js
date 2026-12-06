@@ -2608,7 +2608,7 @@ function ReviewPills({ road, box, vehicles, flight, empty, onJump }) {
             const pillText = ((typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.shortStatusText) ? globalThis.RoadRules.shortStatusText(p.text, p.vehicle || p.vehicleId) : p.text);
             const RRp = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
             const pillText2 = RRp && RRp.noRepeatFromDate ? RRp.noRepeatFromDate(p.label, pillText) : pillText; // 6 Dec: "From <date>" never repeated
-            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{friendlyUnconfirmed(pillText2)}</span></>;
+            const body = <><span className="rev-pill-label">{p.label}</span><span className="rev-pill-text">{plainText(friendlyUnconfirmed(pillText2))}</span></>;
             // Page 1 pills never open X/NSF: they jump to the Page 2 beat (production glow highlight).
             return p.beatId && onJump
               ? <button type="button" key={p.id} className="rev-pill" data-beat={p.beatId} onClick={() => jump(p)}>{body}</button>
@@ -2675,7 +2675,7 @@ function RoadCard({ road, onEntryTap, openReq, heroNet, netPending, heroFlight }
               <span className="callout-icon">{m.icon}</span>
               <span className="callout-body">
                 <span className="callout-name">{m.name}</span>
-                <span className="callout-latest">{road.review ? wordSafeLine(boxLine(m), 38) : boxLine(m)}</span>
+                <span className="callout-latest">{road.review ? wordSafeLine(plainText(boxLine(m)), 38) : plainText(boxLine(m))}</span>
               </span>
               {count(m) ? <span className="badge-wrap">{pill(m)}<span className="badge-count">{count(m)}</span></span>
                 : pill(m)}
@@ -4614,7 +4614,13 @@ function rtfCards(road) {
     }
     out.push({ h, cat: { ...cat, name: `${cat.name} · ${vname(v)}` }, ci: 0, hi: 0, id: h.id, flight: road.flight, done: !!doneOne });
   }
-  return relabelPadReturnCards(out);
+  return plainCards(relabelPadReturnCards(out));
+}
+// F (6 Dec, every Road card): plain words, no jargon (RoadRules.plainWords); display only, the stored text is untouched.
+function plainText(t) { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null; return RR && RR.plainWords ? RR.plainWords(t) : t; }
+function plainCards(cards) {
+  const fix = (o) => { if (!o) return o; const q = { ...o }; for (const k of ["text", "card_text", "x_text"]) if (typeof q[k] === "string") q[k] = plainText(q[k]); return q; };
+  return (cards || []).map((p) => (!p || p.empty || !p.h ? p : { ...p, h: { ...fix(p.h), updates: (p.h.updates || []).map(fix) } }));
 }
 function vehiclesForFlight(road, n) {
   const set = new Set();
