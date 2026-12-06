@@ -50,8 +50,13 @@ function staleCheck(n, history, { vehicles = [], flight = undefined } = {}) {
   const older = olderFlightOutcome(cls, n, flight);
   if (older) return { stale: true, reason: `recap of Flight ${older} (a finished flight; current is ${flight})`, cls };
   if (!cls.milestone) return recap ? { stale: true, reason: "recap (summary of earlier news)", cls } : { stale: false, cls };
+  // static fires (static-fire-dedupe, LOCAL CANDIDATE): stale only if an earlier-day ALERT covered the same firing variant; a different
+  // firing (single → six-engine) on a later day is news. A generic / unresolved ("any") static fire keeps the old rule (any earlier day).
+  const sf = cls.type === "static_fire" ? pp.resolveStaticFire(n, cls, history, { vehicles }) : null;
+  if (sf) cls.date = sf.day;
   const earlier = (history || []).filter((r) => r && r.verdict === "sent" && !r.retracted).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles }) }))
-    .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); return v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at) < ms(n.at || n.sent_at) + 3600000; });
+    .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); if (!(v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at) < ms(n.at || n.sent_at) + 3600000)) return false;
+      if (!sf || sf.variants.includes("any")) return true; const row = pp.sfRow(r, vehicles); return !!row && sf.variants.every((x) => pp.sfCovers(row, x)); });
   if (earlier && !NEW_TEST.test(n.body || "")) return { stale: true, reason: `already pushed ${earlier.c.key.split("|")[2]} (${cls.vehicle} ${cls.type})${recap ? " — recap" : ""}`, cls, media_only: !!n.has_media && !recap };
   if (recap) return { stale: true, reason: "recap of a known milestone", cls };
   return { stale: false, cls };

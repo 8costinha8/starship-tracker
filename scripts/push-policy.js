@@ -25,8 +25,38 @@ const MILESTONES = [
   ["static_fire", /\bstatic[- ]?fir\w*\b/i, "sf"],
   ["rollout", /\b(rolls?|rolled|rolling|heads?|headed|heading|arrives?|arrived|moved|moves) (?:out )?(?:back )?to (?:the )?(?:launch site|pad|launch pad|orbital launch|olm|pad \d|pad-\d)\b|\brolls? out\b|\brolled out\b/i, false],
 ];
-const SF_HEDGE = /\b(road closed?|closure|loading|begun|noted|activity|potential|could|may|might|expected|planned|ready for|ahead of (?:its |a |the )?(?:potential )?static|for (?:a |its |the )?(?:potential )?static)\b/i;
-const SF_DONE = /\b(conduct\w*|complet\w*|perform\w*|fired|fires|lit up|lights up|ignit\w*|done|test fires?)\b/i;
+const SF_HEDGE = /\b(road closed?|closure|loading|begun|noted|activity|potential|could|may|might|expected|planned|ready for|ahead of (?:its |a |the )?(?:potential )?(?:full[- ]duration )?static|for (?:a |its |the )?(?:potential )?(?:full[- ]duration )?static)\b/i;
+// static-fire-dedupe (LOCAL CANDIDATE, 6 Dec): "Full duration six-engine static fire with Starship 43" (SpaceX, 6 Dec 17:15 UK) names a
+// firing that happened, with no verb; "full duration" before "static fire" now counts as done (hedged forms stay out via SF_HEDGE).
+const SF_DONE = /\b(conduct\w*|complet\w*|perform\w*|fired|fires|lit up|lights up|ignit\w*|done|test fires?)\b|\bfull[- ]duration\b(?=[^.]*\bstatic[- ]?fir)/i;
+/* Static-fire VARIANTS (static-fire-dedupe, LOCAL CANDIDATE, 6 Dec): one alert per FIRING, not one per vehicle + UK day.
+   5 Dec: S43's single-engine alert (00:15) silenced the six-engine firing 16 h later as "duplicate S43|static_fire|5 Dec".
+   - single  : single- / one-engine / one Raptor
+   - multi   : two / three / six-engine, all six Raptors, multi-engine (a ship's full set)
+   - booster : any Booster (B##) static fire, 33-engine / all 33 / spin prime (its own vehicle anyway; named so the key says it)
+   - "full duration" is a QUALIFIER, not a variant: on its own it inherits the engine count of the latest firing of that vehicle on
+     that event day ("full duration static fire" at 18:33 = the six-engine firing at 16:15); with an engine count it is that count.
+   - generic ("completed a static fire", "both static fires") inherits the same way; with nothing to inherit it is "any".
+   Policy key for a static fire: vehicle|static_fire|EVENT day|variant(s) (4th segment; v|t|d parsers keep working).
+   EVENT day = n.event_at (feed items carry it), else "yesterday"/"last night" → the day before, else the post's UK day.
+   A later-day recap of a firing that already ALERTED (SpaceX's next-day post) is push-gate staleCheck's job: it now compares the
+   variant, so the recap of the same firing is stale and a DIFFERENT firing on a later day is not. */
+const SF_SINGLE = /\b(?:single|one|1)(?:[- ]engine\b|-(?=\s+and\b))|\b(?:a single|one|1) raptor\b|\bsingle[- ]raptor\b/i;
+const SF_MULTI = /\b(?:two|three|six|2|3|6|multi)[- ]engines?\b|\b(?:all )?(?:two|three|six|2|3|6) raptors\b|\ball (?:six|6|three|3) (?:engines|raptors)\b/i;
+const SF_BOOSTER = /\b(?:33|thirty[- ]three)[- ]engines?\b|\ball 33\b|\b33 raptors\b|\bspin[- ]?prime\b/i;
+const SF_FULL = /\bfull[- ]duration\b/i;
+const SF_YESTERDAY = /\b(?:yesterday|last night)\b/i;
+// = push-guards.js G2 "source post is > 6 h old" (push-guards.js:71). Same value, used ONLY to stop the new per-variant split from
+// creating a late (backfill) alert for a firing on a day that already alerted. Not a new timing; no existing value changed.
+const SF_LATE_MS = 6 * 3600e3;
+function sfVariants(text, vehicle) {
+  const t = String(text || "");
+  if (/^B\d/i.test(String(vehicle || "")) || SF_BOOSTER.test(t)) return ["booster"];
+  const v = [];
+  if (SF_SINGLE.test(t)) v.push("single");
+  if (SF_MULTI.test(t)) v.push("multi");
+  return v;
+}
 const MINOR_RANK = { cryo_progress: 6, transport: 5, lift: 4, pad_work: 3, other: 1 };
 function minorType(t) {
   if (/cryo/i.test(t)) return "cryo_progress";
@@ -57,6 +87,9 @@ function vehicleOf(text, vehicles = [], ctx = {}) {
   if (ta) return ta.key; // S43.1 / Ship 43.1 / B18.1 — never the flight vehicle S43 / B18
   const m = String(text).match(/\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3}))(?!\.\d)\b/i);
   if (m) return m[1] ? `B${m[1]}` : `S${m[2]}`;
+  // "Starship 43" (SpaceX's own name for Ship 43, 6 Dec 17:15 UK) → S43, only when S43 is a tracked vehicle (never "Starship 16" = a flight)
+  const sm = String(text).match(/\bStarship\s+(\d{2,3})(?!\.\d)\b/i);
+  if (sm && (vehicles || []).map(String).includes(`S${sm[1]}`)) return `S${sm[1]}`;
   const cur = pointsElsewhere(text, ctx) ? [] : (vehicles || []).map(String);
   const f0 = String(text).match(/\bflight (\d+)\b/i);
   if (/\bbooster\b|super heavy/i.test(text)) return cur.find((v) => /^B/i.test(v)) || (f0 ? `F${f0[1]}-booster` : "booster");
@@ -214,6 +247,38 @@ function classify(n, ctx0 = {}) {
 const sentRows = (h) => (h || []).filter((r) => r && r.verdict === "sent");
 // a silent backfill leaves a dedupe_only row: it blocks a later push of the same vehicle|event|date, but is not a push (quiet window ignores it)
 const dedupeRows = (h) => (h || []).filter((r) => r && !r.retracted && (r.verdict === "sent" || r.dedupe_only === true)); // retracted: a stale / wrong push fixed by hand, not an event
+// A logged static-fire row → { vehicle, day (event day), variants, sent, dedupe, backfill, at } or null.
+// New rows carry the 4-segment key; older rows (3-segment key "S43|static_fire|5 Dec") are read from their text, day from the key.
+function sfRow(r, vehicles = []) {
+  if (!r || r.retracted) return null;
+  const k = String(r.key || "").split("|");
+  let vehicle, day, variants;
+  if (k[1] === "static_fire") { vehicle = k[0]; day = k[2]; variants = k[3] ? k[3].split("+") : null; }
+  else if (!r.key) { const c = classify(r, { vehicles }); if (c.type !== "static_fire" || !c.milestone) return null; vehicle = c.vehicle; day = ukDay(r.event_at || r.at || r.sent_at); }
+  else return null;
+  if (!variants) { const v = sfVariants(r.body, vehicle); variants = v.length ? v : ["any"]; }
+  const dedupe = r.verdict === "sent" || r.dedupe_only === true;
+  return { vehicle, day, variants, sent: r.verdict === "sent", dedupe, backfill: r.dedupe_only === true && r.verdict !== "sent", at: r.event_at || r.at || r.sent_at, row: r };
+}
+// does a logged row cover this variant? a silent backfill marker (dedupe_only) stands for the card as it was filled: every firing that day
+const sfCovers = (row, v) => row.backfill || row.variants.includes(v);
+const prevUkDay = (iso) => ukDay(new Date(Date.parse(iso) - 86400000).toISOString()); // "yesterday" in the post → the UK day before it
+// Resolve a static-fire push against the log: variants (with inheritance), EVENT day, event time, 4-segment key.
+function resolveStaticFire(n, cls, history, { vehicles = [] } = {}) {
+  const at = n.at || n.sent_at;
+  const rows = (history || []).map((r) => sfRow(r, vehicles)).filter((x) => x && x.vehicle === cls.vehicle);
+  let eventAt = Number.isFinite(Date.parse(n.event_at || "")) ? n.event_at : null, how = eventAt ? "event_at" : null;
+  let day = eventAt ? ukDay(eventAt) : SF_YESTERDAY.test(n.body || "") ? prevUkDay(at) : ukDay(at);
+  if (!how && SF_YESTERDAY.test(n.body || "")) how = "yesterday";
+  let variants = sfVariants(n.body, cls.vehicle), inherited = null;
+  const specific = (x) => !x.variants.includes("any");
+  if (!variants.length) {
+    const src = rows.filter((x) => x.day === day && specific(x)).sort((a, b) => Date.parse(a.at) - Date.parse(b.at)).pop();
+    if (src) { variants = src.variants.slice(); inherited = src; } else variants = ["any"];
+  }
+  if (!eventAt) eventAt = how === "yesterday" ? null : at;
+  return { variants, day, eventAt, how, inherited, rows, key: `${cls.vehicle}|static_fire|${day}|${variants.join("+")}` };
+}
 // history: earlier log rows (notifications.json + this run). now: ms. Returns { push, reason, cls }
 // big: SpaceX / Elon Flight N milestone or a correction (push-gate.js) → skips the quiet window (dedupe still applies)
 // liftoffAt (optional, W1): the recorded liftoff time of the tracked flight (recordedLiftoff(road)); a loss counts from it as
@@ -237,7 +302,23 @@ function decide(n, history, { now = Date.now(), vehicles = [], big = false, flig
     const prior = dedupeRows(history).find((r) => { const c = classify(r, { vehicles }); return c.type === "flight_result" && c.vehicle === cls.vehicle; });
     return prior ? { push: false, reason: `duplicate ${cls.vehicle} result (one 🏁 per flight; already ${prior.verdict === "sent" ? "sent" : "logged"} ${prior.sent_at || prior.at || ""})`, cls } : { push: true, reason: `flight result ${cls.vehicle} (one per flight)`, cls };
   }
-  const dup = dedupeRows(history).find((r) => (r.key || classify(r, { vehicles, flight, live }).key) === cls.key);
+  // static fires: one alert per FIRING (variant + event day), see resolveStaticFire
+  if (cls.type === "static_fire" && cls.milestone) {
+    const sf = resolveStaticFire(n, cls, history, { vehicles });
+    Object.assign(cls, { key: sf.key, date: sf.day, sf_variants: sf.variants, event_at: sf.eventAt, sf_how: sf.how || (sf.inherited ? `full duration / generic → ${sf.inherited.variants.join("+")}` : null) });
+    const same = sf.rows.filter((x) => x.day === sf.day && x.dedupe);
+    const coveredBy = sf.variants.map((v) => same.filter((x) => sfCovers(x, v)));
+    if (coveredBy.every((c) => c.length)) {
+      const allBackfill = coveredBy.every((c) => c.every((x) => x.backfill));
+      if (!big) return { push: false, reason: allBackfill ? `already on the card (silent backfill ${sf.key}) — not a new event` : `duplicate ${sf.key}`, cls };
+      if (coveredBy.some((c) => c.some((x) => x.sent)) && !/^Correction/.test(n.title || "")) return { push: false, reason: `duplicate ${sf.key}`, cls };
+    } else if (same.length) {
+      // a NEW firing on a day that already alerted: alerts only while fresh (no late / backfill alert after an outage)
+      const evT = Date.parse(sf.eventAt || ""), ageMs = Number.isFinite(evT) ? now - evT : sf.how === "yesterday" ? Infinity : now - Date.parse(n.at || n.sent_at); // "yesterday" = no exact time → treated as late
+      if (!(ageMs <= SF_LATE_MS)) return { push: false, reason: `late report of another ${cls.vehicle} firing on ${sf.day} (${sf.variants.join("+")}; ${Number.isFinite(ageMs) ? (ageMs / 3600e3).toFixed(1) + "h" : "unknown age"} old > ${SF_LATE_MS / 3600e3}h) — no backfill alert`, cls };
+    }
+  }
+  const dup = cls.type === "static_fire" && cls.milestone ? null : dedupeRows(history).find((r) => (r.key || classify(r, { vehicles, flight, live }).key) === cls.key);
   if (dup && !big) return { push: false, reason: dup.dedupe_only ? `already on the card (silent backfill ${cls.key}) — not a new event` : `duplicate ${cls.key}`, cls };
   if (dup && big && dup.verdict === "sent" && !/^Correction/.test(n.title || "")) return { push: false, reason: `duplicate ${cls.key}`, cls };
   // a launch_date push that only repeats the last date / time already pushed (no confirmation upgrade) is not a new event
@@ -262,4 +343,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { MINOR_QUIET_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { MINOR_QUIET_MS, sfVariants, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
