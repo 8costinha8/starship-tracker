@@ -75,7 +75,7 @@ if (require.main === module) (async () => {
   check(vv("Ship 43 completed a single engine static fire.") === "single" && vv("single-engine") === "single" && vv("fired one Raptor") === "single", "variant single: 'single engine', 'single-engine', 'one Raptor'");
   check(vv("SpaceX conducted a six-engine static fire of Ship 43.") === "multi" && vv("fired all 6 Raptors") === "multi" && vv("a three-engine static fire") === "multi", "variant multi: six-engine / all 6 Raptors / three-engine");
   check(vv("both its single- and six-engine static fire tests") === "single+multi", "'both single- and six-engine' → single+multi");
-  check(vv("Booster 23 static fire complete.", "B23") === "booster" && vv("a 33-engine static fire") === "booster" && vv("spin prime and static fire") === "booster", "variant booster: any B## / 33-engine / spin prime");
+  check(vv("Booster 23 static fire complete.", "B23") === "booster" && vv("a 33-engine static fire") === "booster" && vv("spin prime and static fire") === "(none)", "variant booster: any B## / 33-engine; spin prime is NOT a static-fire variant (own type, R4)");
   check(vv("Ship 43 completed a full duration static fire at the Massey outpost.") === "(none)", "full duration alone is a qualifier (no variant of its own)");
   check(pp.classify({ body: "Full duration six-engine static fire with Starship 43", at: "2026-12-06T17:15:49Z" }, { vehicles: V43 }).key === "S43|static_fire|6 Dec", "'Full duration … static fire with Starship 43' → an S43 static fire (full duration = it happened; Starship 43 = tracked S43)");
   check(pp.classify({ body: "Full duration six-engine static fire with Starship 43", at: "2026-12-06T17:15:49Z" }, { vehicles: ["B24", "S44"] }).vehicle === "starship", "'Starship 43' is S43 only while S43 is a tracked vehicle");
@@ -102,9 +102,11 @@ if (require.main === module) (async () => {
   r = rs({ body: "Ship 43 completed a six-engine static fire yesterday.", at: "2026-12-06T09:00Z" }, []);
   check(r.day === "5 Dec" && r.how === "yesterday" && r.eventAt === null, `'yesterday' → the UK day before the post (${r.key})`);
   r = rs({ body: "Ship 43 completed a full duration static fire.", at: "2026-12-05T18:33Z" }, [sent("Ship 43 completed a single engine static fire.", "2026-12-05T00:12Z", { key: "S43|static_fire|5 Dec|single" }), { verdict: "silent: duplicate S43|static_fire|5 Dec", body: "SpaceX conducted a six-engine static fire of Ship 43.", at: "2026-12-05T16:15Z", key: "S43|static_fire|5 Dec" }]);
-  check(r.variants.join() === "multi" && r.inherited, `full duration inherits the LATEST firing that day, even from a silent row (→ ${r.variants})`);
+  check(r.variants.join() === "multi" && r.bareFull, `bare full duration = multi (R5), same as the day's six-engine firing (→ ${r.variants})`);
   r = rs({ body: "Ship 43 completed a full duration static fire.", at: "2026-12-05T18:33Z" }, [sent("Ship 43 completed a six-engine static fire.", "2026-12-04T16:15Z", { key: "S43|static_fire|4 Dec|multi" })]);
-  check(r.variants.join() === "any" && !r.inherited, "full duration with no firing that day → 'any' (nothing inherited across days)");
+  check(r.variants.join() === "multi" && r.bareFull && r.day === "5 Dec", "bare full duration with no firing that day → multi on its own event day (R5), never 'any'");
+  r = rs({ body: "Ship 43 completed a full duration static fire.", at: "2026-12-05T20:00Z" }, [sent("Ship 43 completed a single engine static fire.", "2026-12-05T00:12Z", { key: "S43|static_fire|5 Dec|single" })]);
+  check(r.variants.join() === "multi", "bare full duration after ONLY a single-engine firing → multi, never folds into single (R5, Proof C2/C2b)");
   r = rs({ body: "Ship 43 completed a full duration six-engine static fire.", at: "2026-12-05T18:33Z" }, [sent("Ship 43 completed a single engine static fire.", "2026-12-05T00:12Z", { key: "S43|static_fire|5 Dec|single" })]);
   check(r.variants.join() === "multi" && !r.inherited, "full duration WITH an engine count → that count (a different firing from the single-engine one)");
 
@@ -172,6 +174,61 @@ if (require.main === module) (async () => {
   const on61 = g2("on", 6.1), on59 = g2("on", 5.9), warn61 = g2("warn", 6.1);
   check(on61.action === "silent" && on61.rule === "G2" && on59.action !== "silent", `G2 freshness (push-guards.js:71): 6.1 h old → silent under PUSH_GUARDS=on, 5.9 h → allowed (${on61.reason})`);
   check(warn61.action === "allow" && warn61.would === "silent" && warn61.rule === "G2", "G2 under the live default PUSH_GUARDS=warn: the 6.1 h post is only annotated, still allowed (UNCHANGED — enforcing it is Bernardo's call)");
+
+  // ---------- 9. Scripto rulings 18:03 / 18:06 UK ----------
+  const C = (body, veh = V43, at = "2026-12-05T12:00Z") => pp.classify({ body, at }, { vehicles: veh });
+  // R1 firing language → static_fire (never |other|), with variants
+  for (const [t, veh, want] of [["Ship 42 fired 1 Raptor.", V42, "S42|static_fire"], ["Ship 42 fired all 6 Raptors.", V42, "S42|static_fire"], ["Ship 43 fired all six Raptors at Massey's.", V43, "S43|static_fire"], ["Ship 43 completed a six-engine firing at Massey's.", V43, "S43|static_fire"], ["Ship 43 lit its engines at Massey's.", V43, "S43|static_fire"]])
+    check(C(t, veh).milestone && C(t, veh).key.startsWith(want + "|"), `R1 firing language '${t}' → ${C(t, veh).key}`);
+  check(vv("Ship 42 fired 1 Raptor.", "S42") === "single" && vv("Ship 42 fired all 6 Raptors.", "S42") === "multi", "R1 variants: 'fired 1 Raptor' = single, 'fired all 6 Raptors' = multi");
+  // R1 negatives: launches, flights, landings, in-flight burns, hedges never become static fires
+  for (const t of ["Ship 43 fired its Raptors for the deorbit burn.", "Booster 23 lit all 33 engines at liftoff.", "Super Heavy lit its engines for the boostback burn.", "Ship 43 relit a Raptor in space.", "Starship launched and Ship 43 fired all six Raptors during ascent.", "Ship 43 landed after firing its engines.", "Ship 43 will fire all six Raptors tomorrow.", "Ship 43 is expected to fire its engines.", "Flight 16 lifted off; the booster performed its boostback burn.", "Ship 43 fired its engines in orbit."])
+    check(C(t).type !== "static_fire" && C(t).type !== "spin_prime", `R1 negative: '${t}' is not a static fire (${C(t).key})`);
+  // R2 recap of a known firing never pushes (Proof C7 wording), event day from event_at
+  const recap = { title: "🚀 Starship", body: "Yesterday's six-engine static fire of Ship 43 at Massey's was another step toward Flight 16.", at: "2026-12-06T17:15:00Z", event_at: "2026-12-05T16:15:00Z", url: "https://x.com/SpaceX/status/9100000000000001301", author: "SpaceX" };
+  check(C(recap.body).type === "static_fire", "R2 past-tense mention ('Yesterday's … static fire … was another step') is a known firing, not 'other'");
+  g = await gate.evaluate(recap, { history: [single, sixSent], state: { pending: [] }, now: Date.parse("2026-12-06T17:25Z"), vehicles: V43 });
+  d = g.action === "send" ? pp.decide(g.n, [single, sixSent], { now: Date.parse("2026-12-06T17:25Z"), vehicles: V43, big: !!g.big }) : { push: false, reason: g.reason, cls: {} };
+  check(!d.push && !/\|other\|/.test(d.cls.key || ""), `R2 recap of the alerted 5 Dec six-engine firing → silent (${d.reason})`);
+  check(C("Today's static fire attempt was scrubbed.").type !== "static_fire", "R2 negative: a scrubbed attempt is not a firing");
+  // R3 subject vehicle
+  check(pp.firingSubject("After Ship 42's static fires in October, Ship 43 completed its single-engine static fire today.", V43) === "S43" && C("After Ship 42's static fires in October, Ship 43 completed its single-engine static fire today.").vehicle === "S43", "R3 'After Ship 42's static fires…, Ship 43 completed…' → S43 (subject of the firing verb)");
+  check(C("SpaceX conducted a six-engine static fire of Ship 43.").vehicle === "S43" && C("Booster 23 completed a 33-engine static fire while Ship 43 waited at Massey's.").vehicle === "B23", "R3 passive ('… of Ship 43') keeps S43; 'Booster 23 completed … while Ship 43 …' keeps B23");
+  check(C("Ship 43.1 completed a static fire.").vehicle !== "S43", "R3 never turns a test tank (S43.1) into S43");
+  // R4 spin prime
+  for (const t of ["Booster 23 completed a spin prime test at the launch site.", "Booster 23 performed a spin prime ahead of its static fire.", "Booster 23 spin prime static fire complete."])
+    check(C(t).key === "B23|spin_prime|5 Dec" && C(t).milestone, `R4 '${t}' → ${C(t).key}`);
+  for (const t of ["Road closed for Booster 23 spin prime.", "Booster 23 is preparing for a potential spin prime.", "Booster 23 completed a 33-engine static fire after its spin prime."])
+    check(C(t).type !== "spin_prime", `R4 negative: '${t}' is not a spin prime (${C(t).key})`);
+  check(pp.classify({ body: "Booster 23 completed a spin prime yesterday.", at: "2026-12-06T09:00Z" }, { vehicles: V43 }).key === "B23|spin_prime|5 Dec" && pp.classify({ body: "Booster 23 completed a spin prime.", at: "2026-12-06T09:00Z", event_at: "2026-12-04T20:00Z" }, { vehicles: V43 }).key === "B23|spin_prime|4 Dec", "R4 spin_prime keys on the EVENT day (event_at / yesterday)");
+  const sp = { title: "🚀 Starship", body: "Booster 23 completed a spin prime test at the launch site.", at: "2026-12-05T10:00Z", url: "https://x.com/LabPadre/status/1", author: "LabPadre" };
+  const b33 = sent("Booster 23 completed a 33-engine static fire at the launch site.", "2026-12-05T08:00Z", { key: "B23|static_fire|5 Dec|booster" });
+  d = pp.decide(sp, [b33], { now: Date.parse("2026-12-05T10:10Z"), vehicles: V43 });
+  check(d.push && d.cls.key === "B23|spin_prime|5 Dec", `R4 spin prime alerts after the same booster's static fire (not consumed) (${d.reason})`);
+  d = pp.decide({ ...sp, url: "https://x.com/NASASpaceflight/status/2" }, [b33, sent(sp.body, sp.at, { key: "B23|spin_prime|5 Dec" })], { now: Date.parse("2026-12-05T10:30Z"), vehicles: V43 });
+  check(!d.push && d.reason === "duplicate B23|spin_prime|5 Dec", `R4 spin prime alerts ONCE: second source → duplicate (${d.reason})`);
+  d = pp.decide({ ...b33, title: "t", verdict: undefined, at: "2026-12-05T11:00Z" }, [sent(sp.body, sp.at, { key: "B23|spin_prime|5 Dec" })], { now: Date.parse("2026-12-05T11:10Z"), vehicles: V43 });
+  check(d.push && d.cls.key === "B23|static_fire|5 Dec|booster", "R4 a spin prime does not consume the booster's static-fire alert");
+  st = gate.staleCheck({ body: "Booster 23 completed a spin prime.", at: "2026-12-06T10:00Z" }, [sent(sp.body, sp.at, { key: "B23|spin_prime|5 Dec" })], { vehicles: V43 });
+  check(st.stale, "R4 consumer check — push-gate staleCheck: a later-day repeat of an alerted spin prime is stale (one alert)");
+  g = await gate.evaluate(sp, { history: [b33], state: { pending: [] }, now: Date.parse("2026-12-05T10:05Z"), vehicles: V43 });
+  check(g.action === "send" && /first-of-a-kind milestone B23\|spin_prime/.test(g.reason), `R4 consumer check — push-gate first-of-a-kind: spin_prime is its own kind (${g.reason})`);
+  const gw = guards.evaluate({ ...sp, at: "2026-12-05T10:00Z" }, { history: [sent(sp.body, "2026-12-05T09:55Z", { key: "B23|static_fire|5 Dec|booster", sent_at: "2026-12-05T09:55Z" })], now: Date.parse("2026-12-05T10:05Z"), road: { flight: 16, vehicles: V43 } });
+  check(!(gw.rule === "G1" && /same B23\|static_fire/.test(gw.reason || "")), "R4 consumer check — push-guards G1 15-min rule: spin_prime is not 'same B23|static_fire'");
+  check(require(path.join(S, "push-tiers.js")).enabled() === false, "tiers stay OFF in this run (push-tiers not consulted; no tier table change)");
+  // R5 full duration
+  const fdT = "2026-12-10T15:00Z";
+  st = gate.staleCheck({ body: "Ship 43 completed a full-duration static fire at Massey's.", at: fdT }, [sent("Ship 43 completed a six-engine static fire at Massey's.", "2026-12-09T23:52Z", { key: "S43|static_fire|9 Dec|multi" })], { vehicles: V43 });
+  check(!st.stale, "R5 bare full duration on a new event day is never stale against a previous day's firing (Proof B3)");
+  st = gate.staleCheck({ body: "Full duration six-engine static fire with Starship 43", at: "2026-12-06T17:15:49Z" }, [single, sixSent], { vehicles: V43 });
+  check(st.stale, "R5 full duration WITH a count next day (SpaceX 6 Dec) is still a stale recap of the alerted six-engine firing");
+  d = pp.decide({ title: "t", body: "Ship 43 completed a full-duration single-engine static fire.", at: "2026-12-05T20:00Z" }, [single], { now: Date.parse("2026-12-05T20:10Z"), vehicles: V43 });
+  check(!d.push && d.cls.key === "S43|static_fire|5 Dec|single", "R5 full duration with a count uses the count (single-engine → duplicate of single)");
+  // Invariant: no key for a firing (alerted or silent) contains |other| — over both frozen replays and every firing text above
+  const firingRows = [...s43, ...s42].filter((r) => /static fire|fired|raptors?|full duration/i.test(r.body) && !/potential|propellant/i.test(r.body));
+  check(firingRows.length >= 9 && firingRows.every((r) => !/\|other\|/.test(r.key || "")), `INVARIANT: no firing row in the replays carries an |other| key (${firingRows.length} rows)`);
+  const firingTexts = ["Ship 42 fired 1 Raptor.", "Ship 42 fired all 6 Raptors.", "Ship 43 fired all six Raptors at Massey's.", "Ship 43 lit its engines at Massey's.", "Ship 43 completed a six-engine firing.", "Booster 23 completed a spin prime test.", recap.body, "Full duration six-engine static fire with Starship 43", "Ship 43 completed a full duration static fire at the Massey outpost."];
+  check(firingTexts.every((t) => !/\|other\|/.test(C(t).key)), "INVARIANT: no firing / spin-prime text classifies to |other|");
 
   console.log(`\n${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
   process.exit(fail ? 1 : 0);
