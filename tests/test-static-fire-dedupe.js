@@ -315,19 +315,21 @@ if (require.main === module) (async () => {
   check(["Ship 43 is preparing for a static fire", "All six Raptors will fire tomorrow", "Propellant loading started ahead of Ship 43's potential static fire test."].every((t) => !C(t).milestone && !/static_fire|spin_prime|launch_date/.test(C(t).key)), "V6: 'preparing for a static fire' / 'will fire tomorrow' / hedged potential stay minor (no completed firing verb)");
   check(C("All six Raptors fired at liftoff").type !== "static_fire", "V5: 'fired at liftoff' is still not a static fire");
 
-  // Scripto 18:44 UK: hasCompletedFiringVerb overrides only the purpose phrase; doubt markers are never a firing
+  // Scripto 18:48 UK: standalone doubt markers are never a firing; reports / reportedly alone are attribution
   const doubtTexts = [
     "Reports Raptors fired for a static fire, not confirmed",
     "Raptors may have fired for a static fire, unconfirmed",
-    "Reportedly Ship 43 completed a six-engine static fire",
     "Ship 43 completed a static fire, not confirmed",
     "Unconfirmed: Ship 43 completed a static fire",
-    "Reports that Ship 43 lit its engines for a static fire",
     "Rumour of Raptors fired for a static fire of Ship 43",
     "Ship 43 appears to have completed a static fire",
+    "Reportedly Ship 43 fired, not confirmed",
   ];
   for (const t of doubtTexts) { const c = C(t, V43, "2026-12-15T12:00Z"); check(!c.milestone && !/static_fire|spin_prime|launch_date/.test(c.key), `DOUBT "${t}" → ${c.key} (existing minor, never a firing)`); }
-  check(C("Reports Raptors fired for a static fire, not confirmed", V43, "2026-12-15T12:00Z").key === "starship|other|15 Dec", "H5: 'Reports Raptors fired … not confirmed' is starship|other, never static_fire");
+  check(C("Reports Raptors fired for a static fire, not confirmed", V43, "2026-12-15T12:00Z").key === "starship|other|15 Dec", "H5: 'Reports Raptors fired … not confirmed' stays starship|other");
+  check(C("Reportedly Ship 43 fired, not confirmed", V43, "2026-12-15T12:00Z").key === "S43|other|15 Dec", "ATTRIBUTION+DOUBT: 'Reportedly Ship 43 fired, not confirmed' is S43|other");
+  d = pp.decide({ title: "t", body: "NSF reports Ship 43 completed a six-engine static fire", at: "2026-12-15T12:00Z" }, [], { now: Date.parse("2026-12-15T12:10Z"), vehicles: V43 });
+  check(d.push && d.cls.key === "S43|static_fire|15 Dec|multi", `ATTRIBUTION: 'NSF reports Ship 43 completed a six-engine static fire' alerts as multi (${d.cls.key})`);
   check(C("Ship 44's six Raptors fired for a static fire this afternoon", ["B19", "S44"], "2026-12-17T12:00Z").key === "S44|static_fire|17 Dec", "H8 unchanged: purpose phrase after a completed firing is still S44|static_fire");
   check(C("Booster 19 ignited 33 Raptors for a static fire", ["B19", "S44"], "2026-12-17T12:00Z").key === "B19|static_fire|17 Dec", "H9 unchanged: B19 ignited 33 Raptors for a static fire");
   check(C("Six Raptors lit on Ship 43 for a static fire", V43, "2026-12-11T12:00Z").key === "S43|static_fire|11 Dec", "V2b unchanged: purpose phrase still a firing");

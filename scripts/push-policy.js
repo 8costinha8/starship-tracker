@@ -64,11 +64,13 @@ const isSpinPrime = (t) => SP_RE.test(t) && (SF_DONE.test(t) || /\bspin[- ]?prim
 // Scripto 18:38 UK: a past-tense firing verb (lit / fired / ignited) with an engine count or "Raptors"
 // names a completed firing. "for a static fire" after it is a purpose phrase, not a hedge; hedging
 // applies only when there is no such verb ("preparing for a static fire", "will fire tomorrow" stay minor).
-// Scripto 18:44 UK: that override applies ONLY to the purpose phrase; it never waives DOUBT markers
-// (not confirmed, unconfirmed, reportedly, reports / report that, may have, might have, rumou?r,
-// unverified, appears to, possibly). Any doubt marker means it is not a firing (existing minor key).
+// Scripto 18:44 UK: that override applies ONLY to the purpose phrase; it never waives DOUBT markers.
+// Scripto 18:48 UK: reports / report that / reportedly are source attribution, not doubt, on their own
+// (they count as doubt only together with a marker below). Standalone doubt: unconfirmed, not confirmed,
+// unverified, may have, might have, appears to have, possibly, rumou?r. Any such marker means it is not
+// a firing (existing minor key).
 const hasCompletedFiringVerb = (t) => SF_FIRE_LANG.test(t) && /\b(?:fired|lit|ignited|test[- ]fired|hot[- ]?fired)\b/i.test(t);
-const SF_DOUBT = /\b(?:not confirmed|unconfirmed|reportedly|reports?(?:\s+that)?|may have|might have|rumou?rs?|unverified|appears to|possibly)\b/i;
+const SF_DOUBT = /\b(?:not confirmed|unconfirmed|unverified|may have|might have|appears to have|possibly|rumou?rs?)\b/i;
 const SF_PURPOSE = /\bfor (?:a |its |the )?(?:full[- ]duration )?static(?:[- ]?fir\w*)?/i; // unhedged purpose only; "for a potential static fire" stays a hedge
 const hedgeBlocks = (t) => SF_DOUBT.test(t) || SF_FIRE_HEDGE.test(t) || SF_HEDGE.test(hasCompletedFiringVerb(t) ? String(t).replace(SF_PURPOSE, " ") : t);
 const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !hedgeBlocks(t);
