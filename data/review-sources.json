@@ -2890,7 +2890,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T22:45:37.718Z",
       "flight": 16
+    },
+    {
+      "id": "2129712366673604954",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129712366673604954",
+      "published_utc": "2026-12-06T22:59:31.000Z",
+      "text": "B24 has been maneuvered out of GigaBay and is awaiting its roll to the port later tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
+    },
+    {
+      "id": "2129709535489044612",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129709535489044612",
+      "published_utc": "2026-12-06T22:48:16.000Z",
+      "text": "Hi Booster 24! https://t.co/fnB78RUxNC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
+    },
+    {
+      "id": "2129709484478214440",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129709484478214440",
+      "published_utc": "2026-12-06T22:48:03.000Z",
+      "text": "They didn't cover the aft! Booster 24 is out on the highway. @NASASpaceflight is live at https://t.co/Beb9YgrSSl",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T22:45:37.718Z"
+  "updated_at": "2026-12-06T23:01:14.602Z"
 }
