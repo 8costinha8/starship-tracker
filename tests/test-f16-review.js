@@ -40,9 +40,8 @@ check(!/all 33 Raptors/.test(allText) && !/so all 33 Raptors are installed/.test
 const flogText = JSON.stringify(flog.boxes ? flog.boxes(road) : flog);
 check(!/ready with all 33 Raptors/.test(flogText), "2: flight log does not invent 'ready with all 33 Raptors'");
 const rap = b23Raptor[0];
-// 6 Dec rule A (from-date never repeats): current code renders this pin as
-// "From 30 Oct" / "Engine installation under way." (no "since 30 Oct").
-check(rap && /30 Oct/.test(rap.label) && /Engine installation under way/.test(rap.text) && !String(rap.text).includes("30 Oct") && !/18 Oct/.test((rap.label || "") + " " + (rap.text || "")),
+// 6 Dec (Tusk VERIFY.md fix-forward 3): the live wording is kept: "From 30 Oct" / "Engine installation under way since 30 Oct."
+check(rap && /30 Oct/.test(rap.label) && /Engine installation under way since 30 Oct/.test(rap.text) && !/18 Oct/.test((rap.label || "") + " " + (rap.text || "")),
   "3: B23 raptor pill: From 30 Oct (last back at Mega Bay from latest cryo), not 18 Oct (got " + (rap && rap.label + " | " + rap.text) + ")");
 const b18 = b23Beats.find((b) => b.date === "18 Oct" && b.box === "raptor");
 check(b18 && /Booster 23 returned to Mega Bay 1 for engine installation/i.test(b18.text),
@@ -110,11 +109,11 @@ for (const b of beats) {
 }
 const s43Raptor = pills.filter((p) => p.vehicleId === "S43" && p.box === "raptor");
 check(s43Raptor.length === 1, "G: S43 has one raptor pill (got " + s43Raptor.length + ")");
-// 6 Dec rule A: a "From <date>" label never has its date repeated in the text.
+// 6 Dec fix-forward 3 (Tusk VERIFY.md): the live wording stays: "From 26 Oct | Engine installation under way since 26 Oct."
 {
   const p0 = s43Raptor[0] || {}, fm = String(p0.label || "").match(/From\s+(\d{1,2} [A-Z][a-z]{2})/);
-  check(p0.text && (!fm || !String(p0.text).includes(fm[1])),
-    "G: S43 raptor pill never repeats its From date (got " + p0.label + " | " + p0.text + ")");
+  check(p0.text && (!fm || new RegExp("under way since " + fm[1]).test(String(p0.text))),
+    "G: S43 raptor pill keeps the live 'under way since <date>' wording (got " + p0.label + " | " + p0.text + ")");
   check(/26 Oct/.test(String(p0.label || "")), "G: S43 raptor pill is dated 26 Oct (got " + p0.label + ")");
 }
 const s43_26 = s43Beats.filter((b) => b.date === "26 Oct");

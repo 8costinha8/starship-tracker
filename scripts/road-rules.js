@@ -404,14 +404,15 @@
     return true;
   }
 
-  // 6 Dec (Tusk): a headline whose date line is "From <date>" never repeats that date in its text
-  // ("From 26 Oct | Engine installation under way since 26 Oct." -> "... under way."). General rule.
+  // 6 Dec (Tusk): a headline whose date line is "From <date>" never repeats that date as "from / on <date>" in its text.
+  // 6 Dec (later, Tusk VERIFY.md fix-forward 3): "under way since 30 Oct" is the wording that was live and is NOT in the agreed
+  // list, so "since <date>" stays ("From 30 Oct | Engine installation under way since 30 Oct.").
   function noRepeatFromDate(label, text) {
     const t = String(text || "");
     const m = String(label || "").match(/(?:^|·\s*)From\s+(\d{1,2}\s+[A-Z][a-z]{2})\b/);
     if (!m || !t) return t;
     const d = m[1].replace(/\s+/, "\\s+");
-    const re = new RegExp("\\s*(?:,\\s*)?(?:\\(\\s*)?\\b(?:since|from|on)\\s+" + d + "\\b(?:\\s*\\))?", "i");
+    const re = new RegExp("\\s*(?:,\\s*)?(?:\\(\\s*)?\\b(?:from|on)\\s+" + d + "\\b(?:\\s*\\))?", "i");
     const out = t.replace(re, "").replace(/\s+([.,;!?])/g, "$1").trim();
     return out || t;
   }

@@ -23,11 +23,12 @@ const LIVE_S43_RAPTOR = "Due to receive all six Raptor 3 engines at Mega Bay 2."
 // 1. the helper (general rule)
 const N = RoadRules.noRepeatFromDate;
 check(typeof N === "function", "RoadRules.noRepeatFromDate exists");
-check(N("From 26 Oct", "Engine installation under way since 26 Oct.") === "Engine installation under way.", "From 26 Oct: 'since 26 Oct' dropped");
-check(N("From 30 Oct", "Engine installation under way since 30 Oct.") === "Engine installation under way.", "From 30 Oct: 'since 30 Oct' dropped");
+check(N("From 26 Oct", "Engine installation under way since 26 Oct.") === "Engine installation under way since 26 Oct.", "From 26 Oct: 'since 26 Oct' stays (the live wording; 6 Dec fix-forward 3)");
+check(N("From 30 Oct", "Engine installation under way since 30 Oct.") === "Engine installation under way since 30 Oct.", "From 30 Oct: 'since 30 Oct' stays (the live wording)");
+check(N("From 30 Oct", "Work under way, on 30 Oct.") === "Work under way.", "From 30 Oct: 'on 30 Oct' is still dropped");
 check(N("From 3 Nov", "Work under way since 30 Oct.") === "Work under way since 30 Oct.", "a different date is kept");
 check(N("Round 1 · 26 Oct", "Due since 26 Oct.") === "Due since 26 Oct.", "no 'From' prefix: text untouched");
-check(N("From 26 Oct", "Work (since 26 Oct) continues.") === "Work continues.", "bracketed repeat dropped too");
+check(N("From 26 Oct", "Work (on 26 Oct) continues.") === "Work continues.", "bracketed repeat dropped too");
 check(N("From 26 Oct", "since 26 Oct") === "since 26 Oct", "never empties the text");
 
 // 2. the generator no longer writes a repeated date
@@ -35,7 +36,7 @@ const road = fresh();
 RR.applyToRoad(road, { sources: SRC, log: () => {} });
 for (const p of road.review.pills) {
   const m = String(p.label || "").match(/From\s+(\d{1,2} [A-Z][a-z]{2})/);
-  if (m) check(!String(p.text || "").includes(m[1]), "pill " + p.id + " (" + p.label + ") does not repeat its date: " + p.text);
+  if (m) check(!new RegExp("\\b(?:from|on)\\s+" + m[1].replace(" ", "\\s+"), "i").test(String(p.text || "")), "pill " + p.id + " (" + p.label + ") has no from/on repeat of its date: " + p.text);
 }
 // 3. Raptor · Ship 43 stays exactly as live (S43 is at Massey's for static fire) before AND after the same-claim collapse
 const s43 = (r) => r.review.pills.filter((p) => p.vehicleId === "S43" && p.box === "raptor");
@@ -59,7 +60,7 @@ appFns(["rtfCards"], (F) => {
   check(p && /since 30 Oct/.test(p.text), "fixture B23 pill still stores the old repeated text (" + (p && p.text) + ")");
   const c = F.rtfCards(r).find((x) => x && x.id === "rtf-raptor-B23");
   const head = String((c && c.h && (c.h.card_text || c.h.text)) || ""), span = String((c && c.h && c.h.date_span) || "");
-  check(/^From 30 Oct/.test(span) && head === "Engine installation under way.", "B23 Page 2 headline: From 30 Oct | Engine installation under way. (got " + span + " | " + head + ")");
+  check(/^From 30 Oct/.test(span) && head === "Engine installation under way since 30 Oct.", "B23 Page 2 headline: From 30 Oct | Engine installation under way since 30 Oct. (got " + span + " | " + head + ")");
   return true;
 });
 // Page 1 pill render path uses the same helper

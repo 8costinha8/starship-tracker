@@ -878,7 +878,7 @@
       label: `From ${fmtDay(d)}`,
       text: installed
         ? `All ${round.vehicle[0] === "S" ? 6 : 33} Raptors installed.`
-        : `Engine installation under way.`, // 6 Dec (Tusk): the "From <date>" label already carries the date; never repeat it
+        : `Engine installation under way since ${fmtDay(d)}.`, // 6 Dec (Tusk VERIFY fix-forward 3): the live wording, kept
       url: linkSrc ? linkSrc.url : "", at: (d && d.iso) || "",
       sources: uniqueSources(all), milestoneKind: mKind, links: 1
     };
