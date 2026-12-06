@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T06:00:45.825Z",
+  "updatedAt": "2026-12-06T18:45:30.969Z",
   "categories": [
     {
       "id": "cryo",
@@ -781,7 +781,46 @@
             "keep_image": true,
             "note": "Manual (Bernardo, 6 Dec 17:44 UK, card answer 'Use photo 1'): Ship 43's six-engine full-duration static fire, frame from SpaceX's own video. Credit: SpaceX. Card: Static fires · Ship 43. Never auto-swap."
           },
-          "imageChecked2": true
+          "imageChecked2": true,
+          "review_source": "NASASpaceFlight.com",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
+              "type": "video",
+              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
+              "type": "video",
+              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
+              "type": "video",
+              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
+              "author": "Blobifie"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "type": "video",
+              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
+              "author": "LabPadre"
+            }
+          ]
         },
         {
           "id": "x-2129006007086989559",
@@ -913,12 +952,6 @@
               "author": "Blobifie"
             },
             {
-              "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Blobifie/status/2128906113282367642",
-              "author": "Blobifie"
-            },
-            {
               "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
@@ -928,6 +961,12 @@
               "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "type": "video",
+              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
               "author": "LabPadre"
             }
           ],
@@ -1152,12 +1191,6 @@
               "author": "Blobifie"
             },
             {
-              "image": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Blobifie/status/2128906113282367642",
-              "author": "Blobifie"
-            },
-            {
               "image": "https://pbs.twimg.com/media/HYswUMCXAAADVnc.jpg",
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
@@ -1167,6 +1200,12 @@
               "image": "https://pbs.twimg.com/media/HYswWQVXsAAP6hV.jpg",
               "type": "photo",
               "post_url": "https://x.com/LabPadre/status/2128849640670089338",
+              "author": "LabPadre"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+              "type": "video",
+              "post_url": "https://x.com/LabPadre/status/2128825157313876233",
               "author": "LabPadre"
             }
           ],
@@ -4509,20 +4548,20 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 4–5 Dec",
-        "text": "Ship 43 completed its first single engine static fire test.",
-        "url": "https://x.com/Blobifie/status/2129010455108800630",
+        "text": "Ship 43 fired all six engines in a full-length static fire.",
+        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
         "links": 1,
         "at": "2026-12-04",
         "endAt": "2026-12-05",
         "sources": [
           {
-            "url": "https://x.com/Blobifie/status/2129010455108800630"
+            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
           }
         ],
-        "sourceId": "x-2129006007086989559",
+        "sourceId": "x-2129248360901030299",
         "sourceDate": "5 Dec",
         "cardId": "rtf-static-S43",
-        "beatId": "x-2129006007086989559",
+        "beatId": "x-2129248360901030299",
         "beatDate": "5 Dec"
       },
       {
@@ -4591,30 +4630,6 @@
         "cardId": "rtf-static-B22",
         "beatId": "rtf-static-B22",
         "beatDate": ""
-      },
-      {
-        "id": "pill-S43-static-f16-lead-x-2129248360901030299",
-        "box": "static",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "label": "Round 2 · 5 Dec",
-        "text": "Ship 43 fired all six engines in a full-length static fire.",
-        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-        "links": 1,
-        "at": "2026-12-05T16:15:43.000Z",
-        "endAt": "2026-12-05T16:15:43.000Z",
-        "sources": [
-          {
-            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
-          }
-        ],
-        "sourceId": "x-2129248360901030299",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-static-S43",
-        "beatId": "x-2129248360901030299",
-        "beatDate": "5 Dec",
-        "lead_rule": "newest-milestone"
       }
     ],
     "beats": [
