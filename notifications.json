@@ -3877,6 +3877,27 @@
       "verdict": "silent: duplicate S43|static_fire|5 Dec",
       "gate": "second trusted source agrees",
       "key": "S43|static_fire|5 Dec"
+    },
+    {
+      "title": "📅 Flight 16",
+      "body": "Flight 16 estimated NET 16 Dec · unofficial",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=launch_date-mxcbt8mm-6d6098",
+      "url": "",
+      "at": "2026-12-06T21:01:01.294Z",
+      "sent_at": "2026-12-06T21:01:04.194Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "not an X tracker post",
+      "key": "flight|launch_date@16 Dec|6 Dec",
+      "delivery": {
+        "tokens": 9,
+        "success": 7,
+        "failure": 2,
+        "removed": 2,
+        "failed_codes": {
+          "messaging/registration-token-not-registered": 2
+        }
+      }
     }
   ]
 }
