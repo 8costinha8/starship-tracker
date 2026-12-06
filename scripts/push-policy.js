@@ -57,12 +57,51 @@ const SF_FLIGHT_CTX = /\b(?:launch\w*|lift(?:s|ed)?[- ]?off|liftoff|in[- ]flight
 const SF_FIRE_HEDGE = /\b(?:will|plans?|planned|set to|scheduled|expected|could|may|might|potential\w*|preparing|ready to|aims? to|going to|attempt\w*|scrub\w*|abort\w*|stood down|stand down|tomorrow)\b|\bahead of (?:its |a |the )?(?:potential )?(?:static|fir|test)/i;
 // R2: "Yesterday's / today's / last night's … static fire" or "the static fire was a success" = it happened
 const SF_PAST = /\b(?:yesterday's|today's|tonight's|last night's|this (?:morning|afternoon|evening)'s|(?:mon|tues|wednes|thurs|fri|satur|sun)day's)\b(?=[^.]*\bstatic[- ]?fir)|\bstatic[- ]?fire (?:was|is) (?:a success|successful|done)\b/i;
-const SF_PAST_HEDGE = /\b(?:scrub\w*|abort\w*|attempt\w*|delay\w*|stood down|stand down|called off|postponed|upcoming|planned|tomorrow)\b/i;
+const SF_PAST_HEDGE = /\b(?:scrub\w*|abort\w*|attempt\w*|delay\w*|stood down|stand(?:s|ing)? down|called off|postponed|upcoming|planned|tomorrow)\b/i;
 const SP_RE = /\bspin[- ]?prim(?:e|ed|ing)\b/i;
 const SP_HEDGE = /\b(?:ahead of|for|before|potential|planned|expected|could|may|might|preparing|ready for|road closed?|closure)\s+(?:a |an |its |the )?(?:potential |possible )?spin[- ]?prime|\bspin[- ]?prime (?:is |was )?(?:planned|expected|scheduled|possible|tomorrow|tonight)\b|\b(?:after|following|since)\s+(?:its |the |a |yesterday's )?spin[- ]?prime\b/i;
 const isSpinPrime = (t) => SP_RE.test(t) && (SF_DONE.test(t) || /\bspin[- ]?primed\b/i.test(t)) && !SP_HEDGE.test(t);
 const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !SF_FIRE_HEDGE.test(t) && !SF_HEDGE.test(t);
 const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t);
+/* Follow-up 3 (Scripto rulings, 6 Dec 18:16 UK), LOCAL CANDIDATE:
+   G3 one post naming a spin prime for one vehicle and a static fire for ANOTHER ("Booster 19 completed a spin prime and Ship 44
+      completed a six-engine static fire") is keyed on the static fire of its own vehicle (S44|static_fire|…); the spin prime of the
+      other vehicle is reported in cls.also (not pushed, not logged as a key: the push path sends one push per post, so it never
+      consumes or is silenced by a standalone B19 spin prime). Same vehicle / no clear subjects → spin prime, as R4.
+   Scrubs / stand-downs / planned / NET / called off / hedged static-fire wording is non-firing static-fire news: never a firing key,
+      never flight|launch_date, and keeps the EXISTING minor key and rules unchanged (vehicle|other|day via minorType; Scripto 18:19 UK — no new key). */
+const SF_SCRUB = /\b(?:scrub\w*|abort\w*|stood down|stand(?:s|ing)? down|called off|call(?:s|ing)? off|postpon\w*|delay\w*|attempt\w*)\b/i;
+const SF_VERB_BEFORE = /\b(?:complet\w*|conduct\w*|perform\w*|carried out|fired)\b[^.;]{0,60}\bstatic[- ]?fir/i; // "completed a static fire after an earlier scrub" is still a firing
+const SF_LAUNCH_WORDS = /\b(?:launch(?:es|ed|ing)?\b(?! (?:site|pad|mount|tower))|lift ?off|liftoff|flight \d+)/i; // a real launch-date post that also mentions a static fire keeps its launch_date
+const isSfScrub = (t) => /\bstatic[- ]?fir/i.test(t) && SF_SCRUB.test(t) && !SF_VERB_BEFORE.test(t);
+// G3: per-clause events — each firing / spin-prime verb with its subject (last vehicle before it in the sentence); the clause after the
+// verb stops at the next vehicle mention, so "B19 completed a spin prime and Ship 44 completed … static fire" gives two clauses.
+function clauseEvents(text, vehicles = []) {
+  const t = String(text || "");
+  const VERB = /\b(?:conduct\w*|complet\w*|perform\w*|fired|lit|ignited|test[- ]fired|hot[- ]?fired|carried out)\b/gi;
+  const SF_NOUN = /\b(?:static[- ]?fir\w*|raptors?|engines?|rvacs?|hot[- ]?fire)\b/i;
+  const VEH = /\b(?:(?:Booster|B)\s*(\d{2,3})|(?:Ship|S)\s*(\d{2,3})|Starship\s+(\d{2,3}))(?!\.\d)\b/gi;
+  const tracked = (vehicles || []).map(String);
+  const mentions = [...t.matchAll(VEH)].map((m) => ({ i: m.index, end: m.index + m[0].length, v: m[1] ? `B${m[1]}` : m[2] ? `S${m[2]}` : tracked.includes(`S${m[3]}`) ? `S${m[3]}` : null })).filter((x) => x.v);
+  const out = [];
+  for (const m of t.matchAll(VERB)) {
+    const next = mentions.find((x) => x.i > m.index);
+    let after = t.slice(m.index, Math.min(m.index + 80, next ? next.i : Infinity)).split(/[.;]/)[0];
+    const type = SP_RE.test(after) ? "spin_prime" : SF_NOUN.test(after) ? "static_fire" : null;
+    if (!type) continue;
+    const sentStart = Math.max(t.lastIndexOf(".", m.index - 1), t.lastIndexOf(";", m.index - 1)) + 1;
+    const before = mentions.filter((x) => x.end <= m.index && x.i >= sentStart);
+    out.push({ type, vehicle: before.length ? before[before.length - 1].v : null });
+  }
+  return out;
+}
+// G3: { sf, sp } when one post fires one vehicle and spin-primes ANOTHER, else null
+function splitSpinAndFire(t, vehicles = []) {
+  if (!/\bstatic[- ]?fir|\b(?:raptors?|engines?)\b/i.test(t)) return null;
+  const ev = clauseEvents(t, vehicles);
+  const sp = ev.find((e) => e.type === "spin_prime" && e.vehicle), sf = ev.find((e) => e.type === "static_fire" && e.vehicle);
+  return sp && sf && sp.vehicle !== sf.vehicle ? { sf: sf.vehicle, sp: sp.vehicle } : null;
+}
 // R3: the vehicle that fired = the last vehicle named before the firing verb, in the same sentence; null if none (caller keeps vehicleOf)
 function firingSubject(text, vehicles = []) {
   const t = String(text || "");
@@ -233,7 +272,7 @@ function classify(n, ctx0 = {}) {
   const { vehicles = [], liftoffAt = null, now = null } = ctx0;
   const t = `${n.body || ""}`; const title = n.title || "";
   const unconfirmed = /unconfirmed/i.test(title) || n.unconfirmed;
-  let type = null;
+  let type = null, split = null, sfNews = false;
   if (!unconfirmed) {
     const when = n.at || n.sent_at || (Number.isFinite(now) ? new Date(now).toISOString() : null);
     const ld = launchDayType(title, t, { vehicles, liftoffAt, at: when });
@@ -245,21 +284,26 @@ function classify(n, ctx0 = {}) {
     if (fr) { const date = ukDay(n.at || n.sent_at); return { vehicle: `F${fr[1]}`, type: "flight_result", milestone: true, rank: 100, date, key: `F${fr[1]}|flight_result|${date}`, flight: Number(fr[1]), outcome: fr[2] }; }
     if (ld === "vehicle_lost") type = ld; // before "launch" / "catch": "Ship 42 was lost after liftoff"
     if (!type && LIVESTREAM_TITLE.test(title) && COUNTDOWN.test(`${title} ${t}`)) type = "livestream"; // milestone, as before, but its own key
-    if (!type && isSpinPrime(t)) type = "spin_prime"; // R4: before static_fire ("spin prime static fire" is a spin prime)
+    if (!type && isSpinPrime(t)) { split = splitSpinAndFire(t, vehicles); type = split ? "static_fire" : "spin_prime"; } // R4 (G3: other vehicle's static fire wins)
     if (!type && !/\bstatic[- ]?fir/i.test(t) && isFiringLang(t)) type = "static_fire"; // R1
     if (!type && isPastFiring(t)) type = "static_fire"; // R2
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
-      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t)) { type = k; break; } continue; }
+      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t)) { type = k; break; } continue; }
       if (mode === true && HEDGE.test(t)) continue;
       type = k; break;
     }
-    if (!type && ld) type = ld;
+    // Follow-up 3: static-fire wording that is not a firing (scrub / stand-down / planned / NET / called off / hedged) is never
+    // flight|launch_date — unless the post is about a launch itself (SF_LAUNCH_WORDS) — and falls to the existing minor type below.
+    sfNews = /\bstatic[- ]?fir/i.test(t) && !SF_LAUNCH_WORDS.test(t) && (!type || type === "launch_date");
+    if (sfNews) type = null;
+    if (!type && ld && !sfNews) type = ld;
   }
   let milestone = !!type;
-  if (!type) type = minorType(t);
+  if (!type) type = minorType(t); // non-firing static-fire news (sfNews) keeps the EXISTING minor key (Scripto 18:19)
   let vehicle = vehicleOf(t, vehicles, ctx0);
   if (milestone && (type === "static_fire" || type === "spin_prime") && /^[BS]\d+$/.test(vehicle)) { const subj = firingSubject(t, vehicles); if (subj && subj !== vehicle) vehicle = subj; } // R3
+  if (split) vehicle = split.sf; // G3: the static fire's own vehicle, never the spin-primed one
   // PREVIEW (full-app) rehearsal fix: the T-60 "📡 Livestream ready" body names no vehicle or flight, so vehicleOf fell back to
   // "starship" and every flight shared one key (starship|livestream|<day>). staleCheck then treated Flight 16's alert as already
   // pushed because of Flight 15's sent 13 Nov row. Key it on the flight it is for (F16|livestream|<day>) when the caller knows it;
@@ -275,6 +319,7 @@ function classify(n, ctx0 = {}) {
   let date = ukDay(n.at || n.sent_at);
   if (type === "spin_prime" && milestone) date = Number.isFinite(Date.parse(n.event_at || "")) ? ukDay(n.event_at) : SF_YESTERDAY.test(t) ? prevUkDay(n.at || n.sent_at) : date; // R4: event day
   const out = { vehicle, type, milestone, rank: milestone ? 100 : MINOR_RANK[type] || 1, date, key: `${vehicle}|${type}|${date}`, feedOnly };
+  if (split && type === "static_fire") out.also = [{ vehicle: split.sp, type: "spin_prime", note: "named in the same post; not pushed or keyed (one push per post)" }]; // G3
   // PREVIEW p16: a hold is deduped by the checker's own key hold:F<n>:<held T-0> (check-flights state.pushKeys). When the caller passes
   // it (hold_key) it is the policy key too; otherwise (check-road's feed path drops extra fields) the key is per push time, never per
   // UK day, so a second hold at a NEW T-0 on the same day is not mistaken for a duplicate.
@@ -387,4 +432,4 @@ function orderBatch(list, { vehicles = [] } = {}) {
   const generic = (n) => (/^\s*(?:Flight \d+ update|🚀 Starship)\s*$/i.test(n.title || "") ? 1 : 0);
   return [...list].map((n, i) => ({ n, i, r: classify(n, { vehicles }).rank, g: generic(n) })).sort((a, b) => b.r - a.r || a.g - b.g || a.i - b.i).map((x) => x.n);
 }
-module.exports = { MINOR_QUIET_MS, sfVariants, firingSubject, isSpinPrime, isFiringLang, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
+module.exports = { MINOR_QUIET_MS, sfVariants, firingSubject, isSpinPrime, isFiringLang, clauseEvents, splitSpinAndFire, isSfScrub, sfRow, sfCovers, resolveStaticFire, SF_LATE_MS, recordedLiftoff, FINAL_RESULT_TITLE, stageOutcome, pointsElsewhere, FLIGHT_NUMS, RECAP_LEX, PAST_OUTCOME, QUIET_WINDOW_HOURS, LOSS_WINDOW_HOURS, classify, decide, orderBatch, vehicleOf, launchTarget, liftoffFrom };
