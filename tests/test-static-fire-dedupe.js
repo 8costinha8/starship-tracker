@@ -301,6 +301,11 @@ if (require.main === module) (async () => {
   check(C("Booster 19 completed a spin prime and Ship 44 will conduct a static fire tomorrow.", [], g3T).type === "spin_prime", "FUTURE: a planned other-vehicle static fire does not take over a completed spin prime (G3 split skips future clauses)");
   check(C("Ship 43 completed a static fire and will roll back to the Megabay tomorrow.").type === "static_fire", "FUTURE negative: 'completed … and will roll back tomorrow' is still a firing");
 
+  // Tusk 5h: verb-second firing language is a firing, never |other|; flight-context negatives unchanged
+  d = pp.decide({ title: "t", body: "All six Raptors fired on Ship 42 at Massey's.", at: "2026-12-07T12:00Z" }, [sent("Ship 42 completed a single-engine static fire.", "2026-12-07T08:00Z", { key: "S42|static_fire|7 Dec|single" })], { now: Date.parse("2026-12-07T12:10Z"), vehicles: V42 });
+  check(d.push && d.cls.key === "S42|static_fire|7 Dec|multi", `R1 verb-second: 'All six Raptors fired on Ship 42' after a single alert → S42 multi alert (${d.cls.key})`);
+  check(["Booster 23 ignited 13 engines during boostback.", "All 33 engines ignited at liftoff on Flight 16.", "Ship 43 fired its Raptors during the deorbit burn."].every((t) => C(t).type !== "static_fire"), "R1 verb-second negatives: boostback / liftoff / deorbit burn are never static fires");
+
   console.log(`\n${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
