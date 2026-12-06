@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T22:30:45.040Z",
+  "updated": "2026-12-06T23:00:45.883Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2598,17 +2598,59 @@
           "tier": 2,
           "post_id": "2129704564307935374",
           "flight": 17,
-          "image": null,
-          "x_post": null,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg?name=orig",
+            "score": 3
+          },
+          "x_post": {
+            "url": "https://x.com/LabPadre/status/2129712366673604954",
+            "author": {
+              "username": "LabPadre"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg?name=orig",
+                "w": 1315,
+                "h": 736
+              }
+            ]
+          },
           "sources": [
             {
               "post_id": "2129704564307935374",
               "url": "https://x.com/RGVaerialphotos/status/2129704564307935374",
               "src": "@RGVaerialphotos",
               "at": "2026-12-06T22:28:30.000Z"
+            },
+            {
+              "post_id": "2129712366673604954",
+              "url": "https://x.com/LabPadre/status/2129712366673604954",
+              "src": "@LabPadre",
+              "at": "2026-12-06T22:59:31.000Z"
             }
           ],
-          "display": "notify_only"
+          "display": "notify_only",
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg?name=orig",
+              "score": 3,
+              "post_url": "https://x.com/LabPadre/status/2129712366673604954",
+              "author": "LabPadre",
+              "at": "2026-12-06T22:59:31.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HY5CHJbWQAA4tI_.jpg?name=orig",
+                  "w": 1315,
+                  "h": 736
+                }
+              ]
+            }
+          ],
+          "image_src": "https://x.com/LabPadre/status/2129712366673604954"
         }
       ],
       "state_at": "2026-12-04T04:33:28.000Z"
