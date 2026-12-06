@@ -669,8 +669,12 @@
           "log_text": "Ship 43 fired all six engines in a full-length static fire.",
           "x_text": "Ship 43 fired all six engines in a full-length static fire.",
           "status_line": "Ship 43 static fire done.",
-          "url": "https://x.com/SpaceX/status/2129625872361525345",
-          "src": "@SpaceX",
+          "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+          "src": "@NASASpaceflight",
+          "best_source": {
+            "url": "https://x.com/SpaceX/status/2129625872361525345",
+            "src": "@SpaceX"
+          },
           "trust": "trusted",
           "stage": "static",
           "hardware": "S43",
@@ -696,7 +700,8 @@
               "card_text": "SpaceX conducted a six-engine static fire of Ship 43.",
               "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
               "src": "@NASASpaceflight",
-              "same_event": true
+              "same_event": true,
+              "own_post": true
             },
             {
               "date": "5 Dec",
@@ -755,8 +760,7 @@
               "url": "https://x.com/SpaceX/status/2129625872361525345",
               "src": "@SpaceX",
               "tier": 2,
-              "same_event": true,
-              "own_post": true
+              "same_event": true
             }
           ],
           "x_posts": [
@@ -4596,13 +4600,13 @@
         "flight": 16,
         "label": "Round 2 · 5 Dec",
         "text": "Ship 43 fired all six engines in a full-length static fire.",
-        "url": "https://x.com/SpaceX/status/2129625872361525345",
+        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
         "links": 1,
         "at": "2026-12-05T16:15:43.000Z",
         "endAt": "2026-12-05T16:15:43.000Z",
         "sources": [
           {
-            "url": "https://x.com/SpaceX/status/2129625872361525345"
+            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
           }
         ],
         "sourceId": "x-2129248360901030299",
