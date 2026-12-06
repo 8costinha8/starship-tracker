@@ -262,7 +262,8 @@ function sfRow(r, vehicles = []) {
 }
 // does a logged row cover this variant? a silent backfill marker (dedupe_only) stands for the card as it was filled: every firing that day
 const sfCovers = (row, v) => row.backfill || row.variants.includes(v);
-const prevUkDay = (iso) => ukDay(new Date(Date.parse(iso) - 86400000).toISOString()); // "yesterday" in the post → the UK day before it
+// "yesterday" in the post → the UK calendar day before it (calendar step, not a duration: no 24 h constant here)
+const prevUkDay = (iso) => { const t = Date.parse(iso); if (!Number.isFinite(t)) return "?"; const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { year: "numeric", month: "numeric", day: "numeric", timeZone: "Europe/London" }).formatToParts(new Date(t)).map((x) => [x.type, x.value])); return ukDay(new Date(Date.UTC(+p.year, +p.month - 1, +p.day - 1, 12)).toISOString()); };
 // Resolve a static-fire push against the log: variants (with inheritance), EVENT day, event time, 4-segment key.
 function resolveStaticFire(n, cls, history, { vehicles = [] } = {}) {
   const at = n.at || n.sent_at;
