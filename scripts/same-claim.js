@@ -198,8 +198,28 @@ function leadNewestMilestone(road, opts = {}) {
     log(`newest milestone: [static] ${ev.id} (${text}) leads ${veh}; ${reps.length} report(s), link ${lead.url}; ${row.id} becomes an earlier row`);
   }
   if (out.length) box.history.sort((a, b) => ms(b) - ms(a));
+  syncLeadPills(road, box);
   return out;
+}
+// The card headline and Page 1 pill come from road.review (regenerated every run before this step), so every lead row also
+// gets its own review pill as the vehicle's next round ("Round 2 · 5 Dec | Ship 43 fired all six engines …"), linked to the
+// lead row. Idempotent; review data only, never a push.
+function syncLeadPills(road, box) {
+  const pills = road && road.review && Array.isArray(road.review.pills) ? road.review.pills : null;
+  if (!pills) return 0;
+  let n = 0;
+  for (const ev of box.history || []) {
+    if (!ev || ev.lead_rule !== "newest-milestone" || !ev.hardware) continue;
+    const veh = ev.hardware, fl = ev.flight, id = `pill-${veh}-static-f${fl}-lead-${ev.id}`;
+    const mine = pills.filter((p) => p && p.box === "static" && p.vehicleId === veh && Number(p.flight) === Number(fl) && p.id !== id);
+    const round = 1 + mine.reduce((m, p) => Math.max(m, Number((String(p.label || "").match(/Round (\d+)/) || [])[1]) || 1), 0);
+    const pill = { id, box: "static", vehicle: vName(veh), vehicleId: veh, flight: fl, label: `Round ${round} · ${ev.date}`, text: ev.card_text || ev.text, url: ev.url, links: 1,
+      at: ev.at, endAt: ev.at, sources: [{ url: ev.url }], sourceId: ev.id, sourceDate: ev.date, cardId: `rtf-static-${veh}`, beatId: ev.id, beatDate: ev.date, lead_rule: "newest-milestone" };
+    const i = pills.findIndex((p) => p && p.id === id);
+    if (i < 0) { pills.push(pill); n++; } else if (JSON.stringify(pills[i]) !== JSON.stringify(pill)) { pills[i] = pill; n++; }
+  }
+  return n;
 }
 function samePost(a, b) { const x = (String(a || "").match(/(\d{15,20})/) || [])[1], y = (String(b || "").match(/(\d{15,20})/) || [])[1]; return !!x && x === y; }
 
-module.exports = { collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN, leadNewestMilestone, fireClass };
+module.exports = { collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN, leadNewestMilestone, fireClass, syncLeadPills };
