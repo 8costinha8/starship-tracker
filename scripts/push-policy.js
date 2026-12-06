@@ -64,9 +64,15 @@ const isSpinPrime = (t) => SP_RE.test(t) && (SF_DONE.test(t) || /\bspin[- ]?prim
 // Scripto 18:38 UK: a past-tense firing verb (lit / fired / ignited) with an engine count or "Raptors"
 // names a completed firing. "for a static fire" after it is a purpose phrase, not a hedge; hedging
 // applies only when there is no such verb ("preparing for a static fire", "will fire tomorrow" stay minor).
+// Scripto 18:44 UK: that override applies ONLY to the purpose phrase; it never waives DOUBT markers
+// (not confirmed, unconfirmed, reportedly, reports / report that, may have, might have, rumou?r,
+// unverified, appears to, possibly). Any doubt marker means it is not a firing (existing minor key).
 const hasCompletedFiringVerb = (t) => SF_FIRE_LANG.test(t) && /\b(?:fired|lit|ignited|test[- ]fired|hot[- ]?fired)\b/i.test(t);
-const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && (hasCompletedFiringVerb(t) || (!SF_FIRE_HEDGE.test(t) && !SF_HEDGE.test(t)));
-const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t);
+const SF_DOUBT = /\b(?:not confirmed|unconfirmed|reportedly|reports?(?:\s+that)?|may have|might have|rumou?rs?|unverified|appears to|possibly)\b/i;
+const SF_PURPOSE = /\bfor (?:a |its |the )?(?:full[- ]duration )?static(?:[- ]?fir\w*)?/i; // unhedged purpose only; "for a potential static fire" stays a hedge
+const hedgeBlocks = (t) => SF_DOUBT.test(t) || SF_FIRE_HEDGE.test(t) || SF_HEDGE.test(hasCompletedFiringVerb(t) ? String(t).replace(SF_PURPOSE, " ") : t);
+const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !hedgeBlocks(t);
+const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t) && !SF_DOUBT.test(t);
 /* Follow-up 3 (Scripto rulings, 6 Dec 18:16 UK), LOCAL CANDIDATE:
    G3 one post naming a spin prime for one vehicle and a static fire for ANOTHER ("Booster 19 completed a spin prime and Ship 44
       completed a six-engine static fire") is keyed on the static fire of its own vehicle (S44|static_fire|…); the spin prime of the
@@ -296,7 +302,7 @@ function classify(n, ctx0 = {}) {
     if (!type && isPastFiring(t)) type = "static_fire"; // R2
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
-      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t)) { type = k; break; } continue; }
+      if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t) && !SF_DOUBT.test(t)) { type = k; break; } continue; }
       if (mode === true && HEDGE.test(t)) continue;
       type = k; break;
     }
