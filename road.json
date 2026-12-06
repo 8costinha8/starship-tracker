@@ -13,68 +13,8 @@
       "name": "Cryo tests",
       "color": "#BFE6FF",
       "status": "done",
-      "latest": "TFRs issued at Starbase.",
+      "latest": "Both vehicles done.",
       "history": [
-        {
-          "id": "review-2128742888226103468",
-          "date": "4 Dec",
-          "at": "2026-12-04T06:47:09.000Z",
-          "time_known": true,
-          "text": "Ship 43 rolled out to Massey's (round 2).",
-          "x_text": "Ship 43 rolled out to Massey's (round 2).",
-          "src": "@RGVaerialphotos",
-          "source": "@RGVaerialphotos",
-          "review_source": "@RGVaerialphotos",
-          "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 2,
-          "hardware": "S43",
-          "stage": "cryo",
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "post_id": "2128742888226103468",
-            "author": "RGVaerialphotos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg"
-          },
-          "x_post": {
-            "post_id": "2128742888226103468",
-            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "created_at": "2026-12-04T06:47:09.000Z",
-            "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
-            "author": {
-              "name": "RGV Aerial Photography",
-              "username": "RGVaerialphotos",
-              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
-                "w": 3840,
-                "h": 2160
-              }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
-              "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
-              "description": "Checkout all the previous flyover videos here: https://www.youtube....",
-              "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
-            }
-          },
-          "cascade": {
-            "first_at": "2026-12-04T06:47:09.000Z",
-            "sources": [
-              {
-                "post_id": "2128742888226103468",
-                "author": "RGVaerialphotos",
-                "tier": 2,
-                "at": "2026-12-04T06:47:09.000Z"
-              }
-            ]
-          }
-        },
         {
           "id": "review-2116198873345544505",
           "date": "30 Oct",
@@ -625,7 +565,7 @@
           "review_source": "@LabPadre"
         }
       ],
-      "log_latest": "Ship 43 possible cryo test at Massey's."
+      "log_latest": "Both vehicles done."
     },
     {
       "id": "raptor",
@@ -718,6 +658,127 @@
       "status": "progress",
       "latest": "Ship 43 completed a single-engine…",
       "history": [
+        {
+          "id": "x-2129248360901030299",
+          "date": "5 Dec",
+          "log_date": "5 Dec",
+          "at": "2026-12-05T16:15:43.000Z",
+          "time_known": true,
+          "text": "Ship 43 fired all six engines in a full-length static fire.",
+          "card_text": "Ship 43 fired all six engines in a full-length static fire.",
+          "log_text": "Ship 43 fired all six engines in a full-length static fire.",
+          "x_text": "Ship 43 fired all six engines in a full-length static fire.",
+          "status_line": "Ship 43 static fire done.",
+          "url": "https://x.com/SpaceX/status/2129625872361525345",
+          "src": "@SpaceX",
+          "trust": "trusted",
+          "stage": "static",
+          "hardware": "S43",
+          "flight": 16,
+          "milestone": {
+            "key": "static_fire|16|S43",
+            "type": "static_fire",
+            "flight": 16,
+            "hardware": "S43",
+            "phase": "completed",
+            "firing": "multi"
+          },
+          "complete": true,
+          "first_report": "https://x.com/NASASpaceflight/status/2129248360901030299",
+          "split_from": "x-2129006007086989559",
+          "lead_rule": "newest-milestone",
+          "no_push": true,
+          "updates": [
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T16:15:43.000Z",
+              "text": "SpaceX conducted a six-engine static fire of Ship 43.",
+              "card_text": "SpaceX conducted a six-engine static fire of Ship 43.",
+              "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+              "src": "@NASASpaceflight",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T16:15:50.000Z",
+              "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+              "card_text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+              "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
+              "src": "@NASASpaceflight",
+              "tier": 2,
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T18:15:58.000Z",
+              "text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡",
+              "card_text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡",
+              "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+              "src": "@NASASpaceflight",
+              "tier": 2,
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T18:33:44.000Z",
+              "text": "Ship 43 completed a full duration static fire at the Massey outpost.",
+              "card_text": "Ship 43 completed a full duration static fire at the Massey outpost.",
+              "url": "https://x.com/LabPadre/status/2129283095127851485",
+              "src": "@LabPadre",
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T19:52:52.000Z",
+              "text": "Ship 43 has completed a six-engine static fire at Massey's!",
+              "card_text": "Ship 43 has completed a six-engine static fire at Massey's!",
+              "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+              "src": "@RGVaerialphotos",
+              "tier": 2,
+              "same_event": true
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T21:39:33.000Z",
+              "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
+              "card_text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
+              "url": "https://x.com/Blobifie/status/2129329857956110835",
+              "src": "@Blobifie",
+              "tier": 2,
+              "same_event": true
+            },
+            {
+              "date": "6 Dec",
+              "at": "2026-12-06T17:15:49.000Z",
+              "text": "Full duration six-engine static fire with Starship 43",
+              "card_text": "Full duration six-engine static fire with Starship 43",
+              "url": "https://x.com/SpaceX/status/2129625872361525345",
+              "src": "@SpaceX",
+              "tier": 2,
+              "same_event": true,
+              "own_post": true
+            }
+          ],
+          "x_posts": [
+            "2129248360901030299",
+            "2129248390932275695",
+            "2129278621407981867",
+            "2129283095127851485",
+            "2129303008249106546",
+            "2129329857956110835",
+            "2129625872361525345"
+          ],
+          "media_override": {
+            "post_url": "https://x.com/SpaceX/status/2129625872361525345",
+            "post_id": "2129625872361525345",
+            "author": "SpaceX",
+            "type": "photo",
+            "image": "images/s43-static-six-engine-spacex.jpg",
+            "keep_image": true,
+            "note": "Manual (Bernardo, 6 Dec 17:44 UK, card answer 'Use photo 1'): Ship 43's six-engine full-duration static fire, frame from SpaceX's own video. Credit: SpaceX. Card: Static fires · Ship 43. Never auto-swap."
+          },
+          "imageChecked2": true
+        },
         {
           "id": "x-2129006007086989559",
           "date": "5 Dec",
@@ -922,117 +983,6 @@
           "text_locked": true
         },
         {
-          "id": "status-static-progress-2128960149943615834",
-          "kind": "status",
-          "date": "4 Dec",
-          "at": "2026-12-04T21:10:28.000Z",
-          "text": "Static fires: In progress (4 Dec)",
-          "src": "@NASASpaceflight",
-          "trust": "trusted",
-          "flight": 16,
-          "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
-          "cascade": {
-            "first_at": "2026-12-04T21:10:28.000Z",
-            "sources": [
-              {
-                "post_id": "2128960149943615834",
-                "author": "NASASpaceflight",
-                "tier": 2,
-                "at": "2026-12-04T21:10:28.000Z"
-              }
-            ]
-          },
-          "xChecked": true,
-          "push": {
-            "title": "💥 Static fires: In progress",
-            "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
-            "at": "2026-12-04T21:10:28.000Z"
-          },
-          "review_source": "NASASpaceFlight.com",
-          "card_text": "Static fires: In progress (4 Dec)."
-        },
-        {
-          "id": "x-2128906113282367642",
-          "date": "4 Dec",
-          "log_date": "4 Dec",
-          "at": "2026-12-04T17:35:45.000Z",
-          "text": "Ship 43 rolled to Massey's for static fire.",
-          "x_text": "Ship 43 rolled to Massey's for static fire.",
-          "push_text": "Ship 43 rolled to Massey's for static fire.",
-          "card_text": "Ship 43 rolled to Massey's for static fire.",
-          "log_text": "Ship 43 rolled to Massey's for static fire.",
-          "status_line": "Ship 43 static fire prep underway.",
-          "url": "https://x.com/Blobifie/status/2128906113282367642",
-          "src": "@Blobifie",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "S43",
-          "flight": 16,
-          "x_post": {
-            "post_id": "2128906113282367642",
-            "url": "https://x.com/Blobifie/status/2128906113282367642",
-            "created_at": "2026-12-04T17:35:45.000Z",
-            "text": "Ship 43 has been moved to the masseys test site ahead of a static fire either today or tomorrow! https://t.co/LljrGFNZPX https://t.co/F1dYo3hWaL",
-            "author": {
-              "name": "Blobifi",
-              "username": "Blobifie",
-              "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg",
-                "w": 1989,
-                "h": 1119
-              },
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
-                "w": 1989,
-                "h": 1119
-              }
-            ]
-          },
-          "x_posts": [
-            "2128906113282367642",
-            "2128960149943615834",
-            "2129006790058897763"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/Blobifie/status/2128906113282367642",
-            "post_id": "2128906113282367642",
-            "author": "Blobifie",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg"
-          },
-          "tier": 2,
-          "push": {
-            "title": "💥 Static fires: In progress",
-            "url": "https://x.com/Blobifie/status/2128906113282367642",
-            "at": "2026-12-04T17:35:45.000Z"
-          },
-          "review_source": "@Blobifie",
-          "edited_from": "Ship 43 moved to Massey's ahead of static fire.",
-          "edited": true,
-          "updates": [
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T00:15:48.000Z",
-              "text": "Propellant loading started ahead of Ship 43's potential static fire test.",
-              "card_text": "Propellant loading started ahead of Ship 43's potential static fire test.",
-              "url": "https://x.com/Blobifie/status/2129006790058897763",
-              "src": "@Blobifie",
-              "handle": "Blobifie",
-              "phase": "progress",
-              "tier": 2,
-              "self_check": "from feed news-mx9nw0tc-c763d5"
-            }
-          ]
-        },
-        {
           "id": "x-2128849640670089338",
           "date": "4 Dec",
           "log_date": "4 Dec",
@@ -1105,43 +1055,49 @@
           "id": "x-2128825257628672048",
           "date": "4 Dec",
           "log_date": "4 Dec",
-          "at": "2026-12-04T12:14:27.000Z",
+          "at": "2026-12-04T06:47:09.000Z",
           "text": "Ship 43 rolled to Massey for static fire tests.",
           "x_text": "Ship 43 rolled to Massey for static fire tests.",
           "push_text": "Ship 43 rolled to Massey for static fire tests.",
           "card_text": "Ship 43 rolled to Massey for static fire tests.",
           "log_text": "Ship 43 rolled to Massey for static fire tests.",
           "status_line": "Ship 43 static fire prep underway.",
-          "url": "https://x.com/LabPadre/status/2128825257628672048",
-          "src": "@LabPadre",
+          "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+          "src": "@RGVaerialphotos",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "S43",
           "flight": 16,
           "x_post": {
-            "post_id": "2128825257628672048",
-            "url": "https://x.com/LabPadre/status/2128825257628672048",
-            "created_at": "2026-12-04T12:14:27.000Z",
-            "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight. https://t.co/HDcmsEEshH",
+            "post_id": "2128742888226103468",
+            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+            "created_at": "2026-12-04T06:47:09.000Z",
+            "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
             "author": {
-              "name": "Avid Space",
-              "username": "LabPadre",
-              "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
             },
             "media": [
               {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
-                "w": 1280,
-                "h": 720
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
+                "w": 3840,
+                "h": 2160
               }
-            ]
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
+              "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
+              "description": "Checkout all the previous flyover videos here: https://www.youtube....",
+              "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
+            }
           },
           "x_posts": [
             "2128825257628672048",
-            "2128825157313876233"
+            "2128825157313876233",
+            "2128742888226103468"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -1169,7 +1125,7 @@
             "url": "https://x.com/LabPadre/status/2128825257628672048",
             "at": "2026-12-04T12:14:27.000Z"
           },
-          "review_source": "@LabPadre",
+          "review_source": "@RGVaerialphotos",
           "edited_from": "Ship 43 moved to Massey's for static fire tests.",
           "edited": true,
           "photo_alternatives": [
@@ -1212,6 +1168,89 @@
           ],
           "updates": [
             {
+              "id": "review-2128742888226103468",
+              "date": "4 Dec",
+              "at": "2026-12-04T06:47:09.000Z",
+              "time_known": true,
+              "text": "Ship 43 rolled out to Massey's (round 2).",
+              "x_text": "Ship 43 rolled out to Massey's (round 2).",
+              "src": "@RGVaerialphotos",
+              "source": "@RGVaerialphotos",
+              "review_source": "@RGVaerialphotos",
+              "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+              "trust": "trusted",
+              "no_push": true,
+              "tier": 2,
+              "hardware": "S43",
+              "stage": "static",
+              "media_override": {
+                "post_url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+                "post_id": "2128742888226103468",
+                "author": "RGVaerialphotos",
+                "type": "photo",
+                "image": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg"
+              },
+              "x_post": {
+                "post_id": "2128742888226103468",
+                "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+                "created_at": "2026-12-04T06:47:09.000Z",
+                "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
+                "author": {
+                  "name": "RGV Aerial Photography",
+                  "username": "RGVaerialphotos",
+                  "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
+                    "w": 3840,
+                    "h": 2160
+                  }
+                ],
+                "link": {
+                  "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
+                  "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
+                  "description": "Checkout all the previous flyover videos here: https://www.youtube....",
+                  "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
+                }
+              },
+              "cascade": {
+                "first_at": "2026-12-04T06:47:09.000Z",
+                "sources": [
+                  {
+                    "post_id": "2128742888226103468",
+                    "author": "RGVaerialphotos",
+                    "tier": 2,
+                    "at": "2026-12-04T06:47:09.000Z"
+                  }
+                ]
+              },
+              "refiled_from": "cryo",
+              "same_event": true,
+              "folded_from": "review-2128742888226103468"
+            },
+            {
+              "trust": "trusted",
+              "src": "@Blobifie",
+              "tier": 2,
+              "flight": 16,
+              "date": "4 Dec",
+              "log_date": "4 Dec",
+              "at": "2026-12-04T06:48:05.000Z",
+              "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
+              "push_text": "Ship 43 rolling to Massey's for static fire prep.",
+              "card_text": "Ship 43 rolled to Massey's for static fire test.",
+              "log_text": "Ship 43 rolled to Massey's for static fire test.",
+              "url": "https://x.com/Blobifie/status/2128743124046676437",
+              "phase": "progress",
+              "id": "x-2128743124046676437-pad",
+              "split_from": "x-2128743124046676437",
+              "review_source": "@Blobifie",
+              "same_event": true,
+              "folded_from": "x-2128743124046676437-pad"
+            },
+            {
               "date": "4 Dec",
               "at": "2026-12-04T12:14:03.000Z",
               "text": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
@@ -1221,27 +1260,131 @@
               "handle": "LabPadre",
               "phase": "progress",
               "tier": 2,
-              "self_check": "from feed news-mx8y3ugo-c441c4"
+              "self_check": "from feed news-mx8y3ugo-c441c4",
+              "same_event": true
+            },
+            {
+              "date": "4 Dec",
+              "log_date": "4 Dec",
+              "at": "2026-12-04T12:14:27.000Z",
+              "text": "Ship 43 rolled to Massey for static fire tests.",
+              "card_text": "Ship 43 rolled to Massey for static fire tests.",
+              "url": "https://x.com/LabPadre/status/2128825257628672048",
+              "src": "@LabPadre",
+              "x_post": {
+                "post_id": "2128825257628672048",
+                "url": "https://x.com/LabPadre/status/2128825257628672048",
+                "created_at": "2026-12-04T12:14:27.000Z",
+                "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight. https://t.co/HDcmsEEshH",
+                "author": {
+                  "name": "Avid Space",
+                  "username": "LabPadre",
+                  "avatar": "https://pbs.twimg.com/profile_images/2018042465932988416/LR5UN4G0_normal.png"
+                },
+                "media": [
+                  {
+                    "type": "video",
+                    "poster": "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg",
+                    "video_url": "https://video.twimg.com/amplify_video/2128823871344181248/vid/avc1/1280x720/wMShi3yAmbCcV5uv.mp4",
+                    "w": 1280,
+                    "h": 720
+                  }
+                ]
+              },
+              "tier": 2,
+              "same_event": true,
+              "folded_from": "x-2128825257628672048",
+              "own_post": true
+            },
+            {
+              "id": "x-2128906113282367642",
+              "date": "4 Dec",
+              "log_date": "4 Dec",
+              "at": "2026-12-04T17:35:45.000Z",
+              "text": "Ship 43 rolled to Massey's for static fire.",
+              "x_text": "Ship 43 rolled to Massey's for static fire.",
+              "push_text": "Ship 43 rolled to Massey's for static fire.",
+              "card_text": "Ship 43 rolled to Massey's for static fire.",
+              "log_text": "Ship 43 rolled to Massey's for static fire.",
+              "status_line": "Ship 43 static fire prep underway.",
+              "url": "https://x.com/Blobifie/status/2128906113282367642",
+              "src": "@Blobifie",
+              "trust": "trusted",
+              "x_first": true,
+              "stage": "static",
+              "hardware": "S43",
+              "flight": 16,
+              "x_post": {
+                "post_id": "2128906113282367642",
+                "url": "https://x.com/Blobifie/status/2128906113282367642",
+                "created_at": "2026-12-04T17:35:45.000Z",
+                "text": "Ship 43 has been moved to the masseys test site ahead of a static fire either today or tomorrow! https://t.co/LljrGFNZPX https://t.co/F1dYo3hWaL",
+                "author": {
+                  "name": "Blobifi",
+                  "username": "Blobifie",
+                  "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg",
+                    "w": 1989,
+                    "h": 1119
+                  },
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HYtkqLXbkAE0v9l.jpg",
+                    "w": 1989,
+                    "h": 1119
+                  }
+                ]
+              },
+              "x_posts": [
+                "2128906113282367642",
+                "2128960149943615834",
+                "2129006790058897763"
+              ],
+              "xChecked": true,
+              "imageChecked2": true,
+              "media_override": {
+                "post_url": "https://x.com/Blobifie/status/2128906113282367642",
+                "post_id": "2128906113282367642",
+                "author": "Blobifie",
+                "type": "photo",
+                "image": "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg"
+              },
+              "tier": 2,
+              "push": {
+                "title": "💥 Static fires: In progress",
+                "url": "https://x.com/Blobifie/status/2128906113282367642",
+                "at": "2026-12-04T17:35:45.000Z"
+              },
+              "review_source": "@Blobifie",
+              "edited_from": "Ship 43 moved to Massey's ahead of static fire.",
+              "edited": true,
+              "same_event": true,
+              "folded_from": "x-2128906113282367642"
+            },
+            {
+              "date": "5 Dec",
+              "at": "2026-12-05T00:15:48.000Z",
+              "text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+              "card_text": "Propellant loading started ahead of Ship 43's potential static fire test.",
+              "url": "https://x.com/Blobifie/status/2129006790058897763",
+              "src": "@Blobifie",
+              "handle": "Blobifie",
+              "phase": "progress",
+              "tier": 2,
+              "self_check": "from feed news-mx9nw0tc-c763d5"
             }
+          ],
+          "time_known": true,
+          "first_report": "review-2128742888226103468",
+          "folded_rows": [
+            "review-2128742888226103468",
+            "x-2128743124046676437-pad",
+            "x-2128906113282367642"
           ]
-        },
-        {
-          "trust": "trusted",
-          "src": "@Blobifie",
-          "tier": 2,
-          "flight": 16,
-          "date": "4 Dec",
-          "log_date": "4 Dec",
-          "at": "2026-12-04T06:48:05.000Z",
-          "text": "Ship 43 left Mega Bay 2 heading to Massey's for static fire test.",
-          "push_text": "Ship 43 rolling to Massey's for static fire prep.",
-          "card_text": "Ship 43 rolled to Massey's for static fire test.",
-          "log_text": "Ship 43 rolled to Massey's for static fire test.",
-          "url": "https://x.com/Blobifie/status/2128743124046676437",
-          "phase": "progress",
-          "id": "x-2128743124046676437-pad",
-          "split_from": "x-2128743124046676437",
-          "review_source": "@Blobifie"
         },
         {
           "id": "x-2125798344182075667",
@@ -2514,7 +2657,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129006007086989559",
+      "event_card": "x-2129248360901030299",
       "src": "@LabPadre"
     },
     {
@@ -2528,7 +2671,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129006007086989559",
+      "event_card": "x-2129248360901030299",
       "src": "@NASASpaceflight"
     },
     {
@@ -3371,39 +3514,13 @@
     "base": "live-production-road+extra-sources",
     "pills": [
       {
-        "id": "pill-S43-cryo-r2",
-        "box": "cryo",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "label": "Round 2 · 4 Dec",
-        "text": "Ship 43 is at Massey's.",
-        "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-        "at": "2026-12-04",
-        "endAt": "2026-12-04",
-        "sources": [
-          {
-            "handle": "RGVaerialphotos",
-            "outlet": "RGVaerialphotos",
-            "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-            "tier": 2,
-            "band": 2
-          }
-        ],
-        "milestoneKind": null,
-        "links": 1,
-        "cardId": "rtf-cryo-S43",
-        "beatId": "beat-2128742888226103468",
-        "beatDate": "4 Dec"
-      },
-      {
         "id": "pill-B23-cryo-r2",
         "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
         "label": "Round 2 · 28–30 Oct",
-        "text": "Booster 23's second visit to Massey's had no visible testing (unconfirmed).",
+        "text": "Booster 23's second visit to Massey's showed no visible testing.",
         "url": "https://x.com/YouTubeify/status/2116198873345544505",
         "at": "2026-10-28",
         "endAt": "2026-10-30",
@@ -4231,7 +4348,7 @@
         "vehicleId": "B23",
         "flight": 16,
         "label": "From 30 Oct",
-        "text": "Engine installation under way since 30 Oct.",
+        "text": "Engine installation under way.",
         "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
         "at": "2026-10-30",
         "sources": [
@@ -4470,55 +4587,33 @@
         "cardId": "rtf-static-B22",
         "beatId": "rtf-static-B22",
         "beatDate": ""
-      }
-    ],
-    "beats": [
+      },
       {
-        "id": "beat-2128742888226103468",
-        "box": "cryo",
+        "id": "pill-S43-static-f16-lead-x-2129248360901030299",
+        "box": "static",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "date": "4 Dec",
-        "at": "2026-12-04T06:47:09.000Z",
-        "time_known": true,
-        "text": "Ship 43 rolled out to Massey's (round 2).",
-        "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-        "source": "@RGVaerialphotos",
-        "kindEvent": "pre_move",
-        "media_override": {
-          "post_url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-          "post_id": "2128742888226103468",
-          "author": "RGVaerialphotos",
-          "type": "photo",
-          "image": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg"
-        },
-        "x_post": {
-          "post_id": "2128742888226103468",
-          "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
-          "created_at": "2026-12-04T06:47:09.000Z",
-          "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
-          "author": {
-            "name": "RGV Aerial Photography",
-            "username": "RGVaerialphotos",
-            "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
-          },
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HYrQTdEbUAAqip3.jpg",
-              "w": 3840,
-              "h": 2160
-            }
-          ],
-          "link": {
-            "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
-            "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
-            "description": "Checkout all the previous flyover videos here: https://www.youtube....",
-            "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
+        "label": "Round 2 · 5 Dec",
+        "text": "Ship 43 fired all six engines in a full-length static fire.",
+        "url": "https://x.com/SpaceX/status/2129625872361525345",
+        "links": 1,
+        "at": "2026-12-05T16:15:43.000Z",
+        "endAt": "2026-12-05T16:15:43.000Z",
+        "sources": [
+          {
+            "url": "https://x.com/SpaceX/status/2129625872361525345"
           }
-        }
-      },
+        ],
+        "sourceId": "x-2129248360901030299",
+        "sourceDate": "5 Dec",
+        "cardId": "rtf-static-S43",
+        "beatId": "x-2129248360901030299",
+        "beatDate": "5 Dec",
+        "lead_rule": "newest-milestone"
+      }
+    ],
+    "beats": [
       {
         "id": "beat-2116198873345544505",
         "box": "cryo",

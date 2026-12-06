@@ -2480,26 +2480,8 @@
           "tier": 2,
           "post_id": "2129198027034210571",
           "flight": 17,
-          "image": {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
-            "score": 3.1
-          },
-          "x_post": {
-            "url": "https://x.com/LabPadre/status/2129198027034210571",
-            "author": {
-              "username": "LabPadre"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
-                "w": 1920,
-                "h": 1080
-              }
-            ]
-          },
-          "image_src": "https://x.com/LabPadre/status/2129198027034210571",
+          "image": null,
+          "x_post": null,
           "sources": [
             {
               "post_id": "2129198027034210571",
@@ -2525,7 +2507,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "photo_gate": {
+            "image": "https://pbs.twimg.com/media/HYxt9vSWcAAVZJ3.jpg?name=orig",
+            "ok": false,
+            "reasons": [
+              "webcam / livestream frame (labpadre 1920x1080 still)"
+            ],
+            "checked": "2026-12-06"
+          },
+          "image_checked": true
         }
       ],
       "state_at": "2026-12-04T04:33:28.000Z"
