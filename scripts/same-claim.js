@@ -129,4 +129,77 @@ function collapseSameEvent(road, cache, opts = {}) {
   return out;
 }
 
-module.exports = { collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN };
+// ── Newest milestone leads its card (6 Dec, Tusk/Bernardo) ──────────────────────────────────────────────────────────
+// A static fire is a milestone, but a single-engine firing and a later all-engine (full-duration) firing are two different
+// events. The checker had filed every report of the 5 Dec six-engine firing under the earlier single-engine row (feed items
+// with event_card = that row), so the card still led with the single-engine test. Rule (every vehicle, every flight):
+//   - reports in the Static box (row updates, feed items, and review sources passed in) of a DIFFERENT firing class than
+//     their row (single vs all-engine), newer than it and within 4 days, are ONE new event row of their own;
+//   - the event's time/day is the earliest report's; its link and credit are the strongest source's (SpaceX first, then a
+//     tier-1 outlet, then the rest; the earliest wins a tie); every report is kept as a same_event update;
+//   - the row carries the same milestone (never a new push key), so the history's newest-first order makes it lead and the
+//     older firing becomes an earlier row. Idempotent: a second pass finds the row by id and only adds missing reports.
+const MULTI_RE = /\b(?:six|6|three|3|33|all[- ](?:six|6|three|3|33))[- ]engines?\b|\bfull[- ]duration\b|\bfull[- ]length\b|\ball (?:six|6|three|3|33) (?:engines|raptors)\b/i;
+const SINGLE_RE = /\b(?:single|one|1)[- ]engine\b|\bdeorbit burn\b/i;
+function fireClass(t) { const s = String(t || ""); if (MULTI_RE.test(s)) return "multi"; if (SINGLE_RE.test(s)) return "single"; return null; }
+const NUMW = { "6": "six", "3": "three", "33": "33" };
+function engineWord(texts, veh) {
+  for (const t of texts) { const m = String(t).match(/\b(six|6|three|3|33)[- ]engines?\b|\ball (six|6|three|3|33)\b/i); if (m) { const w = (m[1] || m[2]).toLowerCase(); return NUMW[w] || w; } }
+  return /^S/.test(veh || "") ? "six" : "33";
+}
+const vName = (v) => (/^S/.test(v) ? "Ship " : "Booster ") + String(v).slice(1);
+const handleOf = (u) => String((u && (u.src || u.handle_or_outlet || (u.x_post && u.x_post.author && u.x_post.author.username))) || "").replace(/^@/, "")
+  || ((String((u && u.url) || "").match(/x\.com\/([^/]+)\/status/) || [])[1] || "");
+function strength(u) { const h = handleOf(u).toLowerCase(); if (h === "spacex") return 0; if (Number(u && u.tier) === 1 || /nasaspaceflight|nsf\b/i.test(h)) return 1; return 2; }
+const ukDay = (iso) => { const d = new Date(iso); return Number.isFinite(d.getTime()) ? d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" }) : ""; };
+function namesVehicle(t, veh) { const n = String(veh).slice(1), k = veh[0] === "S" ? "(?:Ship|Starship|S)" : "(?:Booster|Super Heavy|B)"; return new RegExp("\\b" + k + "\\s*" + n + "\\b(?!\\.\\d)", "i").test(TA.stripTestArticles(String(t || ""))); }
+function leadNewestMilestone(road, opts = {}) {
+  const out = [], log = opts.log || (() => {});
+  const box = ((road && road.categories) || []).find((c) => c && c.id === "static");
+  if (!box) return out;
+  const feed = (road.feed_items || []);
+  for (const row of [...(box.history || [])]) {
+    if (!row || !row.milestone || row.milestone.type !== "static_fire" || row.split_from) continue;
+    const veh = vehicleOf(row), rc = fireClass(row.card_text || row.text);
+    if (!veh || !rc) continue;
+    const t0 = ms(row), until = t0 + 4 * 864e5;
+    const other = (t) => { const c = fireClass(t); return c && c !== rc; };
+    const reps = [];
+    const add = (r) => { if (!r || !r.url || reps.some((x) => samePost(x.url, r.url))) return; reps.push(r); };
+    for (const u of row.updates || []) if (other(u.card_text || u.text) && ms(u) > t0) add({ at: u.at, text: u.card_text || u.text, url: u.url, src: u.src, tier: u.tier, from: "update" });
+    for (const f of feed) if (f && f.box === "static" && other(f.body || f.text) && namesVehicle(f.body || f.text, veh) && ms(f) > t0 && ms(f) <= until)
+      add({ at: f.at, text: f.body || f.text, url: f.url, src: f.src, from: "feed", feed_id: f.id });
+    for (const s0 of opts.sources || []) { const t = s0.text || ""; const at = s0.published_utc || s0.at;
+      if (s0.kind === "x_post" && other(t) && namesVehicle(t, veh) && Date.parse(at) > t0 && Date.parse(at) <= until && t.length < 400)
+        add({ at, text: t.replace(/\s*https?:\/\/\S+/g, "").replace(/[\u2190-\u21FF\u2B00-\u2BFF\u{1F300}-\u{1FAFF}\uFE0F]/gu, "").replace(/^[A-Z ]{4,}:\s*/, "").trim(), url: s0.url, src: "@" + (s0.handle_or_outlet || handleOf(s0)), tier: Number(s0.tier) || 2, from: "source" }); }
+    if (!reps.length) continue;
+    reps.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+    const first = reps[0], lead = reps.slice().sort((a, b) => strength(a) - strength(b) || Date.parse(a.at) - Date.parse(b.at))[0];
+    const id = "x-" + (String(first.url).match(/(\d{15,20})/) || [])[1];
+    const full = reps.some((r) => /\bfull[- ](?:duration|length)\b/i.test(r.text));
+    const text = `${vName(veh)} fired all ${engineWord(reps.map((r) => r.text), veh)} engines in a ${full ? "full-length " : ""}static fire.`;
+    let ev = box.history.find((h) => h && h.id === id), changed = false;
+    if (!ev) { changed = true;
+      ev = { id, date: ukDay(first.at), log_date: ukDay(first.at), at: first.at, time_known: true, text, card_text: text, log_text: text, x_text: text,
+        status_line: `${vName(veh)} static fire done.`, url: lead.url, src: lead.src, trust: "trusted", stage: "static", hardware: veh, flight: row.flight,
+        milestone: { ...row.milestone, phase: "completed", firing: rc === "single" ? "multi" : "single" }, complete: true,
+        first_report: first.url, split_from: row.id, lead_rule: "newest-milestone", no_push: true, updates: [] };
+      box.history.push(ev);
+    }
+    for (const r of reps) if (!(ev.updates || []).some((u) => samePost(u.url, r.url)) && (changed = true))
+      ev.updates.push({ date: ukDay(r.at), at: r.at, text: r.text, card_text: r.text, url: r.url, src: r.src, ...(r.tier ? { tier: r.tier } : {}), same_event: true, ...(samePost(r.url, ev.url) ? { own_post: true } : {}) });
+    ev.updates.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+    ev.x_posts = [...new Set([...(ev.x_posts || []), ...reps.map((r) => (String(r.url).match(/(\d{15,20})/) || [])[1]).filter(Boolean)])];
+    const keep = (row.updates || []).filter((u) => !(other(u.card_text || u.text) && ms(u) > t0));
+    if (keep.length !== (row.updates || []).length) { row.updates = keep; changed = true; }
+    for (const f of feed) if (reps.some((r) => r.feed_id === f.id) && f.event_card !== ev.id) { f.event_card = ev.id; changed = true; }
+    if (!changed) continue;
+    out.push({ box: "static", vehicle: veh, lead: ev.id, from: row.id, reports: reps.length, link: lead.url });
+    log(`newest milestone: [static] ${ev.id} (${text}) leads ${veh}; ${reps.length} report(s), link ${lead.url}; ${row.id} becomes an earlier row`);
+  }
+  if (out.length) box.history.sort((a, b) => ms(b) - ms(a));
+  return out;
+}
+function samePost(a, b) { const x = (String(a || "").match(/(\d{15,20})/) || [])[1], y = (String(b || "").match(/(\d{15,20})/) || [])[1]; return !!x && x === y; }
+
+module.exports = { collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN, leadNewestMilestone, fireClass };
