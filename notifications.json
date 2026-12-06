@@ -3898,6 +3898,25 @@
           "messaging/registration-token-not-registered": 2
         }
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled out of Gigabay to start its journey to Florida.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxcertlc-215a5a",
+      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+      "at": "2026-12-06T22:23:54.000Z",
+      "sent_at": "2026-12-06T23:01:17.737Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "B24|rollout|6 Dec",
+      "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
