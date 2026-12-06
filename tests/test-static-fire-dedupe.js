@@ -230,6 +230,40 @@ if (require.main === module) (async () => {
   const firingTexts = ["Ship 42 fired 1 Raptor.", "Ship 42 fired all 6 Raptors.", "Ship 43 fired all six Raptors at Massey's.", "Ship 43 lit its engines at Massey's.", "Ship 43 completed a six-engine firing.", "Booster 23 completed a spin prime test.", recap.body, "Full duration six-engine static fire with Starship 43", "Ship 43 completed a full duration static fire at the Massey outpost."];
   check(firingTexts.every((t) => !/\|other\|/.test(C(t).key)), "INVARIANT: no firing / spin-prime text classifies to |other|");
 
+  // ---- Follow-up 3 (Scripto 18:16 + 18:19 UK) ----
+  // G3: one post, two vehicles → keyed on the static fire's own vehicle; the other vehicle's spin prime is cls.also only (one push per post)
+  const V44 = ["B19", "S44"], g3T = "2026-12-23T12:00Z";
+  const g3a = "Booster 19 completed a spin prime and Ship 44 completed a six-engine static fire at Massey's.";
+  const g3b = "Ship 44 completed a six-engine static fire at Massey's while Booster 19 completed a spin prime.";
+  const g3c = "Booster 19 performed a spin prime; Ship 44 then completed a single-engine static fire.";
+  let c3 = C(g3a, [], g3T);
+  check(c3.milestone && c3.vehicle === "S44" && c3.type === "static_fire" && c3.also && c3.also[0].vehicle === "B19" && c3.also[0].type === "spin_prime", `G3a spin prime first: S44 static_fire, B19 spin prime in cls.also (${c3.key})`);
+  check(C(g3b, [], g3T).vehicle === "S44" && C(g3b, [], g3T).type === "static_fire", `G3b static fire first: S44|static_fire (base regression fixed) (${C(g3b, [], g3T).key})`);
+  check(C(g3c, [], g3T).vehicle === "S44" && C(g3c, [], g3T).type === "static_fire", "G3c semicolon: S44|static_fire");
+  check(C(g3a, V44, g3T).vehicle === "S44" && C(g3a, V44, g3T).type === "static_fire", "G3f both tracked: still S44|static_fire");
+  check(C("Booster 23 completed a spin prime static fire test.").type === "spin_prime" && !C("Booster 23 completed a spin prime static fire test.").also, "G3 same vehicle stays a spin prime (R4 unchanged)");
+  check(C("Booster 19 completed a spin prime ahead of Ship 44's static fire.", [], g3T).type === "spin_prime", "G3 a hedged other-vehicle static fire does not take over the spin prime");
+  d = pp.decide({ title: "t", body: g3a, at: g3T }, [sent("Booster 19 completed a spin prime test.", "2026-12-23T09:00Z", { key: "B19|spin_prime|23 Dec" })], { now: Date.parse("2026-12-23T12:10Z"), vehicles: [] });
+  check(d.push && d.cls.key === "S44|static_fire|23 Dec|multi", `G3d an earlier standalone B19 spin prime never silences S44's firing (${d.reason})`);
+  d = pp.decide({ title: "t", body: "Booster 19 completed a spin prime test.", at: "2026-12-23T15:00Z" }, [sent(g3a, g3T, { key: "S44|static_fire|23 Dec|multi" })], { now: Date.parse("2026-12-23T15:10Z"), vehicles: [] });
+  check(d.push && d.cls.key === "B19|spin_prime|23 Dec", `G3e the combined post does not consume a later standalone B19 spin prime (${d.reason})`);
+  d = pp.decide({ title: "t", body: g3a, at: g3T }, [sent("Ship 44 completed a single-engine static fire at Massey's.", "2026-12-23T08:00Z", { key: "S44|static_fire|23 Dec|single" })], { now: Date.parse("2026-12-23T12:10Z"), vehicles: [] });
+  check(d.push && d.cls.key === "S44|static_fire|23 Dec|multi", `G3g after S44 single, the combined post's six-engine firing alerts as multi (${d.reason})`);
+  // Scrubs / stand-downs / planned / NET / called off: never a firing key, never launch_date; existing minor key (|other| etc.) unchanged
+  const newsTexts = ["Ship 43 static fire scrubbed for today.", "SpaceX is standing down from today's static fire of Ship 43.", "Ship 43 static fire planned for tomorrow.", "Ship 43 static fire NET Thursday.", "Today's static fire of Ship 43 was called off.", "Booster 23 static fire attempt scrubbed due to a ground-side issue.", "Today's static fire attempt was scrubbed.", "Ship 43 static fire NET 20 Dec.", "Propellant loading started ahead of Ship 43's potential static fire test."];
+  for (const t of newsTexts) { const c = C(t); check(!c.milestone && !/static_fire|spin_prime|launch_date/.test(c.key), `NEWS "${t}" → ${c.key} (minor, no firing / launch_date key)`); }
+  check(C("Ship 43 static fire scrubbed for today.").key === "S43|other|5 Dec", "NEWS keeps the existing minor key vehicle|other|day (Scripto 18:19: no new key)");
+  check(C("Ship 43 completed a static fire after an earlier abort.").type === "static_fire", "SCRUB negative: 'completed a static fire after an earlier abort' is still a firing");
+  check(C("Flight 16 now targeting launch 20 Dec after the Ship 43 static fire scrub.").type === "launch_date", "SCRUB negative: a real launch-date post that mentions a scrub keeps launch_date");
+  d = pp.decide({ title: "t", body: "Ship 43 completed a six-engine static fire at Massey's.", at: "2026-12-20T15:00Z" }, [sent("Ship 43 static fire scrubbed for today.", "2026-12-20T09:00Z", { key: "S43|other|20 Dec" })], { now: Date.parse("2026-12-20T15:10Z"), vehicles: V43 });
+  check(d.push && d.cls.key === "S43|static_fire|20 Dec|multi", `NEWS a morning scrub never uses up the afternoon firing (${d.reason})`);
+  st = gate.staleCheck({ body: "Ship 43 completed a six-engine static fire at Massey's.", at: "2026-12-22T15:00Z" }, [sent("Ship 43 static fire planned for tomorrow.", "2026-12-21T15:00Z", { key: "S43|other|21 Dec" })], { vehicles: V43 });
+  check(!st.stale, "NEWS a 'planned' post the day before never makes the real firing stale");
+  // INVARIANT (scoped per 18:19): actual firings never |other|; static-fire wording (firing or not) never launch_date
+  const sfWording = [...firingTexts, ...newsTexts, g3a, g3b, g3c, "Ship 43 completed a six-engine static fire at Massey's."];
+  check(sfWording.every((t) => !/launch_date/.test(C(t).key)), `INVARIANT: no static-fire wording classifies to launch_date (${sfWording.length} texts)`);
+  check([...firingTexts, g3a, g3b, g3c].every((t) => !/\|other\|/.test(C(t, [], g3T).key)), "INVARIANT: no actual firing (incl. G3 posts) classifies to |other| (non-firing news may)");
+
   console.log(`\n${pass} passed, ${fail} failed (offline — nothing fetched, sent or written)`);
   process.exit(fail ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
