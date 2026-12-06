@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T19:30:31.233Z",
+  "updatedAt": "2026-12-06T20:00:30.415Z",
   "categories": [
     {
       "id": "cryo",
@@ -4701,7 +4701,7 @@
         "date": "28 Oct",
         "at": "2026-10-28T05:32:28.000Z",
         "time_known": true,
-        "text": "Booster 23 rolled out to Massey's (round 2).",
+        "text": "Booster 23 rolled out to Massey's.",
         "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
         "source": "@TrackingTheSB",
         "kindEvent": "pre_move",
@@ -5049,7 +5049,7 @@
         "date": "9 Oct",
         "at": "2026-10-09T05:04:59.000Z",
         "time_known": true,
-        "text": "Ship 42 rolled out to Massey's (round 2).",
+        "text": "Ship 42 rolled out to Massey's.",
         "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
         "source": "@TrackingTheSB",
         "kindEvent": "pre_move"
