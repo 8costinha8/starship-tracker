@@ -346,6 +346,7 @@ function bannerOf(buf, W = 160, H = 90) {
   for (let y = Math.floor(H * 0.75); y < H; y++) { let n = 0; for (let x = 0; x < W; x++) { const [r, g, b] = at(x, y); if (r > 140 && g < 90 && b < 90) n++; } if (n / W >= 0.5) redRows++; } // a full-width red row is a ticker, not a scene
   const bot = [0, 1, 2, 3, 4].reduce((a, k) => a + lum(H - 1 - k), 0) / 5, mid = Array.from({ length: 15 }, (_, k) => lum(Math.round(H * 0.72) + k)).reduce((a, x) => a + x, 0) / 15;
   if (redRows >= 2) return { banner: true, why: "red ticker band" };
+  if (require("./photo-gate.js").lowerThirdOf(buf, W, H)) return { banner: true, why: "livestream lower-third bar" }; // 6 Dec: dark night cam grabs (B24 5 Dec)
   if (bot < 45 && mid - bot > 70) return { banner: true, why: "dark lower-third bar" };
   return { banner: false };
 }
@@ -353,22 +354,34 @@ async function screenImages(reg, { probe = probeBanner, log = () => {} } = {}) {
   // 24 Nov (Bernardo): NO automatic picture swaps. The event's own picked picture is screened; a screen grab is removed (the card
   // shows the same-vehicle fallback or no photo), a verdict is kept on the event (photo_gate, read by the app), and every other
   // candidate that passes the same check is returned as a photo_candidate for data/needs-review.json (Bernardo picks).
-  let checked = 0, swapped = 0; const candidates = [];
+  let checked = 0, swapped = 0; const candidates = [], picks = [];
   const up = upgradeOrig(reg); if (up) log(`fleet image: ${up} picture(s) → original resolution`);
   for (const v of Object.values(reg.vehicles || {})) for (const e of v.events || []) {
     if (!e.candidates || !e.candidates.length || e.image_checked) continue;
+    if (e.manual || (e.image && (e.image.manual || e.image.keep_image)) || (e.media_override && e.media_override.keep_image)) { e.image_checked = true; continue; } // 6 Dec: Bernardo's own photo (a manual add / pick) is never gated
     const curUrl = e.image && e.image.url;
     if (!curUrl) { e.image_checked = true; continue; }
-    const r = probe(curUrl); checked++;
-    if (r === null) continue; // unknown: try again next run
+    let r = probe(curUrl); checked++;
+    if (r === null) { // unknown pixels (no ffmpeg / fetch failed): 6 Dec, the no-pixel livestream rule still decides a clear cam frame
+      const m = ((e.x_post && e.x_post.media) || []).find((x) => x && (x.url === curUrl || x.poster === curUrl)) || {};
+      const why = require("./photo-gate.js").streamFrame({ author: (e.x_post && e.x_post.author && e.x_post.author.username) || String(e.src || ""), type: e.image.type, image: curUrl, width: m.w, height: m.h });
+      if (!why) continue; // unknown: try again next run
+      r = { banner: true, why };
+    }
     if (!r.banner) { delete e.photo_gate; e.image_checked = true; continue; }
     log(`fleet image: ${e.vehicle} ${e.type} — ${curUrl} removed (${r.why}); other candidates go to needs-review, no swap`);
     e.photo_gate = { image: curUrl, ok: false, reasons: [r.why], checked: new Date().toISOString().slice(0, 10) };
-    for (const c of e.candidates) { if (c.url === curUrl) continue; const rc = probe(c.url); checked++; if (rc && !rc.banner)
+    for (const c of e.candidates) { if (c.url === curUrl) continue; let rc = probe(c.url); checked++;
+      if (rc === null) { const cm = (c.media || [])[0] || {}; rc = require("./photo-gate.js").streamFrame({ author: c.author, type: c.type, image: c.url, width: cm.w, height: cm.h }) ? { banner: true } : null; }
+      if (rc && !rc.banner)
       candidates.push({ type: "photo_candidate", card_id: e.id, image_url: c.url, post_url: c.post_url, author: c.author, reason: `fleet image check: ${e.vehicle} ${e.type} picture removed (${r.why}); this candidate has no ticker/banner`, gate: { ok: true, reasons: [] }, source: "fleet screenImages" }); }
+    // 6 Dec (Bernardo: a bad image should give him options to pick from): every removed picture asks for a pick, even when
+    // the event has no other candidate, so it always reaches data/needs-review.json. Nothing is swapped in.
+    picks.push({ type: "photo_pick", card_id: e.id, vehicle: e.vehicle, text: e.text, removed_image: curUrl, reason: `fleet image check: ${e.vehicle} ${e.type} picture removed (${r.why}); pick a photo`,
+      options: candidates.filter((c) => c.card_id === e.id).map((c) => ({ image_url: c.image_url, post_url: c.post_url, author: c.author })) });
     e.image = null; e.x_post = null; delete e.image_src; e.image_checked = true; swapped++;
   }
-  return { checked, swapped, candidates };
+  return { checked, swapped, candidates, picks };
 }
 function findEvent(reg, id) { for (const v of Object.values((reg && reg.vehicles) || {})) { const e = (v.events || []).find((x) => x.id === id); if (e) return e; } return null; }
 // sendPush's "is it visible in the app" check for a fleet push

@@ -21,4 +21,18 @@ function writeCandidates(file, cands, now = Date.now()) {
   fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, JSON.stringify(q, null, 2) + "\n");
   return added;
 }
-module.exports = { candidate, writeCandidates };
+// 6 Dec: a picture that failed the gate asks Bernardo for a pick: { type: "photo_pick", card_id, removed_image, options[] }.
+// Queued even with zero options (he can still add his own photo; a manual photo is never gated). Deduped on card_id + removed_image.
+function writePicks(file, picks, now = Date.now()) {
+  const list = (picks || []).filter((p) => p && p.card_id && p.removed_image);
+  if (!list.length) return 0;
+  let q = { items: [] }; try { q = JSON.parse(fs.readFileSync(file, "utf8")); if (!Array.isArray(q.items)) q = { ...q, items: [] }; } catch {}
+  const have = new Set(q.items.filter((x) => x && x.type === "photo_pick").map((x) => `${x.card_id}|${x.removed_image}`)); let added = 0;
+  for (const p of list) { const k = `${p.card_id}|${p.removed_image}`; if (have.has(k)) continue; have.add(k); added++;
+    q.items.unshift({ date: new Date(now).toISOString(), ...p, options: p.options || [], item: p.card_id, values: (p.options || []).map((o) => o.image_url), sources: (p.options || []).map((o) => o.post_url).filter(Boolean),
+      msg: `photo_pick ${p.card_id}: picture removed (${p.removed_image}); ${(p.options || []).length} option(s)` }); }
+  q.items = q.items.slice(0, 300);
+  fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, JSON.stringify(q, null, 2) + "\n");
+  return added;
+}
+module.exports = { candidate, writeCandidates, writePicks };

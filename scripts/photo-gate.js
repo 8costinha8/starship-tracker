@@ -37,6 +37,7 @@
       if (Number.isFinite(p.stats.lapvar) && p.stats.lapvar < BLUR) reasons.push(`too blurry (laplacian ${Math.round(p.stats.lapvar)})`);
       if (Number.isFinite(p.stats.red_bottom) && p.stats.red_bottom >= RED_BAND) reasons.push(`livestream ticker band (red bottom band ${p.stats.red_bottom.toFixed(2)})`);
       else if (Number.isFinite(p.stats.red_topleft) && p.stats.red_topleft >= RED_BAND) reasons.push(`livestream label (red top-left ${p.stats.red_topleft.toFixed(2)})`);
+      if (p.stats.lower_third === true) reasons.push("livestream lower-third bar (on-screen clock / ticker)");
     }
     return { ok: !reasons.length, reasons };
   }
@@ -64,6 +65,31 @@
       return statsOf(r.stdout, 160, 90);
     } catch { return null; }
   }
+  // 6 Dec (Bernardo: B24 "headed to the Gigabay" used a dark AVID/LabPadre cam grab). A livestream lower-third is a
+  // full-width flat near-black line in the bottom 15% with ticker/clock text right under it. The old checks missed it
+  // because they need a bright scene above the bar (night frames) or a red ticker. Works on any RGB frame (160x90 up).
+  function lowerThirdOf(rgb, W, H) {
+    const row = (y) => { let s = 0, s2 = 0; for (let x = 0; x < W; x++) { const i = (y * W + x) * 3; const l = 0.3 * rgb[i] + 0.59 * rgb[i + 1] + 0.11 * rgb[i + 2]; s += l; s2 += l * l; }
+      const m = s / W; return { m, sd: Math.sqrt(Math.max(0, s2 / W - m * m)) }; };
+    const rows = []; for (let y = 0; y < H; y++) rows.push(row(y));
+    for (let y = Math.floor(H * 0.85); y < H - 2; y++) {
+      const r = rows[y], above = rows[y - 1];
+      if (!(r.m < 12 && r.sd < 10)) continue;              // a flat near-black line across the whole width
+      if (above.m - r.m < 12) continue;                    // with a step down from the picture above it
+      const below = rows.slice(y + 1, Math.min(H, y + 4));
+      if (below.some((b) => b.sd >= 18)) return true;     // and text (clock / ticker / logo) right under it
+    }
+    return false;
+  }
+  // 6 Dec: no-pixel fallback (the runner's probe can come back "unknown"): a live-camera account's video poster, or a
+  // LabPadre still at the stream's exact frame size (1920x1080) is a livestream frame. NSF stills are real photography: kept.
+  function streamFrame(p) {
+    const a = lc(p && p.author);
+    if (!a || !WEBCAM_HANDLES.includes(a)) return null;
+    if ((p.type === "video" || isVideoThumb(p.image))) return "webcam / livestream frame (" + a + " video)";
+    if (a === "labpadre" && Number(p.width) === 1920 && Number(p.height) === 1080) return "webcam / livestream frame (labpadre 1920x1080 still)";
+    return null;
+  }
   function statsOf(rgb, W, H) {
     const b = new Float64Array(W * H); let sum = 0;
     const red = (i) => rgb[3 * i] > 150 && rgb[3 * i + 1] < 90 && rgb[3 * i + 2] < 90;
@@ -73,7 +99,7 @@
       if (y < Math.round(H * 0.06) && x < Math.round(W * 0.12)) { rtN++; if (red(i)) rt++; } }
     const lap = []; for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) { const i = y * W + x; lap.push(4 * b[i] - b[i - 1] - b[i + 1] - b[i - W] - b[i + W]); }
     const m = lap.reduce((a, c) => a + c, 0) / lap.length, v = lap.reduce((a, c) => a + (c - m) * (c - m), 0) / lap.length;
-    return { mean: sum / (W * H), lapvar: v, red_bottom: rbN ? rb / rbN : 0, red_topleft: rtN ? rt / rtN : 0 };
+    return { mean: sum / (W * H), lapvar: v, red_bottom: rbN ? rb / rbN : 0, red_topleft: rtN ? rt / rtN : 0, lower_third: lowerThirdOf(rgb, W, H) };
   }
-  return { localCheck, visionOk, wantType, pixelStats, statsOf, RED_BAND, isVideoThumb, VISION_FIELDS, VISION_ASK, WEBCAM_HANDLES, LIVE_CREDIT, DARK, BLUR };
+  return { localCheck, visionOk, wantType, pixelStats, statsOf, lowerThirdOf, streamFrame, RED_BAND, isVideoThumb, VISION_FIELDS, VISION_ASK, WEBCAM_HANDLES, LIVE_CREDIT, DARK, BLUR };
 });
