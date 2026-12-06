@@ -25,11 +25,11 @@
   },
   "committed_at": "2026-12-06T05:30:34.548Z",
   "render_check": {
-    "at": "2026-12-05T06:00:40.468Z",
+    "at": "2026-12-06T06:00:45.039Z",
     "status": "failed",
     "failures": 9,
     "items": [
-      "[render-tense] Road card Static fires · Ship 43: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",

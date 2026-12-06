@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "date": "2026-12-06T06:00:45.556Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Ship 43 › 5 Dec · 00:15",
+      "values": [
+        "Propellant loading started ahead of Ship 43's potential static fire test."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
       "date": "2026-12-05T06:00:41.001Z",
       "type": "render-fragment",
       "item": "Road card Static fires · Ship 43 › 4 Dec · 21:10",

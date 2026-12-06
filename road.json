@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "5 Dec",
-  "updatedAt": "2026-12-05T21:46:01.099Z",
+  "updated": "6 Dec",
+  "updatedAt": "2026-12-06T06:00:45.825Z",
   "categories": [
     {
       "id": "cryo",
@@ -2512,7 +2512,10 @@
       "at": "2026-12-05T18:33:44.000Z",
       "date": "5 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "event_at": "2026-12-05T00:30:22.000Z",
+      "event_card": "x-2129006007086989559",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mxam6heg-22b0b9",
@@ -2523,7 +2526,10 @@
       "at": "2026-12-05T16:15:43.000Z",
       "date": "5 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "event_at": "2026-12-05T00:30:22.000Z",
+      "event_card": "x-2129006007086989559",
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxalk1j4-9ca71f",
@@ -2533,7 +2539,8 @@
       "url": "https://x.com/SpaceX/status/2129243969599254697",
       "at": "2026-12-05T15:58:16.000Z",
       "date": "5 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@SpaceX"
     },
     {
       "id": "news-mx9nw0tc-c763d5",
@@ -3029,21 +3036,21 @@
     "https://pbs.twimg.com/amplify_video_thumb/2129016834141847552/img/yuGA7VtxA23yad46.jpg": "images/cache/amplify_video_thumb_2129016834141847552_img_yuGA7VtxA23yad46.jpg",
     "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg": "images/cache/media_HYtkoy3b0AA9G9r.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg": "images/cache/amplify_video_thumb_2128823871344181248_img_r_yat1jkQddE41jU.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg"
+    "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg": "images/cache/amplify_video_thumb_2129329740519784449_img_PXkjfnwTx2yC6Cws.jpg"
   },
   "self_check": {
-    "at": "2026-12-05T06:00:40.468Z",
-    "fixes": 13,
+    "at": "2026-12-06T06:00:45.039Z",
+    "fixes": 6,
     "flags": 9,
     "counts": {
-      "missing-row": 2,
-      "past-tense": 1,
-      "source-badge": 5,
-      "image-cache": 5
+      "event-time": 2,
+      "source-badge": 3,
+      "image-cache": 1
     },
     "judge_calls": 0,
     "flagged": [
-      "[render-tense] Road card Static fires · Ship 43: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
