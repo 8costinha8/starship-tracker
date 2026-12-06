@@ -2791,7 +2791,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T17:31:27.388Z",
       "flight": 16
+    },
+    {
+      "id": "2129654992453923162",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129654992453923162",
+      "published_utc": "2026-12-06T19:11:31.000Z",
+      "text": "And now there's one from 3-5pm that seems likely to be for moving Booster 24 onto the road in preparation for rolling to port...",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T19:15:33.427Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T17:31:27.388Z"
+  "updated_at": "2026-12-06T19:15:33.427Z"
 }

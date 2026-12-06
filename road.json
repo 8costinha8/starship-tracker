@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T18:45:30.969Z",
+  "updatedAt": "2026-12-06T19:15:33.521Z",
   "categories": [
     {
       "id": "cryo",
@@ -820,7 +820,18 @@
               "post_url": "https://x.com/LabPadre/status/2128825157313876233",
               "author": "LabPadre"
             }
-          ]
+          ],
+          "cascade": {
+            "first_at": "2026-12-05T16:15:43.000Z",
+            "sources": [
+              {
+                "post_id": "2129248360901030299",
+                "author": "NASASpaceflight",
+                "tier": 2,
+                "at": "2026-12-05T16:15:43.000Z"
+              }
+            ]
+          }
         },
         {
           "id": "x-2129006007086989559",
