@@ -67,8 +67,8 @@ ok(/has since been detanked!!/.test(storedStatic), "preview road.json still stor
 const flPrev = FL.boxes(previewRoad);
 const s43prev = ((flPrev.static && flPrev.static.cards) || []).find((c) => c.vehicle === "S43");
 const prevLines = s43prev ? s43prev.lines.map((l) => l.text) : [];
-ok(prevLines.some((t) => t === "Ship 43 has completed its 6 engine static fire and has since been drained of propellant."),
-  "Flight Log (preview road.json): that line is shown in plain words (got " + JSON.stringify(prevLines) + ")");
+ok(prevLines.length === 1 && prevLines[0] === "Ship 43 fired all six engines in a full-length static fire.",
+  "Flight Log (live road.json): the Static line is the lead event (six-engine firing), not the folded-in detank recap (6 Dec fix-forward 4; the recap wording is still plain in the frozen mini case above) (got " + JSON.stringify(prevLines) + ")");
 ok(!prevLines.some((t) => /detank|!!/.test(t)), "Flight Log (preview road.json): no Flight Log Static · Ship 43 line still shows 'detank' or '!!'");
 ok(flPrev.static && flPrev.static.statusText === "In progress", "Flight Log (preview road.json): the Static pill is still In progress (no layout/pill change)");
 

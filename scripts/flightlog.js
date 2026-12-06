@@ -28,7 +28,7 @@
   // F (6 Dec, Tusk yes): Flight Log lines use the same plain-words rule as Road cards, display only (stored text untouched).
   // Applied at output, after status/pill logic, so jargon rewrites never change a pill or a Complete/In progress state.
   function roadRules() { return (typeof globalThis !== "undefined" && globalThis.RoadRules) || (typeof require === "function" ? require("./road-rules.js") : null); }
-  function plainLine(t) { const RR = roadRules(); return RR && RR.plainWords ? RR.plainWords(t) : t; }
+  function plainLine(t) { const RR = roadRules(); return RR && RR.plainWordsLog ? RR.plainWordsLog(t) : RR && RR.plainWords ? RR.plainWords(t) : t; } // 6 Dec fix-forward 5: the Flight Log also gets the past-flight swaps (NSF, production site, deluge …)
   function plainBox(box) {
     if (!box) return box;
     return { ...box, cards: (box.cards || []).map((c) => ({ ...c, lines: (c.lines || []).map((l) => (l && l.text ? { ...l, text: plainLine(l.text) } : l)) })) };
@@ -84,6 +84,17 @@
       if (road.review) {
         // Preview review: only lines actually filed under Raptor engines — never invent "ready with all N".
         for (const l of allLines(road, id)) { const v = vehicleOf(l, vs); if (v && by[v]) by[v].push(l); }
+        // 6 Dec (Tusk fix-forward 5): a vehicle whose Raptor pill reads "From <date>" (engine installation under way since that date,
+        // e.g. B23 back at Mega Bay on 30 Oct after its second cryo visit) does not show an older return line dated 18 Oct: the
+        // Flight Log line carries the pill's own date, so the box, the Road card and the log agree. Real data only (the pill's date).
+        for (const v of vs) {
+          const pill = ((road.review && road.review.pills) || []).find((p) => p && p.box === "raptor" && p.vehicleId === v && /^From\s/.test(p.label || "") && p.at && Number.isFinite(Date.parse(p.at)));
+          if (!pill || !by[v]) continue;
+          const pillMs = Date.parse(pill.at), old = (l) => sortKey(l) < pillMs && /\b(?:returned|rolled back|back at|Mega ?Bay|production site)\b/i.test(l.text);
+          if (!by[v].some(old)) continue;
+          by[v] = by[v].filter((l) => !old(l));
+          by[v].push({ text: `${vName(v)} engine installation under way.`, day: ukDay(pill.at), time: "", at: pill.at, url: pill.url || "", hw: v, card: null });
+        }
       } else {
         for (const v of vs) {
           const inf = road.inferred && road.inferred[v] && road.inferred[v].raptor;

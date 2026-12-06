@@ -3058,7 +3058,8 @@ function pastSummary(road, n) {
   const row = [...raw.filter((e) => e.box !== "pad" && e.box !== "faa"), pastPadCard(raw.filter((e) => e.box === "pad"), pastFlightSources(road, n, "pad")), pastLicenceCard(raw.filter((e) => e.box === "faa"), pastFlightSources(road, n, "faa"), n)].filter(Boolean)
     .map((e) => { const o = pastOverride(road, n, e.box); return o ? { ...e, text: o, tiers: [o] } : e; }); // 30 Nov (Tusk): a manual override wins for every box type, as written
   // B1 (Tusk, 30 Nov): a manual override wins (15 Nov rule), so its text is shown as written and never re-compacted.
-  return row.map((e) => { const ct = pastOverride(road, n, e.box) ? null : pastCompactTiers(road, n, e); return ({ box: e.box, vehicle: e.vehicle, text: ct ? ct[0] : e.text, tiers: ct || e.tiers || pastTiers(e.box, e.text, e.vehicle), label: PAST_LABEL[e.box] || e.box, labels: [PAST_LABEL[e.box] || e.box, ...(PAST_LABEL_SHORT[e.box] ? [PAST_LABEL_SHORT[e.box]] : [])], color: color(e.box), photo: e.photo && e.photo.image ? e.photo : null }); });
+  const plainLog = (t) => { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null; return RR && RR.plainWordsLog && typeof t === "string" ? RR.plainWordsLog(t) : t; }; // 6 Dec fix-forward 5: past-flight text in plain words (display only)
+  return row.map((e) => { const ct = pastOverride(road, n, e.box) ? null : pastCompactTiers(road, n, e); return ({ box: e.box, vehicle: e.vehicle, text: ct ? ct[0] : plainLog(e.text), tiers: ct || ((tt) => (Array.isArray(tt) ? tt.map(plainLog) : tt))(e.tiers || pastTiers(e.box, e.text, e.vehicle)), label: PAST_LABEL[e.box] || e.box, labels: [PAST_LABEL[e.box] || e.box, ...(PAST_LABEL_SHORT[e.box] ? [PAST_LABEL_SHORT[e.box]] : [])], color: color(e.box), photo: e.photo && e.photo.image ? e.photo : null }); });
 }
 // PREVIEW (full-app): compact "what / when" wording for the past-flight (Flight Log) Road boxes only. Display only: road.json
 // facts, statuses and photos are untouched; the upcoming Road card never calls this. Line 1 = what (reworded from the box's
@@ -3135,7 +3136,8 @@ function pastCompactTiers(road, n, e) {
   const NL = "\n";
   if (e.box === "pad") {
     const t = String(e.text || ""), st = (t.match(/Stacked\s+(\d{1,2}\s+[A-Z][a-z]{2})/i) || [])[1], wd = (t.match(/(?:Wet dress|WDR)\s+(\d{1,2}\s+[A-Z][a-z]{2})/i) || [])[1];
-    if (st && wd) return [`Stacked on the ${pastOrd(pastDayNum(st))}${NL}Wet dress on the ${pastOrd(pastDayNum(wd))}`, `Stacked on the ${pastOrd(pastDayNum(st))}${NL}WDR on the ${pastOrd(pastDayNum(wd))}`, `Stacked ${pastOrd(pastDayNum(st))}${NL}WDR ${pastOrd(pastDayNum(wd))}`];
+    // 6 Dec (Tusk fix-forward 5, plain words): "Wet dress" / "WDR" read "Fuelling rehearsal" at every width
+    if (st && wd) return [`Stacked on the ${pastOrd(pastDayNum(st))}${NL}Fuelling rehearsal on the ${pastOrd(pastDayNum(wd))}`, `Stacked on the ${pastOrd(pastDayNum(st))}${NL}Fuelling rehearsal on the ${pastOrd(pastDayNum(wd))}`, `Stacked ${pastOrd(pastDayNum(st))}${NL}Fuelling rehearsal ${pastOrd(pastDayNum(wd))}`];
     if (st) {
       const src = pastFlightSources(road, n, "pad").map((x) => String((x && x.text) || "")).find((x) => /\b(Ship \d+) stacked on (Booster \d+)/i.test(x));
       const m = src && src.match(/\b(Ship \d+) stacked on (Booster \d+)/i);
@@ -3888,7 +3890,7 @@ function buildFeed(road) {
       const known = ids.map((v) => hw[v]).find((n) => Number.isInteger(n));
       fl = known != null ? known : null; // named vehicles that are not this Road's hardware never default to it
     }
-    posts.push({ h: { id: f.id, date: f.date, text: f.body, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed" },
+    posts.push({ h: { id: f.id, date: f.date, text: (typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.plainWordsLog ? globalThis.RoadRules.plainWordsLog(f.body) : f.body) /* 6 Dec fix-forward 5: plain words in the Updates feed */, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed" },
       cat: own || { id: "feed-" + (f.kind || "news"), name: m ? m[2] : t, icon: m ? m[1] : "", color: "#AAB6D6" }, ci: 99, hi: fi, id: f.id,
       day: at, at, flight: fl, when: at });
   });

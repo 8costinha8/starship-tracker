@@ -39,7 +39,7 @@ const compactOf = (archText, text) => { const d = String(archText || "").match(/
   return text === archText || (!!mon && new RegExp(`^[^\n]+\nCompleted by ${mon}$`).test(String(text || ""))); };
 for (const c of g.cards.filter((c) => !["pad", "faa", "date"].includes(c.box))) check(arch.some((a) => a.box === c.box && a.vehicle === c.vehicle && compactOf(a.text, c.text)), `card text is the archived line (or its compact form, month from the archive): ${c.vehicle} · ${c.text}`);
 check(g.cards.find((c) => c.box === "faa").text === "Launch licence issued 26 Sep", "FAA card: licence date from the archive (D3: exact date, 'Launch licence issued 26 Sep')");
-check(g.cards.find((c) => c.box === "pad").text === "Stacked on the 23rd\nWet dress on the 24th", "Pad card: stack + WDR dates from the archive (23 Sep / 24 Sep → compact 'Stacked on the 23rd / Wet dress on the 24th')");
+check(g.cards.find((c) => c.box === "pad").text === "Stacked on the 23rd\nFuelling rehearsal on the 24th", "Pad card: stack + fuelling rehearsal dates from the archive (23 Sep / 24 Sep → compact 'Stacked on the 23rd / Fuelling rehearsal on the 24th', plain words)");
 
 // system, not a one-off: a second archived flight appears too, oldest first; nothing for flights without data
 { const r = JSON.parse(JSON.stringify(live));

@@ -138,7 +138,8 @@ function check(road, opts = {}) {
     if (m) fail("shorthand", `${w}: "${x}" uses shorthand '${m[0]}'`, { item: w, values: [x], reason: "spell it out (orbital launch mount, ship quick disconnect, Pad 2, Flight 15, Ship 42 …)" });
     const c = x.match(/^([^:]{1,40}):\s/); if (c && !/\d:\d/.test(c[0]) && !FINITE.test(c[1])) fail("fragment", `${w}: "${x}" starts with a colon-led fragment ('${c[1]}:')`, { item: w, values: [x], reason: "write a full sentence" }); }
   // 1 Nov: the same event (same source post) reads the same on the Flight Log and on the Road cards and feed: one wording, one time
-  { const norm = (t) => String(t || "").trim().replace(/[.!]+$/, "").toLowerCase(), byUrl = new Map();
+  { const plainLog = (t) => { try { return require("./road-rules.js").plainWordsLog(t); } catch (e) { return t; } }, // 6 Dec fix-forward 5: the Flight Log shows the past-flight plain-word swaps, the Road card keeps its own wording: same words once both are plain
+    norm = (t) => plainLog(String(t || "")).trim().replace(/[.!]+$/, "").toLowerCase(), byUrl = new Map();
     for (const c of cards) { if (c.url) byUrl.set(c.url, { where: `Road card ${c.name}`, text: c.text, when: c.when }); for (const r of c.rows) if (r.url && !byUrl.has(r.url)) byUrl.set(r.url, { where: `Road card ${c.name} › ${r.when}`, text: r.text, when: r.when }); }
     for (const b of Object.values(log)) for (const k of b.cards || []) for (const l of k.lines || []) { const o = /\/status\/\d+/.test(l.url || "") && byUrl.get(l.url); if (!o) continue; // one X post = one event (articles and videos cover several)
       const lw = [l.day, l.time].filter(Boolean).join(" · ");

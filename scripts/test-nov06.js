@@ -26,7 +26,7 @@ const padH = live.categories.find((c) => c.id === "pad").history.find((h) => h.i
 const one = "Starbase tower completed a deluge system test.";
 check(padH && padH.text === one && padH.card_text === one && padH.log_text === one && padH.x_text === one, `Launch pad 6 Nov one wording on every field: "${padH && padH.log_text}"`);
 const fl = FL.boxes(live).pad.cards.find((c) => c.name === "Launch pad").lines.find((l) => l.url === padH.url);
-check(fl && fl.text === one, `Flight Log Launch pad 6 Nov shows the same line: "${fl && fl.text}"`);
+check(fl && fl.text === "Starbase tower completed a water-spray system test.", `Flight Log Launch pad 6 Nov shows the same line in plain words (6 Dec fix-forward 5: deluge → water-spray): "${fl && fl.text}"`);
 
 // 2. news finishHeadline: full stop, caps, past-tense nudge, flag fragments
 check(N.finishHeadline("Starship pad 39a undergoes full water deluge test").text === "Starship Pad 39A completed a full water deluge test.", "finishHeadline: undergoes → completed a, Pad 39A, full stop");

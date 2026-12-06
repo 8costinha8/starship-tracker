@@ -447,8 +447,30 @@
     return t;
   }
 
+  // 6 Dec (Tusk VERIFY.md fix-forward 5, Bernardo: plain words a non-expert understands): extra swaps for PAST-FLIGHT / Flight Log
+  // text and the Updates feed ONLY (RoadFlightLog output, past-flight Road boxes, buildFeed news posts). Never the upcoming Road
+  // card wording (plainWords above is the only table the Road cards use). Display only; stored text untouched.
+  const testTank = (m, n, d) => `Ship ${n}'s test tank${d === "1" ? "" : " " + d}`;
+  const LOG_SUBS = [
+    [/\bNSF\b/g, "NASASpaceflight"],
+    [/\bSpaceX has not stated a result\b/g, "SpaceX has not said what the result was"],
+    [/\bthe production site\b/g, "the Starbase build site"],
+    [/\bPad (\d)(?:'s)? deluge system part-testing completed\b/gi, "Pad $1's water-spray system, which protects the launch mount, was partly tested"],
+    [/\bdeluge system\b/gi, "water-spray system"], [/\bpart-testing\b/gi, "partial testing"],
+    [/\bKSC\b/g, "Kennedy Space Center"],
+    [/\b[Tt]est tank (?:S|Ship |Starship )(\d{2,3})\.(\d)\b/g, (m, n, d) => testTank(m, n, d)],
+    [/\b(?:S|Starship )(\d{2,3})\.(\d)\b/g, (m, n, d) => testTank(m, n, d)],
+    [/\bHwy ?4\b/gi, "Highway 4"],
+  ];
+  function plainWordsLog(text) {
+    let t = String(text == null ? "" : text);
+    if (!t) return t;
+    for (const [re, to] of LOG_SUBS) t = t.replace(re, to);
+    return plainWords(t);
+  }
+
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

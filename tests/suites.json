@@ -131,7 +131,8 @@
   "tests/test-b24-gigabay-pick.js",
 "tests/test-static-fire-dedupe.js",
   "tests/test-b24-gigabay-row.js",
-  "tests/test-flightlog-static-lead.js"
+  "tests/test-flightlog-static-lead.js",
+  "tests/test-plain-words-log.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",
