@@ -2824,7 +2824,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T21:30:56.838Z",
       "flight": 16
+    },
+    {
+      "id": "2129697427833671712",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2129697427833671712",
+      "published_utc": "2026-12-06T22:00:09.000Z",
+      "text": "New Tesla Roadster at Starbase TX pad 2 today for a photo op. 12/6/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:01:11.587Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T21:30:56.838Z"
+  "updated_at": "2026-12-06T22:01:11.587Z"
 }
