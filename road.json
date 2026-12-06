@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "6 Dec",
-  "updatedAt": "2026-12-06T20:00:30.415Z",
+  "updatedAt": "2026-12-06T21:01:01.519Z",
   "categories": [
     {
       "id": "cryo",
@@ -2701,6 +2701,15 @@
   },
   "feed_items": [
     {
+      "id": "launch_date-mxcbt8mm-6d6098",
+      "kind": "launch_date",
+      "title": "📅 Flight 16",
+      "body": "Flight 16 estimated NET 16 Dec · unofficial",
+      "at": "2026-12-06T21:01:01.294Z",
+      "date": "6 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxar3z28-a81ee1",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3139,18 +3148,6 @@
       "at": "2026-11-14T21:30:40.515Z",
       "date": "14 Nov",
       "flight": 15
-    },
-    {
-      "id": "news-mwfrawn4-bdc159",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 42 passed the point where Ship 41 made its landing burn and splashdown.",
-      "url": "https://x.com/Blobifie/status/2121422433534222651",
-      "at": "2026-11-14T01:58:16.000Z",
-      "date": "14 Nov",
-      "flight": 15,
-      "src": "@Blobifie",
-      "later_flight": true
     }
   ],
   "hardware_flights": {
@@ -3299,6 +3296,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwfrawn4-bdc159",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 42 passed the point where Ship 41 made its landing burn and splashdown.",
+      "url": "https://x.com/Blobifie/status/2121422433534222651",
+      "at": "2026-11-14T01:58:16.000Z",
+      "date": "14 Nov",
+      "flight": 15,
+      "src": "@Blobifie",
+      "later_flight": true
+    },
     {
       "id": "news-mwfpvcxk-0a40f7",
       "kind": "news",
@@ -5153,6 +5162,13 @@
   "predicted_candidates": [
     {
       "flight": 16,
+      "source": "X @TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129682293681995859",
+      "date": "2026-12-16",
+      "seen_at": "2026-12-06T21:00:01.000Z"
+    },
+    {
+      "flight": 16,
       "source": "NSF",
       "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
       "date": "2026-12-16",
@@ -5173,5 +5189,26 @@
         ]
       }
     }
+  },
+  "predicted": {
+    "flight": 16,
+    "net": "2026-12-16",
+    "mode": "auto",
+    "basis": "X @TrackingTheSB · NSF",
+    "sources": [
+      {
+        "name": "X @TrackingTheSB",
+        "url": "https://x.com/TrackingTheSB/status/2129682293681995859",
+        "note": "names 2026-12-16",
+        "seen_at": "2026-12-06T21:00:01.000Z"
+      },
+      {
+        "name": "NSF",
+        "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+        "note": "names 2026-12-16",
+        "seen_at": "2026-12-04T21:08:03.000Z"
+      }
+    ],
+    "updatedAt": "2026-12-06T21:01:01.293Z"
   }
 }
