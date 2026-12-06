@@ -46,6 +46,9 @@ ok(reps.length === 7 && reps.some((u) => /LabPadre/i.test(u.src || u.url || ""))
 const sTop = card(cards(regen), "Static fires · Ship 43");
 ok(sTop.text === lead.text && sTop.ups.some((u) => /single.engine static fire/i.test(u)), `4f card leads with the six-engine firing; the single-engine firing is an earlier update`);
 ok(SC.leadNewestMilestone(regen, { sources, log: () => {} }).length === 0, "4g a second pass changes nothing (idempotent)");
+ok(st.latest === "Ship 43 fired all six engines.", `4h Page 1 Static box line follows the lead ("${st.latest}")`);
+const p2 = (regen.review.pills || []).filter((p) => p.box === "static" && p.vehicleId === "S43").map((p) => p.label + " | " + p.text);
+ok(p2.length === 2 && p2.some((t) => /^Round 2 · 5 Dec \| Ship 43 fired all six engines/.test(t)), `4i Page 1 pills: the six-engine firing is Round 2, the single-engine Round 1 (${p2.join(" / ")})`);
 
 // G. Bernardo's pick on the lead row, and a checker re-run keeps it
 const imgsBefore = Object.fromEntries(cards(regen).map((c) => [c.name, c.img]));

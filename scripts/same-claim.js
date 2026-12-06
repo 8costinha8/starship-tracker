@@ -218,6 +218,12 @@ function syncLeadPills(road, box) {
     const i = pills.findIndex((p) => p && p.id === id);
     if (i < 0) { pills.push(pill); n++; } else if (JSON.stringify(pills[i]) !== JSON.stringify(pill)) { pills[i] = pill; n++; }
   }
+  // the Page 1 box line follows the newest lead too, when it still names the older firing ("Ship 43 completed a single-engine…")
+  const newest = (box.history || []).filter((h) => h && h.lead_rule === "newest-milestone").sort((a, b) => ms(b) - ms(a))[0];
+  if (newest && newest.milestone && box.latest && fireClass(box.latest) && fireClass(box.latest) !== newest.milestone.firing && namesVehicle(box.latest, newest.hardware)) {
+    const m = String(newest.text).match(/^(.*? fired all \S+ engines)/), line = m ? m[1] + "." : newest.text;
+    if (box.latest !== line) { box.latest = line; n++; }
+  }
   return n;
 }
 function samePost(a, b) { const x = (String(a || "").match(/(\d{15,20})/) || [])[1], y = (String(b || "").match(/(\d{15,20})/) || [])[1]; return !!x && x === y; }
