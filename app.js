@@ -3275,8 +3275,37 @@ function cleanHeroNote(note) {
   let t = String(note || "");
   t = t.replace(/\s*\(\s*a group of Starlink satellites known as Starlink Group\s+\d+-\d+\s*\)/gi, "");
   t = typeof scrub === "function" ? scrub(t) : t;
+  t = upcomingNoBrackets(t);
   t = t.replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])/g, "$1").trim();
-  return t;
+  return heroNoteFit(t);
+}
+// 6 Dec (Bernardo, call via Cypher): the upcoming card carries no brackets, references or source attributions,
+// unless it is a big prediction from a major source (Elon Musk / SpaceX). Display-only; the data is untouched.
+const UPCOMING_MAJOR = /\b(?:Elon(?:\s+Musk)?|Musk|SpaceX)\b/i;
+function upcomingNoBrackets(text) {
+  let t = String(text || "");
+  // (…) and […] groups: dropped unless they credit Elon Musk / SpaceX
+  t = t.replace(/\s*[\(\[]([^()\[\]]*)[\)\]]/g, (m, inner) => (UPCOMING_MAJOR.test(inner) ? m : ""));
+  // trailing attributions: "…, per NSF." / "…, according to Ars Technica." / "… via @Someone." / "… — NSF"
+  t = t.replace(/,?\s+(?:per|via|according to|reported by|source:?)\s+(@?[A-Z][^.!?,;]{0,40})([.!?]|$)/g,
+    (m, who, end) => (UPCOMING_MAJOR.test(who) ? m : end));
+  t = t.replace(/\s+[—–-]\s*@?[A-Za-z][\w.]{1,30}\s*$/g, (m) => (UPCOMING_MAJOR.test(m) ? m : ""));
+  // footnote markers and bare links
+  t = t.replace(/\[\d+\]|\bhttps?:\/\/\S+/g, "");
+  return t.replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])/g, "$1").trim();
+}
+// 6 Dec: the note fits the card (5 lines at 320) or ends cleanly at a whole word with an ellipsis, never mid-word.
+const HERO_NOTE_MAX = 170;
+function heroNoteFit(text, max) {
+  const t = String(text || "").trim(), cap = max || HERO_NOTE_MAX;
+  if (t.length <= cap) return t;
+  let cut = t.slice(0, cap + 1);
+  const stop = cut.search(/[.!?](?=\s)[^.!?]*$/); // a whole sentence that fits most of the space ends cleanly
+  if (stop >= cap * 0.6) return t.slice(0, stop + 1);
+  const sp = cut.lastIndexOf(" ");
+  cut = (sp > 40 ? cut.slice(0, sp) : t.slice(0, cap)).replace(/[\s,;:—–-]+$/, "");
+  cut = cut.replace(/\s+(?:and|or|of|the|a|an|to|in|on|for|with|into|from|at|by)$/i, "");
+  return cut.replace(/[.!?]+$/, "") + "…";
 }
 function wordsToNumber(s) {
   const t = String(s || "").toLowerCase().replace(/-/g, " ").trim();
@@ -6257,6 +6286,8 @@ html.v-ready [data-v-in] { transition: opacity .3s ease-out, transform .55s cubi
 .v-fold { display: none !important; }
 /* hero notes stay short; the full text is one tap away in the Road bar */
 .next-note, .next-upd { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* 6 Dec: the note is pre-fitted at a whole word (heroNoteFit); 5 lines so it is never clipped mid-word at 320/360/390 */
+.next-note { -webkit-line-clamp: 5; }
 
 /* ═════════ v2 · motion layer (energy, ≤400 ms each, all off under Reduce Motion) ═════════ */
 /* 1 · staggered entrance: each batch of cards that scrolls in fans up 55 ms apart */
@@ -6381,6 +6412,11 @@ html.v-rm .next::before { display: none !important; }
 .next { isolation: isolate; }
 .next::before { z-index: 0; }
 .next > * { position: relative; z-index: 1; }
+/* 6 Dec (Bernardo: the radar glows over the 'Date to be confirmed' pill and text): the sweep is always the bottom
+   layer, under every piece of content, and translucent chips in the hero are opaque so the beam never shows through. */
+.next::before { z-index: -1 !important; }
+.next .cd-tbc, .next .cd, .next .watch-badge:not(.watch-badge-live) { background-color: #48332E; }
+.next .cd { box-shadow: none; }
 .next .road-head {
   background: #1A1E30;
   border-color: rgba(255,106,61,.35);

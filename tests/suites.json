@@ -118,7 +118,8 @@
   "tests/test-ll2-pacing-26h.js",
   "tests/test-ma-live-veto.js",
   "tests/test-push-gate-minor-contradiction.js",
-  "tests/test-peek-cryo-done.js"
+  "tests/test-peek-cryo-done.js",
+  "tests/test-upcoming-card-clean.js"
  ],
  "frozen": {
   "scripts/test-cleanup.js": "2e85ec2",
