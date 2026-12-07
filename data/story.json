@@ -714,6 +714,25 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2129777068129017994": {
+     "id": "2129777068129017994",
+     "url": "https://x.com/efraser77/status/2129777068129017994",
+     "author": "efraser77",
+     "at": "2026-12-07T03:16:37.000Z",
+     "text": "Made a \"not-exactly-a-timelapse\" extended cut of some of the best views of Booster 24 exiting the Gigabay this afternoon. It is expected to roll to port tonight, but it's waiting for Ship 43 to come back first. :🎥 https://t.co/U5mmqMAp4x & @CeaserG33 | @NASASpaceflight",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129776474492456960/img/XbJQ_b8Kmpad8VKd.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129776474492456960/vid/avc1/1280x720/WJTmBcmuEkv5mXJF.mp4?tag=14",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
