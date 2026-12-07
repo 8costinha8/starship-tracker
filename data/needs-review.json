@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-07T01:16:33.419Z",
+      "type": "summary_long",
+      "item": "x-2129744439312875608",
+      "values": [
+        "Ship 43 expected to roll back to production site."
+      ],
+      "sources": [
+        "https://x.com/RGVaerialphotos/status/2129744439312875608"
+      ],
+      "reason": "card summary is 49 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2129744439312875608: Ship 43 expected to roll back to production site."
+    },
+    {
       "date": "2026-12-06T06:00:45.556Z",
       "type": "render-tense",
       "item": "Road card Static fires · Ship 43 › 5 Dec · 00:15",

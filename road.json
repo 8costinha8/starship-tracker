@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T00:45:51.077Z",
+  "updatedAt": "2026-12-07T01:16:33.538Z",
   "categories": [
     {
       "id": "cryo",
@@ -656,8 +656,72 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 fired all six engines.",
+      "latest": "Ship 43 expected to roll back to…",
       "history": [
+        {
+          "id": "x-2129744439312875608",
+          "date": "7 Dec",
+          "log_date": "7 Dec",
+          "at": "2026-12-07T01:06:57.000Z",
+          "text": "Ship 43 expected to roll back to production site.",
+          "x_text": "Ship 43 expected to roll back to production site.",
+          "push_text": "Ship 43 heading back from Massey's.",
+          "card_text": "Ship 43 heads back to production site.",
+          "log_text": "Ship 43 heads back to production site.",
+          "status_line": "Ship 43 returning from Massey's.",
+          "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+          "src": "@RGVaerialphotos",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "S43",
+          "x_post": {
+            "post_id": "2129744439312875608",
+            "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+            "created_at": "2026-12-07T01:06:57.000Z",
+            "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours. Watch live: https://t.co/dKkcMf32In",
+            "author": {
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg",
+                "w": 3840,
+                "h": 2160
+              }
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
+              "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
+              "description": "Checkout all the previous flyover videos here: https://www.youtube....",
+              "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2129744439312875608"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+            "post_id": "2129744439312875608",
+            "author": "RGVaerialphotos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg"
+          },
+          "tier": 3,
+          "reported": "progress",
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+            "at": "2026-12-07T01:06:57.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@RGVaerialphotos"
+        },
         {
           "id": "x-2129248360901030299",
           "date": "7 Dec",
@@ -1510,7 +1574,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire done."
+      "log_latest": "Ship 43 returning from Massey's."
     },
     {
       "id": "pad",
@@ -4590,12 +4654,12 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 1 · 4–5 Dec",
+        "label": "Round 1 · 4–7 Dec",
         "text": "Ship 43 completed its first single engine static fire test.",
         "url": "https://x.com/Blobifie/status/2129010455108800630",
         "links": 1,
         "at": "2026-12-04",
-        "endAt": "2026-12-05",
+        "endAt": "2026-12-07",
         "sources": [
           {
             "url": "https://x.com/Blobifie/status/2129010455108800630"

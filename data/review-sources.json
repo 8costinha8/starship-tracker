@@ -2978,7 +2978,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T00:45:50.929Z",
       "flight": 16
+    },
+    {
+      "id": "2129744439312875608",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+      "published_utc": "2026-12-07T01:06:57.000Z",
+      "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours. Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T01:16:33.424Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T00:45:50.929Z"
+  "updated_at": "2026-12-07T01:16:33.424Z"
 }
