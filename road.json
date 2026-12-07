@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T06:15:27.309Z",
+  "updatedAt": "2026-12-07T06:31:18.525Z",
   "categories": [
     {
       "id": "cryo",
@@ -669,17 +669,17 @@
           "card_text": "Ship 43 headed back to production site.",
           "log_text": "Ship 43 heads back to production site.",
           "status_line": "Ship 43 cryo rollback in progress.",
-          "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+          "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "S43",
           "x_post": {
-            "post_id": "2129744439312875608",
-            "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
-            "created_at": "2026-12-07T01:06:57.000Z",
-            "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours.\n\nWatch live: https://t.co/dKkcMf32In https://t.co/blobDHFi9a",
+            "post_id": "2129824987158868380",
+            "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+            "created_at": "2026-12-07T06:27:01.000Z",
+            "text": "Ship 43 has returned to the production site after completing its pre-flight static fire testing campaign.",
             "author": {
               "name": "RGV Aerial Photography",
               "username": "RGVaerialphotos",
@@ -687,32 +687,29 @@
             },
             "media": [
               {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg",
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129824764789403648/vid/avc1/3840x2160/GvFW16MasikRtb6x.mp4",
                 "w": 3840,
                 "h": 2160
               }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=9WFCrf9H3IA",
-              "title": "RGV 24/7 LIVE Camera of Starbase from Rocket Ranch!!",
-              "description": "Checkout all the previous flyover videos here: https://www.youtube....",
-              "image": "https://pbs.twimg.com/news_img/2127919046901608448/YzZT0H20?format=jpg&name=orig"
-            }
+            ]
           },
           "x_posts": [
             "2129744439312875608",
             "2129787876011311410",
-            "2129793164043313442"
+            "2129793164043313442",
+            "2129824987158868380"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
-            "post_id": "2129744439312875608",
+            "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+            "post_id": "2129824987158868380",
             "author": "RGVaerialphotos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg"
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129824764789403648/vid/avc1/3840x2160/GvFW16MasikRtb6x.mp4"
           },
           "tier": 3,
           "reported": "progress",
@@ -721,7 +718,6 @@
             "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
             "at": "2026-12-07T01:06:57.000Z"
           },
-          "frameChecked": true,
           "review_source": "@RGVaerialphotos",
           "edited_from": "Ship 43 expected to roll back to production site.",
           "edited": true
@@ -864,9 +860,9 @@
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
               "author": "RGVaerialphotos"
             },
             {

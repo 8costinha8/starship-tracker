@@ -3066,7 +3066,62 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T04:30:43.062Z",
       "flight": 16
+    },
+    {
+      "id": "2129825784827388136",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129825784827388136",
+      "published_utc": "2026-12-07T06:30:12.000Z",
+      "text": "Booster 24 has entered highway 4 and is now making its way towards the port of brownsville!! https://t.co/T41O1GYbEt",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129825289563947369",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129825289563947369",
+      "published_utc": "2026-12-07T06:28:13.000Z",
+      "text": "Booster 24 is now on its way to the Port of Brownsville for its journey to Florida! Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129824987158868380",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+      "published_utc": "2026-12-07T06:27:01.000Z",
+      "text": "Ship 43 has returned to the production site after completing its pre-flight static fire testing campaign.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129824708225110119",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129824708225110119",
+      "published_utc": "2026-12-07T06:25:55.000Z",
+      "text": "And Booster 24 begins its journey! https://t.co/geRnFJtgH2",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129823209209897348",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129823209209897348",
+      "published_utc": "2026-12-07T06:19:57.000Z",
+      "text": "Starship Flight 16: Ship 43 returns from Massey's. Starship Flight 17: Booster 24 prepares to roll to the Port of Brownsville for a barge trip on You'll Thank Me Later to KSC. https://t.co/HSumkyMfYU",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T04:30:43.062Z"
+  "updated_at": "2026-12-07T06:31:18.448Z"
 }
