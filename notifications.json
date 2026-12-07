@@ -3936,6 +3936,19 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxcqrgy0-f2142b",
+      "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+      "at": "2026-12-07T03:59:33.000Z",
+      "sent_at": "2026-12-07T04:01:31.104Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 2.7h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "S43|other|7 Dec",
+      "guard": "G6 (warn): minor update at 04:xx UK (held for the app)"
     }
   ]
 }
