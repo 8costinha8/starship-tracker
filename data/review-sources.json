@@ -2989,7 +2989,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T01:16:33.424Z",
       "flight": 16
+    },
+    {
+      "id": "2129764980165644409",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129764980165644409",
+      "published_utc": "2026-12-07T02:28:35.000Z",
+      "text": "Booster 24 curbed on HWY 4 waiting to head out to Cape Canaveral.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T02:32:27.470Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T01:16:33.424Z"
+  "updated_at": "2026-12-07T02:32:27.470Z"
 }
