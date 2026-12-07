@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T23:45:31.687Z",
+  "updated": "2026-12-07T00:45:39.380Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2743,6 +2743,72 @@
                   "video_url": "https://video.twimg.com/amplify_video/2129719034191216640/vid/avc1/3840x2160/Wkc_Z2zAw650fRn2.mp4",
                   "w": 3840,
                   "h": 2160
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-1be9bb3334",
+          "key": "B24|move|from the Gigabay|7 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-07T00:30:36.000Z",
+          "date": "7 Dec",
+          "text": "Booster 24 left the Gigabay.",
+          "url": "https://x.com/Blobifie/status/2129735290646589516",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2129735290646589516",
+          "flight": 17,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129735073973010432/img/ckbERfA08TbpExro.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129735073973010432/vid/avc1/1920x1080/XIxUdM0KZ1hhdBaV.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2129735290646589516",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735073973010432/img/ckbERfA08TbpExro.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129735073973010432/vid/avc1/1920x1080/XIxUdM0KZ1hhdBaV.mp4",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2129735290646589516",
+          "sources": [
+            {
+              "post_id": "2129735290646589516",
+              "url": "https://x.com/Blobifie/status/2129735290646589516",
+              "src": "@Blobifie",
+              "at": "2026-12-07T00:30:36.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129735073973010432/img/ckbERfA08TbpExro.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129735073973010432/vid/avc1/1920x1080/XIxUdM0KZ1hhdBaV.mp4",
+              "score": 2,
+              "post_url": "https://x.com/Blobifie/status/2129735290646589516",
+              "author": "Blobifie",
+              "at": "2026-12-07T00:30:36.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735073973010432/img/ckbERfA08TbpExro.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129735073973010432/vid/avc1/1920x1080/XIxUdM0KZ1hhdBaV.mp4",
+                  "w": 1920,
+                  "h": 1080
                 }
               ]
             }
