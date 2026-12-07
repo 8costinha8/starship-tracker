@@ -3176,7 +3176,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T07:45:52.552Z",
       "flight": 16
+    },
+    {
+      "id": "2129970597236994469",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129970597236994469",
+      "published_utc": "2026-12-07T16:05:37.000Z",
+      "text": "Just flew over booster 24",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T16:15:36.755Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T07:45:52.552Z"
+  "updated_at": "2026-12-07T16:15:36.755Z"
 }
