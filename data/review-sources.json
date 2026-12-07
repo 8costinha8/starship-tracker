@@ -2956,7 +2956,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-06T23:45:51.987Z",
       "flight": 16
+    },
+    {
+      "id": "2129736856732393968",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+      "published_utc": "2026-12-07T00:36:49.000Z",
+      "text": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight 16 from Starbase, while preparations begin to ship Booster 24 to KSC for its first launch from 39A. ➡️https://t.co/YOBSLHallA",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T00:45:50.929Z",
+      "flight": 16
+    },
+    {
+      "id": "2129735290646589516",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129735290646589516",
+      "published_utc": "2026-12-07T00:30:36.000Z",
+      "text": "Booster 24 has left Gigabay Aile 2 and has been parked on the side of Highway 4 ahead of its roll to the port!! https://t.co/9eljPxeT3r",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T00:45:50.929Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-06T23:45:51.987Z"
+  "updated_at": "2026-12-07T00:45:50.929Z"
 }
