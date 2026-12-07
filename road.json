@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T06:31:18.525Z",
+  "updatedAt": "2026-12-07T06:45:51.842Z",
   "categories": [
     {
       "id": "cryo",
@@ -699,7 +699,8 @@
             "2129744439312875608",
             "2129787876011311410",
             "2129793164043313442",
-            "2129824987158868380"
+            "2129824987158868380",
+            "2129826224109437184"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -2783,6 +2784,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxcw88a0-801eb8",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 entered Highway 4 on its way to the port.",
+      "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
+      "at": "2026-12-07T06:32:33.000Z",
+      "date": "7 Dec"
+    },
+    {
       "id": "news-mxcqrgy0-f2142b",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3141,7 +3151,9 @@
       "url": "https://x.com/TrackingTheSB/status/2123480103191736583",
       "at": "2026-11-19T18:14:43.000Z",
       "date": "19 Nov",
-      "src": "@TrackingTheSB"
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mwnuq2qo-6ef1e6",
@@ -3226,18 +3238,6 @@
       "flight": 15,
       "later_flight": true,
       "src": "@NASASpaceflight"
-    },
-    {
-      "id": "news-mwh67qw8-b034b5",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 42 rested in the chopsticks after its mission.",
-      "url": "https://x.com/TrackingTheSB/status/2121781097340064178",
-      "at": "2026-11-15T01:43:29.000Z",
-      "date": "15 Nov",
-      "flight": 15,
-      "later_flight": true,
-      "src": "@TrackingTheSB"
     }
   ],
   "hardware_flights": {
@@ -3388,6 +3388,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwh67qw8-b034b5",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 42 rested in the chopsticks after its mission.",
+      "url": "https://x.com/TrackingTheSB/status/2121781097340064178",
+      "at": "2026-11-15T01:43:29.000Z",
+      "date": "15 Nov",
+      "flight": 15,
+      "later_flight": true,
+      "src": "@TrackingTheSB"
+    },
     {
       "id": "notice-mwg6d9c0-0a5ec2",
       "kind": "notice",

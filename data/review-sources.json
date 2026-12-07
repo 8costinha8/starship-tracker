@@ -3121,7 +3121,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T06:31:18.448Z",
       "flight": 16
+    },
+    {
+      "id": "2129826376404599269",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
+      "published_utc": "2026-12-07T06:32:33.000Z",
+      "text": "Booster 24 has entered Highway 4 and is on its way to the port! Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:45:51.690Z",
+      "flight": 16
+    },
+    {
+      "id": "2129826224109437184",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129826224109437184",
+      "published_utc": "2026-12-07T06:31:56.000Z",
+      "text": "Ship 43 has returned to the production site. Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:45:51.690Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T06:31:18.448Z"
+  "updated_at": "2026-12-07T06:45:51.690Z"
 }
