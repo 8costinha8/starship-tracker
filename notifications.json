@@ -3917,6 +3917,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Ship 43 heads back to production site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2129744439312875608",
+      "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+      "at": "2026-12-07T01:06:57.000Z",
+      "sent_at": "2026-12-07T01:16:46.908Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "S43|transport|7 Dec",
+      "guard": "G6 (warn): minor update at 01:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
