@@ -8,14 +8,14 @@
       "last_ok": "2026-12-07T22:35:25.517Z"
     },
     "check-road": {
-      "at": "2026-12-07T19:10:27.004Z",
+      "at": "2026-12-07T23:35:34.310Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-07T19:10:27.004Z"
+      "last_ok": "2026-12-07T23:35:34.310Z"
     }
   },
-  "updated": "2026-12-07T22:35:25.517Z",
+  "updated": "2026-12-07T23:35:34.310Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-12-06T17:15:29.317Z",
     "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)"
   },
-  "committed_at": "2026-12-07T22:35:25.517Z",
+  "committed_at": "2026-12-07T23:35:34.310Z",
   "render_check": {
     "at": "2026-12-07T06:01:29.409Z",
     "status": "failed",
