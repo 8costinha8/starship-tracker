@@ -1,6 +1,55 @@
 {
   "items": [
     {
+      "date": "2026-12-07T06:01:30.308Z",
+      "type": "summary_long",
+      "item": "x-2129744439312875608",
+      "values": [
+        "Ship 43 headed back to production site."
+      ],
+      "sources": [
+        "https://x.com/RGVaerialphotos/status/2129744439312875608"
+      ],
+      "reason": "card summary is 39 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2129744439312875608: Ship 43 headed back to production site."
+    },
+    {
+      "date": "2026-12-07T06:01:30.091Z",
+      "type": "render-duplicate",
+      "item": "rtf-cryo-B23",
+      "values": [
+        "Booster 23 rolled out to Massey's.",
+        "Booster 23 rolled out to Massey's."
+      ],
+      "sources": [],
+      "reason": "dedupe drawer rows",
+      "kept": null,
+      "msg": "Cryo tests · Booster 23: \"Booster 23 rolled out to Massey's.\" and \"Booster 23 rolled out to Massey's.\" (13 Oct · 09:49) are the same event"
+    },
+    {
+      "date": "2026-12-07T06:01:30.091Z",
+      "type": "render-tense",
+      "item": "Flight Log raptor Booster 23 30 Oct",
+      "values": [
+        "Booster 23 engine installation under way."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Flight Log raptor Booster 23 30 Oct: \"Booster 23 engine installation under way.\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-12-07T06:01:30.091Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-07T01:16:33.419Z",
       "type": "summary_long",
       "item": "x-2129744439312875608",

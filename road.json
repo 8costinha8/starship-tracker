@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T04:30:43.140Z",
+  "updatedAt": "2026-12-07T06:01:30.467Z",
   "categories": [
     {
       "id": "cryo",
@@ -666,7 +666,7 @@
           "text": "Ship 43 heads back to production site.",
           "x_text": "Ship 43 heads back to production site.",
           "push_text": "Ship 43 heads back to production site.",
-          "card_text": "Ship 43 heads back to production site.",
+          "card_text": "Ship 43 headed back to production site.",
           "log_text": "Ship 43 heads back to production site.",
           "status_line": "Ship 43 cryo rollback in progress.",
           "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
@@ -785,7 +785,7 @@
               "date": "5 Dec",
               "at": "2026-12-05T16:15:50.000Z",
               "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
-              "card_text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+              "card_text": "SpaceX conducts Six Engine Static Fire of Ship 43.",
               "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
               "src": "@NASASpaceflight",
               "tier": 2,
@@ -795,7 +795,7 @@
               "date": "5 Dec",
               "at": "2026-12-05T18:15:58.000Z",
               "text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡",
-              "card_text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡",
+              "card_text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡.",
               "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
               "src": "@NASASpaceflight",
               "tier": 2,
@@ -814,7 +814,7 @@
               "date": "5 Dec",
               "at": "2026-12-05T19:52:52.000Z",
               "text": "Ship 43 has completed a six-engine static fire at Massey's!",
-              "card_text": "Ship 43 has completed a six-engine static fire at Massey's!",
+              "card_text": "Ship 43 completed a six-engine static fire at Massey's!",
               "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
               "src": "@RGVaerialphotos",
               "tier": 2,
@@ -824,7 +824,7 @@
               "date": "5 Dec",
               "at": "2026-12-05T21:39:33.000Z",
               "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
-              "card_text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
+              "card_text": "Ship 43 completed its 6 engine static fire test and has since been detanked!!",
               "url": "https://x.com/Blobifie/status/2129329857956110835",
               "src": "@Blobifie",
               "tier": 2,
@@ -834,7 +834,7 @@
               "date": "6 Dec",
               "at": "2026-12-06T17:15:49.000Z",
               "text": "Full duration six-engine static fire with Starship 43",
-              "card_text": "Full duration six-engine static fire with Starship 43",
+              "card_text": "Full duration six-engine static fire with Starship 43.",
               "url": "https://x.com/SpaceX/status/2129625872361525345",
               "src": "@SpaceX",
               "tier": 2,
@@ -2098,7 +2098,7 @@
       "name": "Launch date",
       "color": "#FFC93D",
       "doneText": "Confirmed",
-      "status": "none",
+      "status": "progress",
       "latest": "No official Flight 16 date yet.",
       "history": [],
       "log_latest": "No official Flight 16 date yet."
@@ -2795,7 +2795,8 @@
       "at": "2026-12-07T03:59:33.000Z",
       "date": "7 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@TrackingTheSB"
     },
     {
       "id": "news-mxcertlc-215a5a",
@@ -2806,7 +2807,8 @@
       "at": "2026-12-06T22:23:54.000Z",
       "date": "6 Dec",
       "flight": 17,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@NASASpaceflight"
     },
     {
       "id": "launch_date-mxcbt8mm-6d6098",
@@ -2828,7 +2830,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@LabPadre"
     },
     {
@@ -2842,7 +2844,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@NASASpaceflight"
     },
     {
@@ -3323,32 +3325,34 @@
     "https://pbs.twimg.com/media/HYtkoy3b0AA9G9r.jpg": "images/cache/media_HYtkoy3b0AA9G9r.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg": "images/cache/amplify_video_thumb_2128823871344181248_img_r_yat1jkQddE41jU.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg": "images/cache/amplify_video_thumb_2129329740519784449_img_PXkjfnwTx2yC6Cws.jpg"
+    "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg": "images/cache/amplify_video_thumb_2129329740519784449_img_PXkjfnwTx2yC6Cws.jpg",
+    "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg": "images/cache/media_HY5fMPUa8AA-pPu.jpg"
   },
   "self_check": {
-    "at": "2026-12-06T06:00:45.039Z",
-    "fixes": 6,
-    "flags": 9,
+    "at": "2026-12-07T06:01:29.409Z",
+    "fixes": 12,
+    "flags": 8,
     "counts": {
+      "launch-date": 1,
       "event-time": 2,
-      "source-badge": 3,
+      "past-tense": 6,
+      "source-badge": 2,
       "image-cache": 1
     },
     "judge_calls": 0,
     "flagged": [
+      "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" has no verb (fragment)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Flight Log raptor Booster 23 30 Oct: \"Booster 23 engine installation under way.\" has no verb (fragment)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-duplicate] Static fires · Ship 43: \"Ship 43 moved from Mega Bay 1 to Massey for static fire tests.\" and \"Ship 43 rolled to Massey for static fire tests.\" (4 Dec · 12:14) are the same event",
-      "[render-fragment] Road card Static fires · Ship 43 › 4 Dec · 21:10: \"Static fires: In progress (4 Dec).\" starts with a colon-led fragment ('Static fires:')",
-      "[render-shorthand] Feed news-mx5dfzjs-84283d: \"Test tank S43.1 was cut in half at Massey's.\" uses shorthand 'S43'",
+      "[render-duplicate] Cryo tests · Booster 23: \"Booster 23 rolled out to Massey's.\" and \"Booster 23 rolled out to Massey's.\" (13 Oct · 09:49) are the same event",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ],
     "render": {
       "status": "failed",
-      "failures": 9
+      "failures": 7
     }
   },
   "mission_updates": {
