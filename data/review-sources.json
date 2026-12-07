@@ -3209,7 +3209,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T18:00:47.379Z",
       "flight": 16
+    },
+    {
+      "id": "2130032653462311201",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2130032653462311201",
+      "published_utc": "2026-12-07T20:12:13.000Z",
+      "text": "Over at @SpaceX's McGregor testing facility just now, Falcon Heavy Center Core B1111 performed a 77-second static fire. 🎥: https://t.co/QBU0jcnQYT | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T20:20:41.814Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T18:00:47.379Z"
+  "updated_at": "2026-12-07T20:20:41.814Z"
 }
