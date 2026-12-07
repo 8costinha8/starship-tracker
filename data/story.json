@@ -575,6 +575,25 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2129842073536967001": {
+     "id": "2129842073536967001",
+     "url": "https://x.com/Blobifie/status/2129842073536967001",
+     "author": "Blobifie",
+     "at": "2026-12-07T07:34:55.000Z",
+     "text": "Ship 43 has left the masseys test site and has returned to MB2!! The ship will undergo final pre-launch work, including swapping all the engines out, retesting it at masseys, crumpling the common dome, cutting the ship in half, and scrapping the sections at masseys!! https://t.co/BuAY8x5Amr",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129841648389779456/img/i-8CH1SZJ-F2AJn8.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129841648389779456/vid/avc1/1920x1080/y5mXfIri7jdTyL9m.mp4",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "aftermath"
+     ]
     }
    }
   },
