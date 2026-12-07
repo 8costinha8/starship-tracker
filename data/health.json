@@ -1,11 +1,11 @@
 {
   "scripts": {
     "check-flights": {
-      "at": "2026-12-07T20:35:22.300Z",
+      "at": "2026-12-07T21:35:23.374Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-07T20:35:22.300Z"
+      "last_ok": "2026-12-07T21:35:23.374Z"
     },
     "check-road": {
       "at": "2026-12-07T19:10:27.004Z",
@@ -15,7 +15,7 @@
       "last_ok": "2026-12-07T19:10:27.004Z"
     }
   },
-  "updated": "2026-12-07T20:35:22.300Z",
+  "updated": "2026-12-07T21:35:23.374Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-12-06T17:15:29.317Z",
     "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)"
   },
-  "committed_at": "2026-12-07T20:35:22.300Z",
+  "committed_at": "2026-12-07T21:35:23.374Z",
   "render_check": {
     "at": "2026-12-07T06:01:29.409Z",
     "status": "failed",
@@ -40,11 +40,11 @@
   },
   "sources": {
     "ll2": {
-      "at": "2026-12-07T20:35:22.300Z",
+      "at": "2026-12-07T21:35:23.374Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-07T20:35:22.300Z"
+      "last_ok": "2026-12-07T21:35:23.374Z"
     }
   },
   "missed_runs_24h": 0,
