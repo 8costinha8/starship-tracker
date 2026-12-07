@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T04:30:30.907Z",
+  "updated": "2026-12-07T06:45:37.698Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -884,6 +884,12 @@
               "url": "https://x.com/RGVaerialphotos/status/2129793164043313442",
               "src": "@RGVaerialphotos",
               "at": "2026-12-07T04:20:34.000Z"
+            },
+            {
+              "post_id": "2129826224109437184",
+              "url": "https://x.com/TrackingTheSB/status/2129826224109437184",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-07T06:31:56.000Z"
             }
           ],
           "display": "notify_only"
