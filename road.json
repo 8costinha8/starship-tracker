@@ -656,19 +656,19 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 expected to roll back to…",
+      "latest": "Ship 43 heads back to production site.",
       "history": [
         {
           "id": "x-2129744439312875608",
           "date": "7 Dec",
           "log_date": "7 Dec",
           "at": "2026-12-07T01:06:57.000Z",
-          "text": "Ship 43 expected to roll back to production site.",
-          "x_text": "Ship 43 expected to roll back to production site.",
-          "push_text": "Ship 43 heading back from Massey's.",
+          "text": "Ship 43 heads back to production site.",
+          "x_text": "Ship 43 heads back to production site.",
+          "push_text": "Ship 43 heads back to production site.",
           "card_text": "Ship 43 heads back to production site.",
           "log_text": "Ship 43 heads back to production site.",
-          "status_line": "Ship 43 returning from Massey's.",
+          "status_line": "Ship 43 cryo rollback in progress.",
           "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
@@ -679,7 +679,7 @@
             "post_id": "2129744439312875608",
             "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
             "created_at": "2026-12-07T01:06:57.000Z",
-            "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours. Watch live: https://t.co/dKkcMf32In",
+            "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours.\n\nWatch live: https://t.co/dKkcMf32In https://t.co/blobDHFi9a",
             "author": {
               "name": "RGV Aerial Photography",
               "username": "RGVaerialphotos",
@@ -720,7 +720,9 @@
             "at": "2026-12-07T01:06:57.000Z"
           },
           "frameChecked": true,
-          "review_source": "@RGVaerialphotos"
+          "review_source": "@RGVaerialphotos",
+          "edited_from": "Ship 43 expected to roll back to production site.",
+          "edited": true
         },
         {
           "id": "x-2129248360901030299",
