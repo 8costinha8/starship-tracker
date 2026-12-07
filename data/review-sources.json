@@ -3154,7 +3154,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T07:16:27.714Z",
       "flight": 16
+    },
+    {
+      "id": "2129843910231130322",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129843910231130322",
+      "published_utc": "2026-12-07T07:42:13.000Z",
+      "text": "Ship 43 has rolled back to Production after a pair of static fires last week. Up next for it are likely final checkouts while its partner for Flight 16, Booster 23, static fires hopefully in the next week. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:45:52.552Z",
+      "flight": 16
+    },
+    {
+      "id": "2129842073536967001",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129842073536967001",
+      "published_utc": "2026-12-07T07:34:55.000Z",
+      "text": "Ship 43 has left the masseys test site and has returned to MB2!! The ship will undergo final pre-launch work, including swapping all the engines out, retesting it at masseys, crumpling the common dome, cutting the ship in half, and scrapping the sections at masseys!! https://t.co/BuAY8x5Amr",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:45:52.552Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T07:16:27.714Z"
+  "updated_at": "2026-12-07T07:45:52.552Z"
 }
