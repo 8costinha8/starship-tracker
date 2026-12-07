@@ -28,10 +28,10 @@
   // F (6 Dec, Tusk yes): Flight Log lines use the same plain-words rule as Road cards, display only (stored text untouched).
   // Applied at output, after status/pill logic, so jargon rewrites never change a pill or a Complete/In progress state.
   function roadRules() { return (typeof globalThis !== "undefined" && globalThis.RoadRules) || (typeof require === "function" ? require("./road-rules.js") : null); }
-  function plainLine(t) { const RR = roadRules(); return RR && RR.plainWordsLog ? RR.plainWordsLog(t) : RR && RR.plainWords ? RR.plainWords(t) : t; } // 6 Dec fix-forward 5: the Flight Log also gets the past-flight swaps (NSF, production site, deluge …)
+  function plainLine(t, day) { const RR = roadRules(); return RR && RR.plainWordsLog ? RR.plainWordsLog(t, { date: day }) : RR && RR.plainWords ? RR.plainWords(t, { date: day }) : t; } // 6 Dec fix-forward 5: the Flight Log also gets the past-flight swaps (NSF, production site, deluge …)
   function plainBox(box) {
     if (!box) return box;
-    return { ...box, cards: (box.cards || []).map((c) => ({ ...c, lines: (c.lines || []).map((l) => (l && l.text ? { ...l, text: plainLine(l.text) } : l)) })) };
+    return { ...box, cards: (box.cards || []).map((c) => ({ ...c, lines: (c.lines || []).map((l) => (l && l.text ? { ...l, text: plainLine(l.text, l.day) } : l)) })) };
   }
   const hw = (h) => { const m = String((h.milestone && h.milestone.hardware) || h.hardware || "").match(/^\s*(?:Ship\s*|S)(\d+)|^\s*(?:Booster\s*|B)(\d+)/i); return m ? (m[1] ? "S" + m[1] : "B" + m[2]) : null; };
   const dayOf = (h) => String(h.log_date || (String(h.date || "").match(/^(\d{1,2}(?: [A-Z][a-z]{2})?\s*[–-]\s*)?\d{1,2} [A-Z][a-z]{2}/) || [""])[0]).replace(/\s*[-–]\s*/g, "–");
@@ -93,7 +93,7 @@
           const pillMs = Date.parse(pill.at), old = (l) => sortKey(l) < pillMs && /\b(?:returned|rolled back|back at|Mega ?Bay|production site)\b/i.test(l.text);
           if (!by[v].some(old)) continue;
           by[v] = by[v].filter((l) => !old(l));
-          by[v].push({ text: `${vName(v)} engine installation under way.`, day: ukDay(pill.at), time: "", at: pill.at, url: pill.url || "", hw: v, card: null });
+          by[v].push({ text: `${vName(v)} began engine installation.`, /* 7 Dec: a full sentence (was the fragment 'engine installation under way.'); the line's own day is the pill's date */ day: ukDay(pill.at), time: "", at: pill.at, url: pill.url || "", hw: v, card: null });
         }
       } else {
         for (const v of vs) {

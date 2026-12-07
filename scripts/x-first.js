@@ -214,6 +214,18 @@ function placePost(road, post, cls, now = Date.now(), picks = []) {
       return { box: life.c, entry: h, merged: true, phase: null, accurate, tier };
     }
     const to = accurate && PHASES.indexOf(phase) > PHASES.indexOf(from) ? phase : from;
+    // 7 Dec (S43 recap fix): a SAME-EVENT RECAP (the entry's milestone is already completed, the later post re-reports the
+    // completion with no phase move: "SpaceX completed pre-flight testing of Ship 43" after the 5 Dec six-engine firing) never
+    // rewrites the row: no new text, time, link or picture, so it never leads the card, never stretches a round's dates and
+    // never makes a new round. It is kept under the row as a hidden same_event update (display history_only). A post of a
+    // DIFFERENT firing class (single vs all-engine) is a new event, not a recap (same-claim.js leadNewestMilestone splits it).
+    // Launch date posts keep F5 (newest date wins). Data only: r.phase stays null either way, so no push changes.
+    const fireDiff = (() => { const SC = require("./same-claim.js"), a = SC.fireClass(cls.text), b = SC.fireClass(h.card_text || h.text); return !!(a && b && a !== b); })();
+    if (from === "completed" && claimed === "completed" && to === from && type !== "launch_date" && h.text !== cls.text && !fireDiff) {
+      if (!(h.updates || []).some((u) => u && u.url && u.url === post.url))
+        h.updates = [...(h.updates || []), { date: dayLabel(post.created_at), log_date: logDate, at: new Date(at).toISOString(), text: cls.text, ...(logText ? { log_text: logText, card_text: logText } : { card_text: cls.text }), url: post.url, src: `@${post.author.username}`, tier, phase: "completed", same_event: true, recap: true, display: "history_only", x_post: post }];
+      return { box: life.c, entry: h, merged: true, phase: null, accurate, tier, recap: true };
+    }
     if (to !== from || h.text !== cls.text) { // build-up: the older line goes under the entry; the entry shows the latest
       h.updates = [{ date: h.date, ...(h.log_date ? { log_date: h.log_date } : {}), at: h.at, text: h.x_text || h.text, ...(h.push_text ? { push_text: h.push_text } : {}), ...(h.card_text ? { card_text: h.card_text } : {}), ...(h.log_text ? { log_text: h.log_text } : {}), url: h.url, src: h.src, phase: from, tier: h.tier }, ...(h.updates || [])].slice(0, 20);
       h.tier = tier; if (hedge) h.hedged = true; else delete h.hedged; if (tier === 3 && claimed !== "expected") h.reported = claimed; else delete h.reported;
@@ -266,6 +278,7 @@ function placePost(road, post, cls, now = Date.now(), picks = []) {
   if (!accurate) entry.trust = "unconfirmed"; // numbers in the line aren't in the post: shown with the Unconfirmed tag, never moves a status
   entry.tier = tier; if (hedge) entry.hedged = true; if (tier === 3 && claimed !== "expected") entry.reported = claimed;
   if (cls.inferred) entry.trust = "unconfirmed";
+  { const d = require("./road-rules.js").testBoxDisplay(box.id, cls.text); if (d) entry.display = d; } // 7 Dec: a trip / rollback row on a test card is never its lead (display only, no push change)
   if (type) { entry.milestone = { key: mk, type, flight, hardware: key || null, phase }; if (!Number.isInteger(entry.flight) && flight !== road.flight) entry.flight = flight; if (phase === "completed") entry.complete = true; }
   if (!entry.media_override && type) { const cx = contextImage(road, cls.stage, cls.hardware, entry.id, picks); if (cx) entry.media_context = cx; }
   box.history = [entry, ...(box.history || [])]; require("./history-cap.js").capHistory(box, historyPerBox(), road, new Date(now)); // agreed Flight Log rows are never trimmed

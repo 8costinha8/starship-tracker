@@ -24,7 +24,7 @@ ok(RR.plainWords("NSF reports a test at the production site, Pad 2 deluge system
 const b = FL.boxes(road), lines = (id) => (b[id].cards || []).flatMap((c) => (c.lines || []).map((l) => `${c.vehicle} | ${l.day} | ${l.text}`));
 const cryo = lines("cryo"), rap = lines("raptor"), pad = lines("pad");
 ok(cryo.some((t) => /^S43 \| 23 Oct \| Cryo proof testing completed at Massey's\. NASASpaceflight reports two tests that day\. SpaceX has not said what the result was\.$/.test(t)), "Flight Log Cryo: NSF / 'has not stated a result' in plain words");
-ok(rap.includes("B23 | 30 Oct | Booster 23 engine installation under way.") && !rap.some((t) => /18 Oct|production site/.test(t)), "Flight Log Raptor: B23 line is dated 30 Oct like the box's 'From 30 Oct' (no 18 Oct 'production site' line) (" + JSON.stringify(rap) + ")");
+ok(rap.includes("B23 | 30 Oct | Booster 23 began engine installation.") /* 7 Dec: a full sentence (s43-recap-fix #4) */ && !rap.some((t) => /18 Oct|production site/.test(t)), "Flight Log Raptor: B23 line is dated 30 Oct like the box's 'From 30 Oct' (no 18 Oct 'production site' line) (" + JSON.stringify(rap) + ")");
 ok(pad.some((t) => /^pad \| 5 Dec \| Pad 2's water-spray system, which protects the launch mount, was partly tested\.$/i.test(t)) || pad.some((t) => /5 Dec \| Pad 2's water-spray system/.test(t)), "Flight Log Pad: deluge line in plain words");
 const shown = Object.keys(b).flatMap((id) => lines(id)).join("\n");
 ok(!/\bNSF\b|deluge|production site/.test(shown), "no NSF / deluge / production site left in any Flight Log line shown");

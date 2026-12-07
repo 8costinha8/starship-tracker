@@ -226,6 +226,46 @@ function syncLeadPills(road, box) {
   }
   return n;
 }
+// ── Rollback confirmation (7 Dec, S43) ─────────────────────────────────────────────────────────────────────────────
+// "Ship 43 expected to roll back" / "heads back to production site" is a trip in progress: it stays a non-card row (display
+// notify_only), its status line never says the rollback is done. Only a later post that SAYS it happened ("Ship 43 rolled back
+// to the Production Site after its static fire campaign at Massey's.", feed news-mxcqrgy0-f2142b) confirms it: that report is
+// kept under the trip row as a history_only update and the row's status line becomes "Ship 43 rolled back to the production
+// site." It never leads the test card and never moves the box summary (latest / log_latest). Data only, never a push.
+const BACK_DONE = /\b(?:rolled back|arrived back|is back|was back|returned)\b/i;
+const BACK_HEDGE = /\b(?:expected|due to|set to|about to|preparing|ahead of|soon|will|could|may|might|heads?|headed|heading|going|returning|en route|on (?:its|the) way)\b/i;
+const BACK_PLACE = /\b(production site|build site|mega ?bay ?\d?|high bay)\b/i;
+function backPlace(t) { const m = String(t || "").match(BACK_PLACE); if (!m) return null; const p = m[1].toLowerCase().replace(/mega ?bay ?(\d?)/, (x, n) => `Mega Bay${n ? " " + n : ""}`); return /^Mega/.test(p) ? p : `the ${p}`; }
+function confirmRollbacks(road, opts = {}) {
+  const RRs = require("./road-rules.js"), log = opts.log || (() => {}), out = [];
+  const feed = (road && road.feed_items) || [];
+  for (const box of ((road && road.categories) || []).filter((c) => c && (c.id === "static" || c.id === "cryo"))) {
+    for (const h of box.history || []) {
+      if (!h || !h.hardware || !RRs.isReturnText(h.text)) continue;
+      const done = BACK_DONE.test(h.text) && !BACK_HEDGE.test(h.text);
+      const want = done ? "history_only" : (RRs.testBoxDisplay(box.id, h.text) || "notify_only");
+      let changed = false;
+      if (!h.display) { h.display = want; changed = true; }
+      if (done || h.rollback_confirmed) { if (changed) out.push({ box: box.id, id: h.id, tag: h.display }); continue; }
+      const veh = h.hardware, t0 = ms(h);
+      const hit = feed.filter((f) => f && f.body && namesVehicle(f.body, veh) && BACK_DONE.test(f.body) && !BACK_HEDGE.test(f.body) && ms(f) >= t0 - 3600e3 && ms(f) <= t0 + 48 * 3600e3)
+        .sort((a, b) => ms(a) - ms(b))[0];
+      if (!hit) { // unconfirmed: the status line may not claim the trip is over
+        if (h.status_line && /\b(?:rolled back|returned|is back|done|complete\w*)\b/i.test(h.status_line)) { h.status_line = `${vName(veh)} heading back${backPlace(h.text) ? " to " + backPlace(h.text) : ""}.`; changed = true; }
+        if (changed) out.push({ box: box.id, id: h.id, tag: h.display });
+        continue;
+      }
+      if (!(h.updates || []).some((u) => samePost(u.url, hit.url) && u.rollback_confirmed))
+        h.updates = [...(h.updates || []), { date: ukDay(hit.at), at: hit.at, text: hit.body, card_text: hit.body, url: hit.url, src: hit.src, phase: "completed", same_event: true, display: "history_only", rollback_confirmed: true }];
+      const place = backPlace(hit.body) || backPlace(h.text);
+      h.status_line = `${vName(veh)} rolled back${place ? " to " + place : ""}.`;
+      h.rollback_confirmed = { url: hit.url, at: hit.at };
+      out.push({ box: box.id, id: h.id, confirmed_by: hit.id || hit.url, status_line: h.status_line });
+      log(`rollback confirmed: [${box.id}] ${h.id} (${veh}) by ${hit.id || hit.url}; status line "${h.status_line}"; never the card lead, no push`);
+    }
+  }
+  return out;
+}
 function samePost(a, b) { const x = (String(a || "").match(/(\d{15,20})/) || [])[1], y = (String(b || "").match(/(\d{15,20})/) || [])[1]; return !!x && x === y; }
 
-module.exports = { collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN, leadNewestMilestone, fireClass, syncLeadPills };
+module.exports = { confirmRollbacks, collapseSameEvent, groupsOf, vehicleOf, claimClass, postIds, verdict, eligible, WIN, leadNewestMilestone, fireClass, syncLeadPills };

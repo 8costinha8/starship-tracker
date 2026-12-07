@@ -121,6 +121,18 @@ const fixCards = cardChecks(fixRoad, "fixture road", { "Cryo tests · Ship 43": 
   check(/Ship 43 completed two cryo proof tests at Massey's/.test(t) && !/Massey's\. reports/.test(t) && !/then returned/.test(s43.h.card_text || s43.h.text || ""),
     "S43 23 Oct is the short two-tests line (never \"Massey's. reports\", return not in the headline)"); }
 
+// 7 Dec (batch s43-recap-fix #6): a hidden location move is hidden on the CARD only. Its post URL stays in the data (the
+// fixture road, unchanged by rendering) and is never shown as an Earlier row on that card.
+{ const data = JSON.stringify(fixRoad); let hidden = 0;
+  for (const [pool, v] of Object.entries(CASES.raw_pools || {})) for (const u of (v && v.rows) || []) {
+    if (!u || !u.url || /^beat-/.test(u.id || "") || !RR.isLocationOnly(u.text, true)) continue;
+    hidden++;
+    check(data.includes(u.url), `hidden move URL stays in the data (${pool}: ${u.url.slice(-19)} ${String(u.text).slice(0, 34)})`);
+    const c = card(fixCards, "Cryo tests · " + pool.replace(/ cryo$/, ""));
+    if (c) check(!(c.h.updates || []).some((r) => r.url === u.url && RR.isLocationOnly(A.rtfRowText(r), true)), `hidden move is not an Earlier row on its card (${u.url.slice(-19)})`);
+  }
+  check(hidden >= 3, `the fixture has hidden location moves to check (${hidden})`); }
+
 // ---------- 3. Asset presence: photo + credit + link kept on every card ----------
 for (const c of fixCards) {
   const mo = c.h.media_override;

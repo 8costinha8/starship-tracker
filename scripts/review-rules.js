@@ -854,6 +854,9 @@
     for (const h of rows) {
       const t = String((h && (h.card_text || h.text)) || "");
       if (!t || !vre.test(t) || /\bTFRs?\b/.test(t)) continue;
+      // 7 Dec: a row stored as history (a confirmed rollback after the static fire campaign, display history_only / notify_only)
+      // never moves another card: it is not a "back from cryo" return, so the Raptor card does not restart "under way since".
+      if (h.display === "history_only" || h.display === "notify_only") continue;
       const d = ukDate(h.at); if (!d) continue;
       if (/\b(?:rolled|returned|headed|moved|back)\b[^.]*\b(?:back|to)\s+(?:Mega ?Bay|the (?:production )?site)\b/i.test(t)) out.push({ kind: "return", date: d });
       else if (/Massey|static[- ]?fire/i.test(t)) out.push({ kind: "pre_move", date: d });
@@ -1273,6 +1276,14 @@
   function isLowQualityLine(t) {
     return !t || /^pad activity:\s*in progress/i.test(t) || /^nothing reported/i.test(t) || /^\s*$/.test(t);
   }
+  const FIRING_RE = /\b(?:static[- ]?fir\w*|fired|spin[- ]?prime\w*)\b/i, FIRING_DONE = /\b(?:complet\w*|fired|conduct\w*|perform\w*|done|lit)\b/i, FIRING_HEDGE = /\b(?:potential|ahead of|expected|prepar\w*|planned|could|may|might|for (?:a |its |the )?(?:potential )?static)\b/i;
+  const isFiringRow = (t) => FIRING_RE.test(t || "") && FIRING_DONE.test(t || "") && !FIRING_HEDGE.test(t || "");
+  function trimAfterLastFiring(list) {
+    const fires = list.filter((x) => isFiringRow(x.text) && x.iso);
+    if (!fires.length) return list;
+    const last = fires.map((x) => x.iso).sort().pop();
+    return list.filter((x) => isFiringRow(x.text) || !x.iso || x.iso <= last);
+  }
   function clusterRounds(entries) {
     entries = entries.slice().sort((a, b) => String(a.iso || "").localeCompare(String(b.iso || "")) || String(a.date || "").localeCompare(String(b.date || "")));
     const rounds = [];
@@ -1373,6 +1384,9 @@
         list2 = (launch[0] ? [launch[0]] : (list2[0] ? [list2[0]] : []));
       }
       if (!list2.length) continue;
+      // 7 Dec (S43 recap fix): a Static round's dates come from its FIRING posts. Rows after the vehicle's last firing that are
+      // not firings themselves (a same-event recap, "heads back to the production site") never stretch the round or open a new one.
+      if (box0 === "static" && Number(fl) === Number(road.flight)) list2 = trimAfterLastFiring(list2); // past flights' Road boxes stay as they are
       const rounds = clusterRounds(list2);
       const flightDone = Number(fl) !== road.flight;
       const testCat = box0 === "cryo" || box0 === "raptor" || box0 === "static";
@@ -1538,7 +1552,7 @@
     } catch (e) { /* preview flag is best-effort; tests still assert needs_fill on the override */ }
   }
 
-  const noBrackets = (t) => (typeof t === "string" && typeof require === "function" ? require("./road-rules.js").stripBrackets(t) : t);
+  const noBrackets = (t, date) => (typeof t === "string" && typeof require === "function" ? require("./road-rules.js").stripBrackets(t, { date }) : t);
   function applyToRoad(road, opts = {}) {
     const log = opts.log || (() => {});
     const livePhotos = indexLivePhotos(road);
@@ -1698,10 +1712,10 @@
       generated: true,
       base: "live-production-road+extra-sources",
       // 6 Dec (Bernardo): no brackets in any caption or card text, so the pipeline never writes one into a pill or beat
-      pills: pills.map((p) => ({ ...p, ...(typeof p.text === "string" ? { text: noBrackets(p.text) } : {}), links: 1 })),
+      pills: pills.map((p) => ({ ...p, ...(typeof p.text === "string" ? { text: noBrackets(p.text, p.label) } : {}), links: 1 })),
       beats: beats.map((b) => ({
         id: b.id, box: b.box, vehicle: b.vehicle, vehicleId: b.vehicleId, flight: b.flight,
-        date: b.date, at: b.at, time_known: b.time_known, text: noBrackets(b.text), url: b.url, source: b.source, kindEvent: b.kindEvent,
+        date: b.date, at: b.at, time_known: b.time_known, text: noBrackets(b.text, b.date), url: b.url, source: b.source, kindEvent: b.kindEvent,
         media_override: b.media_override, x_post: b.x_post, image: b.image, image_src: b.image_src, keep_image: b.keep_image, photo: b.photo
       }))
     };

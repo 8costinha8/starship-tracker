@@ -4636,14 +4636,21 @@ function rtfCards(road) {
         h.updates = (h.updates || []).map(sh).filter((u) => onCardRow({ text: u.card_text || u.text, display: u.display }, v !== "pad")); // 6 Dec: judged again on the words the card shows (a long beat shortens to a plain move)
       }
     }
+    // 7 Dec (Booster 23 Cryo): two rows that SHOW the same words (or repeat the headline) are one row; the earliest stays.
+    { const RRd = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
+      const nt = (u) => String((RRd && RRd.stripBrackets ? RRd.stripBrackets(u.card_text || u.text) : (u.card_text || u.text)) || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const seen = new Set([nt(h)]), drop = new Set();
+      for (const u of (h.updates || []).slice().sort((a, b) => (Date.parse(a.at || "") || 0) - (Date.parse(b.at || "") || 0))) { const k = nt(u); if (!k) continue; if (seen.has(k)) drop.add(u); else seen.add(k); }
+      if (drop.size) h.updates = h.updates.filter((u) => !drop.has(u));
+    }
     out.push({ h, cat: { ...cat, name: `${cat.name} · ${vname(v)}` }, ci: 0, hi: 0, id: h.id, flight: road.flight, done: !!doneOne });
   }
   return plainCards(relabelPadReturnCards(out));
 }
 // F (6 Dec, every Road card): plain words, no jargon (RoadRules.plainWords); display only, the stored text is untouched.
-function plainText(t) { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null; return RR && RR.plainWords ? RR.plainWords(t) : t; }
+function plainText(t, date) { const RR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null; return RR && RR.plainWords ? RR.plainWords(t, { date }) : t; }
 function plainCards(cards) {
-  const fix = (o) => { if (!o) return o; const q = { ...o }; for (const k of ["text", "card_text", "x_text"]) if (typeof q[k] === "string") q[k] = plainText(q[k]); return q; };
+  const fix = (o) => { if (!o) return o; const q = { ...o }; for (const k of ["text", "card_text", "x_text"]) if (typeof q[k] === "string") q[k] = plainText(q[k], o.date || o.log_date || ""); return q; };
   return (cards || []).map((p) => (!p || p.empty || !p.h ? p : { ...p, h: { ...fix(p.h), updates: (p.h.updates || []).map(fix) } }));
 }
 function vehiclesForFlight(road, n) {

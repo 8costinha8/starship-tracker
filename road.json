@@ -656,7 +656,7 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 heads back to production site.",
+      "latest": "Ship 43 fired all six engines.",
       "history": [
         {
           "id": "x-2129744439312875608",
@@ -668,7 +668,7 @@
           "push_text": "Ship 43 heads back to production site.",
           "card_text": "Ship 43 headed back to production site.",
           "log_text": "Ship 43 heads back to production site.",
-          "status_line": "Ship 43 cryo rollback in progress.",
+          "status_line": "Ship 43 rolled back to the production site.",
           "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
@@ -721,19 +721,38 @@
           },
           "review_source": "@RGVaerialphotos",
           "edited_from": "Ship 43 expected to roll back to production site.",
-          "edited": true
+          "edited": true,
+          "display": "notify_only",
+          "updates": [
+            {
+              "date": "7 Dec",
+              "at": "2026-12-07T03:59:33.000Z",
+              "text": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
+              "card_text": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
+              "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+              "src": "@TrackingTheSB",
+              "phase": "completed",
+              "same_event": true,
+              "display": "history_only",
+              "rollback_confirmed": true
+            }
+          ],
+          "rollback_confirmed": {
+            "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+            "at": "2026-12-07T03:59:33.000Z"
+          }
         },
         {
           "id": "x-2129248360901030299",
-          "date": "7 Dec",
-          "log_date": "7 Dec",
-          "at": "2026-12-07T00:36:49.000Z",
+          "date": "5 Dec",
+          "log_date": "5 Dec",
+          "at": "2026-12-05T16:15:43.000Z",
           "time_known": true,
-          "text": "SpaceX completed pre-flight testing of Ship 43 ahead of Flight 16.",
-          "log_text": "Ship 43 completed pre-flight testing.",
-          "x_text": "SpaceX completed pre-flight testing of Ship 43 ahead of Flight 16.",
+          "text": "Ship 43 fired all six engines in a full-length static fire.",
+          "log_text": "Ship 43 fired all six engines in a full-length static fire.",
+          "x_text": "Ship 43 fired all six engines in a full-length static fire.",
           "status_line": "Ship 43 static fire done.",
-          "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+          "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
           "src": "@NASASpaceflight",
           "best_source": {
             "url": "https://x.com/SpaceX/status/2129625872361525345",
@@ -757,17 +776,6 @@
           "lead_rule": "newest-milestone",
           "no_push": true,
           "updates": [
-            {
-              "date": "5 Dec",
-              "log_date": "5 Dec",
-              "at": "2026-12-05T16:15:43.000Z",
-              "text": "Ship 43 fired all six engines in a full-length static fire.",
-              "card_text": "Ship 43 fired all six engines in a full-length static fire.",
-              "log_text": "Ship 43 fired all six engines in a full-length static fire.",
-              "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-              "src": "@NASASpaceflight",
-              "phase": "completed"
-            },
             {
               "date": "5 Dec",
               "at": "2026-12-05T16:15:43.000Z",
@@ -836,6 +844,47 @@
               "src": "@SpaceX",
               "tier": 2,
               "same_event": true
+            },
+            {
+              "date": "7 Dec",
+              "log_date": "7 Dec",
+              "at": "2026-12-07T00:36:49.000Z",
+              "text": "SpaceX completed pre-flight testing of Ship 43 ahead of Flight 16.",
+              "log_text": "Ship 43 completed pre-flight testing.",
+              "card_text": "Ship 43 completed pre-flight testing.",
+              "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+              "src": "@NASASpaceflight",
+              "tier": 1,
+              "phase": "completed",
+              "same_event": true,
+              "recap": true,
+              "display": "history_only",
+              "x_post": {
+                "post_id": "2129736856732393968",
+                "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+                "created_at": "2026-12-07T00:36:49.000Z",
+                "text": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight 16 from Starbase, while preparations begin to ship Booster 24 to KSC for its first launch from 39A. ➡️https://t.co/YOBSLHallA",
+                "author": {
+                  "name": "NSF - NASASpaceflight.com",
+                  "username": "NASASpaceflight",
+                  "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "video",
+                    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735966231257088/img/w-y4hA-cZ-bTDgIB.jpg",
+                    "video_url": "https://video.twimg.com/amplify_video/2129735966231257088/vid/avc1/1920x1080/LYosozVnfdjOOghG.mp4",
+                    "w": 1920,
+                    "h": 1080
+                  }
+                ],
+                "link": {
+                  "url": "https://www.youtube.com/watch?v=90X_6UHmEdM&feature=youtu.be",
+                  "title": "Starship Flight 16 Static Fires (and HORIZONTAL Booster?!) - Starbase Summary",
+                  "description": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight ...",
+                  "image": "https://pbs.twimg.com/news_img/2129736860893093889/Qo0uw4gE?format=jpg&name=orig"
+                }
+              }
             }
           ],
           "x_posts": [
@@ -884,37 +933,7 @@
               }
             ]
           },
-          "tier": 1,
-          "push_text": "Ship 43 pre-flight testing completed.",
-          "card_text": "Ship 43 completed pre-flight testing.",
-          "x_post": {
-            "post_id": "2129736856732393968",
-            "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
-            "created_at": "2026-12-07T00:36:49.000Z",
-            "text": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight 16 from Starbase, while preparations begin to ship Booster 24 to KSC for its first launch from 39A. ➡️https://t.co/YOBSLHallA",
-            "author": {
-              "name": "NSF - NASASpaceflight.com",
-              "username": "NASASpaceflight",
-              "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735966231257088/img/w-y4hA-cZ-bTDgIB.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2129735966231257088/vid/avc1/1920x1080/LYosozVnfdjOOghG.mp4",
-                "w": 1920,
-                "h": 1080
-              }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=90X_6UHmEdM&feature=youtu.be",
-              "title": "Starship Flight 16 Static Fires (and HORIZONTAL Booster?!) - Starbase Summary",
-              "description": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight ...",
-              "image": "https://pbs.twimg.com/news_img/2129736860893093889/Qo0uw4gE?format=jpg&name=orig"
-            }
-          },
-          "completed_at": "2026-12-07T00:36:49.000Z",
-          "completed_src": "https://x.com/NASASpaceflight/status/2129736856732393968"
+          "card_text": "Ship 43 fired all six engines in a full-length static fire."
         },
         {
           "id": "x-2129006007086989559",
@@ -1581,7 +1600,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 returning from Massey's."
+      "log_latest": "Ship 43 static fire done."
     },
     {
       "id": "pad",
@@ -4689,12 +4708,12 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 1 · 4–7 Dec",
+        "label": "Round 1 · 4–5 Dec",
         "text": "Ship 43 completed its first single engine static fire test.",
         "url": "https://x.com/Blobifie/status/2129010455108800630",
         "links": 1,
         "at": "2026-12-04",
-        "endAt": "2026-12-07",
+        "endAt": "2026-12-05",
         "sources": [
           {
             "url": "https://x.com/Blobifie/status/2129010455108800630"
@@ -4704,7 +4723,7 @@
         "sourceDate": "5 Dec",
         "cardId": "rtf-static-S43",
         "beatId": "x-2129248360901030299",
-        "beatDate": "7 Dec"
+        "beatDate": "5 Dec"
       },
       {
         "id": "pill-B23-static-f16-r1",
@@ -4779,22 +4798,22 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 2 · 7 Dec",
-        "text": "Ship 43 completed pre-flight testing.",
-        "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+        "label": "Round 2 · 5 Dec",
+        "text": "Ship 43 fired all six engines in a full-length static fire.",
+        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
         "links": 1,
-        "at": "2026-12-07T00:36:49.000Z",
-        "endAt": "2026-12-07T00:36:49.000Z",
+        "at": "2026-12-05T16:15:43.000Z",
+        "endAt": "2026-12-05T16:15:43.000Z",
         "sources": [
           {
-            "url": "https://x.com/NASASpaceflight/status/2129736856732393968"
+            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
           }
         ],
         "sourceId": "x-2129248360901030299",
-        "sourceDate": "7 Dec",
+        "sourceDate": "5 Dec",
         "cardId": "rtf-static-S43",
         "beatId": "x-2129248360901030299",
-        "beatDate": "7 Dec",
+        "beatDate": "5 Dec",
         "lead_rule": "newest-milestone"
       }
     ],

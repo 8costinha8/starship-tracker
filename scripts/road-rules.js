@@ -401,8 +401,13 @@
   function latestAllowed(boxId, text) {
     if (!text) return false;
     if (boxId === "cryo" && TFR_RE.test(String(text))) return false;
+    // 7 Dec (S43 recap fix): a test box's summary is the test's outcome, never a trip. A location-only move ("Ship 43 heads back
+    // to production site.") or a return / rollback ("expected to roll back", "rolled back to the production site") is kept
+    // as a row and a notification, never the box's status line. Read lazily: isLocationOnly is declared further down.
+    if (["cryo", "static"].includes(boxId) && (isLocationOnly(text, false) || RETURN_RE.test(String(text)))) return false;
     return true;
   }
+  const RETURN_RE = /\b(?:heads?|headed|heading|going|went|is|was) back\b|\breturn(?:s|ed|ing)? (?:to|from)\b|\broll(?:s|ed|ing)? back\b|\b(?:expected|due|set|about) to roll back\b/i;
 
   // 6 Dec (Tusk): a headline whose date line is "From <date>" never repeats that date as "from / on <date>" in its text.
   // 6 Dec (later, Tusk VERIFY.md fix-forward 3): "under way since 30 Oct" is the wording that was live and is NOT in the agreed
@@ -431,12 +436,12 @@
     [/\b(?:the )?Massey(?:'s)? outpost\b/gi, "Massey's"], [/\bMassey\b(?!['’]s)/g, "Massey's"], [/\bMegabay[- ]?(\d)\b/gi, "Mega Bay $1"],
     [/\bsingle engine\b/gi, "single-engine"], [/\bstatic fire test\b/gi, "static fire"],
   ];
-  function plainWords(text) {
+  function plainWords(text, opts) {
     const original = String(text == null ? "" : text);
     let t = original;
     if (!t) return t;
     for (const [re, to] of PLAIN_SUBS) t = t.replace(re, to);
-    t = stripBrackets(t); // 6 Dec (Bernardo): no brackets in any card text
+    t = stripBrackets(t, opts); // 6 Dec (Bernardo): no brackets in any card text (7 Dec: a date-only one keeps its day when the date field lacks it)
     t = t.replace(/\s{2,}/g, " ").trim();
     t = t ? t[0].toUpperCase() + t.slice(1) : t;
     // Doubled trailing "!!" is tidied when it is our wording (we rewrote the line, or we introduced the bangs).
@@ -463,11 +468,11 @@
     [/\b(?:S|Starship )(\d{2,3})\.(\d)\b/g, (m, n, d) => testTank(m, n, d)],
     [/\bHwy ?4\b/gi, "Highway 4"],
   ];
-  function plainWordsLog(text) {
+  function plainWordsLog(text, opts) {
     let t = String(text == null ? "" : text);
     if (!t) return t;
     for (const [re, to] of LOG_SUBS) t = t.replace(re, to);
-    return plainWords(t);
+    return plainWords(t, opts);
   }
 
 
@@ -480,7 +485,7 @@
   //   history_only a duplicate of a card row (same vehicle + same claim): kept in the data, never a second row
   // Display only; stored text is never edited here. Brackets never reach a card (stripBrackets).
   const VEH_RE = /\b(?:(?:super heavy\s+)?booster|ship|starship|[BS])\s?-?\d{1,3}\b/i;
-  const MOTION_RE = /\b(?:head(?:ed|ing)|left|leaves?|leaving|(?:is|are|was|were) (?:now )?(?:at|in|inside|outside)|moved?|moving|enter(?:ed|ing|s)|together (?:at|in)|arriv(?:ed|es|ing)|return(?:ed|s|ing)|roll(?:ed|ing|s)?|went|goes|back (?:at|in|to|inside)|towed|relocated|transferred|taken (?:to|back)|spotted (?:at|in|outside))\b/i;
+  const MOTION_RE = /\b(?:head(?:ed|ing|s)|left|leaves?|leaving|(?:is|are|was|were) (?:now )?(?:at|in|inside|outside)|moved?|moving|enter(?:ed|ing|s)|together (?:at|in)|arriv(?:ed|es|ing)|return(?:ed|s|ing)|roll(?:ed|ing|s)?|went|goes|back (?:at|in|to|inside)|towed|relocated|transferred|taken (?:to|back)|spotted (?:at|in|outside))\b/i;
   const MILESTONE_RE = /\b(?:cryo\w*|proof tests?|static[- ]?fir\w*|raptors?|engines? (?:installed|fitted)|(?:de|un)?stack\w*|horizontal\w*|transport\w*|shipp\w*|rolled out to (?:the )?(?:launch|pad|lc)|rolled back|launch (?:site|mount)|lifted|lifts?|caught|catch|chopsticks?|fired|ignit\w*|complet\w*|began|started|licen[cs]e|approved|net\b|tested|testing|passed|failed|splash\w*|stacked)\b/i;
   const stripPurpose = (t) => String(t || "").replace(/\s+(?:for|ahead of|before|in preparation for|prior to|to (?:prepare|begin|start|undergo|conduct))\b[^.]*\.?\s*$/i, "");
   function isLocationOnly(text, inVehicleCard) { // inVehicleCard: the row sits on a vehicle's own card, so it need not repeat the vehicle's name
@@ -499,9 +504,19 @@
     ["destack", /\b(?:de|un)stack\w*/i],
   ];
   const stateKindOf = (t) => { const s = String(t || ""); for (const [k, re] of STATE_KINDS) if (re.test(s)) return k; return null; };
-  function stripBrackets(text) {
+  // 7 Dec: a DATE-ONLY parenthetical ("(13 Nov)", "(on 5 Dec, 16:15 UK)") keeps its information when that day is not already the
+  // row's date field: it is written without brackets (" on 13 Nov"). When the date field already shows that day it is dropped.
+  // Anything else in brackets ("(round 2)", "(StarshipGazer, 14 Nov)") is dropped. opts.date = the row's date field, if known.
+  const DATE_PAREN = /\s*[(\[]\s*(?:on\s+)?(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(?:\s+(20\d\d))?(?:,?\s*(\d{1,2}:\d{2})(?:\s*UK)?)?\s*[)\]]/gi;
+  function dateInField(day, mon, field) {
+    const f = String(field || "");
+    if (!f) return false;
+    return new RegExp("\\b" + mon.slice(0, 3), "i").test(f) && (new RegExp("(?:^|\\D)" + Number(day) + "(?:\\D|$)").test(f));
+  }
+  function stripBrackets(text, opts) {
     let t = String(text == null ? "" : text);
     if (!/[()\[\]]/.test(t)) return t;
+    t = t.replace(DATE_PAREN, (m, d, mon, y, hm) => (dateInField(d, mon, opts && opts.date) ? "" : ` on ${Number(d)} ${mon[0].toUpperCase()}${mon.slice(1, 3).toLowerCase()}${y ? " " + y : ""}${hm ? " at " + hm + " UK" : ""}`));
     for (let i = 0; i < 4 && /[(\[][^()\[\]]*[)\]]/.test(t); i++) t = t.replace(/\s*[(\[][^()\[\]]*[)\]]/g, "");
     t = t.replace(/[()\[\]]/g, "").replace(/\s{2,}/g, " ").replace(/\s+([.,;:!?])/g, "$1").trim();
     return t;
@@ -527,9 +542,19 @@
     return n;
   }
   const onCard = (u, opts) => classify(u, opts) === "card";
+  // 7 Dec (S43 recap fix): the display class a NEW Cryo / Static row is stored with. A location-only move is notify_only; a
+  // return or rollback (even a completed one: "Ship 43 rolled back to the production site after its static fire campaign")
+  // is history_only: kept on the vehicle's history, never the test card's lead. null = no stored class (the render decides).
+  function testBoxDisplay(boxId, text) {
+    if (!["cryo", "static"].includes(boxId) || !text) return null;
+    if (isLocationOnly(text, false)) return "notify_only";
+    if (RETURN_RE.test(String(text))) return "history_only";
+    return null;
+  }
+  const isReturnText = (t) => RETURN_RE.test(String(t || ""));
 
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

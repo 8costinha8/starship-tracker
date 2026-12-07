@@ -1769,6 +1769,7 @@ async function run(opts = {}) {
       const srcList = (() => { try { const j = JSON.parse(fs.readFileSync(path.join(path.dirname(roadPath), "data", "review-sources.json"), "utf8")); return j.sources || j; } catch { return []; } })();
       const led = require("./same-claim.js").leadNewestMilestone(road, { sources: srcList, log });
       if (led.length) { changed = true; applyMediaPicks(road, opts.mediaPicks || loadMediaPicks()); } // a recorded pick for the new lead row applies at once
+      if (require("./same-claim.js").confirmRollbacks(road, { log }).length) changed = true; // 7 Dec: a rollback is done only when a post says so (data only)
     } catch (e) { log(`same-claim collapse skipped (${e.message})`); }
   }
   // 4a-pc. Photo badge credits (scripts/photo-credits.js): the text + handle of each new post whose photo the Road or the

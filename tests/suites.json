@@ -134,6 +134,7 @@
 "tests/test-static-fire-dedupe.js",
   "tests/test-b24-gigabay-row.js",
   "tests/test-card-display.js",
+  "tests/test-s43-recap.js",
   "tests/test-flightlog-static-lead.js",
   "tests/test-plain-words-log.js"
  ],
