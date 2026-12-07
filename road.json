@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T04:01:27.793Z",
+  "updatedAt": "2026-12-07T04:15:39.274Z",
   "categories": [
     {
       "id": "cryo",
@@ -2793,7 +2793,8 @@
       "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
       "at": "2026-12-07T03:59:33.000Z",
       "date": "7 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxcertlc-215a5a",
