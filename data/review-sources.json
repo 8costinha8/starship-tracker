@@ -3143,7 +3143,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T06:45:51.690Z",
       "flight": 16
+    },
+    {
+      "id": "2129835001332281512",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129835001332281512",
+      "published_utc": "2026-12-07T07:06:49.000Z",
+      "text": "I'm doing a flyover in a few hours over booster 24 at around 1500ft.... I'll be livestreaming it.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:16:27.714Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T06:45:51.690Z"
+  "updated_at": "2026-12-07T07:16:27.714Z"
 }
