@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T00:45:39.380Z",
+  "updated": "2026-12-07T04:00:39.176Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -851,6 +851,33 @@
                   "h": 2160
                 }
               ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-e73d035fe8",
+          "key": "S43|move|the production site|7 Dec",
+          "vehicle": "S43",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-07T03:59:33.000Z",
+          "date": "7 Dec",
+          "text": "Ship 43 headed to the production site.",
+          "place": "the production site",
+          "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+          "src": "@TrackingTheSB",
+          "tier": 2,
+          "post_id": "2129787876011311410",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2129787876011311410",
+              "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-07T03:59:33.000Z"
             }
           ],
           "display": "notify_only"
