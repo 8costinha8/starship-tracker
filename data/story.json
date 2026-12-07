@@ -537,6 +537,44 @@
       "ship_catch",
       "booster"
      ]
+    },
+    "2129824987158868380": {
+     "id": "2129824987158868380",
+     "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+     "author": "RGVaerialphotos",
+     "at": "2026-12-07T06:27:01.000Z",
+     "text": "Ship 43 has returned to the production site after completing its pre-flight static fire testing campaign.",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129824764789403648/vid/avc1/3840x2160/GvFW16MasikRtb6x.mp4",
+       "w": 3840,
+       "h": 2160
+      }
+     ],
+     "beats": [
+      "aftermath"
+     ]
+    },
+    "2129823209209897348": {
+     "id": "2129823209209897348",
+     "url": "https://x.com/NASASpaceflight/status/2129823209209897348",
+     "author": "NASASpaceflight",
+     "at": "2026-12-07T06:19:57.000Z",
+     "text": "Starship Flight 16: Ship 43 returns from Massey's. Starship Flight 17: Booster 24 prepares to roll to the Port of Brownsville for a barge trip on You'll Thank Me Later to KSC. https://t.co/HSumkyMfYU",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129823065450147840/img/u_U73u2g4dFQDrk9.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129823065450147840/vid/avc1/1168x648/RAGyYITADrljOw5i.mp4",
+       "w": 1168,
+       "h": 648
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
