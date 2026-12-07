@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T01:16:33.538Z",
+  "updatedAt": "2026-12-07T01:30:31.678Z",
   "categories": [
     {
       "id": "cryo",
@@ -861,6 +861,12 @@
           "imageChecked2": true,
           "review_source": "NASASpaceFlight.com",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+              "author": "RGVaerialphotos"
+            },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2129735966231257088/img/w-y4hA-cZ-bTDgIB.jpg",
               "type": "video",
