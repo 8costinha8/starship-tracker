@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T01:30:31.678Z",
+  "updatedAt": "2026-12-07T04:01:27.793Z",
   "categories": [
     {
       "id": "cryo",
@@ -701,7 +701,8 @@
             }
           },
           "x_posts": [
-            "2129744439312875608"
+            "2129744439312875608",
+            "2129787876011311410"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -2785,6 +2786,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxcqrgy0-f2142b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
+      "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+      "at": "2026-12-07T03:59:33.000Z",
+      "date": "7 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxcertlc-215a5a",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3086,7 +3097,9 @@
       "date": "20 Nov",
       "flight": 16,
       "data_fix": "22 Nov reliability-b1 data fix: was filed in Static fires, so both the Ship 43 and Booster 23 static-fire cards showed this shared line; it is a crew/vehicle plan, not a static fire",
-      "refiled_pin": "22 Nov reliability-b1: Starship news (Flight 16 vehicle plan), not a static fire; keeps purpose.js from re-filing it into Static fires"
+      "refiled_pin": "22 Nov reliability-b1: Starship news (Flight 16 vehicle plan), not a static fire; keeps purpose.js from re-filing it into Static fires",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mwp16sow-322d70",
@@ -3225,15 +3238,6 @@
       "flight": 15,
       "later_flight": true,
       "src": "@TrackingTheSB"
-    },
-    {
-      "id": "notice-mwg6d9c0-0a5ec2",
-      "kind": "notice",
-      "title": "🚀 Road to Flight 16",
-      "body": "Flight 15 is in the log. Now tracking the road to Flight 16.",
-      "at": "2026-11-14T21:31:40.000Z",
-      "date": "14 Nov",
-      "flight": 16
     }
   ],
   "hardware_flights": {
@@ -3382,6 +3386,15 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "notice-mwg6d9c0-0a5ec2",
+      "kind": "notice",
+      "title": "🚀 Road to Flight 16",
+      "body": "Flight 15 is in the log. Now tracking the road to Flight 16.",
+      "at": "2026-11-14T21:31:40.000Z",
+      "date": "14 Nov",
+      "flight": 16
+    },
     {
       "id": "flight-mwgx6mtf-7296a4",
       "kind": "flight",
