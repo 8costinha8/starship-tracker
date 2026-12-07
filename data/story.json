@@ -695,6 +695,25 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2129735290646589516": {
+     "id": "2129735290646589516",
+     "url": "https://x.com/Blobifie/status/2129735290646589516",
+     "author": "Blobifie",
+     "at": "2026-12-07T00:30:36.000Z",
+     "text": "Booster 24 has left Gigabay Aile 2 and has been parked on the side of Highway 4 ahead of its roll to the port!! https://t.co/9eljPxeT3r",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735073973010432/img/ckbERfA08TbpExro.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2129735073973010432/vid/avc1/1920x1080/XIxUdM0KZ1hhdBaV.mp4",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
