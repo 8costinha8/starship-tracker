@@ -3220,7 +3220,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T20:20:41.814Z",
       "flight": 16
+    },
+    {
+      "id": "2130051577142538496",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2130051577142538496",
+      "published_utc": "2026-12-07T21:27:25.000Z",
+      "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T21:36:13.914Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T20:20:41.814Z"
+  "updated_at": "2026-12-07T21:36:13.914Z"
 }
