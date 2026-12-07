@@ -3044,7 +3044,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T04:01:27.627Z",
       "flight": 16
+    },
+    {
+      "id": "2129793164043313442",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129793164043313442",
+      "published_utc": "2026-12-07T04:20:34.000Z",
+      "text": "Ship 43 has entered Highway 4 and is on its way back to the production site Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T04:30:43.062Z",
+      "flight": 16
+    },
+    {
+      "id": "2129791889419460821",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129791889419460821",
+      "published_utc": "2026-12-07T04:15:30.000Z",
+      "text": "this shot of S43 reminds me of the original 1954 godzilla movie https://t.co/DEurrJS0kY",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T04:30:43.062Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T04:01:27.627Z"
+  "updated_at": "2026-12-07T04:30:43.062Z"
 }
