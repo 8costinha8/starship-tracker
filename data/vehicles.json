@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T06:45:37.698Z",
+  "updated": "2026-12-07T07:45:36.094Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -890,6 +890,72 @@
               "url": "https://x.com/TrackingTheSB/status/2129826224109437184",
               "src": "@TrackingTheSB",
               "at": "2026-12-07T06:31:56.000Z"
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-8e02e41d48",
+          "key": "S43|move|from Massey's|7 Dec",
+          "vehicle": "S43",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-07T07:34:55.000Z",
+          "date": "7 Dec",
+          "text": "Ship 43 left Massey's.",
+          "url": "https://x.com/Blobifie/status/2129842073536967001",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2129842073536967001",
+          "flight": 16,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129841648389779456/img/i-8CH1SZJ-F2AJn8.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2129841648389779456/vid/avc1/1920x1080/y5mXfIri7jdTyL9m.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2129842073536967001",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129841648389779456/img/i-8CH1SZJ-F2AJn8.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2129841648389779456/vid/avc1/1920x1080/y5mXfIri7jdTyL9m.mp4",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2129842073536967001",
+          "sources": [
+            {
+              "post_id": "2129842073536967001",
+              "url": "https://x.com/Blobifie/status/2129842073536967001",
+              "src": "@Blobifie",
+              "at": "2026-12-07T07:34:55.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2129841648389779456/img/i-8CH1SZJ-F2AJn8.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2129841648389779456/vid/avc1/1920x1080/y5mXfIri7jdTyL9m.mp4",
+              "score": 2,
+              "post_url": "https://x.com/Blobifie/status/2129842073536967001",
+              "author": "Blobifie",
+              "at": "2026-12-07T07:34:55.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2129841648389779456/img/i-8CH1SZJ-F2AJn8.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2129841648389779456/vid/avc1/1920x1080/y5mXfIri7jdTyL9m.mp4",
+                  "w": 1920,
+                  "h": 1080
+                }
+              ]
             }
           ],
           "display": "notify_only"
