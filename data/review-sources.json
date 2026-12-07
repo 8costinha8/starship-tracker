@@ -3187,7 +3187,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T16:15:36.755Z",
       "flight": 16
+    },
+    {
+      "id": "2129975539528245509",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129975539528245509",
+      "published_utc": "2026-12-07T16:25:16.000Z",
+      "text": "Booster 24 has arrived at the port of brownsville and is being prepared to be loaded onto the \"You'll Thank Me Later\" barge to be shipped to the kennedy space center!! https://t.co/9s2kD8gVrw",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T16:30:39.159Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T16:15:36.755Z"
+  "updated_at": "2026-12-07T16:30:39.159Z"
 }
