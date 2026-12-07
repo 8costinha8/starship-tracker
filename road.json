@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "7 Dec",
-  "updatedAt": "2026-12-07T06:01:30.467Z",
+  "updatedAt": "2026-12-07T06:15:27.309Z",
   "categories": [
     {
       "id": "cryo",
@@ -2830,7 +2830,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129006007086989559",
+      "event_card": "x-2129248360901030299",
       "src": "@LabPadre"
     },
     {
@@ -2844,7 +2844,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129006007086989559",
+      "event_card": "x-2129248360901030299",
       "src": "@NASASpaceflight"
     },
     {
