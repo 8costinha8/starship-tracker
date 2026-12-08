@@ -1897,6 +1897,10 @@ async function run(opts = {}) {
   // an estimated-date slip (NET moved to another day) is push-worthy: "Flight 15 now NET 12 Nov (was 8 Nov) · unofficial"
   if (pr.slip) { const raw = predict.slipPush(pr.slip, clock()); const sp = pushSync.addFeedItem(road, { title: raw.title, body: raw.body, at: raw.at, kind: "launch_date", flight: pr.slip.flight }); notifications.push(sp); log(`predicted date change ${pr.slip.from || "none"} → ${pr.slip.to} → push: ${sp.body}`); }
 
+  // 4x. Prediction layer (scripts/predict-seq.js, 8 Dec, PREDICT_MODE=quiet by default): ONE "Likely" line on a card from posts already read. Cards only: never a push, never in
+  // notifications / vehicles.json / milestones / Flight Log. Reads nothing new, no schedule change.
+  if (save && !opts.roadPath && String(process.env.PREDICT_MODE || "quiet").toLowerCase() !== "off") { try { const pr = require("./predict-seq.js").apply(road, { root: ROOT, now: clock() }); if (pr.changed || pr.log.length) { frameFiles.push(...pr.files); changed = true; log(`prediction: ${pr.predictions.length} shown, ${pr.log.length} log entr${pr.log.length === 1 ? "y" : "ies"} (cards only, no push)`); } } catch (e) { log(`prediction failed (carrying on): ${e.message}`); } }
+
   // 4y. Card health (scripts/card-health.js, 8 Dec R8): grade this run's current + next flight cards; no read, no push, no timer. health.json is only rewritten when the open list changes.
   if (save && opts.cardHealth !== false && !opts.roadPath) { try { const ch = require("./card-health.js").record(road, ROOT, { now: clock() }); if (ch.changed) { frameFiles.push("data/health.json"); changed = true; log(`card health: ${ch.open} open`); } } catch (e) { log(`card health failed (carrying on): ${e.message}`); } }
 

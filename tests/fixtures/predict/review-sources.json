@@ -1,0 +1,3369 @@
+{
+  "_about": "Trusted-account posts and articles the review layer reads. Seeded from the recorded f16-clean fixture pack (95 X posts and 10 articles) with the same verbatim content and recorded provenance (id, url, text, published_utc, published_uk, retrieved_at, handle_or_outlet, tier, fixtures). The checker appends newly read trusted items (deduped by URL, pruned to the current and previous flight, capped) from posts and articles it has already fetched this run. No extra X or API calls are made to maintain this file.",
+  "seeded_from": "tests/fixtures/f16-review/f16-sources.json",
+  "seeded_counts": {
+    "x_post": 95,
+    "article": 10
+  },
+  "flight": 16,
+  "sources": [
+    {
+      "id": "2110838763832430884",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2110838763832430884",
+      "published_utc": "2026-10-15T21:02:33.000Z",
+      "published_uk": "2026-10-15T22:02:33+01:00",
+      "text": "Booster 23 is currently undergoing its first cryo test! https://t.co/PVX0iMNkRT https://t.co/iCK2NpaFbk",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2110844779269689598",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "colleenadastra",
+      "url": "https://x.com/colleenadastra/status/2110844779269689598",
+      "published_utc": "2026-10-15T21:26:27.000Z",
+      "published_uk": "2026-10-15T22:26:27+01:00",
+      "text": "Super frosty Super Heavy!\n\nBooster 23 is currently undergoing cryogenic testing at Masseys today. @NASASpaceflight | https://t.co/tPjkWXgBZC https://t.co/VtWjpL1KSB",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2110845332728807523",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2110845332728807523",
+      "published_utc": "2026-10-15T21:28:39.000Z",
+      "published_uk": "2026-10-15T22:28:39+01:00",
+      "text": "Booster 23 is conducting its first cryogenic proof test!!!\n\n📸NSF https://t.co/xbIgztPjyW https://t.co/TPi4kvdzOE",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2110889490336350574",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+      "published_utc": "2026-10-16T00:24:07.000Z",
+      "published_uk": "2026-10-16T01:24:07+01:00",
+      "text": "Super heavy booster 23 during cryogenic proof testing at Starbase, TX Massey's test site today. \n\n10/15/26 https://t.co/1jxzsIqWsc",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2111042672509252049",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2111042672509252049",
+      "published_utc": "2026-10-16T10:32:49.000Z",
+      "published_uk": "2026-10-16T11:32:49+01:00",
+      "text": "Booster 23 has succesfully completed its 1st cryo test! https://t.co/MWHCsiy87k https://t.co/InnoUYTP4h",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2111060820662571440",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2111060820662571440",
+      "published_utc": "2026-10-16T11:44:55.000Z",
+      "published_uk": "2026-10-16T12:44:55+01:00",
+      "text": "It may be hot in South Texas but Starship Booster 23 was nice as frosty over at Massey's, as it underwent an extended cryo test over the course of 12 hours yesterday, as part of its pre-launch testing campaign.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/81CohSc5ZW",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2111074773816217616",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2111074773816217616",
+      "published_utc": "2026-10-16T12:40:22.000Z",
+      "published_uk": "2026-10-16T13:40:22+01:00",
+      "text": "Booster 23 has completed its first Cryogenic proof test at the massey's outpost!!! https://t.co/soWc0jH075 https://t.co/NiQnA4DaEL",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2111075360096113040",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "WillWarden147",
+      "url": "https://x.com/WillWarden147/status/2111075360096113040",
+      "published_utc": "2026-10-16T12:42:42.000Z",
+      "published_uk": "2026-10-16T13:42:42+01:00",
+      "text": "Fri Oct 16 Starship Today: Booster 23 went through cryo proof at Massey's. SpaceX hasn't confirmed a result. Flight 15 still has no SpaceX date; NET Nov 8 is an unofficial FAA planning slide. Thursday: CRS-35 docked and USSF-481 launched. Photo: SpaceX.\nhttps://t.co/YEPdDly0J8 https://t.co/7geO5MFbMK",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ]
+    },
+    {
+      "id": "2111681468724601021",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+      "published_utc": "2026-10-18T04:51:09.000Z",
+      "published_uk": "2026-10-18T05:51:09+01:00",
+      "text": "Booster 23 has entered HWY 4 and is headed back to the production site\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/3GB1sGevYc",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        3
+      ]
+    },
+    {
+      "id": "2111682826219233549",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "RoughRidersShow",
+      "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
+      "published_utc": "2026-10-18T04:56:33.000Z",
+      "published_uk": "2026-10-18T05:56:33+01:00",
+      "text": "Here comes Booster 23 leaving Masseys after completing Cryogenic Proof testing! Watch live: @NASASpaceflight https://t.co/F7o0Q85NTv https://t.co/4q1n4M5k0g",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        3
+      ]
+    },
+    {
+      "id": "2111857397866340626",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "ARealRocketMan",
+      "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
+      "published_utc": "2026-10-18T16:30:14.000Z",
+      "published_uk": "2026-10-18T17:30:14+01:00",
+      "text": "Starbase -  @SpaceX Starship Flight 16's Booster 23 rolled back from Massey's to Mega Bay 1 following its cryo testing campaign.  https://t.co/k6Kp9JUX82",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        3
+      ]
+    },
+    {
+      "id": "2111910187972096488",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2111910187972096488",
+      "published_utc": "2026-10-18T20:00:00.000Z",
+      "published_uk": "2026-10-18T21:00:00+01:00",
+      "text": "Starbase This Week (2026-10-18) | Written by @Space_Mr_Banana\nThere's a saying that Starbase never sleeps, and that remains true despite SpaceX taking their time preparing for the upcoming flight next month. Working on both the Launch pad and reinstalling all of Ship 40’s engines, it has not been quiet. Welcome to this week's Starbase This Week.\n\nProduction Site\n\nAfter its transport from the port to the production site, finally making its trip full circle, Ship 40 had the Ship aft horizontal transport hardware attached and was subsequently lifted up rather slowly until it finally once again sat in a vertical position.\n\nIt was then moved into Megabay 2 and placed onto one of the workstands in the building. What SpaceX plans now is unknown but it's likely they will strip the heatshield in places for further inspections alongside taking close looks at the rest of the vehicle.\n\nWe still do not know what the eventual fate of Ship 40 will be, whether it is put on display or Scrapped.\n\nAlso inside of Megabay 2, Ship 42 has finally got engines again ahead of its Static fire campaign for flight 15.\n\nIf you remember a couple of weeks ago, S42 had all engines removed after flight 14, we don't know exactly why they did this but it was possibly due to engine issues experience on flight 12 and 14, or it was simply that they needed to test Ship again without engines as they did send it out to Masseys on the Cryo stand.\n\nThe newer Ship 44 also made good progress in the last week, with SpaceX rolling out its transfer tubes from Starfactory to join with the rest of the vehicle already stacked in the bay.\n\nMoving over to Megabay 1, Booster 24 received both its final aft section (AX:2) and its landing tank. So with the lower half of the booster now complete, making up the Liquid Oxygen (LOX) tank, the next steps are to start the stacking of the Methane (CH4) tank and finally to mate the two halves, completing the full height of the vehicle.\n\nWhile stacking vehicles for the upcoming flights SpaceX is also continuing work on the Gigabay, which will give a huge increase to the possible rate of production at the site as teams will be able to fully utilise their capabilities with the extra space the new building will provide.\n\nAs of this week, the first of two bridge cranes has been lifted and installed in the bay, these are capable of lifting up to 420 tonnes, each one covering one of the two aisles in Gigabay.\n\nStarbase PEIS and Launch Site\n\nIncreasing the rate of production is all well and good, but it doesn't matter unless SpaceX is actually able to and allowed to launch however many more vehicles.\n\nRight now, SpaceX is limited to 25 launches per year from Starbase, but a new programmatic environmental impact statement which SpaceX and the FAA are in the works on, increases that number all the way up to 456 in two phases.\n\nThe first phase increases from 25 to 100, also allowing 200 landings of Ships and Boosters combined. Phase two increases the allowed cadence from 100 to the final 456 launches per year from the site, which means a whopping 912 landings.\n\nIt was also noted that this will take several years to implement as Starship matures, but just imagine, we’ll get an average of 1.5 ish flights per day if they are able to hit that cadence.\n\nTo help improve the cadence before we get this PEIS, SpaceX has been working on upgrading pad 1 to support Starship block 3.\n\nThis week saw teams lifting the center flame bucket part into the trench alongside also beginning to install the launch mount legs, bringing the pad one step closer to being able to support a launch again. The last flight from the pad was flight 11.\n\nOver at Pad 2 SpaceX has been in full prep mode for Flight 15, where we are expecting to see hopefully both a Booster and a Ship catch.\n\nTeams have been preparing for this outcome by testing the chopsticks a lot.\n\nOver multiple days we have seen the chopsticks perform various tests raising to the top of the tower and conducting movements we might see during a catch attempt.\n\nMassey’s\n\nNow there's been a bit of an HLS update but before we get into that…\n\nOver at Massey’s, SpaceX’s test site at Starbase, teams were working on two vehicles primarily; Booster 23 which completed only one cryogenic proof test — where they load Liquid Nitrogen and Oxygen onto the vehicle — before rolling back to the production site, and S43.1, a Ship nosecone + headertanks test article.\n\nBooster 23’s rollback having only done one is an anomaly as all previous boosters (apart from BN3 in 2021) have conducted at least two. It's unknown what the cause for this early end to the initial cryo testing is, but it's possible that SpaceX found some issue, or got everything they wanted.\n\nShip 43.1 is in a similar situation, only it is slightly more unfortunate as we have seen some visible damage in the form of buckling around the nosecone tip. It's likely that this occurred during a test on the 14th October. The one glint of potential good news is that SpaceX had a host of sensors around where it buckled which means that this is likely exactly what they expected to happen, suggesting that it was intentional — although that is unconfirmed.\n\nWith that bombshell (although thankfully not that catastrophic) This weeks Starbase this Week has come to an end.\n\nWhen do you think Flight 15 will launch after SpaceX finally static fires both vehicles?\n\nAnd how long until Pad 1 is complete?\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZQoK\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mXNQ\nCape Canaveral: https://t.co/DW4ww1doVg\n\n#SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "2109745968048668966",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2109745968048668966",
+      "published_utc": "2026-10-12T20:40:10.000Z",
+      "published_uk": "2026-10-12T21:40:10+01:00",
+      "text": "Booster 23 has been lifted onto the cryo stand! https://t.co/wLPp9cu2Mg https://t.co/XCnlnxpN4v",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2109774440041259378",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2109774440041259378",
+      "published_utc": "2026-10-12T22:33:18.000Z",
+      "published_uk": "2026-10-12T23:33:18+01:00",
+      "text": "Booster 23 has been placed onto the thrust sim stand prior to moving to the Massey outpost tonight. https://t.co/nmzTHauhtN",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2115273757849690389",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2115273757849690389",
+      "published_utc": "2026-10-28T02:45:38.000Z",
+      "published_uk": "2026-10-28T02:45:38+00:00",
+      "text": "After being closed, then briefly stopping on the way back up, the door is now fully open, revealing Booster 23 on the cryogenic proof stand. https://t.co/lw32G47TW2",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2115277795823632541",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+      "published_utc": "2026-10-28T03:01:41.000Z",
+      "published_uk": "2026-10-28T03:01:41+00:00",
+      "text": "Booster 23 has been placed on the cryogenic proof stand while its predecessor, Booster 22, is undergoing checkouts following its return to MB1 in the early A.M. yesterday.\n\nFollow Our Journey: https://t.co/7M81jpsjeo \n\n📸NSF | Starbase Live | https://t.co/CAVBNbMLAt  \n\n#Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2115312218590126505",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+      "published_utc": "2026-10-28T05:18:28.000Z",
+      "published_uk": "2026-10-28T05:18:28+00:00",
+      "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2115315741709001123",
+      "vehicle": "B23,S43",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
+      "published_utc": "2026-10-28T05:32:28.000Z",
+      "published_uk": "2026-10-28T05:32:28+00:00",
+      "text": "Ship 43 has entered Megabay 2. Booster 23 left on its way to Massey's shortly after.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk \n\n📷NSF | Starbase Live | https://t.co/PX4wBcpee0  \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/V7yd5XDEWy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "2115353615561064723",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2115353615561064723",
+      "published_utc": "2026-10-28T08:02:57.000Z",
+      "published_uk": "2026-10-28T08:02:57+00:00",
+      "text": "Booster 23 has arrived at Massy's. \n\nFollow Our Journey: https://t.co/b1ZNQAwPwk  \n\n 📷NSF | Starbase Live | https://t.co/PX4wBcpee0 \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/YcjrKsf9w0",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2116033100098752617",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
+      "published_utc": "2026-10-30T05:02:59.000Z",
+      "published_uk": "2026-10-30T05:02:59+00:00",
+      "text": "Booster 23 has entered Highway 4 and is on its way back to the production site.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/e3tfwUtTjH",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2116057236825166183",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2116057236825166183",
+      "published_utc": "2026-10-30T06:38:54.000Z",
+      "published_uk": "2026-10-30T06:38:54+00:00",
+      "text": "Booster 23 has returned to the build site after having done seemingly nothing at Masseys.\n\nit likely underwent further thrust ram testing or something https://t.co/7eVobKSigx https://t.co/dFr31oxzHy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2116083266931270039",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2116083266931270039",
+      "published_utc": "2026-10-30T08:22:20.000Z",
+      "published_uk": "2026-10-30T08:22:20+00:00",
+      "text": "Starship Booster 23 is back home in Mega Bay 1 after rolling back from Massey's, two days after it rolled for some unknown testing. With that the busy testing week that saw various flight hardware roll between the various Starbase facilities for testing.\n@NASASpaceflight | https://t.co/RxPTBtuyLj",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2116093506200453375",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2116093506200453375",
+      "published_utc": "2026-10-30T09:03:01.000Z",
+      "published_uk": "2026-10-30T09:03:01+00:00",
+      "text": "Booster 23 has returned to Megabay 1 from the Massey outpost. https://t.co/FfMiIt65IY",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2116198873345544505",
+      "vehicle": "B23",
+      "kind": "x_post",
+      "handle_or_outlet": "YouTubeify",
+      "url": "https://x.com/YouTubeify/status/2116198873345544505",
+      "published_utc": "2026-10-30T16:01:43.000Z",
+      "published_uk": "2026-10-30T16:01:43+00:00",
+      "text": "More Starship hardware on the move! 🔥 Booster 23 rolled back into Mega Bay 1 at Starbase overnight after two days out at the Massey's test site. The Flight 15 pair has finished testing, and the next vehicles are right behind them. 🚀 @SpaceX \n\n🎥: @LabPadre https://t.co/PgOGTuDIPr",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4
+      ]
+    },
+    {
+      "id": "2113124169768718520",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2113124169768718520",
+      "published_utc": "2026-10-22T04:23:56.000Z",
+      "published_uk": "2026-10-22T05:23:56+01:00",
+      "text": "Ship 43 has been lifted onto the cryo stand and has been moved out of Megabay 2!! https://t.co/HWt9DivfQQ https://t.co/7FWlgdyV82",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113127803361378413",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2113127803361378413",
+      "published_utc": "2026-10-22T04:38:22.000Z",
+      "published_uk": "2026-10-22T05:38:22+01:00",
+      "text": "Ship 43 has left Megabay 2\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking #Starship #Starbase #SpaceX https://t.co/6RIMIed0bA",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113132905941848427",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2113132905941848427",
+      "published_utc": "2026-10-22T04:58:39.000Z",
+      "published_uk": "2026-10-22T05:58:39+01:00",
+      "text": "Hello, Ship 43! https://t.co/HnIFkwqXxM",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113135071335178243",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2113135071335178243",
+      "published_utc": "2026-10-22T05:07:15.000Z",
+      "published_uk": "2026-10-22T06:07:15+01:00",
+      "text": "Ship 43 has entered highway 4 and is on its way to masseys! https://t.co/KQM16AT486 https://t.co/sHV5hcFBft",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113136772989456877",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2113136772989456877",
+      "published_utc": "2026-10-22T05:14:01.000Z",
+      "published_uk": "2026-10-22T06:14:01+01:00",
+      "text": "Ship 43 is heading out to Massey's for cryogenic proof testing https://t.co/YXsVc8j4En",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113152244635861491",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2113152244635861491",
+      "published_utc": "2026-10-22T06:15:30.000Z",
+      "published_uk": "2026-10-22T07:15:30+01:00",
+      "text": "Ship 43 is rolling out to Masseys for cryogenic proof testing!!!\n\n📸NSF https://t.co/rpSQVW5076 https://t.co/mvoqOyOjCw",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113172169664385351",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2113172169664385351",
+      "published_utc": "2026-10-22T07:34:40.000Z",
+      "published_uk": "2026-10-22T08:34:40+01:00",
+      "text": "Ship 43 has departed Production and is on the way to the Massey outpost for initial cryo testing. https://t.co/FN4Ay428X7",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113196842645119416",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2113196842645119416",
+      "published_utc": "2026-10-22T09:12:43.000Z",
+      "published_uk": "2026-10-22T10:12:43+01:00",
+      "text": "Starship Ship 43 has arrived to Massey's for its cryo testing campaign, 4 days after its potential flight 16 partner Booster 23 returned from its cryo campaign. \nCould this be the first Ship to fly out of the Kennedy Space Center?\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/LJH783KUCs",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113213439426617684",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2113213439426617684",
+      "published_utc": "2026-10-22T10:18:40.000Z",
+      "published_uk": "2026-10-22T11:18:40+01:00",
+      "text": "Ship 43 has arrived at the masseys test site ahead of cryo proof testing! https://t.co/JVWWOjvV8f https://t.co/Zb5W9Z03xK",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113715340517470305",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2113715340517470305",
+      "published_utc": "2026-10-23T19:33:02.000Z",
+      "published_uk": "2026-10-23T20:33:02+01:00",
+      "text": "View of Ship 43 at Masseys test site as seen a few hours ago https://t.co/evwAtxPpGy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113732225560965198",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2113732225560965198",
+      "published_utc": "2026-10-23T20:40:08.000Z",
+      "published_uk": "2026-10-23T21:40:08+01:00",
+      "text": "Ship 43 is conducting a cryogenic proof test at Massey's currently.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸NSF | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/BNVCnaVCuy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113734988831277242",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2113734988831277242",
+      "published_utc": "2026-10-23T20:51:07.000Z",
+      "published_uk": "2026-10-23T21:51:07+01:00",
+      "text": "Ship 43’s first cryogenic proof test is underway!!!\n\nNew road delays for a rollout of Booster 22 have been published for tomorrow morning. Something is also set to rollout to Masseys tomorrow night which could be Ship 42 or the booster thrust simulator stand.\n\n📸NSF https://t.co/joxcMkxazQ https://t.co/yxLCrUomhO",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113741703119253806",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2113741703119253806",
+      "published_utc": "2026-10-23T21:17:48.000Z",
+      "published_uk": "2026-10-23T22:17:48+01:00",
+      "text": "Ship 43 ihas started its first cryo test! https://t.co/5dBXeKzumr https://t.co/DBwmctZEV2",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113884113765646669",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2113884113765646669",
+      "published_utc": "2026-10-24T06:43:41.000Z",
+      "published_uk": "2026-10-24T07:43:41+01:00",
+      "text": "Starship Ship 43 got quickly to work after arriving to Massey's undergoing multiple rounds of cryo testing over 10 hours during the afternoon and into the night.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/1RseTQ9iUL",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2113941533502394760",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2113941533502394760",
+      "published_utc": "2026-10-24T10:31:51.000Z",
+      "published_uk": "2026-10-24T11:31:51+01:00",
+      "text": "Ship 43 has completed its first cryogenic proof test since moving to Massey's test site a couple of days ago!!!\n\nThe ship also actuated its flaps during the test! https://t.co/IiGCZ0UiMC https://t.co/vNLKlOwWy3",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114022592189493492",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2114022592189493492",
+      "published_utc": "2026-10-24T15:53:57.000Z",
+      "published_uk": "2026-10-24T16:53:57+01:00",
+      "text": "Ship 43 completed 2 cryo proof tests yesterday! https://t.co/xuyEJPCZmv https://t.co/KCFt1x8PKy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114448734549319868",
+      "vehicle": "S43,S42,B23",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2114448734549319868",
+      "published_utc": "2026-10-25T20:07:17.000Z",
+      "published_uk": "2026-10-25T20:07:17+00:00",
+      "text": "Starbase This Week (2026-10-25) | Written by @KangasSpaceroo\nWow, what a week. Pad 1 construction continues full speed ahead. Flight 15’s vehicles continue to progress towards a flight No Earlier Than Nov. 8, with future vehicles not far behind. AND WE FINALLY GOT AN HLS UPDATE. Welcome to this week’s Starbase This Week.\n\nFlight 15\n\nStarting off the week, preparations for Flight 15 were well underway at Pad 2.\n\nLate on the 18th, the dancefloor service structure was removed from Pad 2 following checkouts and any repairs post Flight 14. Following the removal of the dancefloor and over the course of 48 hours, a total of four deluge tests occurred at the pad, all four being full deluge tests including the top plate. Additionally, the booster quick disconnects performed a purge in preparation for a vehicle’s arrival.\n\nOn the 24th, Booster 22, the booster assigned for Flight 15, would be rolled and lifted onto Pad 2. Later on the 24th, a detonation suppression system test was performed on the pad. Then early on the 25th, Booster 22 would light all 33 Raptor 3.1s, Raptor 3.1?, more on that in a minute, and performed a roughly 15 second static fire.\n\nInitial views and duration appear to have indicated that the static fire was a success which paves the way for Flight 15 in at least two weeks. Booster 22 may be removed from Pad 2 and be rolled back for any final inspections ahead of flight, or SpaceX may choose to leave the booster at the pad.\n\nIts flight partner, Ship 42 is still in Megabay 2 awaiting a rollout to Masseys to perform its own static fire. Ship 42 is currently set to rollout to Masseys as early as 10:00 PM (22:00 CDT) on Oct. 25.\n\nSpeaking of Ship 42, we finally have confirmation from SpaceX on why engines were removed and swapped. On Oct. 23, SpaceX announced that an upgraded Raptor 3, potentially called Raptor 3.1 or Raptor 3B like how Merlin is called Merlin 1D now, would be debuting on Flight 15. This new engine has supposedly better reliability and higher thrust compared to the Raptor 3 which has been flown on all V3 flights to date.\n\nWe also received an update from Elon this week regarding the catch status of both Ship and Booster on Flight 15. SpaceX will attempt to catch both vehicles at Pad 2. The so-called “Holy Grail of Rocketry” is almost upon us.\n\nPad 1\n\nOver at Pad 1, construction is still full speed ahead with the conversion of the old pad design which had launched Flights 1 through 11 to the new design that has been built at Pad 2 and LC-39A in Florida. This week the four legs which hold the OLM itself to the pad were installed over the course of a couple of days.\n\nProduction Site\n\nOver at the production site, vehicle construction continues. On the booster side, Booster 24 received its entire forward section this week, beginning with the F2:4 on Oct. 20, and being followed by the HS-FX:3 on Oct. 22, and the F3:4 on Oct. 24. Assuming the FWD section is stacked on the AFT section in the next couple of days, B24’s construction will be the second fastest booster construction, only being outpaced a couple of days by B19.\n\nMoving over to the ships, Ship 44 received its AX:4 section which completes major body assembly of the vehicle, barring AFT flap install. Ship 44 continues the trend of the previous ships with major body assembly taking around a month from when the N:3 section rolls from Starfactory to when the AX:4 section rolls out and is stacked.\n\nSpeaking of ship construction timelines, Ship 45’s N:3 section rolled to Megabay 2 on Oct. 23 beginning the major assembly of this vehicle. Over the course of the next three to four weeks we’ll see this vehicle rise.\n\nLastly for our ships, Ship 46’s nosecone was stacked onto the PL:3 section on Oct. 21, which completes major work inside Starfactory. We’ll likely see this vehicle roll out of Starfactory over to Megabay 2 once Ship 45 completes construction.\n\nMasseys\n\nLastly at Starbase, Masseys saw some action this week.\n\nShip 43.1, our lovely nosecone test tank, performed another test this week. Last week as you may remember, Ship 43.1 experienced some crumpling as a result of testing. It appears as if the crumple was indeed expected as teams have since repaired the crumple and tested again.\n\nAlso at Masseys, Ship 43, conducted two cryo tests on Oct. 23, with both appearing to go smoothly. A road closure has since been scheduled for Oct. 25, where it’ll roll back to the Production Site and Ship 42 will roll out to Masseys.\n\nHLS Update\n\nWe finally got one, an HLS update. The HLS update was announced on Oct. 18 to occur on Oct. 23, and we got a lot of information from it.\n\nStarting off, Cabin 1 is in construction. Cabin 1 is the first build of the HLS cabin which will presumably first fly on the uncrewed HLS lander mission, tentatively set for sometime in 2027. Built at Starbase, Cabin 1 is looking pretty far along in construction. Window cutouts that confirm the latest renderings of Starship HLS have been cut and reinforced, but are still lacking windows, and what appears to be a sleeping area has been shown.\n\nMoving off to the next critical piece of HLS hardware is the propellant transfer demo, where we received confirmation that the propellant transfer demo ship is in construction. This flight is also currently set for sometime in 2027.\n\nOver at Florida, LC-39A is in final testing ahead of receiving its first vehicle for flight which is currently set to be Flight 16. The presumed vehicle pairing for Flight 16 will be Booster 23 and Ship 43 as they are the next in line for flight after Booster 22 and Ship 42. Reuse may play a factor in the timeline but not likely to affect the pairings soon.\n\nLastly, we received the concept of operations for Artemis IV whether that be with Blue Origin’s Blue Moon MK2 or Starship HLS. As we are Starship Tracking, we’ll cover the HLS concept of operations in this Starbase This Week, but we encourage you to check out NASA’s update about both concepts.\n\nStarting off for Artemis IV, Starship will first launch the depot ship followed by multiple propellant transfers. Starship HLS will launch next and be refilled by the depot ship before moving to a higher orbit. The depot will receive one last round of propellant transfer before joining HLS in a higher orbit and transferring the final bit of fuel needed for Artemis IV.\n\nOrion will launch aboard SLS into a high-Earth orbit where HLS will dock with it. HLS will then push the entire stack to the Moon, entering a low-Lunar orbit similar to Apollo.\n\nAt the moon, two crew members will board HLS and undock from Orion before descending to the Lunar surface. Following surface operations, HLS will lift off and dock with Orion. Crew, samples, and other science will transfer back to Orion where it will push itself back to Earth.\n\nWell that’s all for this week’s Starbase This Week. Do you think both Booster 22 and Ship 42 will be caught on Flight 15?\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZizc\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mpYi\n\nCape Canaveral: https://t.co/DW4ww1cR5I\n\n#SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "2114542398537941403",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2114542398537941403",
+      "published_utc": "2026-10-26T02:19:28.000Z",
+      "published_uk": "2026-10-26T02:19:28+00:00",
+      "text": "We also saw Ship 43 go out to Massey's for cryogenic testing this week on the 22nd. https://t.co/CvmSzr237C",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114565423912108360",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2114565423912108360",
+      "published_utc": "2026-10-26T03:50:58.000Z",
+      "published_uk": "2026-10-26T03:50:58+00:00",
+      "text": "Ship 43 has entered Highway 4 and is headed to the production site\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/DWOSaYkWhg",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114568166651428965",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2114568166651428965",
+      "published_utc": "2026-10-26T04:01:52.000Z",
+      "published_uk": "2026-10-26T04:01:52+00:00",
+      "text": "Ship at the double!\n\nStarship Flight 16: Ship 43 returning from Massey's.\nStarship Flight 15: Ship 42 taking its place.\n\nhttps://t.co/HSumkyMNOs https://t.co/0GD8eUYNRe",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114572229958574344",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2114572229958574344",
+      "published_utc": "2026-10-26T04:18:01.000Z",
+      "published_uk": "2026-10-26T04:18:01+00:00",
+      "text": "Ship 43 turning onto Highway 4 under the Moon. https://t.co/v0eLsgoWME https://t.co/uH8sfzGTDL",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114609355538714943",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2114609355538714943",
+      "published_utc": "2026-10-26T06:45:32.000Z",
+      "published_uk": "2026-10-26T06:45:32+00:00",
+      "text": "Ship 43 has returned from Massey's\n\nNow it is almost Ship 42's turn to head out there. https://t.co/0VP3V2tEra",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114624075633160393",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2114624075633160393",
+      "published_utc": "2026-10-26T07:44:02.000Z",
+      "published_uk": "2026-10-26T07:44:02+00:00",
+      "text": "B22 was lifted to catch height and has been lowered to the transport stand for rollback and final launch preparations.\n\nS43 has rolled back for engine installation, and S42 is ready to rollout for a 6 engine static fire ahead of Flight 15 and the first ship catch attempt.\n\n📸NSF https://t.co/WSoM3hTCLS https://t.co/wMXvJmzloL",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114641926385500379",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "colleenadastra",
+      "url": "https://x.com/colleenadastra/status/2114641926385500379",
+      "published_utc": "2026-10-26T08:54:58.000Z",
+      "published_uk": "2026-10-26T08:54:58+00:00",
+      "text": "Ship 43 coming back and Ship 42 leaving 👋\n\n@NASASpaceflight | https://t.co/tPjkWXgBZC https://t.co/TYoP1UaNjU",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114670468246679804",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2114670468246679804",
+      "published_utc": "2026-10-26T10:48:22.000Z",
+      "published_uk": "2026-10-26T10:48:22+00:00",
+      "text": "Ship 43 has returned to the production site following its cryogenic proofing campaign!!\n\nIt will now receive all six Raptor 3 engines ahead of flight!!! https://t.co/WPKbXR7QUd https://t.co/ETGPvxfQZv",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114673311045353935",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2114673311045353935",
+      "published_utc": "2026-10-26T10:59:40.000Z",
+      "published_uk": "2026-10-26T10:59:40+00:00",
+      "text": "Ship 43 has been returned to Megabay 2 ahead of hopefully getting its engines! https://t.co/oD2CBKWSGG https://t.co/glENIB3SdO",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114690454742573196",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2114690454742573196",
+      "published_utc": "2026-10-26T12:07:48.000Z",
+      "published_uk": "2026-10-26T12:07:48+00:00",
+      "text": "A \"quiet\" night at Starbase as Starship Ship 43 left Massey's and returned to Mega Bay 2, completing its cryo testing, meanwhile Ship 42 made the opposite journey leaving Mega Bay 2 and arrived to Massey's for its static fire testing. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/keuxLss2XR",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2114757145245671915",
+      "vehicle": "S43,S42",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2114757145245671915",
+      "published_utc": "2026-10-26T16:32:48.000Z",
+      "published_uk": "2026-10-26T16:32:48+00:00",
+      "text": "It was a busy night last night. B22 was lifted from the pad, S42 left Megabay-2, S43 returned to the bay, following cryo testing. S42 then departed for the Massey outpost, for static fire testing, along with a barrel section and B22 returned.\n@SpaceX logistics at its best. https://t.co/j1gE923DRO",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2115409771495133347",
+      "vehicle": "S43",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2115409771495133347",
+      "published_utc": "2026-10-28T11:46:06.000Z",
+      "published_uk": "2026-10-28T11:46:06+00:00",
+      "text": "Ship 43 has returned to Megabay 2 where it will hopefully get it engines and not be sent back to masseys like S42 (without engines) https://t.co/Y8mrO3PBJr https://t.co/cqUrEFahH0",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ]
+    },
+    {
+      "id": "2095018518119129552",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2095018518119129552",
+      "published_utc": "2026-09-02T05:18:32.000Z",
+      "published_uk": "2026-09-02T06:18:32+01:00",
+      "text": "Ship 42 has been lifted onto the thrust simulator stand! https://t.co/DdA0N4Pvkj https://t.co/iykjVOMydX",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095024998553702433",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2095024998553702433",
+      "published_utc": "2026-09-02T05:44:17.000Z",
+      "published_uk": "2026-09-02T06:44:17+01:00",
+      "text": "Ship 42 has left Megabay 2\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/rFMmMuruQy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095033610147664017",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2095033610147664017",
+      "published_utc": "2026-09-02T06:18:31.000Z",
+      "published_uk": "2026-09-02T07:18:31+01:00",
+      "text": "Ship 42 has entered Highway 4 and is heading to Massey's ahead of cryogenic testing\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv\nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/ba2pAWqxgM",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095034490406183205",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2095034490406183205",
+      "published_utc": "2026-09-02T06:22:01.000Z",
+      "published_uk": "2026-09-02T07:22:01+01:00",
+      "text": "Ship 42 has entered Highway 4 and is heading to Massey's\n\nSeen from our robotic camera https://t.co/yR3G73gj4E",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095037524880036063",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2095037524880036063",
+      "published_utc": "2026-09-02T06:34:04.000Z",
+      "published_uk": "2026-09-02T07:34:04+01:00",
+      "text": "Starship 42 rolling out to Starbase TX Massey's test site for initial cryo proof testing with decals.\n\n9/2/26 https://t.co/31F5stFTQD",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095600217215091050",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2095600217215091050",
+      "published_utc": "2026-09-03T19:50:00.000Z",
+      "published_uk": "2026-09-03T20:50:00+01:00",
+      "text": "The Masseys Tank Farm is spooling up for Ship 42’s first cryogenic proof test!!\n\n📸NSF https://t.co/VgoofapV6o https://t.co/TapMPtaX50",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095612708133441688",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2095612708133441688",
+      "published_utc": "2026-09-03T20:39:38.000Z",
+      "published_uk": "2026-09-03T21:39:38+01:00",
+      "text": "Propellant load of Ship 42 is underway as it conducts its first cryogenic proof test!!\n\n📸NSF https://t.co/NR7hnK8LnM https://t.co/1WxALkyjTX",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095620292823462214",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2095620292823462214",
+      "published_utc": "2026-09-03T21:09:47.000Z",
+      "published_uk": "2026-09-03T22:09:47+01:00",
+      "text": "Ship 42's 1st cryo test is underway! https://t.co/AWF8R7j4ej",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095645375294013489",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "CeaserG33",
+      "url": "https://x.com/CeaserG33/status/2095645375294013489",
+      "published_utc": "2026-09-03T22:49:27.000Z",
+      "published_uk": "2026-09-03T23:49:27+01:00",
+      "text": "Flew over Starbase this afternoon. Pad 2 looking clean and ready for Flight 14, Pad 1 coming together. Gigabay almost ready, Ship 42 on cryo at Massey’s. \nThe pace down here is absolutely insane\n@NASASpaceflight https://t.co/ofyso2X3rn",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095649346272309341",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2095649346272309341",
+      "published_utc": "2026-09-03T23:05:14.000Z",
+      "published_uk": "2026-09-04T00:05:14+01:00",
+      "text": "Aerial view of  Ship 42 https://t.co/K0QAW4zozQ",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095798869431066772",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2095798869431066772",
+      "published_utc": "2026-09-04T08:59:23.000Z",
+      "published_uk": "2026-09-04T09:59:23+01:00",
+      "text": "Ship 42 has completed 2 back-to-back cryo tests at the masseys outpost! https://t.co/6DH2g80gmd https://t.co/ZaEMFb5BCR",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095870035466342790",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2095870035466342790",
+      "published_utc": "2026-09-04T13:42:10.000Z",
+      "published_uk": "2026-09-04T14:42:10+01:00",
+      "text": "Ship 42 has completed two separate cryogenic proof tests!\n\nIf SpaceX decide to follow the pattern of previous vehicles, it should now return to the launch site for static fire preparations! https://t.co/lVZo1aC7LK https://t.co/WvcFCFnCl4",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095913555379782038",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2095913555379782038",
+      "published_utc": "2026-09-04T16:35:06.000Z",
+      "published_uk": "2026-09-04T17:35:06+01:00",
+      "text": "Yesterday at Starbase, Starship Ship 42 began its pre flight testing, with cryo testing that went through the night and into a new morning, with at least two tanking tests spotted.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/VRjnl4x3R6",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2095965608500203748",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "colleenadastra",
+      "url": "https://x.com/colleenadastra/status/2095965608500203748",
+      "published_utc": "2026-09-04T20:01:56.000Z",
+      "published_uk": "2026-09-04T21:01:56+01:00",
+      "text": "Masseys looks very different from the air!\n\nShip 42 undergoing cryogenic testing yesterday during our flyover.❄️\n\n📸 - @NASASpaceflight \n🎥 - https://t.co/tPjkWXg4a4 https://t.co/JbJbYvgqyz",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096473975186665982",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RC_horseman",
+      "url": "https://x.com/RC_horseman/status/2096473975186665982",
+      "published_utc": "2026-09-06T05:42:00.000Z",
+      "published_uk": "2026-09-06T06:42:00+01:00",
+      "text": "Ship 42 is leaving Massey’s after Cryo testing and heading back to MegaBay 2 at the Production site. It’s next step should be getting engines for Flight 15. In the meantime Preparations for Flight 14 can be followed at @NASASpaceflight  Starbase Live. \n\nhttps://t.co/5no1Z00lFH https://t.co/Pn8igRcuFw",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096477113947926728",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2096477113947926728",
+      "published_utc": "2026-09-06T05:54:29.000Z",
+      "published_uk": "2026-09-06T06:54:29+01:00",
+      "text": "Ship 42 is heading back to the Prodcution Site after a few days of cryogenic thrust ram testing at Massey's\n\nTrack Starbase Here: https://t.co/H4dbT3BRuz \nJoin Our Discord Here: https://t.co/hgUICqZQoK\n\n📸@NASASpaceflight  | Starbase Live | https://t.co/CAVBNbNjq1\n\n#Tracking #Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096500263377097185",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2096500263377097185",
+      "published_utc": "2026-09-06T07:26:28.000Z",
+      "published_uk": "2026-09-06T08:26:28+01:00",
+      "text": "Ship 42 returning from Massey's, as seen by our cameara https://t.co/yWh0UpdK3J",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096500875896271353",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2096500875896271353",
+      "published_utc": "2026-09-06T07:28:54.000Z",
+      "published_uk": "2026-09-06T08:28:54+01:00",
+      "text": "Ship 42 has moved back to the production site after completing cryo proofing at Massey's. https://t.co/4G4kFIFVZN",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096501401845178706",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "RaptorRoostTX",
+      "url": "https://x.com/RaptorRoostTX/status/2096501401845178706",
+      "published_utc": "2026-09-06T07:30:59.000Z",
+      "published_uk": "2026-09-06T08:30:59+01:00",
+      "text": "S42 appears done with Cryo testing....isn't amazing we are less that two weeks from launch 14, and launch 15's ship is already proofed and headed to get engines installed!!! https://t.co/UD7BPjwRvE",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096516983407947830",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2096516983407947830",
+      "published_utc": "2026-09-06T08:32:54.000Z",
+      "published_uk": "2026-09-06T09:32:54+01:00",
+      "text": "Ship 42 has returned to MB2 where it will now receive its engines! https://t.co/okpE50ofcm https://t.co/5rhqEqMVEy",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096542625264459778",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2096542625264459778",
+      "published_utc": "2026-09-06T10:14:48.000Z",
+      "published_uk": "2026-09-06T11:14:48+01:00",
+      "text": "Ship 42 has returned to the production site following its two separate cryo proofs 😁😁😁 https://t.co/wQRb29Wbh7 https://t.co/Bei4M8Me6W",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096563123616415788",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2096563123616415788",
+      "published_utc": "2026-09-06T11:36:15.000Z",
+      "published_uk": "2026-09-06T12:36:15+01:00",
+      "text": "Starship Ship 42 (flight 15) is back home in Mega Bay 2 after rolling back from Massey's overnight, following its cryo testing campaign. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/8H5EDUbBlo",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096652578394099727",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2096652578394099727",
+      "published_utc": "2026-09-06T17:31:43.000Z",
+      "published_uk": "2026-09-06T18:31:43+01:00",
+      "text": "Having delivered Ship 42 back to MB-2 from Massey's, the thrust sim stand has now returned to Sanchez.\n@LabPadre https://t.co/uKY0Qi3XAQ",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2096689956517454041",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
+      "published_utc": "2026-09-06T20:00:14.000Z",
+      "published_uk": "2026-09-06T21:00:14+01:00",
+      "text": "Starbase This Week (2026-09-06) | Written by @Bastiaan_2\nWith SpaceX getting closer to Flight 14, vehicles for future flights are inching behind as well. A Final Tiered Environmental Assessment has been released for possible landing sites for the ship. That and more in Starbase this Week.\n\nProduction Site\n\nStarting this week off at the Production Site, Booster 23’s liquid oxygen tank received its transfer tube in Megabay 1. This will transfer the liquid methane to the engines and also houses the liquid methane landing tank as well.\n\nOver at Megabay 2, the possible B23 companion Ship 43 has grown this week as well. It received two AFT sections, meaning that only the transfer tubes and the last AFT section remain. So come back next week to find out if SpaceX managed to complete the stacking process for S43.\n\nMassey’s\n\nSpeaking of ships that completed its stacking process. S42 went out for cryo testing this week. It is hard to tell how many tests S42 completed, but going off previous cryo tests it is likely that S42 completed 2 tests.\n\nAfter it completed its cryo test(s), SpaceX rolled S42 back to the Production Site on Saturday. After its cryo test campaign, SpaceX is now in the process of giving S42 its engines, after which S42 will go back to Massey’s for its static fire testing campaign before it is ready for flight 15.\n\nStaying at Massey’s for a bit longer, the testing nosecone S43.1 underwent testing as well. However, it did not get all frosty like we normally see with other test articles. S43.1 is testing the transfer tubes from the header tanks located inside at the top of the nosecone.\n\nHydraulic actuators push and pull through the holes inside of the nosecone, testing if they are able to handle flight loads. But you might be asking yourself, ships have performed multiple test flights already, doesn’t SpaceX already have enough data?\n\nAnd that is a fair question, but with testing the transfer tubes like this, SpaceX can push a lot further without having to worry if the ship will be lost during these experiments.\n\nFinal Tiered Environmental Assessment\n\nThe FAA has released a Final Tiered Environmental Assessment this week for potential ship landing sites. As the name suggests, this is only the environmental side of the equation. Nonetheless we can already learn a lot for this assessment alone. We can see that SpaceX wants to have multiple options for landing during flight. This can come in handy if things come up during flight.\n\nThe possible landing sites are located in the middle and in the south eastern Pacific Ocean. SpaceX does also have the Indian Ocean as an option where S40 made its landing and is still on track for arrival on October 8th.\n\nLaunch Site\n\nFinishing off over at the Launch Site, the weather tower that was sitting on tower 1 was removed this week. With SpaceX installing protective roofs with the new towers and retro fitting them on the old towers. This meant that the weather tower had to go before the roof could be lifted on the tower.\n\nWhen do you think tower 1 will get its roof? And where do you think S41 will land during flight 14? Let us know in the comment down below. With that, this was your Starbase this week.\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZQoK\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mXNQ\n\nCape Canaveral: https://t.co/DW4ww1doVg\n\n#SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108403654881652997",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108403654881652997",
+      "published_utc": "2026-10-09T03:46:18.000Z",
+      "published_uk": "2026-10-09T04:46:18+01:00",
+      "text": "Ship 42 has once again been lifted onto the ship cryo stand ahead of MORE testing following FLT-14's Rvac failure 😔 https://t.co/IhhKp63eFP https://t.co/tP83axeCxW",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108416947813781709",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108416947813781709",
+      "published_utc": "2026-10-09T04:39:07.000Z",
+      "published_uk": "2026-10-09T05:39:07+01:00",
+      "text": "Ship 42 has now left MB2 https://t.co/SWRanmyRyr https://t.co/1zKO6a1kVE",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108423459105820712",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
+      "published_utc": "2026-10-09T05:04:59.000Z",
+      "published_uk": "2026-10-09T06:04:59+01:00",
+      "text": "Ship 42 (yes, 42) is headed to Massey's\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/i3uK06xve4",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108423783761805408",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108423783761805408",
+      "published_utc": "2026-10-09T05:06:17.000Z",
+      "published_uk": "2026-10-09T06:06:17+01:00",
+      "text": "Ship 42 is now making its way back to masseys for the third time https://t.co/GfrU0Vb1Ga https://t.co/b3ZrOR7Yp7",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108482979928604906",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108482979928604906",
+      "published_utc": "2026-10-09T09:01:30.000Z",
+      "published_uk": "2026-10-09T10:01:30+01:00",
+      "text": "Ship 42 has returned to masseys for its 3rd time to perform MORE cryo testing after larping at the launch site and having all its engines removed \n\n(it sucks and will achieve nothing of note) https://t.co/hKgLoBtiYY https://t.co/eYIrsgSpeq",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108486994401825101",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2108486994401825101",
+      "published_utc": "2026-10-09T09:17:27.000Z",
+      "published_uk": "2026-10-09T10:17:27+01:00",
+      "text": "Ship 42 has been transported back to the cryo test stand at the Massey outpost for more testing. https://t.co/aWG6GyYo2d",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108501125251100884",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2108501125251100884",
+      "published_utc": "2026-10-09T10:13:36.000Z",
+      "published_uk": "2026-10-09T11:13:36+01:00",
+      "text": "Ship 42 has returned to Massey's for more testing ahead of Flight 15!!! https://t.co/qZD5bw7raU https://t.co/PjX1PtyhW0",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108525777037750476",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2108525777037750476",
+      "published_utc": "2026-10-09T11:51:34.000Z",
+      "published_uk": "2026-10-09T12:51:34+01:00",
+      "text": "Starship Ship 42 is back at Massey's, having rolled from the Starbase Production Site overnight, this visit should include somecyro testing, as part of the pre-flight testing ahead of the next launch. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/ZyNIZWh3ae",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108567802387030278",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2108567802387030278",
+      "published_utc": "2026-10-09T14:38:34.000Z",
+      "published_uk": "2026-10-09T15:38:34+01:00",
+      "text": "The latest with Starship, as Ship 40 returns home and Ship 42 heads out for more testing.\n\nBy Ryan Weber (@rweb11742)\n\nhttps://t.co/rIJ5cThJ5j",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108656416366202950",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2108656416366202950",
+      "published_utc": "2026-10-09T20:30:41.000Z",
+      "published_uk": "2026-10-09T21:30:41+01:00",
+      "text": "Ship 42 has frost on both of its tanks\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/kJsI28MDvT",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108800413646680525",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2108800413646680525",
+      "published_utc": "2026-10-10T06:02:52.000Z",
+      "published_uk": "2026-10-10T07:02:52+01:00",
+      "text": "Ship 42 has conducted another cryogenic proof test at Massey's! https://t.co/C5Pd7eFFFn https://t.co/Yah6ATAcBo",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108811626443137106",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2108811626443137106",
+      "published_utc": "2026-10-10T06:47:26.000Z",
+      "published_uk": "2026-10-10T07:47:26+01:00",
+      "text": "Ship 42 has moved away from the Massey's flame trench\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/odxzUB8IPV",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108857024977268944",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108857024977268944",
+      "published_utc": "2026-10-10T09:47:50.000Z",
+      "published_uk": "2026-10-10T10:47:50+01:00",
+      "text": "Ship 42 completed its 3rd cryo test yesterday and is now making its way back to the production site! https://t.co/Yt7dEusACA https://t.co/qWokBDgCtO",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108900674947915789",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2108900674947915789",
+      "published_utc": "2026-10-10T12:41:17.000Z",
+      "published_uk": "2026-10-10T13:41:17+01:00",
+      "text": "Ship 42 has returned to the production site once again to HOPEFULLY have its engines REINSTALLED https://t.co/0BizPafNfP https://t.co/ythcV7dSC3",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108936701850816807",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "_Testflight_",
+      "url": "https://x.com/_Testflight_/status/2108936701850816807",
+      "published_utc": "2026-10-10T15:04:26.000Z",
+      "published_uk": "2026-10-10T16:04:26+01:00",
+      "text": "Ship 42 has returned to the production site where it will hopefully receive its engines (again) ahead of its static fire campaign!!! https://t.co/6rspyq8q2t https://t.co/H0Yx8KhcfA",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2108981268310536588",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "ENNEPS",
+      "url": "https://x.com/ENNEPS/status/2108981268310536588",
+      "published_utc": "2026-10-10T18:01:31.000Z",
+      "published_uk": "2026-10-10T19:01:31+01:00",
+      "text": "Ship 42's visit to Massey's was a short one, returning home overnight to Mega Bay 2 just 30 hours after leaving, undergoing at least one cryo test, as preflight testing continues to prepare for Starship Flight 15, as soon as next month.\n@NASASpaceflight | https://t.co/1bbXAEnpYO https://t.co/nIOoVWH6K6",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2109375927587406234",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
+      "published_utc": "2026-10-11T20:09:46.000Z",
+      "published_uk": "2026-10-11T21:09:46+01:00",
+      "text": "Starbase This Week (2026-10-11) | Written by @TheCosmicNebu1a\nA moderately busy week at Starbase after the craziness of Flight 14. Ship 40 returns home, and work continues on Flight 15 vehicles. Welcome to this week’s Starbase this Week.\n\nProduction Site\n\nA heavy week of vehicle construction, starting out with something we missed from last week. That being Booster 24’s A5:4 section which rolled from SFC (Starfactory) to MB1 (Megabay 1) on Friday October 2nd. That was followed by B24’s A6:4 section on Wednesday. Given the mixup with the A5 and A6 sections (we thought A6 rolled when A5 actually did), Booster 24 is roughly on pace to match B23’s construction timeline.\n\nB24’s Methane Landing Tank and Lower portion of its transfer tube also rolled from SFC to MB1 on Wednesday. Ship 44’s A2:4 section rolled into MB2 on Monday as well. B24’s full transfer tube was then rolled into MB1 on Thursday.\n\nWork also steadily continued on Pad 1’s new OLM (Orbital Launch Mount), SQD (Ship Quick Disconnect) Arm and Flame Deflector in the Sanchez lot.\n\nLaunch Site\n\nA quiet week at the Launch Site, with work continuing on Pad 1, as well as inspections on Pad 2 after Flight 14.\n\nMassey’s\n\nHeading over to Massey’s, starting out with S39.1 rolling from the production site late on Sunday night. It is currently unclear why S39.1 has rolled back to Massey’s and if it had any changes made during its stay at the Production Site. It is quite likely that it had some modifications, potentially from data gathered from its own testing, or Flight 14, however this is speculation on our part.\n\nOn Tuesday whilst the Booster Landing Tank test article was undergoing a cryo test, it appeared to burst open near the base, spilling out liquid nitrogen. It is currently unclear if this failure was intentional stress testing, or a mechanical failure of the tank itself.\n\nAfter having all 6 of its engines removed following Flight 14, Ship 42 was placed onto the Ship Cryo Stand on Thursday, and departed the Production Site for Massey’s late Thursday night. It was then cryo tested yet again on Friday and rolled back to the Production Site on Friday night. We are currently unsure as to why S42 had its engines removed or was cryo’d again, but the speculation is that either Flight 14 gave teams a reason to remove/replace the engines, or SpaceX already had plans to replace them.\n\nLastly, the OG Can Crusher was moved back to Massey’s on Thursday.\n\nShip 40\n\nEarly on Tuesday morning, Forte loaded with S40 arrived at the Port of Brownsville after its almost two month long journey from Christmas Island! Forte was then docked and preparations for offloading began. SPMTs were placed underneath the support blocks on Forte’s deck and S40 was carefully maneuvered off on Saturday afternoon.\n\nTeams then began securing S40 ahead of its roll from the Port to the Production Site. S40 was surrounded by an entourage of vehicles as it began the final stretch of its journey home late Saturday night. It wheeled past Massey’s where it was once cryo tested and static fired, and a large crowd gathered to welcome it back to the very same place it once started life. S40 safely arrived at the Production Site in the small hours of Sunday morning. Welcome home S40!\n\nIt is unclear what SpaceX has in store for Ship 40 at this stage, many of us here at SST believe it should be proudly displayed alongside Booster 12, however knowing SpaceX, it is also quite likely that it is inspected and then disassembled.\n\nOther\n\nA new CADENA Flight Advisory was posted on Thursday, updating the NET Date of Flight 15 from Starbase Texas to November 8th 2026, and Flight 16 (or Starlink 30-1) from LC-39A to December 10th 2026.\n\nIn an interview on Saturday, Elon Musk provided some updates on Flight 14, specifically that the early RVac shutdown was due to a ‘software issue’. Elon characterized the issue as a ‘software glitch’ that on review, would not stop Ship from heading into orbit. He also noted that the ‘heat shield was robust’. Elon went on to say that Flight 15 should launch ‘hopefully in 4-6 weeks’ and that ‘a big milestone coming up… to catch the Ship… marking the first full recovery of an orbital class rocket’. This seems to indicate that SpaceX are going for both a Booster catch as well as a Ship catch for Flight 15. Lots of work is needed to meet that date, including re-installing all engines on Ship (and potentially booster) as well as another round of Launch License modifications to suit.\nYTML (You’ll Thank Me Later) also departed from the Port of Brownsville on Friday.\n\nWhat do you think SpaceX has planned for S40? Do you think that Flight 15 will hit the NET Date of November 8th? Certainly an exciting last few months of 2026 to look forward to! That’s all for this week’s Starbase this Week.\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZQoK\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mXNQ\nCape Canaveral: https://t.co/DW4ww1doVg\n\n#SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "2115133927534854275",
+      "vehicle": "S42",
+      "kind": "x_post",
+      "handle_or_outlet": "Kisalay_",
+      "url": "https://x.com/Kisalay_/status/2115133927534854275",
+      "published_utc": "2026-10-27T17:30:00.000Z",
+      "published_uk": "2026-10-27T17:30:00+00:00",
+      "text": "Before you trust a ship to fly, you try to break it on purpose.\n\nSpaceX pulled the engines off Starship Ship 42 and rolled it back to its test site at Massey's for more cryogenic proof testing, ahead of Flight 15.\n\nNot a failure. Not a delay story. A pressure test designed to find weak spots on the ground.\n\nWhat a cryo proof test does:\n• Fill the tanks with super cold liquid\n• Pressurize them beyond anything they'll see in flight\n• Prove the welds and domes hold when the steel is at its most brittle\n\nWhy the engines come off:\nRaptors are some of the most expensive parts on the ship. Removing them protects the hardware and lets SpaceX test the tanks as a bare structure. After that, Ship 42 goes back to Mega Bay 2 to get its engines and do its own static fire.\n\nMeanwhile:\n• Booster 22 completed a full duration 33 engine static fire on October 25\n• SpaceX is targeting Flight 15 for November\n• The plan is to try catching both the booster and the ship\n\nThe fine print: SpaceX hasn't said why Ship 42 needed the extra tank test, and the Flight 15 date can still move.\n\nBreak it on the ground.\n\nSo it doesn't break in the sky.\n\nWould you rather see more tests or faster launches?",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ],
+      "expected_exclude": true
+    },
+    {
+      "id": "nsf-2026-10-18-spacex-flight-15-16-milestones",
+      "vehicle": "B23,S43",
+      "kind": "article",
+      "handle_or_outlet": "NASASpaceFlight.com",
+      "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
+      "published_utc": "2026-10-18",
+      "published_uk": "2026-10-18",
+      "text": "Title: SpaceX working through Starship Flight 15 and 16 milestones\nAuthor: Chris Bergin and Arran Reid\nDate: October 18, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/\n\nFlight 16\n\nCurrent activity points to Booster 23 and Ship 43 as the likely vehicles for Flight 16. Both are well into preparations.\n\nShip 43 is currently inside Mega Bay 2 and was seen welcoming Ship 40 back to Starbase after its return from an ocean landing half a world away. The view showed Ship 40 entering the facility to be greeted by three Ships in total: Ships 42, 43, and 44.\n\nBooster 23 has already begun pre-launch testing with a trip to Massey’s for cryoproofing.\n\nThe testing concluded over the weekend with a Sunday morning trip back to Mega Bay 1 for engine installation.\n\n> It may be hot in South Texas but Starship Booster 23 was nice as frosty over at Massey's, as it underwent an extended cryo test over the course of 12 hours yesterday, as part of its pre-launch testing campaign.@NASASpaceflight | https://t.co/1bbXAEmS9g pic.twitter.com/81CohSc5ZW\n>\n> — Elisar Priel (@ENNEPS) October 16, 2026\n",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "nsf-2026-10-25-roberts-road-expansion-flight-16",
+      "vehicle": "B23,S43",
+      "kind": "article",
+      "handle_or_outlet": "NASASpaceFlight.com",
+      "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
+      "published_utc": "2026-10-25",
+      "published_uk": "2026-10-25",
+      "text": "Title: Possible Roberts Road Expansion as SpaceX pushes for Flight 16\nAuthor: Ryan Weber\nDate: October 25, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/\n\nAs SpaceX prepares to fly Flight 15 in November, with a successful Static Fire test occurring at Starbase on Sunday, the company is pushing to launch Flight 16 from LC-39A as soon as possible and expand operations at Kennedy Space Center.\n\nTo do that, the Gigabay and pad must be ready to host Booster 23 and Ship 43, both of which have completed cryo-proof testing.\n\nOnce the deluge system timings and pressures are finalized, LC-39A should be ready to receive vehicles for testing. To that end, Ship 43 recently completed cryo-proof testing on Oct 23 and will soon roll back to Mega Bay 2 for engine install and final assembly.\n\nShip 43 must be fully finished, including static fire testing, before it can be sent to Roberts Road. This is because SpaceX has no ship-testing capability at Kennedy Space Center, so when it’s sent on the barge, Ship 43 will likely be missing only its payload and its Flight Termination System charges.\n\nBased on timelines from Ship 40, 41, and so far 42, Ship 43 will be ready for static fire in mid-December and possibly ready for transport to Kennedy Space Center in early to mid-January.\n\nBooster 23 completed cryo-proof testing on Oct. 15 and is slated to be ready for static fire testing in late November. Unlike ships, SpaceX can test Booster 23 on LC-39A, which will also help activate the pad systems.\n",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "nsf-2026-10-30-spacex-static-fires-flight-15",
+      "vehicle": "B23,S43,S42",
+      "kind": "article",
+      "handle_or_outlet": "NASASpaceFlight.com",
+      "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
+      "published_utc": "2026-10-30",
+      "published_uk": "2026-10-30",
+      "text": "Title: SpaceX Completes Three Static Fires in Three Days for Flight 15\nAuthor: Ryan Weber\nDate: October 30, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/\n\nIn eight days, SpaceX completed all engine testing for Flight 15, some cryo-proof and catch testing for Flight 16, and lifted the top deck deluge plates onto Pad 1’s Launch Mount. This past week has been one of the busiest in Starship program history.\n\nFlight 16\n\nProgress toward Flight 16 has been strong this past week. Ship 43 rolled out to Massey’s on Oct. 22 and completed both cryo-proof tests on Oct. 23. The ship then rolled back to Mega Bay 2 on Oct. 26 to be swapped to a transport stand.\n\nOnce on the transport stand, the team rolled Ship 43 out to Pad 2 for ship catch testing. This entailed lifting Ship 43 to catch height, then lowering it to bring in the Ship Quick Disconnect (SQD). Once in line, SpaceX hooked up the SQD plate to the ship to test safing procedures for when they eventually catch a ship.\n\nAfter all of that testing, Ship 43 was rolled back to Mega Bay 2 on Oct. 27 and placed on the back left work stand. Ship 43 will now receive its engines installed before heading back out for its static fire campaign.\n\nBooster 23 rolled back out to Massey’s on Oct. 27, but after spending over two full days at the cryo station, the booster did no visible testing. It could’ve done an ambient pressure test, but there were no noticeable vents to show either way. Booster 23 then rolled back to Mega Bay 1 early on Oct. 30.\n\nShip 42 was rolled out to Massey’s during the late-night to early-morning hours of the 26th; during that night, there were multiple closures, and SpaceX rolled Ship 43 back from Massey’s, Ship 42 out to Massey’s, and Booster 22 back from the Launch Site. So, three separate vehicle rolls in about seven hours.\n\nOnce at Massey’s, Ship 42 completed a single-engine header tank static fire on Oct. 26 to simulate an in-space deorbit burn. To simulate this, SpaceX loads the ship with the required propellant; once the propellant load is finished, teams let it sit in the tanks and warm to the desired temperature before completing a static fire.\n\nThen, on Oct. 27, Ship 42 completed a 60-second six-engine static fire, the normal duration for Block 3 ships. With this engine testing completed, Ship 42 rolled back to Mega Bay 2 and found a full house on Oct. 29 for final flight preparations and inspections.\n",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "nsf-2026-09-09-flight-15-pairing-masseys",
+      "vehicle": "S42",
+      "kind": "article",
+      "handle_or_outlet": "NASASpaceFlight.com",
+      "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
+      "published_utc": "2026-09-09",
+      "published_uk": "2026-09-09",
+      "text": "Title: Flight 15 pairing undergo testing at Massey’s\nAuthor: Eleanor Day and Chris Bergin\nDate: September 9, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/\n\nSpaceX has rolled Super Heavy Booster 22 out of Mega Bay 1 to Massey’s for cryogenic proof testing. Ship 42 has since joined it there on its second trip to the test site. The pair is slated to fly on Flight 15, which could come about a month after the upcoming Flight 14 if that mission goes well.\n\nShip 42 completed two cryogenic campaigns at Massey’s on the ship cryo stand a few days before B22 rolled. However, it was rolled back out to the test site for what is likely another round of cryo testing.\n\nThese tests confirm structural integrity and put the vehicle under the thermal and pressure loads it sees before and during flight. Teams typically load liquid oxygen into the LOX tanks at full or partial fill and use liquid nitrogen in the methane tanks. The ship then holds for several hours while temperatures, pressures, COPVs, and strain gauges are monitored.\n\nOnce Ship 42 has completed this phase of testing, engine installation is the next major step toward launch.\n",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "nsf-2026-10-09-ship-40-returns-ship-42-more-testing",
+      "vehicle": "S42",
+      "kind": "article",
+      "handle_or_outlet": "NASASpaceFlight.com",
+      "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+      "published_utc": "2026-10-09",
+      "published_uk": "2026-10-09",
+      "text": "Title: Ship 40 Returns Home as Ship 42 gets more Cryo Proof Testing\nAuthor: Ryan Weber\nDate: October 9, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/\n\nShip 42 for Flight 15 has headed back out to Massey’s for more cryo-proof testing as SpaceX speeds up overall vehicle production. And after 75 days at sea, Ship 40 from Flight 13 has returned home to Texas and is slated to return to the production site.\n\nFlight 15\n\nStarship Flight 15, or what could be Starlink Group 31-2, is currently set to use Ship 42 and Booster 22. Recently, SpaceX removed all six engines from Ship 42 and has since rolled it back out to Massey’s for a third time on the ship cryo-proof stand. It is unclear exactly why SpaceX is doing this, but one possibility stands out.\n\nThat one possibility is an internal change, possibly to the engine plumbing and other internal components, to address issues the engineers may have seen during Flights 12 and 14 that are causing the Raptor Vacuum engine outs. Whatever the changes are, they require thrust ram testing rather than just a cryo-proof test before a static fire. Once this testing is complete, Ship 42 will roll back to Mega Bay 2 and, hopefully, install its engines for static fire.\n",
+      "tier": "1",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "spacebytes-2026-09-06-starbase-infrastructure-advances-toward-flight-14",
+      "vehicle": "S42",
+      "kind": "article",
+      "handle_or_outlet": "SpaceBytes",
+      "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
+      "published_utc": "2026-09-06",
+      "published_uk": "2026-09-06",
+      "text": "Title: Starbase Infrastructure Advances Toward Flight 14\nSubtitle: Ship 42 completes cryo-proof testing at Massey's while Gigabay steel erection concludes and Pad 1 launch mount installation begins.\nAuthor: Jordan Vale\nDate: September 6, 2026\nOutlet: SpaceBytes\nURL: https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/\n\nAt Massey's, Ship 42 completed two cryo-proof tests on September 3 and is expected to return to Mega Bay 2 for engine installation, with a static fire projected within six weeks. Concurrently, structural article S43.1 is undergoing testing in the supercrusher, having completed two cryo-proof tests involving actuators on the methane and liquid oxygen header tanks; catch-point and flap-hinge tests are scheduled next.\n",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "spacebytes-2026-09-10-flight-15-pairing-undergo-testing-at-masseys",
+      "vehicle": "S42",
+      "kind": "article",
+      "handle_or_outlet": "SpaceBytes",
+      "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
+      "published_utc": "2026-09-10",
+      "published_uk": "2026-09-10",
+      "text": "Title: SpaceX Moves Flight 15 Hardware to Massey’s for Cryogenic Testing\nSubtitle: Booster 22 and Ship 42 are undergoing structural tests at Starbase, potentially enabling a dual catch attempt if Flight 14 succeeds.\nAuthor: Mira Solis\nDate: September 10, 2026\nOutlet: SpaceBytes\nURL: https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/\n\nSpaceX has moved the vehicle pair designated for Starship Flight 15 to the Massey’s Outpost test site for cryogenic proof testing. Super Heavy Booster 22 was rolled out of Mega Bay 1, followed by Starship Ship 42, which is undergoing its second round of testing at the facility.\n\nBooster 22 and Ship 42 are currently at Massey’s to verify structural integrity under thermal and pressure loads. For the ship, teams are loading liquid oxygen into the LOX tanks and liquid nitrogen into the methane tanks, monitoring temperatures, pressures, and strain gauges over several hours. Booster 22’s cryogenic series precedes Raptor engine installation in Mega Bay 1 and a static fire at Pad 2. Ship 42, which previously completed two cryo campaigns, requires engine installation in Mega Bay 2 and its own static fire to proceed.\n",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ]
+    },
+    {
+      "id": "nextspaceflight-s42-hardware-80",
+      "vehicle": "S42",
+      "kind": "article",
+      "handle_or_outlet": "Next Spaceflight",
+      "url": "https://nextspaceflight.com/starship/hardware/80/",
+      "published_utc": null,
+      "published_uk": null,
+      "text": "Title: Ship 42\nOutlet: Next Spaceflight\nURL: https://nextspaceflight.com/starship/hardware/80/\n\nShip 42 is a v3 Starship upper-stage. Ship 42 flew on Starship Flight 15, during which it became the first Ship to be caught by the tower.\n\nCryogenic Proof Test #3\nCryostation, Massey Outpost, Texas, USA\nFri Oct 9, 2026\nShip 42 conducted a cryogenic proof test to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #2\nCryostation, Massey Outpost, Texas, USA\nFri Sep 4, 2026\nShip 42 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nThu Sep 3, 2026\nShip 42 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        6
+      ],
+      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists Cryogenic Proof Test #1 on Thu Sep 3 and #2 on Fri Sep 4, each saying 'a pair of cryogenic proof tests within the same window', plus #3 on Fri Oct 9."
+    },
+    {
+      "id": "nextspaceflight-s43-hardware-84",
+      "vehicle": "S43",
+      "kind": "article",
+      "handle_or_outlet": "Next Spaceflight",
+      "url": "https://www.nextspaceflight.com/starship/hardware/84/",
+      "published_utc": null,
+      "published_uk": null,
+      "text": "Title: Ship 43\nOutlet: Next Spaceflight\nURL: https://www.nextspaceflight.com/starship/hardware/84/\n\nShip 43 is a v3 Starship upper-stage. Ship 43 is expected to fly on Flight 16.\n\nCryogenic Proof Test #2\nCryostation, Massey Outpost, Texas, USA\nSat Oct 24, 2026\nShip 43 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nFri Oct 23, 2026\nShip 43 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        5
+      ],
+      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists Cryogenic Proof Test #1 on Fri Oct 23 and #2 on Sat Oct 24, each saying 'a pair of cryogenic proof tests within the same window'. NSF and @Blobifie date both tests to Oct 23."
+    },
+    {
+      "id": "nextspaceflight-b23-hardware-83",
+      "vehicle": "B23",
+      "kind": "article",
+      "handle_or_outlet": "Next Spaceflight",
+      "url": "https://nextspaceflight.com/starship/hardware/83/",
+      "published_utc": null,
+      "published_uk": null,
+      "text": "Title: Booster 23\nOutlet: Next Spaceflight\nURL: https://nextspaceflight.com/starship/hardware/83/\n\nBooster 23 is a v3 Super-Heavy booster. Booster 23 is expected to fly on Flight 16.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nThu Oct 15, 2026\nBooster 23 conducted a cryogenic proof test to verify the structural integrity of the vehicle.\n",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T12:36:20Z",
+      "fixtures": [
+        1
+      ],
+      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists only Cryogenic Proof Test #1 on Thu Oct 15."
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116301",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+      "published_utc": "2026-11-26T22:40:55.000Z",
+      "text": "license of this scale. That launch, and the Starship flight rate that follows it, will show whether Starmind can move from licence to reality.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116179",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
+      "published_utc": "2026-11-20T19:49:06.000Z",
+      "text": "Flight 16 and Beyond With Booster 22 unable to complete the catch, SpaceX might now be looking at flying Flight 16 with Booster 23 and Ship 43 out of Starbase instead of LC-39A. Ship 43 performing catch testing before getting engines Currently, Booster 23 is slated to complete a static fire at the end of November, once Pad 2 is ready again following Flight 15. However, its partner, Ship 43, is currently slated to be ready for static fire in mid-December and ready for flight in January, although, as always, SpaceX can cut time off its past readiness timelines. If Booster 23 and Ship 43 are now flying out of Starbase, then Booster 24 and Ship 44 will likely take the honor of the first flight from LC-39A. Ship 44 went out to Massey’s seven days sooner than Ship 43, meaning SpaceX managed to cut an entire week off ship post-stacking construction work. Granted, teams haven’t done it on the same mission, but that could happen on Flight 16. 14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from space to be caught by Pad 2’s tower. Launch and Booster 22 Splashdown Following a smooth countdown, with the license received about four hours before launch, Booster 22 and Sh",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:pgrkIAcQQB8",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/shorts/pgrkIAcQQB8",
+      "published_utc": "2026-11-26T01:38:00.000Z",
+      "text": "SpaceX Is Approved To Launch 1 MILLION Satellites? 😳 #spacex #starship #elonmusk",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:wLkvZzn7bMs",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/shorts/wLkvZzn7bMs",
+      "published_utc": "2026-11-19T00:00:02.000Z",
+      "text": "POV: You're a Tower that's Catching Starship #spacex #starship #elonmusk",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:SDsn-m-koms",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/shorts/SDsn-m-koms",
+      "published_utc": "2026-11-18T18:11:08.000Z",
+      "text": "POV: You're Riding on Starship During The Catch #spacex #starship #elonmusk",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:7JDRHVi0YYI",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/shorts/7JDRHVi0YYI",
+      "published_utc": "2026-11-15T19:51:29.000Z",
+      "text": "CLOSE UP: SpaceX Catches Starship! #spacex #starship #elonmusk",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/",
+      "published_utc": "2026-11-16T19:46:08Z",
+      "text": "All estimates of human spaceflight on Starship should be taken with a gigantic grain of salt.",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
+      "published_utc": "2026-11-15T00:40:59Z",
+      "text": "It felt like stepping into the future.",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://spacepolicyonline.com/news/spacex-catches-a-starship/",
+      "kind": "article",
+      "handle_or_outlet": "SpacePolicyOnline",
+      "url": "https://spacepolicyonline.com/news/spacex-catches-a-starship/",
+      "published_utc": "2026-11-14T21:53:18Z",
+      "text": "SpaceX’s 15th Starship Integrated Flight Test (IFT-15) returned to Earth today and was “caught” back at the launch tower after orbiting Earth 14 times. It’s a milestone achievement for the […]",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
+      "published_utc": "2026-11-14T00:49:13Z",
+      "text": "One way or another, the company will get some more data on Saturday.",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://spacepolicyonline.com/news/starship-ift-15-is-in-orbit-will-it-be-caught-when-it-returns-to-earth/",
+      "kind": "article",
+      "handle_or_outlet": "SpacePolicyOnline",
+      "url": "https://spacepolicyonline.com/news/starship-ift-15-is-in-orbit-will-it-be-caught-when-it-returns-to-earth/",
+      "published_utc": "2026-11-13T23:54:54Z",
+      "text": "SpaceX launched the 15th Starship Integrated Flight Test (IFT-15) early this evening from Starbase, Texas. Plans to bring the first stage Booster back to the launch tower for a “catch” […]",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
+      "published_utc": "2026-11-13T19:15:11Z",
+      "text": "Liftoff of the integrated Starship vehicle from Starbase in Texas is scheduled during a 75-minute launch window that opens at 4:45 p.m. CST (5:45 p.m. EST / 2245 UTC) on Friday, Nov. 13.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/11/rocket-report-starship-set-for-historic-test-flight-a-century-of-electron/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/11/rocket-report-starship-set-for-historic-test-flight-a-century-of-electron/",
+      "published_utc": "2026-11-13T12:00:40Z",
+      "text": "\"You can simplify it as a big tank feeding engines.\"",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/",
+      "published_utc": "2026-11-13T04:24:28Z",
+      "text": "After 14 full-stack flights, SpaceX is set to attempt something no one in spaceflight history… com.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
+      "published_utc": "2026-11-09T22:37:05Z",
+      "text": "Seven rockets from four countries are set to launch this week. Starship is set to… com.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/",
+      "published_utc": "2026-11-06T15:31:51Z",
+      "text": "Booster 22 and Ship 42 are in final checkouts for a no-earlier-than 13 November launch… com.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/10/analysts-find-looming-launch-crisis-is-more-severe-than-anticipated/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/10/analysts-find-looming-launch-crisis-is-more-severe-than-anticipated/",
+      "published_utc": "2026-10-30T16:12:59Z",
+      "text": "There's no evidence that Starship will launch traditional satellites, either.",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/",
+      "kind": "article",
+      "handle_or_outlet": "SpacePolicyOnline",
+      "url": "https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/",
+      "published_utc": "2026-10-23T22:39:54Z",
+      "text": "NASA officials projected confidence today in their plans to launch the Artemis III earth-orbital test flight in mid-2027 and land American astronauts on the Moon in 2028. Whether SpaceX’s Starship […]",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22/",
+      "published_utc": "2026-10-22T21:52:31Z",
+      "text": "\"We need to keep our eyes on numerous required fuelings for the lander.\"",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
+      "published_utc": "2026-10-21T16:46:19Z",
+      "text": "\"We have had significant constructive engagement with the FAA.\"",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://spacepolicyonline.com/news/ship-40-back-at-starbase-after-surprise-reentry-survival/",
+      "kind": "article",
+      "handle_or_outlet": "SpacePolicyOnline",
+      "url": "https://spacepolicyonline.com/news/ship-40-back-at-starbase-after-surprise-reentry-survival/",
+      "published_utc": "2026-10-14T00:40:42Z",
+      "text": "The Starship second stage of SpaceX’s Integrated Flight Test-13 is back at Starbase, TX after surprisingly surviving splashdown in the Indian Ocean in July. To date, it is the only […]",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "url:https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/",
+      "published_utc": "2026-09-30T15:17:07Z",
+      "text": "SpaceX made significant strides in the Starship program during Flight 14. Booster 21, despite losing… com.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "spacex-update:moon-and-beyond",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://www.spacex.com/updates#moon-and-beyond",
+      "published_utc": "2025-10-30T12:00:00Z",
+      "text": "This campaign has quickly matured the core Starship and has produced numerous feats, including multiple successful ascents of the world’s most powerful rocket; the launch, return, catch, and reuse of that rocket to unlock the high launch rate cadence needed for lunar missions; the transfer of approximately five metric tons of cryogenic propellant between tanks while in space, a first of its kind operation that provides key data for future full-scale propellant transfer operations; successful in-space relights of the Raptor engines that are critical for the maneuvers that will send Starship to the Moon; and multiple controlled reentries through Earth’s atmosphere. To date, SpaceX has produced more than three dozen Starships and 600 Raptor rocket engines, with more than 226,000 seconds of run time on the Raptor 2 engine and more than 40,000 seconds of run time on the next-generation Raptor 3 engine. This private investment of billions of dollars is creating more than five million square feet of manufacturing and integration space, five launch pads across Texas and Florida, and multiple Raptor test stands, all engineered to ramp Starship’s launch cadence above and beyond the paradigm-",
+      "tier": "official",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "faa:July 13, 2026:3fef9139cef8",
+      "kind": "article",
+      "handle_or_outlet": "FAA",
+      "url": "https://www.faa.gov/newsroom/statements/general-statements",
+      "published_utc": "2026-07-13T00:00:00.000Z",
+      "text": "FAA Closes SpaceX Starship Flight 12 Mishap Investigation, Flight 13 Can Proceed The FAA-required investigation of the SpaceX Starship Flight 12 launch mishap is closed. There are no reports of public injury or damage to public property. The FAA oversaw and accepted the findings and corrective actions of the SpaceX-led investigation. The final mishap report cites two most probable root causes for the loss of the Super Heavy booster as heat effects on propulsion system components during the ascent and erroneous engine alarm system settings. SpaceX identified four corrective actions, including vehicle hardware and software configuration updates to prevent a reoccurrence of the event. SpaceX can proceed with Starship Flight 13 launch operations provided all safety and other licensing requirements are met.",
+      "tier": "official",
+      "retrieved_at": "2026-11-28T18:15:29.467Z",
+      "flight": 16
+    },
+    {
+      "id": "2126775393306968158",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+      "published_utc": "2026-11-28T20:29:01.000Z",
+      "text": "Work continues on Pad 1",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T20:30:36.118Z",
+      "flight": 16
+    },
+    {
+      "id": "2126798291866107922",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126798291866107922",
+      "published_utc": "2026-11-28T22:00:01.000Z",
+      "text": "Flight 16 🔜",
+      "tier": "2",
+      "retrieved_at": "2026-11-28T22:01:08.134Z",
+      "flight": 16
+    },
+    {
+      "id": "2126825603953545596",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126825603953545596",
+      "published_utc": "2026-11-28T23:48:33.000Z",
+      "text": "The Massey's test site on Wednesday Starbase Xpanded 46 is live now: https://t.co/ahz5IqelWw",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T00:01:29.655Z",
+      "flight": 16
+    },
+    {
+      "id": "2126843596926042568",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126843596926042568",
+      "published_utc": "2026-11-29T01:00:03.000Z",
+      "text": "Pad 1's launch mount at Sanchez",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T01:00:31.991Z",
+      "flight": 16
+    },
+    {
+      "id": "2126851135566950828",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2126851135566950828",
+      "published_utc": "2026-11-29T01:30:00.000Z",
+      "text": "Sunset at Starbase",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T01:30:39.762Z",
+      "flight": 16
+    },
+    {
+      "id": "2126965267834232855",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2126965267834232855",
+      "published_utc": "2026-11-29T09:03:31.000Z",
+      "text": "Starship Launching less times in 2026 than it did in 2025 despite 2025 having 3 failed launches and its test site being nuked. Ariane 6 launched 50% more than starship did in 2026 after people were genuinely saying starship would launch 25 times in 2025. https://t.co/odBcWevs5w",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T09:16:02.471Z",
+      "flight": 16
+    },
+    {
+      "id": "2127101198343819280",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127101198343819280",
+      "published_utc": "2026-11-29T18:03:39.000Z",
+      "text": "Starbase Weekly is live now",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T18:15:38.609Z",
+      "flight": 16
+    },
+    {
+      "id": "2127112400318918668",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2127112400318918668",
+      "published_utc": "2026-11-29T18:48:10.000Z",
+      "text": "Due to the lack of activity around Starbase with the Holliday week, there will not be a Starbase This Week.",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T19:00:41.765Z",
+      "flight": 16
+    },
+    {
+      "id": "2127116115243585810",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2127116115243585810",
+      "published_utc": "2026-11-29T19:02:56.000Z",
+      "text": "What its like traveling down to Starbase to view a Starship Launch in person! ✂️: @DeffGeff",
+      "tier": "2",
+      "retrieved_at": "2026-11-29T19:16:00.297Z",
+      "flight": 16
+    },
+    {
+      "id": "2127240799611945345",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2127240799611945345",
+      "published_utc": "2026-11-30T03:18:23.000Z",
+      "text": "Kinda crazy that a post about our weekly article not being posted could be taken as Starbase physically being gone! I love our community!",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T03:30:51.963Z",
+      "flight": 16
+    },
+    {
+      "id": "2127261126232859054",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127261126232859054",
+      "published_utc": "2026-11-30T04:39:09.000Z",
+      "text": "Flyover tomorrow at 9:45 AM Texas time. Patreon members can join us in Show and Tell later that night",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:45:57.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2127258988366745606",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127258988366745606",
+      "published_utc": "2026-11-30T04:30:40.000Z",
+      "text": "The unmistakable shape of SpaceX's You'll Thank Me Later barge is visible off the coast of Starbase as it makes it way into the Port of Brownsville after traveling from Florida. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T04:45:57.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2127300012518617452",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127300012518617452",
+      "published_utc": "2026-11-30T07:13:40.000Z",
+      "text": "Notice how the lighting on V1 is bright but still a bit cloudy V2's lighting is cloudy and grimm looking and V3's lighting has sunlight beaming on the stack with beautiful weather",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T07:15:40.924Z",
+      "flight": 16
+    },
+    {
+      "id": "2127428543982518703",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127428543982518703",
+      "published_utc": "2026-11-30T15:44:25.000Z",
+      "text": "Starbase flyover livestream https://t.co/wz74JRNLlA",
+      "tier": "2",
+      "retrieved_at": "2026-11-30T15:45:37.812Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:_XSaGohrCR4",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+      "published_utc": "2026-11-26T00:00:09.000Z",
+      "text": "Also on Amazon: 🔥🔥 SpaceX continues preparations for Starship Flights 16 and 17 at Starbase, with Ship 43 receiving engines inside Megabay 2, Ship 44 and Booster 24 completing cryogenic proof testing at Massey’s after rolling out this week, and Booster 25 advancing through stacking while the Gigabay reaches a major construction milestone with the removal of its final tower crane. At the Launch Site, teams lower a work platform into the Pad 2 Launch Mount and perform maintenance on the chopsticks and Ship Quick Disconnect following the successful Ship 42 catch on Flight 15, as Pad 1 progresses with flame trench wall installations and continues toward eventual reactivation. This episode also covers ongoing Raptor testing at McGregor, production pacing between Ships and Boosters, and the latest infrastructure work as SpaceX aims to increase flight cadence and reusability.",
+      "tier": "trusted",
+      "retrieved_at": "2026-11-30T18:00:36.643Z",
+      "flight": 16
+    },
+    {
+      "id": "2127577639468913136",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127577639468913136",
+      "published_utc": "2026-12-01T01:36:52.000Z",
+      "text": "Today at the Cape, the Starship tower at Launch Complex 39A did some testing that looked an awful lot like it was simulating lifting a booster onto the mount. 🎥: https://t.co/MzeTxmvuth | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T01:45:47.099Z",
+      "flight": 16
+    },
+    {
+      "id": "2127661923651223640",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127661923651223640",
+      "published_utc": "2026-12-01T07:11:47.000Z",
+      "text": "We had another successful flyover today. Patreon members get to listen to a replay of the Show and Tell stream covering todays images.",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T07:15:48.610Z",
+      "flight": 16
+    },
+    {
+      "id": "2127674068723741064",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127674068723741064",
+      "published_utc": "2026-12-01T08:00:02.000Z",
+      "text": "Megabay 1 update 1. Booster 24 is sitting in the center stand after its cryo campaign and Booster 23 on the left with a tarp for painting the aft section. 2. Booster 25's LOX tank in the front left turn table which was completed before Thanksgiving. 3. Booster 25's CH4 tank. It is hard to tell if it got the final barrel section for it, but seeing as the LOX landing tank stand isn't close by for the final joining of the two tanks, you could assume they are still waiting on the F3:4.",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T08:01:00.190Z",
+      "flight": 16
+    },
+    {
+      "id": "2127719361771151668",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127719361771151668",
+      "published_utc": "2026-12-01T11:00:01.000Z",
+      "text": "The Massey's test site",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T11:00:59.676Z",
+      "flight": 16
+    },
+    {
+      "id": "2127749556045742392",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127749556045742392",
+      "published_utc": "2026-12-01T13:00:00.000Z",
+      "text": "A look at Pad 1 Making good progress!",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T13:01:06.300Z",
+      "flight": 16
+    },
+    {
+      "id": "2127769697638846641",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2127769697638846641",
+      "published_utc": "2026-12-01T14:20:02.000Z",
+      "text": "brown olm🥀🥀",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T14:30:36.638Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116291",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+      "published_utc": "2026-12-01T15:44:49.000Z",
+      "text": "Ship 40 took 61 days; Ship 41, 39 days; Ship 42, 40 days; and Ship 43, 36 days. Ship 41 and Booster 21 lift off on Flight 14 (Credit: Max Evans for NSF) With only 16 days between the quickest and slowest vehicles, Ship 43 is expected to take around 46 days from its cryogenic rollback to its engine testing rollout. Booster 22 at Massey’s (Credit: Ceaser G for NSF) Booster 23 was built over 43 days between Aug. The newest ships are being stacked in under three weeks, while booster build times have dropped from almost three months to just over a month. For ships, the nosecones and barrels roll into Megabay 2, where each section is stacked in turn to create the full ship. For Super Heavy, all barrel sections roll to Megabay 1, where the liquid methane and liquid oxygen tanks are stacked separately before being joined. The first is the nosecone stacked on the payload bay section, which is made up of three rings, each roughly 1.8 meters tall. Before the four-ring aft dome and thrust section (AX:4) is added, the downcomer that carries methane from the methane tank down to the Raptor engines is installed. Once the ship is stacked onto AX:4, the aft flaps are installed ahead of rollout to M",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-01T15:45:47.231Z",
+      "flight": 16
+    },
+    {
+      "id": "2127791348816494651",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2127791348816494651",
+      "published_utc": "2026-12-01T15:46:04.000Z",
+      "text": "Starbase is increasing the production cadence of Ships and Boosters. Joe Kangas (@KangasSpaceroo) explores how SpaceX is meeting this key requirement.",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T16:01:31.350Z",
+      "flight": 16
+    },
+    {
+      "id": "2127840154819711300",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127840154819711300",
+      "published_utc": "2026-12-01T19:00:00.000Z",
+      "text": "Pad 1 OLM and flame diverter at Sanchez",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T19:00:58.817Z",
+      "flight": 16
+    },
+    {
+      "id": "2127885451667366208",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127885451667366208",
+      "published_utc": "2026-12-01T22:00:00.000Z",
+      "text": "Wen static fire?",
+      "tier": "2",
+      "retrieved_at": "2026-12-01T22:00:51.071Z",
+      "flight": 16
+    },
+    {
+      "id": "2127918750943121637",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127918750943121637",
+      "published_utc": "2026-12-02T00:12:19.000Z",
+      "text": "Ship 43.1 has been cut in half at Massey's",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T00:15:59.810Z",
+      "flight": 16
+    },
+    {
+      "id": "2127921122377400787",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2127921122377400787",
+      "published_utc": "2026-12-02T00:21:45.000Z",
+      "text": "In other news, a ship transport stand that was sent to Florida earlier this year was moved back to the production site last night.",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T00:30:54.998Z",
+      "flight": 16
+    },
+    {
+      "id": "2127937684199125459",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127937684199125459",
+      "published_utc": "2026-12-02T01:27:33.000Z",
+      "text": "With a lovely sunset as a backdrop, half of the cut-up S43.1 test tank was lifted out of its cage at Massey's today. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight P.S. Thanks to @RocketRanchTX for the views from our Outpost cam!",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T01:30:56.919Z",
+      "flight": 16
+    },
+    {
+      "id": "2127975367441072305",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2127975367441072305",
+      "published_utc": "2026-12-02T03:57:18.000Z",
+      "text": "@SpaceX crews are working overtime in Florida to get LC-39A's Starship pad ready to receive vehicles. Today saw more chopsticks testing, and a bonus after-dark deluge test. 🎥: https://t.co/MzeTxmvuth | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T04:00:55.793Z",
+      "flight": 16
+    },
+    {
+      "id": "2128172114549014910",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2128172114549014910",
+      "published_utc": "2026-12-02T16:59:06.000Z",
+      "text": "We invest in the communities around us and we're proud to help support the people of Louisiana as we work together to build something truly extraordinary at Starbase Louisiana",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T17:01:05.683Z",
+      "flight": 16
+    },
+    {
+      "id": "2128271903232070117",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128271903232070117",
+      "published_utc": "2026-12-02T23:35:37.000Z",
+      "text": "Starbase Xpanded is live in 30 minutes",
+      "tier": "2",
+      "retrieved_at": "2026-12-02T23:45:45.287Z",
+      "flight": 16
+    },
+    {
+      "id": "2128278631776456797",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128278631776456797",
+      "published_utc": "2026-12-03T00:02:21.000Z",
+      "text": "Starship Update with Max Evans (@_MaxQ_) https://t.co/dASCWzsnq6",
+      "tier": "2",
+      "retrieved_at": "2026-12-03T00:15:41.531Z",
+      "flight": 16
+    },
+    {
+      "id": "2128511630166327534",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128511630166327534",
+      "published_utc": "2026-12-03T15:28:13.000Z",
+      "text": "Starship Flight 16: NET December 16 with Booster 23 and Ship 43. Likely to see the booster roll to Pad 2 for a Static Fire test in the coming days. Booster 24 will also be heading to Florida in the coming days.",
+      "tier": "2",
+      "retrieved_at": "2026-12-03T15:30:59.849Z",
+      "flight": 16
+    },
+    {
+      "id": "2128634286739747013",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2128634286739747013",
+      "published_utc": "2026-12-03T23:35:36.000Z",
+      "text": "This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities. Boca Chica Beach is not part of the proposed transaction and would remain state-owned and open to the public →",
+      "tier": "2",
+      "retrieved_at": "2026-12-03T23:45:36.501Z",
+      "flight": 16
+    },
+    {
+      "id": "2128663845464100993",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128663845464100993",
+      "published_utc": "2026-12-04T01:33:04.000Z",
+      "text": "The Gigabay tonight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T01:45:34.741Z",
+      "flight": 16
+    },
+    {
+      "id": "2128675264716755441",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128675264716755441",
+      "published_utc": "2026-12-04T02:18:26.000Z",
+      "text": "Ship 46 got another barrel section earlier today.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T02:31:08.829Z",
+      "flight": 16
+    },
+    {
+      "id": "2128675159540466037",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128675159540466037",
+      "published_utc": "2026-12-04T02:18:01.000Z",
+      "text": "The Ship static fire stand was moved inside Megabay 2 just now. Looks like Ship 43 is heading to Massey's tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T02:31:08.829Z",
+      "flight": 16
+    },
+    {
+      "id": "2128681817087824295",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
+      "published_utc": "2026-12-04T02:44:28.000Z",
+      "text": "SpaceX is running dual pre-launch flows for Flights 16 and 17. Flight 16 targets a mid-December launch from Starbase, while Flight 17's vehicles will ship to Florida for Starship's inaugural launch from the state. ➡️https://t.co/5JIDGqm258",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T02:45:41.661Z",
+      "flight": 16
+    },
+    {
+      "id": "2128698729981227308",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2128698729981227308",
+      "published_utc": "2026-12-04T03:51:41.000Z",
+      "text": "A pair of TFRs have been issued for Starbase, one for the Launch Site and one for Massey's, for \"high energy testing.\" And there's a delay for tonight from Prod to Massey's, which could be for Ship 43. Watch it roll live at https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:01:05.186Z",
+      "flight": 16
+    },
+    {
+      "id": "2128711665260871828",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2128711665260871828",
+      "published_utc": "2026-12-04T04:43:05.000Z",
+      "text": "Booster 24 has come out of Mega Bay 1, and it's sporting attachments that are likely for breaking it over to horizontal where the grid fins would be. The aft horizontal frame is also in the ring yard. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:45:52.651Z",
+      "flight": 16
+    },
+    {
+      "id": "2128709247856984292",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "published_utc": "2026-12-04T04:33:28.000Z",
+      "text": "Booster 24 has left Megabay 1 ahead of its first trip to the launch site! It seems to be missing its aft paint at the moment so it looks like we'll be getting the first paint-less static fire since B19. Also S44 is getting ready to head to masseys soon too! https://t.co/RGaeZ4Yy01",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T04:45:52.651Z",
+      "flight": 16
+    },
+    {
+      "id": "2128716178076193006",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128716178076193006",
+      "published_utc": "2026-12-04T05:01:01.000Z",
+      "text": "Booster 24 has left megabay 1 and has been moved into the ring yard ahead of being lifted horizontally to be moved to florida!! (i never said anything about static fires... And i totally didnt get B23 and B24 mixed up) https://t.co/x15It41G8U",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T05:15:37.672Z",
+      "flight": 16
+    },
+    {
+      "id": "2128743124046676437",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128743124046676437",
+      "published_utc": "2026-12-04T06:48:05.000Z",
+      "text": "Ship 43 has left Megabay 2 and is now moving towards masseys ahead of its static fire test! https://t.co/M4CsCcDT92",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T07:01:17.361Z",
+      "flight": 16
+    },
+    {
+      "id": "2128742888226103468",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2128742888226103468",
+      "published_utc": "2026-12-04T06:47:09.000Z",
+      "text": "Ship 43 has entered Highway 4 and is headed to Massey's for engine testing ahead of Flight 16. Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T07:01:17.361Z",
+      "flight": 16
+    },
+    {
+      "id": "2128764444461379990",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128764444461379990",
+      "published_utc": "2026-12-04T08:12:48.000Z",
+      "text": "The booster aft break over fixture has been moved into the gigabay and B24 is leaving the ring yeard... https://t.co/fPvAHcblsN",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T08:16:04.764Z",
+      "flight": 16
+    },
+    {
+      "id": "2128774947418100111",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128774947418100111",
+      "published_utc": "2026-12-04T08:54:32.000Z",
+      "text": "Booster 24 has been moved into the 2nd aisle of the gigabay with Ship 40!! This is the first time a booster has been inside the gigabay and the first time in a long time that both a booster and ship have been inside the same building at once! https://t.co/43pRtXshv6",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T09:00:48.084Z",
+      "flight": 16
+    },
+    {
+      "id": "2128825257628672048",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128825257628672048",
+      "published_utc": "2026-12-04T12:14:27.000Z",
+      "text": "Ship 43 has moved from Megabay2 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T12:15:53.883Z",
+      "flight": 16
+    },
+    {
+      "id": "2128825157313876233",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128825157313876233",
+      "published_utc": "2026-12-04T12:14:03.000Z",
+      "text": "Ship 43 has moved from Megabay1 to the Massey outpost for Static fire tests, the Booster break-over equipment has moved into Gigabay and Booster 24 has also moved in ahead of breakover and a possible move to Florida, where it could be a part of LC-39A's first Starship flight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T12:15:53.883Z",
+      "flight": 16
+    },
+    {
+      "id": "2128849640670089338",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128849640670089338",
+      "published_utc": "2026-12-04T13:51:21.000Z",
+      "text": "2 new TFRs are in effect between 7am and 11pm every day from today until December 31st...one for the Massey outpost and one for the Launch Complex, likely for static fire testing of both flight 16 vehicles.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T14:01:24.209Z",
+      "flight": 16
+    },
+    {
+      "id": "2128906113282367642",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2128906113282367642",
+      "published_utc": "2026-12-04T17:35:45.000Z",
+      "text": "Ship 43 has been moved to the masseys test site ahead of a static fire either today or tomorrow! https://t.co/LljrGFNZPX",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T17:45:37.327Z",
+      "flight": 16
+    },
+    {
+      "id": "2128949538090025014",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128949538090025014",
+      "published_utc": "2026-12-04T20:28:18.000Z",
+      "text": "Booster 24 begins its journey to KSC tonight, rolling to You'll Thank Me Later at Port of Brownsville.",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T20:30:46.947Z",
+      "flight": 16
+    },
+    {
+      "id": "2128951412746838376",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2128951412746838376",
+      "published_utc": "2026-12-04T20:35:45.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Friday, December 4th 2026 23:59 → 5th 05:00 CST — Production to Port https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T20:45:40.693Z",
+      "flight": 16
+    },
+    {
+      "id": "2128960149943615834",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "published_utc": "2026-12-04T21:10:28.000Z",
+      "text": "We are keeping an eye on two Starship flights at the same time, with Ship 43 static fire testing at Massey's and Booster 24 about to begin its long journey to KSC. By Ryan Weber (@rweb11742).",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T21:15:46.501Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116439",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+      "published_utc": "2026-12-04T21:08:03.000Z",
+      "text": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… com . Less than a month after Flight 15 , SpaceX is slated to static-fire Ship 43 for Flight 16 over the next few days and is close to static-firing Booster 23 as well. Flight 16 Ship 43 rolled out to Massey’s for static fire on the night of Dec. While out at Massey’s, Ship 43 should complete two static fires like the past couple of ships. Once the engine testing is completed, SpaceX will roll Ship 43 back to Mega Bay 2 for final checkouts and eventually load its V3 Starlinks. Ship 43’s companion Booster 23 is also slated to complete its static-fire testing soon. However, Booster 23 should move out to Pad 2 in the coming days, with its static fire understood to be scheduled for next week. Once out at the pad, Booster 23 should need only one test: a 33-engine static fire. Starship Flight 16 has been added to the CADENA high profile missions slide with a targeted date of NET December 16 pic.twitter.com/GbeXzDuVcN — SpaceNotices (@SpaceNotices) December 3, 2026 It is not yet known whether Booster 23 will have to return to Mega Bay 1 once the static fire is completed. Currently, based on a recent CADENA sli",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-04T22:01:34.215Z",
+      "flight": 16
+    },
+    {
+      "id": "2128974835225153668",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2128974835225153668",
+      "published_utc": "2026-12-04T22:08:49.000Z",
+      "text": "The Booster Horizontal Forward Craddle has been moved in front of the Starbase TX Gigabay and will roll inside soon to shift Super Heavy Booster 24 from vertical to horizontal. This will likely be for transport to the Port of Brownsville tonight for shipment to Florida on \"You'll Thank Me Later\" transport barge. 12/4/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T22:15:38.916Z",
+      "flight": 16
+    },
+    {
+      "id": "2128987456909275581",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128987456909275581",
+      "published_utc": "2026-12-04T22:58:59.000Z",
+      "text": "Florida Starship - You'll Thank Me When? - The Flame Trench",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T23:00:59.901Z",
+      "flight": 16
+    },
+    {
+      "id": "2128987440153072021",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2128987440153072021",
+      "published_utc": "2026-12-04T22:58:55.000Z",
+      "text": "Florida Starship - You'll Thank Me When? - The Flame Trench",
+      "tier": "2",
+      "retrieved_at": "2026-12-04T23:00:59.901Z",
+      "flight": 16
+    },
+    {
+      "id": "2129006007086989559",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129006007086989559",
+      "published_utc": "2026-12-05T00:12:41.000Z",
+      "text": "Single engine static fire of Ship 43 complete",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:15:39.211Z",
+      "flight": 16
+    },
+    {
+      "id": "2129005592698384886",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
+      "published_utc": "2026-12-05T00:11:02.000Z",
+      "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday. https://t.co/VBQA1b7I3r",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:15:39.211Z",
+      "flight": 16
+    },
+    {
+      "id": "2129006790058897763",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129006790058897763",
+      "published_utc": "2026-12-05T00:15:48.000Z",
+      "text": "prop loading has started ahead of S43's potential static fire test! https://t.co/laBAGQgH6Y",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:31:50.289Z",
+      "flight": 16
+    },
+    {
+      "id": "2129010455108800630",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129010455108800630",
+      "published_utc": "2026-12-05T00:30:22.000Z",
+      "text": "Ship 43 has completed its 1st single engine static fire test!! (The tweet before this was actually the ship being detanked because i suck at my job) https://t.co/Syy5zvJmNl",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T00:45:42.165Z",
+      "flight": 16
+    },
+    {
+      "id": "2129017149859807627",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129017149859807627",
+      "published_utc": "2026-12-05T00:56:58.000Z",
+      "text": "Ignition! Ship 43 completed a single-engine static fire at the Massey's test site tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T01:01:21.129Z",
+      "flight": 16
+    },
+    {
+      "id": "2129022242185162831",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129022242185162831",
+      "published_utc": "2026-12-05T01:17:12.000Z",
+      "text": "Catching up from last night, Ship 43 went to Massey's and Booster 24 was moved into the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T01:31:01.408Z",
+      "flight": 16
+    },
+    {
+      "id": "2129042963216904572",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129042963216904572",
+      "published_utc": "2026-12-05T02:39:32.000Z",
+      "text": "We lost a giant in our community today. We’re deeply saddened to share that long-standing 7 year LabPadre member, \"Eagle Eye\" Chuck Fulmer has passed away. A U.S. Air Force Staff Sergeant (E-5) and submarine electronics technician, Chuck served his country with honor. He was a space enthusiast to the end, fulfilling a bucket list dream visiting Boca Chica to witness Starship SN15 launch and land in person. Clear skies and fair winds, Chuck. You’ll be deeply missed. 🚀 The Original crew: Lab, Mrs. Lab, Chuck, Thomas, Mouser, Grandpa Joe, Alex, Austin, Carlos, Nick, Michael, Betty, and John.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T02:45:33.579Z",
+      "flight": 16
+    },
+    {
+      "id": "2129052493070123304",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2129052493070123304",
+      "published_utc": "2026-12-05T03:17:24.000Z",
+      "text": "Starship 43 demonstrating a deorbit burn with a single engine static fire",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T03:31:11.846Z",
+      "flight": 16
+    },
+    {
+      "id": "2129063041853800679",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129063041853800679",
+      "published_utc": "2026-12-05T03:59:19.000Z",
+      "text": "Booster 24 has been lifted out of its transport stand and has been lowered onto the aft break over pivot structure thing https://t.co/Q7BNp98nkM",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:00:55.437Z",
+      "flight": 16
+    },
+    {
+      "id": "2129062331783188788",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129062331783188788",
+      "published_utc": "2026-12-05T03:56:30.000Z",
+      "text": "Booster 24 was lifted off of the Booster Transport Ringwall and it left the Gigabay",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:00:55.437Z",
+      "flight": 16
+    },
+    {
+      "id": "2129068559171248302",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129068559171248302",
+      "published_utc": "2026-12-05T04:21:15.000Z",
+      "text": "Timelapse of the BTR leaving and the forward booster cradle heading inside the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T04:30:58.163Z",
+      "flight": 16
+    },
+    {
+      "id": "2129182820665012359",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129182820665012359",
+      "published_utc": "2026-12-05T11:55:17.000Z",
+      "text": "Booster 24 has been lowered!! https://t.co/4HCaUDJLUp",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T12:00:59.347Z",
+      "flight": 16
+    },
+    {
+      "id": "2129198027034210571",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129198027034210571",
+      "published_utc": "2026-12-05T12:55:42.000Z",
+      "text": "Booster 24 is horizontal on the transport fixtures inside Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T13:00:55.418Z",
+      "flight": 16
+    },
+    {
+      "id": "2129243969599254697",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2129243969599254697",
+      "published_utc": "2026-12-05T15:58:16.000Z",
+      "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T16:01:09.344Z",
+      "flight": 16
+    },
+    {
+      "id": "2129248390932275695",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
+      "published_utc": "2026-12-05T16:15:50.000Z",
+      "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T16:30:49.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2129248360901030299",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+      "published_utc": "2026-12-05T16:15:43.000Z",
+      "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T16:30:49.725Z",
+      "flight": 16
+    },
+    {
+      "id": "2129278621407981867",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+      "published_utc": "2026-12-05T18:15:58.000Z",
+      "text": "STATIC FIRE: Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡️https://t.co/s5mUu1ZqJD https://t.co/q8eWpmwj1C",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T18:31:10.715Z",
+      "flight": 16
+    },
+    {
+      "id": "2129283095127851485",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129283095127851485",
+      "published_utc": "2026-12-05T18:33:44.000Z",
+      "text": "Ship 43 full duration Static Fire at the Massey outpost.",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T18:45:47.026Z",
+      "flight": 16
+    },
+    {
+      "id": "2129303008249106546",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
+      "published_utc": "2026-12-05T19:52:52.000Z",
+      "text": "Ship 43 has completed a six-engine static fire at Massey's!",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T20:05:22.024Z",
+      "flight": 16
+    },
+    {
+      "id": "2129329857956110835",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129329857956110835",
+      "published_utc": "2026-12-05T21:39:33.000Z",
+      "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!! https://t.co/qv3CgHqq5A",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T21:46:01.020Z",
+      "flight": 16
+    },
+    {
+      "id": "2129334089073487949",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129334089073487949",
+      "published_utc": "2026-12-05T21:56:22.000Z",
+      "text": "The pad-2 deluge was tested today but it looks like one of the grackles exploded which quickly ended the deluge test. A similar energetic event was seen during the booster landing burn deluge activation on FLT-15 https://t.co/7h4KQssq9O",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:00:45.708Z",
+      "flight": 16
+    },
+    {
+      "id": "2129336345806205011",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129336345806205011",
+      "published_utc": "2026-12-05T22:05:20.000Z",
+      "text": "SpaceX has released some photos of Booster 24 being broken over inside the gigabay!! Also theres a photo of B24 and Ship 40's rotten ass https://t.co/2CNMDspn4a",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:16:20.325Z",
+      "flight": 16
+    },
+    {
+      "id": "2129335574477893936",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129335574477893936",
+      "published_utc": "2026-12-05T22:02:16.000Z",
+      "text": "1) Damn...looks like another testing anomaly for Pad 2's deluge system. This was the first real test of the Apex system since the gas generator RUD during the landing burn on Flight 15. This seems to have been significantly more energetic, but I have a feeling it caused less damage overall. 🎥: @LabPadre 🔊: @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-05T22:16:20.325Z",
+      "flight": 16
+    },
+    {
+      "id": "2129625872361525345",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2129625872361525345",
+      "published_utc": "2026-12-06T17:15:49.000Z",
+      "text": "Full duration six-engine static fire with Starship 43",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129618868159279297",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129618868159279297",
+      "published_utc": "2026-12-06T16:47:59.000Z",
+      "text": "A pair of road delays has dropped for tonight. Not sure exactly what order things will roll in but there's a Massey's to Prod delay (likely for S43), and the Prod to Port delay for B24. Keep up with it all at https://t.co/U5mmqMAp4x @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129614674140504512",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129614674140504512",
+      "published_utc": "2026-12-06T16:31:19.000Z",
+      "text": "What are the odds B24 comes out looking like this?",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129605734081974658",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129605734081974658",
+      "published_utc": "2026-12-06T15:55:47.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Sunday, December 6th 2026 21:30 → 7th 01:30 CST — Masseys to Production Sunday, December 6th 2026 23:30 → 7th 04:30 CST — Production to Port https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129590375400493408",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129590375400493408",
+      "published_utc": "2026-12-06T14:54:46.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Sunday, December 6th 2026 21:30 → 7th 01:30 CST — Masseys to Production https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T17:31:27.388Z",
+      "flight": 16
+    },
+    {
+      "id": "2129654992453923162",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129654992453923162",
+      "published_utc": "2026-12-06T19:11:31.000Z",
+      "text": "And now there's one from 3-5pm that seems likely to be for moving Booster 24 onto the road in preparation for rolling to port...",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T19:15:33.427Z",
+      "flight": 16
+    },
+    {
+      "id": "2129682293681995859",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129682293681995859",
+      "published_utc": "2026-12-06T21:00:01.000Z",
+      "text": "Starbase This Week (2026-12-06) | Written by @Bastiaan_2 It has been a few weeks at Starbase. As some of you might have read last week, not a lot had happened during the week of Thanksgiving. This week however, we see that SpaceX has picked up the pace again. So strap in for your Starbase This Week. Massey's Lots has happened at Massey's the past weeks. Booster 24 performed a single cryo test, we have seen single cryo tests for Block 3 boosters before. A single cryo test allows SpaceX to not only save time by performing just one cryo test, it also saves on the commodities SpaceX uses. Yes, a lot of liquid oxygen and nitrogen used to fill the tanks on the vehicle return to the Massey's tank farm; a bunch of nitrogen is saved as it vents a lot of nitrogen during the cooldown of the tank farm and turns both oxygen and nitrogen into liquids before they are tanked to the booster. With the cryo test completed, both Ship 44 and its likely flight companion Booster 24 rolled back together to the Production Site. Both vehicles arrived at their Megabays preparing for their static fire campaign. More on B24's SF campaign in a bit. Moving to S43.1, SpaceX has cut the nosecone part from the other barrel sections, indicating testing is complete. Based on where the actuators were mounted, SpaceX was likely testing what loads the nosecone tip could handle before it buckled during reentry. This is very important as the header tanks are located inside the tip of the nosecone. The header tanks are also the ones that store the liquid oxygen and methane that the engines will use for their landing burn. Not to be confused with S43.1, the non-test article and full ship S43 went to Massey's this week for its SF test campaign performing both the single-engine and the 6-engine SF. SpaceX posted both tests on X, hinting that no anomalies occurred during both tests. When S43 is inside MB2, it will get its final preparations for Flight 16. Speaking of Flight 16, CADENA has posted that Flight 16 has a NET (no earlier than) date on how fitting, 16 December. Whether it will make that date is very optimistic as B23 still needs to perform its SF campaign and SpaceX needs a license modification for a repeat of Flight 15's mission (hopefully with a successful booster catch as well). Production Site Moving to the Production Site, B25 has been fully stacked inside MB1 where it is preparing for its cryo testing campaign. Now that the front right turntable is free, SpaceX rolled the first section for B26 out. B26's potential flight partner S46 received its transfer tubes, leaving just one barrel section to be welded on to finish S46's stacking campaign. What is very unfortunate is that both Gigabay main doors have been installed, making it much more difficult to track everything that rolls through the Ringyard. But do not be deterred, we will find a way to track everything happening at Starbase. Booster 24 Earlier this week, You will Thank Me Later arrived from the Cape at Port Brownsville bringing with it a Ship transport stand. This stand was first brought from Starbase to the Cape. But likely because of the unexpected return of S40 and therefore taking up a ship transport stand with it, SpaceX needed more ship stands. But before leaving Starbase, B24 has been broken over horizontally inside of the Gigabay this week to go to the Cape. At the Cape, SpaceX will not only perform B24's SF campaign, but LC39A will be tested with a real vehicle as well. Kiko Dontchev, Vice President of Launch at SpaceX, has confirmed that LC39A has been completed and is ready to support a launch. S44 will have to perform its SF campaign at Massey's as there is not a testing facility at the Cape to support ship SFs. When do you think the first Starship flight will be out of LC39A? And with two Starship launch pads online, how many Starship flights will take place next year? Let us know in the comments. For real-time updates, join us in the Discord: https://t.co/hgUICqZQoK To explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral: Starbase: https://t.co/Yuwq34mXNQ Cape Canaveral: https://t.co/DW4ww1doVg #SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T21:01:01.435Z",
+      "flight": 16
+    },
+    {
+      "id": "2129686385166807083",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129686385166807083",
+      "published_utc": "2026-12-06T21:16:16.000Z",
+      "text": "Busy day at Starbase right now! Booster 24 is expected to leave the Gigabay soon in prep for its journey to the port, and a @Tesla Roadster 2 is hanging out at the Launch Site! Watch live in partnership with @RocketRanchTX: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T21:30:56.838Z",
+      "flight": 16
+    },
+    {
+      "id": "2129697427833671712",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2129697427833671712",
+      "published_utc": "2026-12-06T22:00:09.000Z",
+      "text": "New Tesla Roadster at Starbase TX pad 2 today for a photo op. 12/6/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:01:11.587Z",
+      "flight": 16
+    },
+    {
+      "id": "2129704564307935374",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129704564307935374",
+      "published_utc": "2026-12-06T22:28:30.000Z",
+      "text": "Booster 24 is leaving the Gigabay! Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129703403655737779",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+      "published_utc": "2026-12-06T22:23:54.000Z",
+      "text": "Starship Flight 17 (39A) Booster 24 rollout of Gigabay to start its journey to Florida. https://t.co/hKC397YPcn",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129703016949219771",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129703016949219771",
+      "published_utc": "2026-12-06T22:22:21.000Z",
+      "text": "SpaceX Booster 24 departs Gigabay for trip to KSC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129702996476874862",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129702996476874862",
+      "published_utc": "2026-12-06T22:22:16.000Z",
+      "text": "SpaceX Booster 24 departs Gigabay for trip to KSC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:30:57.164Z",
+      "flight": 16
+    },
+    {
+      "id": "2129707476287373592",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129707476287373592",
+      "published_utc": "2026-12-06T22:40:05.000Z",
+      "text": "Booster 24 has completely exited the Gigabay.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T22:45:37.718Z",
+      "flight": 16
+    },
+    {
+      "id": "2129712366673604954",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129712366673604954",
+      "published_utc": "2026-12-06T22:59:31.000Z",
+      "text": "B24 has been maneuvered out of GigaBay and is awaiting its roll to the port later tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
+    },
+    {
+      "id": "2129709535489044612",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129709535489044612",
+      "published_utc": "2026-12-06T22:48:16.000Z",
+      "text": "Hi Booster 24! https://t.co/fnB78RUxNC",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
+    },
+    {
+      "id": "2129709484478214440",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129709484478214440",
+      "published_utc": "2026-12-06T22:48:03.000Z",
+      "text": "They didn't cover the aft! Booster 24 is out on the highway. @NASASpaceflight is live at https://t.co/Beb9YgrSSl",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:01:14.602Z",
+      "flight": 16
+    },
+    {
+      "id": "2129719197135712334",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129719197135712334",
+      "published_utc": "2026-12-06T23:26:39.000Z",
+      "text": "Booster 24 was moved outside of the Gigabay after being broken over ahead of its journey to the Port of Brownsville later tonight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:30:37.948Z",
+      "flight": 16
+    },
+    {
+      "id": "2129723064854441986",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2129723064854441986",
+      "published_utc": "2026-12-06T23:42:01.000Z",
+      "text": "Timelapse of B24 rolling out of the Gigabay on the horizontal transport stand. This is INSANE seeing it in from this perspective....I wish I could have been there! 🎥: @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:45:51.987Z",
+      "flight": 16
+    },
+    {
+      "id": "2129722427114660085",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2129722427114660085",
+      "published_utc": "2026-12-06T23:39:29.000Z",
+      "text": "Super Heavy Booster 24 has rolled out of the Starbase TX gigabay today for transport later tonight to the Port of Brownsville. 12/6/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-06T23:45:51.987Z",
+      "flight": 16
+    },
+    {
+      "id": "2129736856732393968",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
+      "published_utc": "2026-12-07T00:36:49.000Z",
+      "text": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight 16 from Starbase, while preparations begin to ship Booster 24 to KSC for its first launch from 39A. ➡️https://t.co/YOBSLHallA",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T00:45:50.929Z",
+      "flight": 16
+    },
+    {
+      "id": "2129735290646589516",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129735290646589516",
+      "published_utc": "2026-12-07T00:30:36.000Z",
+      "text": "Booster 24 has left Gigabay Aile 2 and has been parked on the side of Highway 4 ahead of its roll to the port!! https://t.co/9eljPxeT3r",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T00:45:50.929Z",
+      "flight": 16
+    },
+    {
+      "id": "2129744439312875608",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
+      "published_utc": "2026-12-07T01:06:57.000Z",
+      "text": "All eyes are now on Ship 43 as it should be making its journey back to the production site in 2 and a half hours. Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T01:16:33.424Z",
+      "flight": 16
+    },
+    {
+      "id": "2129764980165644409",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2129764980165644409",
+      "published_utc": "2026-12-07T02:28:35.000Z",
+      "text": "Booster 24 curbed on HWY 4 waiting to head out to Cape Canaveral.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T02:32:27.470Z",
+      "flight": 16
+    },
+    {
+      "id": "2129778986209399101",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129778986209399101",
+      "published_utc": "2026-12-07T03:24:14.000Z",
+      "text": "Starship SN43 is getting ready to leave. https://t.co/DjJgZJyCsk",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T03:31:35.200Z",
+      "flight": 16
+    },
+    {
+      "id": "2129777068129017994",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129777068129017994",
+      "published_utc": "2026-12-07T03:16:37.000Z",
+      "text": "Made a \"not-exactly-a-timelapse\" extended cut of some of the best views of Booster 24 exiting the Gigabay this afternoon. It is expected to roll to port tonight, but it's waiting for Ship 43 to come back first. :🎥 https://t.co/U5mmqMAp4x & @CeaserG33 | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T03:31:35.200Z",
+      "flight": 16
+    },
+    {
+      "id": "2129783614514888793",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129783614514888793",
+      "published_utc": "2026-12-07T03:42:37.000Z",
+      "text": "s43 is going to the build site https://t.co/IT9KmFisNb",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T03:45:54.809Z",
+      "flight": 16
+    },
+    {
+      "id": "2129787876011311410",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+      "published_utc": "2026-12-07T03:59:33.000Z",
+      "text": "Ship 43 is rolling back to the Production Site after its Static Fire campaign at Masseys. Follow Our Journey: https://t.co/UqJI1NPL4M 📸NSF | Starbase Live | https://t.co/PX4wBcoGos #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T04:01:27.627Z",
+      "flight": 16
+    },
+    {
+      "id": "2129793164043313442",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129793164043313442",
+      "published_utc": "2026-12-07T04:20:34.000Z",
+      "text": "Ship 43 has entered Highway 4 and is on its way back to the production site Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T04:30:43.062Z",
+      "flight": 16
+    },
+    {
+      "id": "2129791889419460821",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129791889419460821",
+      "published_utc": "2026-12-07T04:15:30.000Z",
+      "text": "this shot of S43 reminds me of the original 1954 godzilla movie https://t.co/DEurrJS0kY",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T04:30:43.062Z",
+      "flight": 16
+    },
+    {
+      "id": "2129825784827388136",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129825784827388136",
+      "published_utc": "2026-12-07T06:30:12.000Z",
+      "text": "Booster 24 has entered highway 4 and is now making its way towards the port of brownsville!! https://t.co/T41O1GYbEt",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129825289563947369",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129825289563947369",
+      "published_utc": "2026-12-07T06:28:13.000Z",
+      "text": "Booster 24 is now on its way to the Port of Brownsville for its journey to Florida! Watch live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129824987158868380",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+      "published_utc": "2026-12-07T06:27:01.000Z",
+      "text": "Ship 43 has returned to the production site after completing its pre-flight static fire testing campaign.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129824708225110119",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129824708225110119",
+      "published_utc": "2026-12-07T06:25:55.000Z",
+      "text": "And Booster 24 begins its journey! https://t.co/geRnFJtgH2",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129823209209897348",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2129823209209897348",
+      "published_utc": "2026-12-07T06:19:57.000Z",
+      "text": "Starship Flight 16: Ship 43 returns from Massey's. Starship Flight 17: Booster 24 prepares to roll to the Port of Brownsville for a barge trip on You'll Thank Me Later to KSC. https://t.co/HSumkyMfYU",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:31:18.448Z",
+      "flight": 16
+    },
+    {
+      "id": "2129826376404599269",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
+      "published_utc": "2026-12-07T06:32:33.000Z",
+      "text": "Booster 24 has entered Highway 4 and is on its way to the port! Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:45:51.690Z",
+      "flight": 16
+    },
+    {
+      "id": "2129826224109437184",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2129826224109437184",
+      "published_utc": "2026-12-07T06:31:56.000Z",
+      "text": "Ship 43 has returned to the production site. Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T06:45:51.690Z",
+      "flight": 16
+    },
+    {
+      "id": "2129835001332281512",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129835001332281512",
+      "published_utc": "2026-12-07T07:06:49.000Z",
+      "text": "I'm doing a flyover in a few hours over booster 24 at around 1500ft.... I'll be livestreaming it.",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:16:27.714Z",
+      "flight": 16
+    },
+    {
+      "id": "2129843910231130322",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2129843910231130322",
+      "published_utc": "2026-12-07T07:42:13.000Z",
+      "text": "Ship 43 has rolled back to Production after a pair of static fires last week. Up next for it are likely final checkouts while its partner for Flight 16, Booster 23, static fires hopefully in the next week. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:45:52.552Z",
+      "flight": 16
+    },
+    {
+      "id": "2129842073536967001",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129842073536967001",
+      "published_utc": "2026-12-07T07:34:55.000Z",
+      "text": "Ship 43 has left the masseys test site and has returned to MB2!! The ship will undergo final pre-launch work, including swapping all the engines out, retesting it at masseys, crumpling the common dome, cutting the ship in half, and scrapping the sections at masseys!! https://t.co/BuAY8x5Amr",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T07:45:52.552Z",
+      "flight": 16
+    },
+    {
+      "id": "2129970597236994469",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129970597236994469",
+      "published_utc": "2026-12-07T16:05:37.000Z",
+      "text": "Just flew over booster 24",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T16:15:36.755Z",
+      "flight": 16
+    },
+    {
+      "id": "2129975539528245509",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2129975539528245509",
+      "published_utc": "2026-12-07T16:25:16.000Z",
+      "text": "Booster 24 has arrived at the port of brownsville and is being prepared to be loaded onto the \"You'll Thank Me Later\" barge to be shipped to the kennedy space center!! https://t.co/9s2kD8gVrw",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T16:30:39.159Z",
+      "flight": 16
+    },
+    {
+      "id": "2129996427694604715",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2129996427694604715",
+      "published_utc": "2026-12-07T17:48:16.000Z",
+      "text": "Booster 24 is inside You’ll Thank Me Later",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T18:00:47.379Z",
+      "flight": 16
+    },
+    {
+      "id": "2130032653462311201",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2130032653462311201",
+      "published_utc": "2026-12-07T20:12:13.000Z",
+      "text": "Over at @SpaceX's McGregor testing facility just now, Falcon Heavy Center Core B1111 performed a 77-second static fire. 🎥: https://t.co/QBU0jcnQYT | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T20:20:41.814Z",
+      "flight": 16
+    },
+    {
+      "id": "2130051577142538496",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2130051577142538496",
+      "published_utc": "2026-12-07T21:27:25.000Z",
+      "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk",
+      "tier": "2",
+      "retrieved_at": "2026-12-07T21:36:13.914Z",
+      "flight": 16
+    },
+    {
+      "id": "2130093559114305984",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2130093559114305984",
+      "published_utc": "2026-12-08T00:14:14.000Z",
+      "text": "Booster 24 has officially been loaded onto the Starship transport barge!! https://t.co/44gUgpOdwZ",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T00:20:40.693Z",
+      "flight": 16
+    },
+    {
+      "id": "2130100684318290370",
+      "kind": "x_post",
+      "handle_or_outlet": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
+      "published_utc": "2026-12-08T00:42:33.000Z",
+      "text": "Starship launches from Cape Canaveral for the first time next month",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-08T00:51:49.540Z",
+      "flight": 16
+    },
+    {
+      "id": "2130129548343656536",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+      "published_utc": "2026-12-08T02:37:14.000Z",
+      "text": "You'll Thank Me Later is departing Brownsville and is now en route to the Cape Canaveral turn basin. Follow Our Journey: https://t.co/b1ZNQAwhGM 📸NSF | Starbase Live | https://t.co/PX4wBcoGos #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T02:50:53.934Z",
+      "flight": 16
+    },
+    {
+      "id": "2130135865729130684",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2130135865729130684",
+      "published_utc": "2026-12-08T03:02:21.000Z",
+      "text": "Good lord...this was significantly more violent than what I speculated a few days ago. After discussing this in @RGVaerialphotos S&T tonight, we have a new theory on what happened here. It appears the gas generator on the right may have burned through, or significantly weakened the gas discharge manifold. I think that would be a result of a total loss of LN2 supply to that unit (speculation). The weakened manifold ruptured directly beneath the outlet of the unit and then sheared off completely. The flange that the gas generator is mounted to was also ripped off and likely remained attached to the GG while the manifold was blown away. Given the damage to the gas gen supply skid, I imagine the entire assembly has to be replaced. Luckily they probably have a bunch of these sitting around in Florida so I would be surprised if it wasn't already en route to Starbase. Back up gas gen are already on site and a replacement manifold currently being fabricated on site as well.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T03:05:58.848Z",
+      "flight": 16
+    },
+    {
+      "id": "2130137197827498393",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2130137197827498393",
+      "published_utc": "2026-12-08T03:07:38.000Z",
+      "text": "Yeah so idk if we’re getting a B23 SF this week…",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T03:20:42.461Z",
+      "flight": 16
+    },
+    {
+      "id": "2130149122028220917",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2130149122028220917",
+      "published_utc": "2026-12-08T03:55:01.000Z",
+      "text": "And they're off! The @SpaceX barge You'll Thank Me Later has left the Port of Brownsville, with Booster 24 inside, and is on its way to the Cape. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:05:57.871Z",
+      "flight": 16
+    },
+    {
+      "id": "2130152994138440131",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2130152994138440131",
+      "published_utc": "2026-12-08T04:10:24.000Z",
+      "text": "Booster 24 and YTML has departed the port of brownsville and is now making its way to florida!! https://t.co/YzT5vJCL9u",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:20:35.783Z",
+      "flight": 16
+    },
+    {
+      "id": "2130155799683154042",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130155799683154042",
+      "published_utc": "2026-12-08T04:21:33.000Z",
+      "text": "Timelapse of Booster 24 going to the Port last night. https://t.co/hogxs3kbwj",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:35:48.069Z",
+      "flight": 16
+    },
+    {
+      "id": "2130173698028253470",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130173698028253470",
+      "published_utc": "2026-12-08T05:32:40.000Z",
+      "text": "The Production Site today",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T05:35:35.815Z",
+      "flight": 16
+    },
+    {
+      "id": "2130210789017444405",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130210789017444405",
+      "published_utc": "2026-12-08T08:00:04.000Z",
+      "text": "The Massey's test site, crushing cans since 2022.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T08:05:46.251Z",
+      "flight": 16
+    },
+    {
+      "id": "2130210775847637487",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130210775847637487",
+      "published_utc": "2026-12-08T08:00:01.000Z",
+      "text": "Pad 1 yesterday. Wen launch?",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T08:05:46.251Z",
+      "flight": 16
+    },
+    {
+      "id": "2130240992095744105",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+      "published_utc": "2026-12-08T10:00:05.000Z",
+      "text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T10:05:41.924Z",
+      "flight": 16
+    }
+  ],
+  "updated_at": "2026-12-08T10:05:41.924Z"
+}

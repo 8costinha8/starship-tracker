@@ -4127,6 +4127,7 @@ function FeedPost({ p, onPhotoTap, idx, st }) {
         <span className="post-date">{cardDate(h)}</span>
       </div>
       <p className="post-text">{h.review_source ? (h.card_text || h.x_text || h.text) : scrub(h.card_text || h.x_text || h.text)}</p>
+      {h.likely ? <p className="post-likely"><span className="badge badge-pending post-likely-pill">Likely</span><span>{h.likely}</span></p> : null}
       {noPhoto ? null : mo ? <PickMedia mo={mo} /> : h.media_context ? <ContextMedia mc={h.media_context} /> : !h.milestone && h.x_post && <XMedia x={h.x_post} />}
       {/* 24 Nov footer: one row, "Earlier updates ⌄" toggle left, one link to the headline post right */}
       <div className="card-foot">
@@ -4615,7 +4616,8 @@ function rtfCards(road) {
     const pic = face.pic;
     const srcBeat = own.beatId || (own.id && !String(own.id).startsWith("rtf-") ? own.id : null);
     { const RRt = globalThis.RoadRules || null; if (RRt && RRt.tidyRows) { const t = RRt.tidyRows(rows, { done: !!doneOne }); rows.splice(0, rows.length, ...t); } } // 8 Dec (R4/R6): prep rows fold away once the step is done; at most 3 rows
-    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
+    const likelyPred = ((road && road.predictions) || []).find((q) => q && q.card === `rtf-${cid}-${v}` && q.text && /\b(?:likely|expected)\b/i.test(q.text)); // 8 Dec (prediction layer, cards only): one "Likely" line under the lead, never a milestone
+    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(likelyPred && !doneOne ? { likely: likelyPred.text } : {}), ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
     // picture, credit and View on X: when the card photo comes from an X post, the main button
     // opens that same X post ("View on X"). A headline article is not used just because the
     // top text was taken from that article.
@@ -6047,6 +6049,8 @@ button.feed-pill:focus-visible { outline: 2px solid #A9BDF0; outline-offset: 4px
 .post-top { gap: 6px; } .post-top .chip-2 { margin-left: -1px; }
 .post-top .mini-unc { margin-left: auto; vertical-align: 0; }
 .post-text { margin: 9px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--text); }
+.post-likely { margin: 6px 0 0; display: flex; align-items: center; gap: 8px; font-size: 13.5px; line-height: 1.4; color: var(--muted); }
+.post-likely-pill { flex: none; font-size: 11px; padding: 2px 8px; }
 .post-photo { margin-top: 10px; }
 .post-credit { margin-top: 10px; }
 /* Road page: main View on X sits 8px under the image; with Earlier updates it shares that row (toggle left, link right) */
