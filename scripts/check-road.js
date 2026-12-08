@@ -1897,6 +1897,9 @@ async function run(opts = {}) {
   // an estimated-date slip (NET moved to another day) is push-worthy: "Flight 15 now NET 12 Nov (was 8 Nov) · unofficial"
   if (pr.slip) { const raw = predict.slipPush(pr.slip, clock()); const sp = pushSync.addFeedItem(road, { title: raw.title, body: raw.body, at: raw.at, kind: "launch_date", flight: pr.slip.flight }); notifications.push(sp); log(`predicted date change ${pr.slip.from || "none"} → ${pr.slip.to} → push: ${sp.body}`); }
 
+  // 4y. Card health (scripts/card-health.js, 8 Dec R8): grade this run's current + next flight cards; no read, no push, no timer. health.json is only rewritten when the open list changes.
+  if (save && opts.cardHealth !== false && !opts.roadPath) { try { const ch = require("./card-health.js").record(road, ROOT, { now: clock() }); if (ch.changed) { frameFiles.push("data/health.json"); changed = true; log(`card health: ${ch.open} open`); } } catch (e) { log(`card health failed (carrying on): ${e.message}`); } }
+
   // 4z. Daily self-check (scripts/self-check.js): once a UK day after 06:00. Wording/metadata fixes only, never a push or milestone.
   if (opts.selfCheck !== false && (opts.selfCheckForce || (!opts.roadPath && !opts.deps && require("./self-check.js").due(state, clock())))) { // tests (roadPath/deps) opt in with selfCheckForce
     const SC = require("./self-check.js"), scRoot = opts.roadPath ? path.dirname(roadPath) : ROOT;

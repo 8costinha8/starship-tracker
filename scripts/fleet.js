@@ -384,6 +384,20 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
       }
     }
   }
+  { // 8 Dec (SPEC R13): a trusted post that names a tracked vehicle, describes a move / shipment in plain words and produced NOTHING is a vocabulary gap. It is counted
+    // (coverage stats unmapped_24h) and listed on card health with its URL, so a gap like barges shows up within one run rather than through Bernardo.
+    const MOVEISH = new RegExp(MOVE.source + "|\\bbarge\\b|\\bshipp\\w*|\\bport of\\b|\\binside\\b|\\bloaded\\b|\\btow\\w*|\\bdepart\\w*|\\ben route\\b", "i");
+    const made = new Set(); for (const v of Object.values(V)) for (const e of v.events || []) { made.add(String(e.post_id)); for (const x of e.sources || []) made.add(String(x.post_id)); }
+    for (const p of sorted) {
+      if (!(Number.isFinite(Date.parse(p.created_at)) && now - Date.parse(p.created_at) <= 24 * 3600000) || trustedTier(String((p.author && p.author.username) || "")) > 2 || isRecap(p.text)) continue;
+      const named = idsIn(p.text || "").filter((id) => V[id] && (cur.has(id) || V[id].flight != null));
+      if (!named.length || made.has(String(p.post_id)) || HEDGE.test(p.text || "") || !MOVEISH.test(p.text || "")) continue;
+      reg.unmapped = (reg.unmapped || []).filter((u) => u.post_id !== String(p.post_id));
+      reg.unmapped.push({ post_id: String(p.post_id), url: p.url, vehicle: named[0], at: p.created_at, text: String(p.text || "").slice(0, 160) });
+      (res.unmapped = res.unmapped || []).push(reg.unmapped[reg.unmapped.length - 1]);
+    }
+    if (reg.unmapped) reg.unmapped = reg.unmapped.filter((u) => now - Date.parse(u.at) <= 72 * 3600000);
+  }
   if (res.events.length || res.updated.length || res.added.length || res.assigned.length) reg.updated = new Date(now).toISOString();
   return res;
 }
@@ -557,6 +571,12 @@ function intoRoad(reg, road, { log = () => {} } = {}) {
    Anything else is "unmapped": kept out of the UI and listed in data/needs-review.json + data/health.json for a human to
    propose structure (the app never invents a category for it). */
 const LIFECYCLE_TYPES = new Set(["build", "scrapped", "retired", "caught", "expended"]);
+// SPEC R13: coverage that looks at results, not reads
+function coverageStats(reg, now = Date.now()) {
+  let written = 0; for (const v of Object.values((reg && reg.vehicles) || {})) for (const e of v.events || []) if (!e.backfill && now - Date.parse(e.at) <= 24 * 3600000) written++;
+  const un = ((reg && reg.unmapped) || []).filter((u) => now - Date.parse(u.at) <= 24 * 3600000);
+  return { events_written_24h: written, unmapped_24h: un.length, unmapped: un.map((u) => ({ post_id: u.post_id, url: u.url, vehicle: u.vehicle })) };
+}
 function unmappedEvents(reg) {
   const out = [];
   for (const v of Object.values((reg && reg.vehicles) || {})) for (const e of v.events || []) {
@@ -565,4 +585,4 @@ function unmappedEvents(reg) {
   }
   return out;
 }
-module.exports = { tagRegistry, stateEventsIn, stateText, loadTies, pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };
+module.exports = { coverageStats, tagRegistry, stateEventsIn, stateText, loadTies, pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };

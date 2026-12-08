@@ -26,4 +26,14 @@ ok(fleet.ROAD_BOX.barge_loaded === "pad" && fleet.ROAD_BOX.shipping === "pad", "
 // R13: with the vocabulary missing the barge post produces nothing (the old behaviour), which the coverage metric counts as unmapped
 const none = fleet.ingest(reg(), [posts[0]].map((p) => ({ ...p, text: "Booster 24 is inside Tank Millator" })), { road: { vehicles: ["B24"] } });
 ok(none.events.length === 0, "an unknown word for the barge produces no event (this is what R13 counts as unmapped)");
+// R13: that unmapped post is counted (unmapped_24h = 1) with its URL; a mapped post is not
+{
+  const rg = reg(), np = [{ ...posts[0], text: "Booster 24 is inside Tank Millator", created_at: "2026-12-08T10:00:00.000Z" }];
+  const rs = fleet.ingest(rg, np, { road: { vehicles: ["B24"], flight: 16 }, now: Date.parse("2026-12-08T13:00:00Z") });
+  const st = fleet.coverageStats(rg, Date.parse("2026-12-08T13:00:00Z"));
+  ok(st.unmapped_24h === 1 && st.unmapped[0].url === np[0].url && rs.unmapped.length === 1, `R13 unmapped_24h = ${st.unmapped_24h}`);
+  const rg2 = reg(); fleet.ingest(rg2, [{ ...posts[0], created_at: "2026-12-08T10:00:00.000Z" }], { road: { vehicles: ["B24"], flight: 16 }, now: Date.parse("2026-12-08T13:00:00Z") });
+  const st2 = fleet.coverageStats(rg2, Date.parse("2026-12-08T13:00:00Z"));
+  ok(st2.unmapped_24h === 0 && st2.events_written_24h === 1, `with the vocabulary the same post maps: unmapped ${st2.unmapped_24h}, events written ${st2.events_written_24h}`);
+}
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
