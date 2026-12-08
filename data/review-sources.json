@@ -3363,7 +3363,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T10:05:41.924Z",
       "flight": 16
+    },
+    {
+      "id": "2130286284899832011",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130286284899832011",
+      "published_utc": "2026-12-08T13:00:03.000Z",
+      "text": "Pad 1's flame diverter and launch mount at the Sanchez lot.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T13:05:42.165Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T10:05:41.924Z"
+  "updated_at": "2026-12-08T13:05:42.165Z"
 }
