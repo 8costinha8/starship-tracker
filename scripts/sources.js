@@ -29,6 +29,10 @@ const ACCOUNTS = [
   { handle: "TrackingTheSB", src: "Tracking The Starbase", tier: 2 },
   { handle: "Blobifie", src: "Blobifie", tier: 2 },
   { handle: "StarshipGazer", src: "Starship Gazer", tier: 2 },
+  // 8 Dec 2026 (Bernardo yes, B23 audit fix 7): Starbase spotters for building moves and road closures. No id on purpose: read by the one x-first search by handle (no paid lookup).
+  { handle: "StarbaseInfos", src: "Starbase Infos", tier: 2 },
+  { handle: "VickiCocks15", src: "Vicki Cocks", tier: 2 },
+  { handle: "Flight2Starship", src: "Flight2Starship", tier: 2 },
 ];
 // Web sites at the top tier (articles; FAA = statements + CADENA planning decks)
 const TIER1_SITES = ["spacex.com", "faa.gov", "nasaspaceflight.com", "spaceflightnow.com", "spacenews.com"];
