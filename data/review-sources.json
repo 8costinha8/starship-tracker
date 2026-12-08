@@ -3319,7 +3319,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T04:35:48.069Z",
       "flight": 16
+    },
+    {
+      "id": "2130173698028253470",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130173698028253470",
+      "published_utc": "2026-12-08T05:32:40.000Z",
+      "text": "The Production Site today",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T05:35:35.815Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T04:35:48.069Z"
+  "updated_at": "2026-12-08T05:35:35.815Z"
 }
