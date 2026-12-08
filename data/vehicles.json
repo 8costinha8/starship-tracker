@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T07:45:36.094Z",
+  "updated": "2026-12-08T13:20:33.540Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -422,7 +422,7 @@
       "id": "B23",
       "type": "booster",
       "name": "Booster 23",
-      "state": "build",
+      "state": "rollout",
       "flight": 16,
       "flight_history": [
         {
@@ -432,7 +432,72 @@
         }
       ],
       "first_seen": "2026-11-23T15:55:29.195Z",
-      "events": []
+      "events": [
+        {
+          "id": "fv-682fe5c4ba",
+          "key": "B23|rollout",
+          "vehicle": "B23",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-12-08T13:18:54.000Z",
+          "date": "8 Dec",
+          "text": "Booster 23 rolled out to Pad 2.",
+          "place": "Pad 2",
+          "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2130291028787957961",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+            "score": 3.3
+          },
+          "x_post": {
+            "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+            "author": {
+              "username": "NASASpaceflight"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+                "w": 1170,
+                "h": 666
+              }
+            ]
+          },
+          "image_src": "https://x.com/NASASpaceflight/status/2130291028787957961",
+          "sources": [
+            {
+              "post_id": "2130291028787957961",
+              "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-08T13:18:54.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+              "score": 3.3,
+              "post_url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+              "author": "NASASpaceflight",
+              "at": "2026-12-08T13:18:54.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+                  "w": 1170,
+                  "h": 666
+                }
+              ]
+            }
+          ],
+          "display": "card"
+        }
+      ],
+      "state_at": "2026-12-08T13:18:54.000Z"
     },
     "S43": {
       "id": "S43",
@@ -3066,6 +3131,11 @@
     "S43|static_fire": {
       "at": "2026-12-05T00:15:29.062Z",
       "event": "fv-a58afc7d9c",
+      "why": "tracked-flight vehicle: the Road pipeline pushes it"
+    },
+    "B23|rollout": {
+      "at": "2026-12-08T13:20:33.540Z",
+      "event": "fv-682fe5c4ba",
       "why": "tracked-flight vehicle: the Road pipeline pushes it"
     }
   },
