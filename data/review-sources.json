@@ -3253,7 +3253,18 @@
       "tier": "trusted",
       "retrieved_at": "2026-12-08T00:51:49.540Z",
       "flight": 16
+    },
+    {
+      "id": "2130129548343656536",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+      "published_utc": "2026-12-08T02:37:14.000Z",
+      "text": "You'll Thank Me Later is departing Brownsville and is now en route to the Cape Canaveral turn basin. Follow Our Journey: https://t.co/b1ZNQAwhGM 📸NSF | Starbase Live | https://t.co/PX4wBcoGos #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T02:50:53.934Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T00:51:49.540Z"
+  "updated_at": "2026-12-08T02:50:53.934Z"
 }

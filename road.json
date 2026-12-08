@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "8 Dec",
-  "updatedAt": "2026-12-08T00:51:49.693Z",
+  "updatedAt": "2026-12-08T02:50:54.017Z",
   "categories": [
     {
       "id": "cryo",
@@ -2827,6 +2827,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxe39gnk-1a1300",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "You'll Thank Me Later departed Brownsville en route to Cape Canaveral.",
+      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+      "at": "2026-12-08T02:37:14.000Z",
+      "date": "8 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxdz5z8o-fddec9",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3064,7 +3074,9 @@
       "flight": 16,
       "box": "cryo",
       "src": "@RGVaerialphotos",
-      "card_hide": true
+      "card_hide": true,
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mwuqnzaw-f71937",
@@ -3267,18 +3279,6 @@
       "flight": 15,
       "later_flight": true,
       "src": "@SpaceflightNow"
-    },
-    {
-      "id": "news-mwieees8-17ee6f",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starship heat shield and engines were reviewed and looked great.",
-      "url": "https://x.com/elonmusk/status/2122092374016806969",
-      "at": "2026-11-15T22:20:23.000Z",
-      "date": "15 Nov",
-      "flight": 15,
-      "src": "@elonmusk",
-      "later_flight": true
     }
   ],
   "hardware_flights": {
@@ -3429,6 +3429,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwieees8-17ee6f",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship heat shield and engines were reviewed and looked great.",
+      "url": "https://x.com/elonmusk/status/2122092374016806969",
+      "at": "2026-11-15T22:20:23.000Z",
+      "date": "15 Nov",
+      "flight": 15,
+      "src": "@elonmusk",
+      "later_flight": true
+    },
     {
       "id": "news-mwi85myo-200024",
       "kind": "news",
