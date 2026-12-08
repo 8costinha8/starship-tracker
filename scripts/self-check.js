@@ -61,7 +61,7 @@ async function audit(road, { now = Date.now(), log = console.log, judge = null, 
     for (const k of ["latest", "log_latest"]) {
       const m = String(dc[k] || "").match(netRe);
       if (m && m[1] !== label) {
-        if ((Date.parse(P.updatedAt) || 0) > newest) { const before = dc[k]; dc[k] = k === "latest" ? `Flight ${F} targets NET ${label} (unofficial)` : `Flight ${F} NET ${label} (unofficial).`; fix("launch-date", `date card ${k} said NET ${m[1]}, hero says NET ${label} (${P.basis}, newer)`, before, dc[k]); }
+        if ((Date.parse(P.updatedAt) || 0) > newest) { const before = dc[k]; dc[k] = k === "latest" ? `Flight ${F} estimated NET ${label}` : `Flight ${F} estimated NET ${label}.`; fix("launch-date", `date card ${k} said NET ${m[1]}, hero says NET ${label} (${P.basis}, newer)`, before, dc[k]); }
         else flag("launch-date", `date card ${k} NET ${m[1]} vs hero NET ${label}: card is newer`, `card NET ${m[1]}`);
       }
     }
