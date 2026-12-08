@@ -3962,6 +3962,25 @@
       "gate": "second trusted source agrees",
       "key": "B24|other|7 Dec",
       "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 was loaded onto the Starship transport barge.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxdy5ka8-0e53bb",
+      "url": "https://x.com/Blobifie/status/2130093559114305984",
+      "at": "2026-12-08T00:14:14.000Z",
+      "sent_at": "2026-12-08T00:35:51.134Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "B24|transport|8 Dec",
+      "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
