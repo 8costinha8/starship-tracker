@@ -11,6 +11,7 @@
   "tests/test-card-tidy.js",
   "tests/test-raptor-implied.js",
   "tests/test-launch-date-card.js",
+  "tests/test-slip-wording.js",
   "tests/test-timing-statement.js",
   "tests/test-likely-claims.js",
   "tests/test-road-closure.js",

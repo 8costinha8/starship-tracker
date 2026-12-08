@@ -141,8 +141,10 @@ function run(road, { prev = null, log = console.log, review = null, now = Date.n
     if (b && b.net && slipPush && addFeedItem) {
       const same = a && Number(a.flight) === Number(b.flight);
       const raw = slipPush({ flight: Number(b.flight), from: same ? a.net : null, to: b.net }, now);
-      const m = raw.body.match(/NET (\d{1,2} \w+) \(was (\d{1,2} \w+)\)/), moved = !same || (m && m[1] !== m[2]);
-      if (moved && !(road.feed_items || []).some((f) => f.kind === "launch_date" && f.body === raw.body)) {
+      const moved = !same || a.net !== b.net;
+      // 8 Dec: "· unofficial" and the bracketed "(was ...)" were dropped from the wording; an older stored item with the old wording still counts as the same slip (no second push)
+      const normSlip = (t) => String(t || "").replace(/\s*·\s*unofficial\s*$/i, "").replace(/\s*\(was [^)]*\)/, "").replace(/,\s*moved from \d{1,2} \w+/, "").trim();
+      if (moved && !(road.feed_items || []).some((f) => f.kind === "launch_date" && normSlip(f.body) === normSlip(raw.body))) {
         pushes.push(addFeedItem(road, { title: raw.title, body: raw.body, at: raw.at, kind: "launch_date", flight: Number(b.flight) }));
         fix("date-slip", `"${raw.body}" was missing → added to the Updates feed and pushed`);
       }

@@ -94,8 +94,10 @@ const run = async (road, posts, verdicts, user = "Blobifie") => {
     const P = require("./predicted.js"), PS = require("./push-sync.js");
     r = base(); prev = JSON.parse(JSON.stringify(r)); prev.predicted = { ...(r.predicted || {}), flight: 15, net: "2026-11-08" }; r.predicted = { ...prev.predicted, net: "2026-11-12" }; r.feed_items = (r.feed_items || []).filter((f) => f.kind !== "launch_date"); // as on 29 Oct, before the slip was sent by hand
     const gs = run(r, { prev, slipPush: P.slipPush, addFeedItem: PS.addFeedItem, now: Date.parse("2026-10-29T12:00:00Z") });
-    check(gs.pushes.length === 1 && /NET 12 Nov \(was 8 Nov\) · unofficial/.test(gs.pushes[0].body || ""), "missed estimate slip → feed item + push 'NET 12 Nov (was 8 Nov) · unofficial'");
+    check(gs.pushes.length === 1 && /NET 12 Nov, moved from 8 Nov$/.test(gs.pushes[0].body || ""), "missed estimate slip → feed item + push 'NET 12 Nov, moved from 8 Nov'");
     const gs2 = run(r, { prev, slipPush: P.slipPush, addFeedItem: PS.addFeedItem }); check(gs2.pushes.length === 0, "slip already in the feed → no second push");
+    { const r3 = JSON.parse(JSON.stringify(r)); for (const f of r3.feed_items) if (f.kind === "launch_date") f.body = "Flight 15 now NET 12 Nov (was 8 Nov) · unofficial"; // stored with the old wording
+      const gs3 = run(r3, { prev, slipPush: P.slipPush, addFeedItem: PS.addFeedItem }); check(gs3.pushes.length === 0, "8 Dec: the same slip stored with the old '· unofficial' wording is not pushed again"); }
     check("NET 12 Nov".match(G.NET_DAY)[1] === "12", "date pattern reads two-digit days");
     // later-flight (31 Oct 02:09 GMT): efraser77 'Booster 24 methane tank lifted inside Megabay 1' filed as Flight 15 Static fires
     const B24 = { id: "news-mvvriszs-0c1ff5", kind: "news", title: "🚀 Starship", body: "Booster 24 methane tank lifted inside Megabay 1 this evening", url: "https://x.com/efraser77/status/2116351708150497473", at: "2026-10-31T02:09:01.000Z", date: "31 Oct", flight: 15, box: "static" };

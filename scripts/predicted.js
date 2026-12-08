@@ -146,11 +146,11 @@ function slipOf(prev, cur) {
   return { flight: Number(cur.flight), from: prev.net, to: cur.net };
 }
 const shortDay = (iso) => { const d = new Date(iso + "T12:00:00Z"); return `${d.getUTCDate()} ${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][d.getUTCMonth()]}`; };
-// The push for every estimated-date change, always labelled as an estimate ("· unofficial"):
-//   slip:  "Flight 15 now NET 12 Nov (was 8 Nov) · unofficial"
-//   first: "Flight 16 estimated NET 3 Dec · unofficial"
+// The push for every estimated-date change (8 Dec, Bernardo: "no need for the wording unofficial"; no brackets):
+//   slip:  "Flight 15 now NET 12 Nov, moved from 8 Nov"
+//   first: "Flight 16 estimated NET 3 Dec"
 function slipPush(slip, now = Date.now()) {
-  const body = slip.from ? `Flight ${slip.flight} now NET ${shortDay(slip.to)} (was ${shortDay(slip.from)}) · unofficial` : `Flight ${slip.flight} estimated NET ${shortDay(slip.to)} · unofficial`;
+  const body = slip.from ? `Flight ${slip.flight} now NET ${shortDay(slip.to)}, moved from ${shortDay(slip.from)}` : `Flight ${slip.flight} estimated NET ${shortDay(slip.to)}`;
   return { title: `📅 Flight ${slip.flight}`, body, kind: "launch_date", where: "predicted-date", link: "https://8costinha8.github.io/starship-tracker/", url: "", at: new Date(now).toISOString() };
 }
 
