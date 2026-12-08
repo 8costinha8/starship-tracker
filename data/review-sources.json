@@ -3286,7 +3286,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T03:20:42.461Z",
       "flight": 16
+    },
+    {
+      "id": "2130149122028220917",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2130149122028220917",
+      "published_utc": "2026-12-08T03:55:01.000Z",
+      "text": "And they're off! The @SpaceX barge You'll Thank Me Later has left the Port of Brownsville, with Booster 24 inside, and is on its way to the Cape. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:05:57.871Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T03:20:42.461Z"
+  "updated_at": "2026-12-08T04:05:57.871Z"
 }
