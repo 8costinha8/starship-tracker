@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T13:23:49.902Z",
+  "updated": "2026-12-08T13:35:27.365Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -425,7 +425,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-48bdef168f",
@@ -451,7 +451,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-a5c8cd9587",
@@ -477,7 +477,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-0dfb04c281",
@@ -503,7 +503,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-98cc3dc6a3",
@@ -529,7 +529,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         }
       ]
     },
@@ -572,7 +572,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-8d36026f13",
@@ -598,7 +598,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-3f634620d6",
@@ -624,7 +624,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-c4f250ff46",
@@ -650,7 +650,7 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "history_only"
+          "display": "card"
         }
       ]
     },
@@ -693,7 +693,7 @@
             }
           ],
           "backfill": true,
-          "display": "history_only"
+          "display": "notify_only"
         },
         {
           "id": "fv-228d6c1416",
@@ -719,7 +719,7 @@
             }
           ],
           "backfill": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-682fe5c4ba",
@@ -826,7 +826,7 @@
             }
           ],
           "backfill": true,
-          "display": "history_only"
+          "display": "notify_only"
         },
         {
           "id": "fv-2b2efdd41f",
@@ -852,7 +852,7 @@
             }
           ],
           "backfill": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-7bf5e5ddf8",
@@ -878,7 +878,7 @@
             }
           ],
           "backfill": true,
-          "display": "history_only"
+          "display": "card"
         },
         {
           "id": "fv-7b76ac26f3",
@@ -1430,7 +1430,7 @@
             }
           ],
           "backfill": true,
-          "display": "card"
+          "display": "notify_only"
         },
         {
           "id": "fv-eaaad20a32",
@@ -2799,7 +2799,7 @@
             "title": "🚚 Booster 24 · rolled out",
             "at": "2026-12-04T04:33:28.000Z"
           },
-          "display": "history_only",
+          "display": "notify_only",
           "text_original": "Booster 24 rolled out to the launch site.",
           "original_type": "rollout",
           "original_key": "B24|rollout",
@@ -3183,6 +3183,12 @@
               "url": "https://x.com/CSI_Starbase/status/2129723064854441986",
               "src": "@CSI_Starbase",
               "at": "2026-12-06T23:42:01.000Z"
+            },
+            {
+              "post_id": "2129703403655737779",
+              "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-06T22:23:54.000Z"
             }
           ],
           "display": "notify_only",
@@ -3438,6 +3444,58 @@
             }
           ],
           "backfill": true,
+          "display": "card"
+        },
+        {
+          "id": "fv-da229e85b8",
+          "key": "B24|transport_start|-|7 Dec",
+          "vehicle": "B24",
+          "type": "transport_start",
+          "milestone": false,
+          "at": "2026-12-07T06:32:33.000Z",
+          "date": "7 Dec",
+          "text": "Booster 24 left Starbase for the Port of Brownsville.",
+          "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
+          "src": "@TrackingTheSB",
+          "tier": 2,
+          "post_id": "2129826376404599269",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2129826376404599269",
+              "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-07T06:32:33.000Z"
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-18c51c020b",
+          "key": "B24|barge_loaded|-|8 Dec",
+          "vehicle": "B24",
+          "type": "barge_loaded",
+          "milestone": false,
+          "at": "2026-12-08T00:14:14.000Z",
+          "date": "8 Dec",
+          "text": "Booster 24 was loaded onto a barge at the Port of Brownsville.",
+          "url": "https://x.com/Blobifie/status/2130093559114305984",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2130093559114305984",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2130093559114305984",
+              "url": "https://x.com/Blobifie/status/2130093559114305984",
+              "src": "@Blobifie",
+              "at": "2026-12-08T00:14:14.000Z"
+            }
+          ],
           "display": "card"
         }
       ],
