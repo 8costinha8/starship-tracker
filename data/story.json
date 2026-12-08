@@ -594,6 +594,24 @@
      "beats": [
       "aftermath"
      ]
+    },
+    "2130291028787957961": {
+     "id": "2130291028787957961",
+     "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+     "author": "NASASpaceflight",
+     "at": "2026-12-08T13:18:54.000Z",
+     "text": "Starship Flight 16: Booster 23 is preparing to roll to Pad 2 for its pre-launch Static Fire test. Road closure opens at midday Central. https://t.co/HSumkyMNOs",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg",
+       "w": 1170,
+       "h": 666
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
