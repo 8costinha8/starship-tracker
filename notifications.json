@@ -3992,6 +3992,19 @@
       "where": "feed",
       "verdict": "silent: stale — stale: recap (summary of earlier news)",
       "stale": true
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "You'll Thank Me Later departed Brownsville en route to Cape Canaveral.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxe39gnk-1a1300",
+      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+      "at": "2026-12-08T02:37:14.000Z",
+      "sent_at": "2026-12-08T02:50:56.744Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 2.3h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|8 Dec",
+      "guard": "G6 (warn): minor update at 02:xx UK (held for the app)"
     }
   ]
 }
