@@ -36,7 +36,8 @@ ok(lead(A, "rtf-static-B23") === "Booster 23 rolled out to Pad 2 for its static 
 ok(A["rtf-static-B23"].header === "8 Dec · 13:18", `header timed to the event: ${A["rtf-static-B23"].header}`);
 ok(A["rtf-static-B23"].p.h.url === nsf.url, "source is the NSF post");
 ok(rows(A, "rtf-static-B23").length === 1 && /preparing for static fire testing ahead of Flight 16/.test(rows(A, "rtf-static-B23")[0]), `the old preparing lead is one row (${JSON.stringify(rows(A, "rtf-static-B23"))})`);
-ok(A["rtf-static-B23"].p.h.likely === "Static fire likely in the coming days.", "the prediction line stays: the rollout does not confirm the static fire itself");
+const predB23 = ((road.predictions || []).find((x) => x.vehicle === "B23") || {}).text;
+ok(!!predB23 && A["rtf-static-B23"].p.h.likely === predB23, `the prediction line stays as stored in road.predictions (read, not hard-coded): ${A["rtf-static-B23"].p.h.likely}`);
 ok(JSON.stringify(A["rtf-static-B23"].p.h.rtf_pic && A["rtf-static-B23"].p.h.rtf_pic.id) === JSON.stringify(B["rtf-static-B23"].p.h.rtf_pic && B["rtf-static-B23"].p.h.rtf_pic.id), "photo unchanged");
 ok(!/[()\[\]]/.test(lead(A, "rtf-static-B23")), "no brackets");
 for (const id of Object.keys(B)) if (id !== "rtf-static-B23") ok(lead(A, id) === lead(B, id), `other card unchanged: ${id}`);

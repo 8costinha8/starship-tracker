@@ -54,7 +54,8 @@ appFns(["rtfRows", "fleetRoad"], (A) => { const rd = A.fleetRoad(road, reg, road
 const h = cards["rtf-static-B23"] || {};
 ok((h.card_text || h.text) === "Booster 23 preparing for static fire testing ahead of Flight 16.", `B23 Static lead: "${h.card_text || h.text}"`);
 ok(h.date === "26 Nov", `B23 Static lead date is 26 Nov (${h.date})`);
-ok(h.likely === "Static fire likely in the coming days.", `likely line: ${h.likely}`);
+const predB23 = ((road.predictions || []).find((x) => x.vehicle === "B23") || {}).text;
+ok(!!predB23 && h.likely === predB23, `the prediction line stays as stored in road.predictions (read, not hard-coded): ${h.likely}`);
 const pad = cards["rtf-pad-B23"] || {};
 ok(!/rolled out/.test(pad.card_text || pad.text || ""), `B23 Pad activity lead is not 'rolled out': "${pad.card_text || pad.text}"`);
 for (const [id, c] of Object.entries(cards)) ok(!/rolled out to Pad 2 for its static fire/.test(c.card_text || c.text || ""), `no card leads with the D9 rolled-out line (${id})`);
