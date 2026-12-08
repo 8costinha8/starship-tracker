@@ -27,7 +27,7 @@ const np = CR.notificationFor({ flight: 16 }, mk("Booster 23 rolled out to Pad 2
 ok(np.body === "Booster 23 rolled out to Pad 2.", `push body for a real pad rollout unchanged (${np.body})`);
 // the 4 Dec B24 row
 const f = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "vehicles.json"), "utf8")), v = f.vehicles.B24, e = v.events.find((x) => x.id === "fv-8d00801834");
-ok(e && e.type === "move" && e.milestone === false && e.display === "history_only" && e.place === "the Gigabay" && e.text === "Booster 24 moved into the Gigabay.", "4 Dec B24 row is now a move into the Gigabay, history_only");
+ok(e && e.type === "move" && e.milestone === false && e.display === "history_only" && e.display_locked === true && e.place === "the Gigabay" && e.text === "Booster 24 moved into the Gigabay.", "4 Dec B24 row is now a move into the Gigabay, history_only");
 ok(e && e.text_original === "Booster 24 rolled out to the launch site." && e.original_type === "rollout", "original text and type are kept (nothing deleted)");
-ok(v.events.length >= 16 && v.events.filter((e) => e.id !== "x" && !["barge_loaded", "shipping", "raptors_pending"].includes(e.type)).length === 16 && v.state === "cryo", `B24 keeps all 16 earlier events; state no longer 'rollout' (${v.state}, ${v.events.length})`);
+ok(v.events.length >= 16 && v.events.filter((e) => e.id !== "x" && !["barge_loaded", "shipping", "raptors_pending", "transport_start", "ringwall"].includes(e.type)).length === 16 && v.state === "cryo", `B24 keeps all 16 earlier events; state no longer 'rollout' (${v.state}, ${v.events.length})`);
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

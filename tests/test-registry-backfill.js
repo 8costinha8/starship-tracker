@@ -22,4 +22,5 @@ ok(!add.some((e) => /no visible|ahead of|potential|preparing/i.test(e.text)), "p
 ok(add.filter((e) => e.at_approx).every((e) => /T12:00:00\.000Z$/.test(e.at)), "archive rows without a time are marked at_approx");
 const again = backfill(reg, road, { now: Date.parse("2026-12-08T13:05:00Z") });
 ok(again.length === 0, "idempotent: a second run adds nothing");
+ok(add.every((e) => e.display_locked === true), "every backfilled event is display_locked");
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

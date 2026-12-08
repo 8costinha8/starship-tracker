@@ -39,7 +39,7 @@ function backfill(reg, road, { now = Date.now() } = {}) {
     if (ev.some((e) => e.key === key || (e.type === type && milestone))) continue;
     const text = String(h.text || "").replace(/\s*\(\d+ [A-Z][a-z]{2}\)\.?$/, "");
     const e = { id: evId(key), key, vehicle: v, type, milestone, at: t.at, date: h.date, text, ...(h.url ? { url: h.url } : {}), src: h.src || h.source || (archive ? "road archive (Flight 15)" : "road history"), tier: h.tier || 2,
-      ...(h.id ? { post_id: String(h.id).replace(/^\D+/, "") || undefined } : {}), flight: archive ? 15 : (road.flight || null), image: null, x_post: null, sources: h.url ? [{ url: h.url, src: h.src || "", at: t.at }] : [], backfill: true, ...(t.approx ? { at_approx: true } : {}), display: "history_only" };
+      ...(h.id ? { post_id: String(h.id).replace(/^\D+/, "") || undefined } : {}), flight: archive ? 15 : (road.flight || null), image: null, x_post: null, sources: h.url ? [{ url: h.url, src: h.src || "", at: t.at }] : [], backfill: true, ...(t.approx ? { at_approx: true } : {}), display: "history_only", display_locked: true };
     ev.push(e); added.push(e);
     if (milestone) reg.pushed[`${v}|${type}`] = reg.pushed[`${v}|${type}`] || { at: new Date(now).toISOString(), event: e.id, why: "backfill (seeded, never pushed)" };
   }

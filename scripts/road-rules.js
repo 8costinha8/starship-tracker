@@ -566,6 +566,7 @@
     let n = 0; const seen = new Map();
     const arr = (list || []).filter((u) => u && typeof u === "object").slice().sort((a, b) => (Date.parse(a.at || "") || 0) - (Date.parse(b.at || "") || 0));
     for (const u of arr) {
+      if (u.display_locked === true && ["card", "notify_only", "history_only"].includes(u.display)) continue; // 8 Dec: a display set on purpose (backfilled history, a corrected row) is not re-derived from the text each run
       let d = classify({ ...u, display: undefined });
       if (d === "card") { const k = `${stripLeadId(u)}|${normText(stripBrackets(textOf(u)))}`; if (normText(textOf(u)) && seen.has(k)) d = "history_only"; else seen.set(k, true); }
       if (u.display !== d) { u.display = d; n++; }

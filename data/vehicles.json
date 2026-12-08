@@ -425,7 +425,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-48bdef168f",
@@ -451,7 +452,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-a5c8cd9587",
@@ -477,7 +479,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-0dfb04c281",
@@ -503,7 +506,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-98cc3dc6a3",
@@ -529,7 +533,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         }
       ]
     },
@@ -572,7 +577,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-8d36026f13",
@@ -598,7 +604,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-3f634620d6",
@@ -624,7 +631,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-c4f250ff46",
@@ -650,7 +658,8 @@
           ],
           "backfill": true,
           "at_approx": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         }
       ]
     },
@@ -693,7 +702,8 @@
             }
           ],
           "backfill": true,
-          "display": "notify_only"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-228d6c1416",
@@ -719,7 +729,8 @@
             }
           ],
           "backfill": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-682fe5c4ba",
@@ -826,7 +837,8 @@
             }
           ],
           "backfill": true,
-          "display": "notify_only"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-2b2efdd41f",
@@ -852,7 +864,8 @@
             }
           ],
           "backfill": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-7bf5e5ddf8",
@@ -878,7 +891,8 @@
             }
           ],
           "backfill": true,
-          "display": "card"
+          "display": "history_only",
+          "display_locked": true
         },
         {
           "id": "fv-7b76ac26f3",
@@ -2799,13 +2813,14 @@
             "title": "🚚 Booster 24 · rolled out",
             "at": "2026-12-04T04:33:28.000Z"
           },
-          "display": "notify_only",
+          "display": "history_only",
           "text_original": "Booster 24 rolled out to the launch site.",
           "original_type": "rollout",
           "original_key": "B24|rollout",
           "original_display": "card",
           "original_place": "the launch site",
-          "corrected": "8 Dec 2026 (fix 6): the 4 Dec post was a move into the Gigabay, not a rollout to the launch site; kept as history, nothing deleted"
+          "corrected": "8 Dec 2026 (fix 6): the 4 Dec post was a move into the Gigabay, not a rollout to the launch site; kept as history, nothing deleted",
+          "display_locked": true
         },
         {
           "id": "fv-cd8a234e59",
