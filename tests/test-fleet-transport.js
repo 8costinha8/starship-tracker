@@ -36,4 +36,19 @@ ok(none.events.length === 0, "an unknown word for the barge produces no event (t
   const st2 = fleet.coverageStats(rg2, Date.parse("2026-12-08T13:00:00Z"));
   ok(st2.unmapped_24h === 0 && st2.events_written_24h === 1, `with the vocabulary the same post maps: unmapped ${st2.unmapped_24h}, events written ${st2.events_written_24h}`);
 }
+// R1 other types + R2 purpose-not-doubt, exact cases from the SPEC
+{
+  const run = (v, text, h = "RGVaerialphotos", id = "2130240992095744105") => { const rg = reg(); rg.vehicles[v] = { id: v, type: v[0] === "B" ? "booster" : "ship", name: v, state: "cryo", flight: 16, flight_history: [], events: [] };
+    fleet.ingest(rg, [post(id, h, "2026-12-08T08:00:00.000Z", text)], { road: { vehicles: [v], flight: 16 }, now: Date.parse("2026-12-08T13:00:00Z") }); return rg.vehicles[v].events; };
+  const rw = run("B23", "Booster 23 placed on transport ringwall at production site.");
+  ok(rw.length === 1 && rw[0].type === "ringwall" && rw[0].display === "card" && !rw[0].milestone, `RGV ringwall → B23 ringwall (${rw.map((e) => e.type)})`);
+  const ts = run("B24", "Booster 24 entered Highway 4 and is on its way to the port of Brownsville.", "TrackingTheSB", "2130000000000000009");
+  ok(ts.length === 1 && ts[0].type === "transport_start", `TrackingTheSB highway 4 → transport_start (${ts.map((e) => e.type)})`);
+  ok(![...rw, ...ts].some((e) => e.type === "rollout"), "none of these is rollout");
+  const purposeOk = run("B24", "Booster 24 rolled out of the Gigabay ahead of transport to Florida.", "Blobifie", "2130000000000000010");
+  ok(purposeOk.length === 1 && purposeOk[0].type === "move", `R2: 'ahead of transport' keeps the event (${purposeOk.map((e) => e.type)})`);
+  ok(run("B23", "Booster 23 may roll to Pad 2.", "Blobifie", "2130000000000000011").length === 0, "R2: 'may roll to Pad 2' is blocked");
+  ok(run("B23", "Booster 23 is likely to roll to Pad 2 tonight.", "Blobifie", "2130000000000000012").length === 0, "R2: 'likely' still blocks");
+  ok(run("B24", "Booster 24 preparing to begin cryo testing at Massey's.", "Blobifie", "2130000000000000013").every((e) => e.type !== "cryo_start"), "R2: 'preparing to begin cryo' is still not a cryo start");
+}
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

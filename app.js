@@ -4975,7 +4975,7 @@ const FLEET_TERMINAL = ["caught", "expended", "retired", "scrapped"];
 // Registry events as Road entries (same mapping as scripts/fleet.js ROAD_BOX / roadEntry): cryo / engines / static fire,
 // and stacked / rollout / move → Pad activity for that vehicle. Production events (build) are not Road progress and
 // any unknown event type stays out of the page (scripts/check-road.js lists it in needs-review as "unmapped").
-const FLEET_ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor" };
+const FLEET_ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor", ringwall: "pad", transport_start: "pad" };
 const FLEET_DONE = ["cryo_done", "engines_installed", "static_fire"];
 function fleetRoad(r, fleet, n) {
   if (!r || !fleet || !Number.isInteger(n) || !Array.isArray(r.categories)) return r;

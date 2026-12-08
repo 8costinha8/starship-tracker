@@ -28,7 +28,7 @@ const MILESTONES = ["cryo_start", "cryo_done", "static_fire", "engines_installed
 const MILESTONE_STATE = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "engines", static_fire: "static_fire", stacked: "stacked", rollout: "rollout" };
 const PUSH_LABEL = { cryo_start: "cryo test started", cryo_done: "cryo test complete", static_fire: "static fire", engines_installed: "engines installed", stacked: "stacked", rollout: "rolled out" };
 const PUSH_ICON = { cryo_start: "❄️", cryo_done: "❄️", static_fire: "💥", engines_installed: "🔧", stacked: "🏗️", rollout: "🚚" };
-const BOX_OF = { cryo_start: "cryo", cryo_done: "cryo", static_fire: "static", engines_installed: "raptor", stacked: "pad", rollout: "pad", move: "pad", build: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor" };
+const BOX_OF = { cryo_start: "cryo", cryo_done: "cryo", static_fire: "static", engines_installed: "raptor", stacked: "pad", rollout: "pad", move: "pad", build: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor", ringwall: "pad", transport_start: "pad" };
 
 // ── text helpers ─────────────────────────────────────────────
 // 24 Nov v6: X returns post text HTML-escaped ("Megabay 2 &amp; 1"); the ";" of an entity must not split a clause
@@ -37,6 +37,11 @@ const clean = (t) => unescapeX(t).replace(/https?:\/\/\S+/g, " ").replace(/(?:�
 const sentences = (t) => clean(t).split(/(?<=[.!?])\s+|\n+/).map((s) => s.trim()).filter(Boolean);
 // clauses: a comma / semicolon / " but " / " now " split, so "Ship 44 had cryo testing, now it's Booster 24's turn" gives S44 the test, not B24
 const clauses = (s) => String(s).split(/[,;]\s+|\s+(?:but|while|whereas)\s+|\s+now it'?s\s+/i).map((x) => x.trim()).filter(Boolean);
+// 8 Dec (SPEC R2): "ahead of", "prepar…" and "in preparation for" describe a PURPOSE, not doubt. DOUBT is the real-doubt list; PURPOSE is kept as a tag on the event.
+// The milestone paths (cryo / static fire / engines / stacked) keep the full list: "preparing to begin cryo" is still not an event. Transport, barge, ringwall and move
+// events use DOUBT only, so "rolled out of the Gigabay ahead of transport" is an event while "may roll to Pad 2" is not.
+const PURPOSE = /\b(?:ahead of|in preparation for|prepar(?:ing|ation|ed) for|preparing to)\b/i;
+const DOUBT = /\b(rumou?rs?|reportedly|hearing|speculat\w*|possibly|maybe|might|could|may|hopefully|unconfirmed|allegedly|apparently|potentially|likely|expected|should|would|will|planned|plans?|soon|due to|getting ready|about to|not be surprised|if all goes well)\b|\?/i;
 const HEDGE = /\b(rumou?rs?|reportedly|hearing|speculat\w*|possibly|maybe|might|could|may|hopefully|unconfirmed|allegedly|apparently|potentially|likely|expected|should|would|will|planned|plans?|soon|ahead of|due to|prepar\w*|getting ready|about to|not be surprised|if all goes well)\b|\?/i;
 const nameOf = (id) => { const m = String(id).match(/^([BS])(\d+)$/); return m ? `${m[1] === "B" ? "Booster" : "Ship"} ${m[2]}` : (PADS.find((p) => p.id === id) || {}).name || id; };
 const num = (id) => Number(String(id).replace(/\D/g, "")) || 0;
@@ -127,6 +132,8 @@ const CAUGHT = /\b(?:was |been |got )?caught\b|\bcatch of\b/i, EXPENDED = /\bexp
 // row, never a push: neither type is in MILESTONES, so nothing about sending changes). "Rollout" never describes a barge or a port.
 const BARGE_LOADED = /\b(?:loaded (?:onto|on|into)|inside|aboard|on board|on)\b[^.]{0,40}\bbarge\b|\bbarge\b[^.]{0,40}\bloaded\b|\binside (?:the )?(?:barge )?(?:You['’]?ll Thank Me Later|Lone Star)\b/i;
 const SHIPPING = /\b(?:shipp(?:ed|ing)\b|depart(?:ed|ing) (?:the )?(?:port|brownsville|starbase)|left the port of brownsville|en route to (?:the )?(?:cape|ksc|florida|kennedy|canaveral)|being towed|towed (?:to|towards?)|tow (?:to|towards?)|bound for (?:florida|the cape|ksc|canaveral)|barge (?:left|departed|is (?:heading|headed|en route)))/i;
+const RINGWALL = /\b(?:placed|put|set|sitting|moved|lifted|loaded)\b[^.]{0,30}\b(?:on(?:to)?|onto) (?:a |an |its |the )?(?:booster )?transport (?:ring ?wall|stand)\b|\bon (?:a |an |its |the )?(?:booster )?transport (?:ring ?wall|stand)\b/i;
+const TRANSPORT_START = /\b(?:entered|on|onto) (?:the )?(?:highway ?4|hwy ?4)\b[^.]{0,60}\b(?:port|brownsville)\b|\b(?:on its way|heading|headed|en route) to the port(?: of brownsville)?\b|\bleft (?:the )?(?:gigabay|production site|starbase) for the port\b/i;
 const BARGE_NAME = /\b(You['’]?ll Thank Me Later|Lone Star|Landing Platform|Just Read the Instructions|Of Course I Still Love You)\b/i;
 const MOVE_HEDGE = /\b(rumou?rs?|reportedly|possibly|maybe|might|could|may|hopefully|likely|expected|should|would|will|planned|plans? to|soon|due to|about to|set to|getting ready)\b|\?/i;
 function eventsIn(clause, sentence = clause) {
@@ -143,7 +150,10 @@ function eventsIn(clause, sentence = clause) {
   if (!out.length && SF.test(c) && SF_DONE.test(c) && !hedged) out.push({ type: "static_fire", place });
   if (!out.length && ENGINES.test(c) && !hedged) out.push({ type: "engines_installed", place });
   if (!out.length && (STACKED.test(c) || SHIP_STACKED.test(c)) && !hedged) out.push({ type: "stacked", place });
-  if (!out.length && !hedged && (BARGE_NAME.test(c) || /\bbarge\b|\bport of brownsville\b|\bshipp(?:ed|ing)\b|\bbound for\b|\ben route to\b/i.test(c)) && (BARGE_LOADED.test(c) || SHIPPING.test(c))) {
+  const doubt = DOUBT.test(c), purpose = PURPOSE.test(c);
+  if (!out.length && !doubt && RINGWALL.test(c)) { out.push({ type: "ringwall", place: null, purpose }); return out; }
+  if (!out.length && !doubt && TRANSPORT_START.test(c)) { out.push({ type: "transport_start", place: null, purpose }); return out; }
+  if (!out.length && !doubt && (BARGE_NAME.test(c) || /\bbarge\b|\bport of brownsville\b|\bshipp(?:ed|ing)\b|\bbound for\b|\ben route to\b/i.test(c)) && (BARGE_LOADED.test(c) || SHIPPING.test(c))) {
     const nm = ((BARGE_NAME.exec(sentence) || BARGE_NAME.exec(c) || [])[1] || "").replace(/’/g, "'") || null;
     out.push({ type: SHIPPING.test(c) && !BARGE_LOADED.test(c) ? "shipping" : "barge_loaded", place: null, barge: nm });
     return out;
@@ -226,6 +236,8 @@ function textFor(id, ev, sentence, flight) {
     case "static_fire": return `${N} completed a static fire${at}.`;
     case "engines_installed": return `${N} has all its engines installed.`;
     case "stacked": return `${N} was stacked${at}.`;
+    case "ringwall": return `${N} was placed on its transport ringwall.`;
+    case "transport_start": return `${N} left Starbase for the Port of Brownsville.`;
     case "barge_loaded": return `${N} was loaded onto ${ev.barge ? "the barge " + ev.barge : "a barge"} at the Port of Brownsville.`;
     case "shipping": return `${N} is shipping to Florida${ev.barge ? " on the barge " + ev.barge : ""}.`;
     case "rollout": return `${N} rolled out to ${ev.place}.`;
@@ -363,7 +375,7 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
             url: p.url, src: `@${handle}`, tier, post_id: p.post_id, flight: Number.isInteger(v.flight) ? v.flight : null, image: img, x_post: img ? xCard(p, img) : null, ...(img ? { image_src: p.url } : {}),
             sources: [{ post_id: p.post_id, url: p.url, src: `@${handle}`, at: p.created_at }], ...(backfill ? { backfill: true } : {}) };
           if (img) addCandidate(e, p, img);
-          e.display = RRs().classify(e); // card | notify_only (a location-only move: tag only, nothing about sending changes)
+          e.display = ["barge_loaded", "shipping", "ringwall", "transport_start"].includes(e.type) ? "card" : RRs().classify(e); // R1: transport steps are status cards, never location-only; // card | notify_only (a location-only move: tag only, nothing about sending changes)
           v.events.push(e); res.events.push(e);
           if (milestone && stateIdx(MILESTONE_STATE[ev.type]) > stateIdx(v.state) && !TERMINAL.has(v.state) && v.state !== "flight") { v.state = MILESTONE_STATE[ev.type]; v.state_at = p.created_at; }
           log(`fleet: ${id} ${ev.type}${ev.place ? ` @ ${ev.place}` : ""} — "${e.text}" (@${handle} ${p.post_id})${backfill ? " [backfill]" : ""}`);
@@ -534,7 +546,7 @@ async function runCoverage(reg, { token, fetchFn = fetch, road = {}, postCard, n
 /* Registry → Road. ROAD_BOX: which Road box a registry event counts in (Page 2 stage ticks and the rollover move);
    production ("build") events are shown as cards but are not Road progress. DONE: events that complete their box
    step for that vehicle (the app's logDone reads milestone.phase / complete). Pad entries are progress only. */
-const ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor" };
+const ROAD_BOX = { cryo_start: "cryo", cryo_done: "cryo", engines_installed: "raptor", static_fire: "static", stacked: "pad", rollout: "pad", move: "pad", status: "pad", barge_loaded: "pad", shipping: "pad", raptors_pending: "raptor", ringwall: "pad", transport_start: "pad" };
 const DONE = new Set(["cryo_done", "engines_installed", "static_fire"]);
 function roadEntry(e, v) {
   const box = ROAD_BOX[e.type]; if (!box) return null;
