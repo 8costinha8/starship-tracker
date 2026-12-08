@@ -3264,7 +3264,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T02:50:53.934Z",
       "flight": 16
+    },
+    {
+      "id": "2130135865729130684",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2130135865729130684",
+      "published_utc": "2026-12-08T03:02:21.000Z",
+      "text": "Good lord...this was significantly more violent than what I speculated a few days ago. After discussing this in @RGVaerialphotos S&T tonight, we have a new theory on what happened here. It appears the gas generator on the right may have burned through, or significantly weakened the gas discharge manifold. I think that would be a result of a total loss of LN2 supply to that unit (speculation). The weakened manifold ruptured directly beneath the outlet of the unit and then sheared off completely. The flange that the gas generator is mounted to was also ripped off and likely remained attached to the GG while the manifold was blown away. Given the damage to the gas gen supply skid, I imagine the entire assembly has to be replaced. Luckily they probably have a bunch of these sitting around in Florida so I would be surprised if it wasn't already en route to Starbase. Back up gas gen are already on site and a replacement manifold currently being fabricated on site as well.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T03:05:58.848Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T02:50:53.934Z"
+  "updated_at": "2026-12-08T03:05:58.848Z"
 }
