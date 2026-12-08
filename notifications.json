@@ -3845,14 +3845,16 @@
       "where": "feed",
       "verdict": "sent",
       "gate": "official source",
-      "key": "B23|other|5 Dec",
+      "key": "B24|other|5 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware",
       "delivery": {
         "tokens": 9,
         "success": 9,
         "failure": 0,
         "removed": 0
-      }
+      },
+      "key_corrected_from": "B23|other|5 Dec",
+      "key_corrected": "8 Dec 2026: resolved by who-is-it.js: the post is about a Florida-bound vehicle in the Gigabay (B24 is the only booster whose known events say it is headed to Florida)"
     },
     {
       "title": "🚀 Starship",

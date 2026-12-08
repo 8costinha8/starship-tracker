@@ -1,0 +1,11 @@
+{
+ "flight": 16,
+ "vehicles": [
+  "B23",
+  "S43"
+ ],
+ "hardware_flights": {
+  "B23": 16,
+  "S43": 16
+ }
+}

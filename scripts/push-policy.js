@@ -191,8 +191,12 @@ function vehicleOf(text, vehicles = [], ctx = {}) {
   if (sm && (vehicles || []).map(String).includes(`S${sm[1]}`)) return `S${sm[1]}`;
   const cur = pointsElsewhere(text, ctx) ? [] : (vehicles || []).map(String);
   const f0 = String(text).match(/\bflight (\d+)\b/i);
-  if (/\bbooster\b|super heavy/i.test(text)) return cur.find((v) => /^B/i.test(v)) || (f0 ? `F${f0[1]}-booster` : "booster");
-  if (/\bship\b/i.test(text)) return cur.find((v) => /^S/i.test(v)) || (f0 ? `F${f0[1]}-ship` : "ship");
+  // 8 Dec (Bernardo yes + amendment, B23 audit fix 4): a bare "Super Heavy booster" / "the ship" is no longer guessed as the current flight's
+  // vehicle. who-is-it.js works out which vehicle it is (quoted post, alt text, the vehicle's known state and location, the flight, same-day
+  // posts); only a post that cannot be resolved stays unmapped ("booster" / "ship") and goes to needs-review.
+  const bare = (k, word) => { if (ctx.legacyBare) return cur.find((v) => v[0] === k) || (f0 ? `F${f0[1]}-${word}` : word); /* launch-day loss checks only ask whether the post is about a current vehicle */ let r = null; try { r = require("./who-is-it.js").resolveBare({ text, quoted_text: ctx.quoted_text, alt_text: ctx.alt_text, at: ctx.at }, { road: { vehicles: cur, flight: ctx.flight, hardware_flights: ctx.hardware_flights }, fleet: ctx.fleet, seenPosts: ctx.seenPosts, live: !!(ctx.liftoffAt || ctx.live) && cur.length > 0 }); } catch {} return r && r.vehicle && r.vehicle[0] === k ? r.vehicle : (f0 ? `F${f0[1]}-${word}` : word); };
+  if (/\bbooster\b|super heavy/i.test(text)) return bare("B", "booster");
+  if (/\bship\b/i.test(text)) return bare("S", "ship");
   const f = f0; if (f) return `F${f[1]}`;
   return "starship";
 }
@@ -235,7 +239,7 @@ function lossQualifies(t, { vehicles = [], liftoffAt = null, at = null } = {}) {
   if (!cur.size) return false;
   const named = TA.flightVehiclesIn(t); // dotted test articles are not flight vehicles
   if (named.some((v) => !cur.has(v))) return false;
-  if (!cur.has(vehicleOf(t, vehicles).toUpperCase())) return false;
+  if (!cur.has(vehicleOf(t, vehicles, { legacyBare: true }).toUpperCase())) return false;
   // W1: liftoffAt may be one ISO time or a list (recorded liftoff + liftoff push); the loss counts inside ANY anchor's window
   const when = Date.parse(at);
   if (!Number.isFinite(when)) return false;
@@ -278,7 +282,7 @@ function stageOutcome(text, vehicles = []) {
   const t = String(text || "");
   if (!t || HEDGE.test(t) || FUTURE.test(t)) return null;
   if (!LOSS.test(t) && !STAGE_RESULT.test(t)) return null;
-  const v = vehicleOf(t, vehicles), cur = new Set((vehicles || []).map((x) => String(x).toUpperCase()));
+  const v = vehicleOf(t, vehicles, { legacyBare: true }), cur = new Set((vehicles || []).map((x) => String(x).toUpperCase()));
   if (!cur.has(String(v).toUpperCase())) return null;
   return { vehicle: v, stage: /^B/i.test(v) ? "booster" : "ship" };
 }
@@ -326,7 +330,7 @@ function classify(n, ctx0 = {}) {
   }
   let milestone = !!type;
   if (!type) type = minorType(t); // non-firing static-fire news (sfNews) keeps the EXISTING minor key (Scripto 18:19)
-  let vehicle = vehicleOf(t, vehicles, ctx0);
+  let vehicle = vehicleOf(t, vehicles, { ...ctx0, quoted_text: n.quoted_text, alt_text: n.alt_text, at: n.at || n.sent_at });
   if (milestone && (type === "static_fire" || type === "spin_prime") && /^[BS]\d+$/.test(vehicle)) { const subj = firingSubject(t, vehicles); if (subj && subj !== vehicle) vehicle = subj; } // R3
   if (split) vehicle = split.sf; // G3: the static fire's own vehicle, never the spin-primed one
   // PREVIEW (full-app) rehearsal fix: the T-60 "📡 Livestream ready" body names no vehicle or flight, so vehicleOf fell back to
