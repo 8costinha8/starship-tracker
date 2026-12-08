@@ -108,7 +108,7 @@ async function evaluate(n, { history = [], state = {}, now = Date.now(), seenPos
   state.pending = pend.filter((x) => x.key !== key);
   // re-read the source right before sending: an edit replaces the text
   let out = n, edited = false;
-  if (refetch) { try { const t = await refetch(n.url); if (t && n.source_text && t.trim() !== n.source_text.trim()) { edited = true; out = { ...n, source_text: t, edited_from: n.source_text }; } } catch {} }
+  if (refetch) { try { const t = await refetch(n.url); if (t && n.source_text && t.trim() !== n.source_text.trim() && !require("./condense.js").sameText(t, n.source_text)) { edited = true; out = { ...n, source_text: t, edited_from: n.source_text }; } } catch {} }
   return { action: "send", n: out, edited, reason: ok ? "second trusted source agrees" : p ? `hold passed (${HOLD_RUNS} run)` : "post already older than the hold", big: big || edited };
 }
 module.exports = { evaluate, staleCheck, corroborated, correctionOf, isRecap, isOfficial, shadowOn, where, HOLD_RUNS, RUN_MS, RECAP };

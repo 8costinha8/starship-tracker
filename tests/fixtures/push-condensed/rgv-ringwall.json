@@ -1,0 +1,10 @@
+{
+ "post_id": "2130240992095744105",
+ "author": "RGVaerialphotos",
+ "at": "2026-12-08T10:00:05.000Z",
+ "full_text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+ "card_text": "Booster 23 placed on transport ringwall at production site.",
+ "push_body_before": "B23 on transport ringwall, awaiting static fire slot.",
+ "push_body_after": "Booster 23 placed on transport ringwall at production site.",
+ "note": "Live before: the 10:36 re-read cut the 352-character post at 280 characters, saw an 'edit', the rewrite returned no line and the push body was empty (notifications.json row 337: blocked, push has no body). The 10:05 push_text added 'awaiting static fire slot'."
+}

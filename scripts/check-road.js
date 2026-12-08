@@ -56,7 +56,8 @@ const logText = require("./log-text.js"); // Flight Log lines: style lint, singl
 const mission = require("./mission.js");
 const pushSync = require("./push-sync.js"); // the one send path: visible first, then push, then logged
 const writer = require("./writer.js");
-const TXS = require("./text-split.js"); // push_text (live push) + card_text (past-tense card) wordings
+const TXS = require("./text-split.js");
+const CONDENSE = require("./condense.js"); // 8 Dec fix 2: full-text re-read, truncation is not an edit, condensed facts-only push / card line // push_text (live push) + card_text (past-tense card) wordings
 const bestFrame = require("./best-frame.js"); // best video frame / photo per card (no push) // writer: xAI Grok only
 
 const LIMITS = {
@@ -1205,7 +1206,9 @@ function notificationFor(road, ch) {
   const img = (ch.entry.media_override && ch.entry.media_override.image) || (m && imageOf(m));
   const prefer = ch.entry.push_text || ch.entry.log_text || ch.entry.x_text;
   const cardLine = ch.entry.card_text || ch.entry.text || "";
-  const body = String(prefer || n.body || cardLine || "").trim();
+  let body = String(prefer || n.body || cardLine || "").trim();
+  { const src = ch.entry.x_post && ch.entry.x_post.text; // 8 Dec fix 2: facts of the post only (no "awaiting static fire slot"), no brackets, never empty
+    if (src && (!body || /[()\[\]]/.test(body) || CONDENSE.unsupported(body, src).length)) body = CONDENSE.safeLine({ line: body, source: src, card: cardLine }).line; }
   return { ...n, ...(body ? { body } : {}), /* the push says the visible Flight Log line, or the card line if that would be empty */ link: ch.entry.id ? `${FEED_LINK}&entry=${encodeURIComponent(ch.entry.id)}` : FEED_LINK, ...(img ? { image: img } : {}),
     url: ch.entry.url || (ch.entry.x_post && ch.entry.x_post.url) || "", at: (ch.entry.x_post && ch.entry.x_post.created_at) || ch.entry.at || new Date().toISOString(),
     ...(ch.entry.x_post ? { source_text: ch.entry.x_post.text || "", author: (ch.entry.x_post.author || {}).username || "", has_media: !!(ch.entry.x_post.media || []).length } : {}) };
@@ -1335,15 +1338,17 @@ function pushGateFor(state, road, xf, { token, fetchFn = fetch, ask = null, log 
   const fresh = ((xf && xf.posts) || []).map((p) => ({ post_id: p.post_id, url: p.url, text: p.text, created_at: p.created_at, author: (p.author || {}).username }));
   pg.recent = [...fresh, ...(pg.recent || [])].filter((p, i, a) => now - Date.parse(p.created_at) <= 6 * 3600000 && a.findIndex((q) => q.post_id === p.post_id) === i).slice(0, 100);
   const gate = { state: pg, seenPosts: pg.recent, dirty: false };
-  gate.refetch = token ? async (url) => { const id = xIdOf(url); if (!id) return null; const r = await fetchFn(`https://api.x.com/2/tweets/${id}?tweet.fields=text,edit_history_tweet_ids`, { headers: { Authorization: `Bearer ${token}` } }); if (!r.ok) return null; const j = await r.json(); return (j.data && j.data.text) || null; } : null;
+  gate.refetch = token ? async (url) => { const id = xIdOf(url); if (!id) return null; const r = await fetchFn(`https://api.x.com/2/tweets/${id}?tweet.fields=text,note_tweet,edit_history_tweet_ids`, { headers: { Authorization: `Bearer ${token}` } }); if (!r.ok) return null; const j = await r.json(); return CONDENSE.fullText(j); /* 8 Dec fix 2: the FULL note_tweet text, never the 280-character cut */ } : null;
   gate.rewrite = async (n, text) => {
     const v = n.visible || {}; const c = (road.categories || []).find((x) => x.id === v.box); const h = c && (c.history || []).find((e) => e.id === v.id);
     if (!h || !h.x_post) return n;
-    if (h.media_locked) { log(`⚠️ CONFLICT: source post of "${h.text}" was edited but the card is locked by SpaceX — not changed, needs a human look`); console.log(`::warning::Push gate: edited source on a SpaceX-locked card ${h.id}`); return { ...n, body: "" }; }
+    if (h.media_locked) { log(`⚠️ CONFLICT: source post of "${h.text}" was edited but the card is locked by SpaceX — not changed, needs a human look`); console.log(`::warning::Push gate: edited source on a SpaceX-locked card ${h.id}`); return { ...n, body: CONDENSE.safeLine({ line: "", source: text, card: h.card_text || h.text }).line }; /* 8 Dec fix 2: the body is never empty; the locked card itself is not changed */ }
     const post = { ...h.x_post, text };
     let line = null;
     try { const [cls] = await xFirstMod.classifyPosts(road, [post], road.categories.map((x) => ({ id: x.id, name: x.name })), ask || ((prompt, o) => writer.askJson(prompt, { ...o, log }))); line = cls && (cls.log_text || cls.text); if (cls && cls.status_line) h.status_line = cls.status_line; } catch (e) { log(`edit rewrite failed (${e.message}) — push held back`); return { ...n, body: "" }; }
-    if (!line) return { ...n, body: "" }; // no usable line → checkVisible blocks it (never the stale text)
+    // 8 Dec fix 2 (Bernardo yes): the push and card text is ONE short sentence of the post's own facts, no speculation, no brackets; if the writer
+    // gave nothing usable the card wording or a clause of the post is used. The body is never empty.
+    { const sl = CONDENSE.safeLine({ line, source: text, card: h.card_text || h.text }); if (sl.how !== "writer") log(`edit rewrite: ${line ? "writer line not usable" : "no writer line"} → ${sl.how}: ${sl.line}`); line = sl.line; }
     h.edited_from = h.x_text || h.text; // kept out of Earlier updates: the wrong line never shows again
     h.text = h.x_text = line; h.log_text = line; Object.assign(h, TXS.pairFrom({ text: line }, { confirmed: TXS.isConfirmed(h) })); h.card_text = line; /* Flight Log + Road: one wording */ h.x_post = post; h.edited = true; c.latest = line.slice(0, 160); gate.dirty = true;
     return { ...n, body: line, source_text: text };
