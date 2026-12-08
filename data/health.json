@@ -97,15 +97,8 @@
     ]
   },
   "card_health": {
-    "open": 1,
-    "items": [
-      {
-        "card": "F16 rtf-static-B23",
-        "issue": "lag: a newer post from @NASASpaceflight, 8 Dec 13:18 UK, is not on the card",
-        "evidence_url": "https://x.com/NASASpaceflight/status/2130291028787957961",
-        "first_seen": "2026-12-08T13:50:32.398Z"
-      }
-    ],
-    "at": "2026-12-08T13:50:32.398Z"
+    "open": 0,
+    "items": [],
+    "at": "2026-12-08T14:20:37.191Z"
   }
 }
