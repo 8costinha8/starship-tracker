@@ -1529,8 +1529,9 @@ async function run(opts = {}) {
     try {
       fleetReg = fleetMod.load(fleetPath); fleetBefore = JSON.stringify(fleetReg);
       for (const c of fleetMod.seed(fleetReg, { road, appJsText, now: clock() })) log(`fleet seed: ${c}`);
-      if (xf && (xf.posts || []).length) {
-        const fr = fleetMod.ingest(fleetReg, xf.posts, { road, now: clock(), log });
+      const feedFold = fleetMod.feedPosts(road, (xf && xf.posts) || [], { now: clock() }); // R7: card-step feed items join the x-first posts (no new reads, no milestone items)
+      if (xf && ((xf.posts || []).length || feedFold.length)) {
+        const fr = fleetMod.ingest(fleetReg, [...(xf.posts || []), ...feedFold], { road, now: clock(), log });
         { const tg = fleetMod.tagRegistry(fleetReg); if (tg) log(`fleet: ${tg} update(s) classified (card / notify_only / history_only; tags only)`); }
         fleetPushes = fr.pushes.filter((d) => d.push).map((d) => d.n);
         for (const d of fr.pushes.filter((x) => !x.push)) log(`fleet: no push ${d.key} — ${d.reason}`);

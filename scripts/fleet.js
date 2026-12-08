@@ -583,6 +583,21 @@ function intoRoad(reg, road, { log = () => {} } = {}) {
    Anything else is "unmapped": kept out of the UI and listed in data/needs-review.json + data/health.json for a human to
    propose structure (the app never invents a category for it). */
 const LIFECYCLE_TYPES = new Set(["build", "scrapped", "retired", "caught", "expended"]);
+// SPEC R7 (feed → card fold-in): a feed / news item that names a vehicle and describes a CARD step the registry does not hold yet (a move, a barge, the ringwall, transport) is
+// offered to ingest as a post in the same run: no new reads (the items are already fetched), deduped by post id and by the event key. Only non-milestone step types are
+// folded: a milestone item keeps its own push route, so nothing about sending changes.
+const FOLD_TYPES = new Set(["move", "barge_loaded", "shipping", "ringwall", "transport_start", "build"]);
+function feedPosts(road, existing = [], { now = Date.now(), withinH = 48 } = {}) {
+  const have = new Set((existing || []).map((p) => String(p.post_id))), out = [];
+  for (const it of (road && road.feed_items) || []) {
+    const m = /^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([^/]+)\/status\/(\d+)/i.exec(String(it.url || "")); if (!m || have.has(m[2])) continue;
+    const at = Date.parse(it.at || ""); if (!Number.isFinite(at) || now - at > withinH * 3600000) continue;
+    const text = String(it.body || it.title || ""); if (!idsIn(text).length || it.statement || isRecap(text)) continue;
+    const evs = sentences(text).flatMap((sn) => clauses(sn).flatMap((c) => eventsIn(c, sn))); if (!evs.length || !evs.every((e) => FOLD_TYPES.has(e.type))) continue;
+    have.add(m[2]); out.push({ post_id: m[2], url: it.url, text, created_at: new Date(at).toISOString(), author: { username: m[1] }, media: [] });
+  }
+  return out;
+}
 // SPEC R13: coverage that looks at results, not reads
 function coverageStats(reg, now = Date.now()) {
   let written = 0; for (const v of Object.values((reg && reg.vehicles) || {})) for (const e of v.events || []) if (!e.backfill && now - Date.parse(e.at) <= 24 * 3600000) written++;
@@ -597,4 +612,4 @@ function unmappedEvents(reg) {
   }
   return out;
 }
-module.exports = { coverageStats, tagRegistry, stateEventsIn, stateText, loadTies, pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };
+module.exports = { feedPosts, coverageStats, tagRegistry, stateEventsIn, stateText, loadTies, pairPlaces, unmappedEvents, LIFECYCLE_TYPES, ROAD_BOX, roadEntry, intoRoad, origUrl, upgradeOrig, screenImages, probeBanner, bannerOf, FILE, STATES, TERMINAL, STATE_LABEL, MILESTONES, PUSH_LABEL, BOX_OF, PADS, load, save, empty, seed, ingest, idsIn, assignmentsIn, eventsIn, sentences, clauses, nameOf, groups, findEvent, visibleFor, flownFlights, newestFlown, coverageDue, coverageQuery, coverageGaps, runCoverage, COVERAGE_H, bestImage };

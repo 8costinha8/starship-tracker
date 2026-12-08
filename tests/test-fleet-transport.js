@@ -51,4 +51,19 @@ ok(none.events.length === 0, "an unknown word for the barge produces no event (t
   ok(run("B23", "Booster 23 is likely to roll to Pad 2 tonight.", "Blobifie", "2130000000000000012").length === 0, "R2: 'likely' still blocks");
   ok(run("B24", "Booster 24 preparing to begin cryo testing at Massey's.", "Blobifie", "2130000000000000013").every((e) => e.type !== "cryo_start"), "R2: 'preparing to begin cryo' is still not a cryo start");
 }
+// R7: the Blobifie barge feed item (already read, in road.feed_items) folds into the registry once, idempotently; a milestone item is NOT folded (its push route is untouched)
+{
+  const NOWF = Date.parse("2026-12-08T13:00:00Z");
+  const road = { vehicles: ["B24"], flight: 16, feed_items: [
+    { id: "news-barge", kind: "news", body: "Booster 24 was loaded onto the Starship transport barge.", url: "https://x.com/Blobifie/status/2130093559114305984", at: "2026-12-08T00:14:00.000Z", src: "@Blobifie" },
+    { id: "news-cryo", kind: "news", body: "Booster 24 completed cryo testing at Massey's.", url: "https://x.com/Blobifie/status/2130000000000000099", at: "2026-12-08T01:00:00.000Z", src: "@Blobifie" },
+    { id: "news-musk", kind: "news", body: "Musk said Starship could launch from Cape Canaveral next month.", url: "https://x.com/elonmusk/status/2130100684318290370", at: "2026-12-08T00:42:00.000Z", statement: true }] };
+  const fp = fleet.feedPosts(road, [], { now: NOWF });
+  ok(fp.length === 1 && fp[0].post_id === "2130093559114305984", `only the barge item is offered (${fp.map((p) => p.post_id)})`);
+  ok(fleet.feedPosts(road, [{ post_id: "2130093559114305984" }], { now: NOWF }).length === 0, "an item already read as an x-first post is not offered twice");
+  const rg = reg(); const r1 = fleet.ingest(rg, fp, { road, now: NOWF });
+  ok(rg.vehicles.B24.events.length === 1 && rg.vehicles.B24.events[0].type === "barge_loaded" && r1.pushes.length === 0, "the B24 card gets barge_loaded once, no push");
+  const r2 = fleet.ingest(rg, fleet.feedPosts(road, [], { now: NOWF }), { road, now: NOWF });
+  ok(r2.events.length === 0 && rg.vehicles.B24.events.length === 1, "run twice: same output (idempotent)");
+}
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
