@@ -3396,7 +3396,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T14:06:28.463Z",
       "flight": 16
+    },
+    {
+      "id": "2130309870746247409",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2130309870746247409",
+      "published_utc": "2026-12-08T14:33:47.000Z",
+      "text": "Also up at Production this morning, B26's A3 section made an appearance, staging briefly in the ring yard before moving into MB-1. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T14:36:30.446Z",
+      "flight": 16
+    },
+    {
+      "id": "2130309633978085596",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2130309633978085596",
+      "published_utc": "2026-12-08T14:32:50.000Z",
+      "text": "A (now quite rare) view into MB-2 this morning showed the transfer tube install jig leave the bay, followed by the arrival of an aft section, which was tandem lifted over to the stand to complete the stacking of Ship 46. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T14:36:30.446Z",
+      "flight": 16
+    },
+    {
+      "id": "2130308946523046243",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2130308946523046243",
+      "published_utc": "2026-12-08T14:30:06.000Z",
+      "text": "🔄 UPDATED · Starbase road delay Production to Pad 🕒 Dec 8, 11:59 PM → Dec 9, 4:00 AM CT 🌐 Dec 9, 05:59 → 10:00 UTC ⏳ Starts in 15h Was: Dec 8, 12:00 PM → 4:00 PM CT Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T14:36:30.446Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T14:06:28.463Z"
+  "updated_at": "2026-12-08T14:36:30.446Z"
 }
