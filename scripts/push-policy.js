@@ -318,6 +318,7 @@ function classify(n, ctx0 = {}) {
     if (!type && isStaticFireHeadline(t)) type = "static_fire"; // 8 Dec fix 3: "Static fire of Booster 23" / "Booster 23 static fire"
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
+      if (k === "rollout" && require("./road-rules.js").isBuildingMove(t)) continue; // 8 Dec fix 6: a move between buildings (Gigabay, Mega Bay, Ring Yard) is never a rollout milestone
       if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t) && !SF_DOUBT.test(t)) { type = k; break; } continue; }
       if (mode === true && HEDGE.test(t)) continue;
       type = k; break;

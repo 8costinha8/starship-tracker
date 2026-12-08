@@ -1209,6 +1209,7 @@ function notificationFor(road, ch) {
   let body = String(prefer || n.body || cardLine || "").trim();
   { const src = ch.entry.x_post && ch.entry.x_post.text; // 8 Dec fix 2: facts of the post only (no "awaiting static fire slot"), no brackets, never empty
     if (src && (!body || /[()\[\]]/.test(body) || CONDENSE.unsupported(body, src).length)) body = CONDENSE.safeLine({ line: body, source: src, card: cardLine }).line; }
+  { const src = (ch.entry.x_post && ch.entry.x_post.text) || ch.entry.text || ""; body = require("./road-rules.js").wordMove(body, `${src} ${body}`); } // 8 Dec fix 6: a building-to-building move is never worded "rolled out"
   return { ...n, ...(body ? { body } : {}), /* the push says the visible Flight Log line, or the card line if that would be empty */ link: ch.entry.id ? `${FEED_LINK}&entry=${encodeURIComponent(ch.entry.id)}` : FEED_LINK, ...(img ? { image: img } : {}),
     url: ch.entry.url || (ch.entry.x_post && ch.entry.x_post.url) || "", at: (ch.entry.x_post && ch.entry.x_post.created_at) || ch.entry.at || new Date().toISOString(),
     ...(ch.entry.x_post ? { source_text: ch.entry.x_post.text || "", author: (ch.entry.x_post.author || {}).username || "", has_media: !!(ch.entry.x_post.media || []).length } : {}) };

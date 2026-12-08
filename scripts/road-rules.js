@@ -493,13 +493,20 @@
   // or stand", "departed MB1", "staged in the Ring Yard", "out of MB1") is notify_only: a display tag only. It never opens a Static round,
   // never becomes a box status line and never flips a "From" label into "Round N". Nothing about what is sent changes.
   const PREP_LOCATION_RE = /\b(?:placed|set|put|lifted|sit(?:s|ting)?|stored|parked|stationed|staged|stag(?:es|ing)|departed|departs|depart)\b[^.]{0,70}\b(?:ring ?wall|ring yard|transport (?:stand|ringwall)|booster transport|stand|MB-?1|mega ?bay ?1|megabay ?1|production site)\b|\b(?:departed|departs)\s+(?:MB-?\d|mega ?bay ?\d|megabay ?\d|the (?:mega ?bay|production site))|\bstaged in the ring yard\b|\bout of (?:MB-?\d|mega ?bay ?\d|megabay ?\d)\b/i;
+  // 8 Dec (Bernardo yes, B23 audit fix 6: "Show only real pad rollouts on cards"): only a real roll to a pad or the launch site ("Booster 23
+  // rolled out to Pad 2.", "rolling to the launch site") is a rollout milestone card row. A move between buildings (Gigabay, Mega Bay, Ring
+  // Yard, MB1) is notify_only, a display tag only, and is never worded "rolled out" (wordMove).
+  const ROLL_TO_PAD_RE = /\broll(?:ed|ing|s)?(?: out)?(?: back)? to (?:the )?(?:launch (?:site|pad|mount)|pad ?\d?|lc-?\d+\w*)\b/i;
+  const BUILDING_MOVE_RE = /\b(?:giga ?bay|mega ?bay ?\d?|megabay ?\d?|mb-?\d|ring yard|high ?bay|mid ?bay|production site|build site)\b/i;
+  const isBuildingMove = (t) => BUILDING_MOVE_RE.test(String(t || "")) && !ROLL_TO_PAD_RE.test(String(t || ""));
+  const wordMove = (line, source) => (isBuildingMove(source || line) ? String(line || "").replace(/\brolled out (?=of\b)/gi, "moved out ").replace(/\brolled out (?=(?:to|into|from)\b)/gi, "moved ").replace(/\brolled out\b/gi, "moved").replace(/\brolls out (?=(?:to|into|from)\b)/gi, "moves ").replace(/\brolls out\b/gi, "moves").replace(/\brolling out\b/gi, "moving") : String(line || ""));
   function isLocationOnly(text, inVehicleCard) { // inVehicleCard: the row sits on a vehicle's own card, so it need not repeat the vehicle's name
     const t0 = String(text || "").trim();
     if (!t0 || (!inVehicleCard && !VEH_RE.test(t0.slice(0, 40)))) return false;      // starts with a vehicle (pad work and posts about no vehicle are never "location only")
     const t = stripPurpose(t0);
     if (PREP_LOCATION_RE.test(t) && !stateKindOf(t) && !/\b(?:static[- ]?fire (?:complet\w*|conduct\w*|test\w* complet\w*)|fired|ignit\w*|cryo\w*|complet\w*|spin[- ]?prime|began|started)\b/i.test(t)) return true; // fix 5
     if (!MOTION_RE.test(t)) return false;
-    if (/\brolled out to (?:the )?(?:launch|pad|lc)/i.test(t)) return false;
+    if (ROLL_TO_PAD_RE.test(t)) return false;                                           // a real roll to the pad / launch site is the rollout milestone
     return !MILESTONE_RE.test(t.replace(/\b(?:massey'?s?(?: exit)?|mega ?bay|pad ?\d|production|build site|cryo (?:station|stand)|launch (?:site|pad|mount))\b/gi, "X"));
   }
   // positioned horizontally / transport / rollback / destack: a vehicle STATE or milestone the official account words in plain text
@@ -562,5 +569,5 @@
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

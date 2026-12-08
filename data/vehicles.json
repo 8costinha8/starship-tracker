@@ -1773,7 +1773,7 @@
       "id": "B24",
       "type": "booster",
       "name": "Booster 24",
-      "state": "rollout",
+      "state": "cryo",
       "flight": 17,
       "flight_history": [
         {
@@ -2370,14 +2370,14 @@
         },
         {
           "id": "fv-8d00801834",
-          "key": "B24|rollout",
+          "key": "B24|move|the Gigabay|4 Dec",
           "vehicle": "B24",
-          "type": "rollout",
-          "milestone": true,
+          "type": "move",
+          "milestone": false,
           "at": "2026-12-04T04:33:28.000Z",
           "date": "4 Dec",
-          "text": "Booster 24 rolled out to the launch site.",
-          "place": "the launch site",
+          "text": "Booster 24 moved into the Gigabay.",
+          "place": "the Gigabay",
           "url": "https://x.com/Blobifie/status/2128709247856984292",
           "src": "@Blobifie",
           "tier": 2,
@@ -2433,7 +2433,13 @@
             "title": "🚚 Booster 24 · rolled out",
             "at": "2026-12-04T04:33:28.000Z"
           },
-          "display": "card"
+          "display": "history_only",
+          "text_original": "Booster 24 rolled out to the launch site.",
+          "original_type": "rollout",
+          "original_key": "B24|rollout",
+          "original_display": "card",
+          "original_place": "the launch site",
+          "corrected": "8 Dec 2026 (fix 6): the 4 Dec post was a move into the Gigabay, not a rollout to the launch site; kept as history, nothing deleted"
         },
         {
           "id": "fv-cd8a234e59",
@@ -2986,7 +2992,11 @@
           "display": "notify_only"
         }
       ],
-      "state_at": "2026-12-04T04:33:28.000Z"
+      "state_at": "2026-11-23T07:22:00.000Z",
+      "state_corrected_from": {
+        "state": "rollout",
+        "state_at": "2026-12-04T04:33:28.000Z"
+      }
     },
     "S46": {
       "id": "S46",
