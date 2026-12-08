@@ -3981,6 +3981,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Elon Musk announced the first Starship launch from Cape Canaveral next month.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxdz5z8o-fddec9",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
+      "at": "2026-12-08T00:42:33.000Z",
+      "sent_at": "2026-12-08T00:51:53.076Z",
+      "where": "feed",
+      "verdict": "silent: stale — stale: recap (summary of earlier news)",
+      "stale": true
     }
   ]
 }
