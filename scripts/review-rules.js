@@ -1327,6 +1327,7 @@
         if (h.lead_rule === "newest-milestone") continue; // 6 Dec: the lead row has its own pill (syncLeadPills); it never rewrites the earlier round's pill
         const t = tidyPlace(h.text || h.card_text || "");
         if (isLowQualityLine(t)) continue;
+        if ((c.id === "static" || c.id === "cryo") && (h.display === "notify_only" || h.display === "history_only")) continue; // 8 Dec (fix 5): a location / prep move never opens a test round or a pill; the row stays in the data
         const veh = detectVehicle(h, c.id, road);
         if (!veh || !inFlightScope(veh.id, road, road.flight)) continue;
         const day = parseEntryDay(h); const iso = (day && day.iso) || "";

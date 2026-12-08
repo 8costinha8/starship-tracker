@@ -401,6 +401,7 @@
   function latestAllowed(boxId, text) {
     if (!text) return false;
     if (boxId === "cryo" && TFR_RE.test(String(text))) return false;
+    if (/(?:\u2026|\.{3})\s*$/.test(String(text))) return false; // 8 Dec (fix 5): a cut-off line (trailing ellipsis) is never stored as a box line
     // 7 Dec (S43 recap fix): a test box's summary is the test's outcome, never a trip. A location-only move ("Ship 43 heads back
     // to production site.") or a return / rollback ("expected to roll back", "rolled back to the production site") is kept
     // as a row and a notification, never the box's status line. Read lazily: isLocationOnly is declared further down.
@@ -488,10 +489,15 @@
   const MOTION_RE = /\b(?:head(?:ed|ing|s)|left|leaves?|leaving|(?:is|are|was|were) (?:now )?(?:at|in|inside|outside)|moved?|moving|enter(?:ed|ing|s)|together (?:at|in)|arriv(?:ed|es|ing)|return(?:ed|s|ing)|roll(?:ed|ing|s)?|went|goes|back (?:at|in|to|inside)|towed|relocated|transferred|taken (?:to|back)|spotted (?:at|in|outside))\b/i;
   const MILESTONE_RE = /\b(?:cryo\w*|proof tests?|static[- ]?fir\w*|raptors?|engines? (?:installed|fitted)|(?:de|un)?stack\w*|horizontal\w*|transport\w*|shipp\w*|rolled out to (?:the )?(?:launch|pad|lc)|rolled back|launch (?:site|mount)|lifted|lifts?|caught|catch|chopsticks?|fired|ignit\w*|complet\w*|began|started|licen[cs]e|approved|net\b|tested|testing|passed|failed|splash\w*|stacked)\b/i;
   const stripPurpose = (t) => String(t || "").replace(/\s+(?:for|ahead of|before|in preparation for|prior to|to (?:prepare|begin|start|undergo|conduct))\b[^.]*\.?\s*$/i, "");
+  // 8 Dec (Bernardo yes, B23 audit fix 5: "Keep moves off the Static fires card"): a prep / location move ("placed on a transport ringwall
+  // or stand", "departed MB1", "staged in the Ring Yard", "out of MB1") is notify_only: a display tag only. It never opens a Static round,
+  // never becomes a box status line and never flips a "From" label into "Round N". Nothing about what is sent changes.
+  const PREP_LOCATION_RE = /\b(?:placed|set|put|lifted|sit(?:s|ting)?|stored|parked|stationed|staged|stag(?:es|ing)|departed|departs|depart)\b[^.]{0,70}\b(?:ring ?wall|ring yard|transport (?:stand|ringwall)|booster transport|stand|MB-?1|mega ?bay ?1|megabay ?1|production site)\b|\b(?:departed|departs)\s+(?:MB-?\d|mega ?bay ?\d|megabay ?\d|the (?:mega ?bay|production site))|\bstaged in the ring yard\b|\bout of (?:MB-?\d|mega ?bay ?\d|megabay ?\d)\b/i;
   function isLocationOnly(text, inVehicleCard) { // inVehicleCard: the row sits on a vehicle's own card, so it need not repeat the vehicle's name
     const t0 = String(text || "").trim();
     if (!t0 || (!inVehicleCard && !VEH_RE.test(t0.slice(0, 40)))) return false;      // starts with a vehicle (pad work and posts about no vehicle are never "location only")
     const t = stripPurpose(t0);
+    if (PREP_LOCATION_RE.test(t) && !stateKindOf(t) && !/\b(?:static[- ]?fire (?:complet\w*|conduct\w*|test\w* complet\w*)|fired|ignit\w*|cryo\w*|complet\w*|spin[- ]?prime|began|started)\b/i.test(t)) return true; // fix 5
     if (!MOTION_RE.test(t)) return false;
     if (/\brolled out to (?:the )?(?:launch|pad|lc)/i.test(t)) return false;
     return !MILESTONE_RE.test(t.replace(/\b(?:massey'?s?(?: exit)?|mega ?bay|pad ?\d|production|build site|cryo (?:station|stand)|launch (?:site|pad|mount))\b/gi, "X"));

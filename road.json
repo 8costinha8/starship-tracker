@@ -656,7 +656,7 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Booster 23 placed on transport…",
+      "latest": "Ship 43 fired all six engines.",
       "history": [
         {
           "id": "x-2130240992095744105",
@@ -716,7 +716,8 @@
             "at": "2026-12-08T10:00:05.000Z"
           },
           "frameChecked": true,
-          "review_source": "@RGVaerialphotos"
+          "review_source": "@RGVaerialphotos",
+          "display": "notify_only"
         },
         {
           "id": "x-2129744439312875608",
@@ -1684,7 +1685,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Booster 23 static fire prep under way."
+      "log_latest": "Ship 43 static fire done."
     },
     {
       "id": "pad",
@@ -4877,29 +4878,6 @@
         "beatDate": "6 Sep"
       },
       {
-        "id": "pill-B23-static-f16-r2",
-        "box": "static",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "label": "Round 2 · 8 Dec",
-        "text": "Booster 23 placed on transport ringwall at production site.",
-        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-        "links": 1,
-        "at": "2026-12-08",
-        "endAt": "2026-12-08",
-        "sources": [
-          {
-            "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
-          }
-        ],
-        "sourceId": "x-2130240992095744105",
-        "sourceDate": "8 Dec",
-        "cardId": "rtf-static-B23",
-        "beatId": "x-2130240992095744105",
-        "beatDate": "8 Dec"
-      },
-      {
         "id": "pill-S43-static-f16-r1",
         "box": "static",
         "vehicle": "Ship 43",
@@ -4928,7 +4906,7 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 1 · 26 Nov",
+        "label": "From 26 Nov",
         "text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
         "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
         "links": 1,
