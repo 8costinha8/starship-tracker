@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "date": "2026-12-08T06:05:29.872Z",
+      "type": "render-duplicate",
+      "item": "rtf-static-S43",
+      "values": [
+        "Ship 43 completed a single-engine static fire at Massey's.",
+        "Ship 43 completed its first single engine static fire test."
+      ],
+      "sources": [],
+      "reason": "dedupe drawer rows",
+      "kept": null,
+      "msg": "Static fires · Ship 43: \"Ship 43 completed a single-engine static fire at Massey's.\" and \"Ship 43 completed its first single engine static fire test.\" (5 Dec · 00:11) are the same event"
+    },
+    {
+      "date": "2026-12-08T06:05:29.872Z",
+      "type": "event-time",
+      "item": "news-mx9ns0iw-bcd8fa",
+      "values": [
+        "2026-12-05T16:15:43.000Z",
+        "2026-12-05T00:12:41.000Z"
+      ],
+      "sources": [
+        "https://x.com/NASASpaceflight/status/2129248360901030299",
+        "https://x.com/LabPadre/status/2129006007086989559"
+      ],
+      "reason": "same vehicle + event within 36 h, different times; not provably the same firing",
+      "kept": "card 2026-12-05T16:15:43.000Z",
+      "msg": "x-2129248360901030299 card \"Ship 43 fired all six engines in a full-length static fire.\" 2026-12-05T16:15:43.000Z vs feed news-mx9ns0iw-bcd8fa \"Ship 43 completed a single engine static fire.\" 2026-12-05T00:12:41.000Z: not provably the same event; both kept (tiers 1/2)"
+    },
+    {
       "date": "2026-12-07T06:01:30.308Z",
       "type": "summary_long",
       "item": "x-2129744439312875608",

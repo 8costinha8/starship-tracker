@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "8 Dec",
-  "updatedAt": "2026-12-08T02:50:54.017Z",
+  "updatedAt": "2026-12-08T06:05:30.252Z",
   "categories": [
     {
       "id": "cryo",
@@ -2834,7 +2834,8 @@
       "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
       "at": "2026-12-08T02:37:14.000Z",
       "date": "8 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@TrackingTheSB"
     },
     {
       "id": "news-mxdz5z8o-fddec9",
@@ -2845,7 +2846,8 @@
       "at": "2026-12-08T00:42:33.000Z",
       "date": "8 Dec",
       "flight": 15,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@elonmusk"
     },
     {
       "id": "news-mxdy5ka8-0e53bb",
@@ -2854,7 +2856,8 @@
       "body": "Booster 24 was loaded onto the Starship transport barge.",
       "url": "https://x.com/Blobifie/status/2130093559114305984",
       "at": "2026-12-08T00:14:14.000Z",
-      "date": "8 Dec"
+      "date": "8 Dec",
+      "src": "@Blobifie"
     },
     {
       "id": "news-mxcw88a0-801eb8",
@@ -2863,7 +2866,8 @@
       "body": "Booster 24 entered Highway 4 on its way to the port.",
       "url": "https://x.com/TrackingTheSB/status/2129826376404599269",
       "at": "2026-12-07T06:32:33.000Z",
-      "date": "7 Dec"
+      "date": "7 Dec",
+      "src": "@TrackingTheSB"
     },
     {
       "id": "news-mxcqrgy0-f2142b",
@@ -2909,7 +2913,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@LabPadre"
     },
     {
@@ -2923,7 +2927,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@NASASpaceflight"
     },
     {
@@ -3363,33 +3367,32 @@
     "https://pbs.twimg.com/amplify_video_thumb/2128823871344181248/img/r_yat1jkQddE41jU.jpg": "images/cache/amplify_video_thumb_2128823871344181248_img_r_yat1jkQddE41jU.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg": "images/cache/amplify_video_thumb_2129329740519784449_img_PXkjfnwTx2yC6Cws.jpg",
-    "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg": "images/cache/media_HY5fMPUa8AA-pPu.jpg"
+    "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg": "images/cache/media_HY5fMPUa8AA-pPu.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg": "images/cache/amplify_video_thumb_2129824764789403648_img_VrDKUzq9O_N8bxlV.jpg"
   },
   "self_check": {
-    "at": "2026-12-07T06:01:29.409Z",
-    "fixes": 12,
+    "at": "2026-12-08T06:05:24.940Z",
+    "fixes": 8,
     "flags": 8,
     "counts": {
-      "launch-date": 1,
-      "event-time": 2,
-      "past-tense": 6,
-      "source-badge": 2,
+      "event-time": 3,
+      "source-badge": 4,
       "image-cache": 1
     },
-    "judge_calls": 0,
+    "judge_calls": 1,
     "flagged": [
+      "[event-time] x-2129248360901030299 card \"Ship 43 fired all six engines in a full-length static fire.\" 2026-12-05T16:15:43.000Z vs feed news-mx9ns0iw-bcd8fa \"Ship 43 completed a single engine static fire.\" 2026-12-05T00:12:41.000Z: not provably the same event; both kept (tiers 1/2)",
       "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
-      "[render-tense] Flight Log raptor Booster 23 30 Oct: \"Booster 23 engine installation under way.\" has no verb (fragment)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-duplicate] Cryo tests · Booster 23: \"Booster 23 rolled out to Massey's.\" and \"Booster 23 rolled out to Massey's.\" (13 Oct · 09:49) are the same event",
+      "[render-duplicate] Static fires · Ship 43: \"Ship 43 completed a single-engine static fire at Massey's.\" and \"Ship 43 completed its first single engine static fire test.\" (5 Dec · 00:11) are the same event",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ],
     "render": {
       "status": "failed",
-      "failures": 7
+      "failures": 6
     }
   },
   "mission_updates": {

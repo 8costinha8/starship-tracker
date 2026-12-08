@@ -25,16 +25,15 @@
   },
   "committed_at": "2026-12-08T05:45:19.236Z",
   "render_check": {
-    "at": "2026-12-07T06:01:29.409Z",
+    "at": "2026-12-08T06:05:24.940Z",
     "status": "failed",
-    "failures": 7,
+    "failures": 6,
     "items": [
       "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
-      "[render-tense] Flight Log raptor Booster 23 30 Oct: \"Booster 23 engine installation under way.\" has no verb (fragment)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-duplicate] Cryo tests · Booster 23: \"Booster 23 rolled out to Massey's.\" and \"Booster 23 rolled out to Massey's.\" (13 Oct · 09:49) are the same event",
+      "[render-duplicate] Static fires · Ship 43: \"Ship 43 completed a single-engine static fire at Massey's.\" and \"Ship 43 completed its first single engine static fire test.\" (5 Dec · 00:11) are the same event",
       "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
     ]
   },
@@ -50,7 +49,7 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-07T23:50:29.577Z",
+    "at": "2026-12-08T06:05:23.200Z",
     "ok": true,
     "error": null,
     "gaps": 0,
