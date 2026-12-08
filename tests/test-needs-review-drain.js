@@ -1,0 +1,25 @@
+// SPEC R9/D12 (8 Dec 2026): the 96-item needs-review file (frozen, as it stood at 12:00 UK) drains to at most 10; nothing is deleted.
+"use strict";
+const fs = require("fs"), os = require("os"), path = require("path");
+const D = require("../scripts/needs-review-drain.js");
+const F = path.join(__dirname, "fixtures", "needs-review-drain");
+let pass = 0, fail = 0;
+const ok = (c, m) => { if (c) pass++; else { fail++; console.log("❌ " + m); } };
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "nr-")), file = path.join(tmp, "needs-review.json"), arch = path.join(tmp, "needs-review-archive.json");
+fs.copyFileSync(path.join(F, "needs-review.json"), file);
+const before = JSON.parse(fs.readFileSync(file, "utf8")).items, corpus = fs.readFileSync(path.join(F, "corpus.txt"), "utf8");
+ok(before.length === 96, `frozen input is 96 items (${before.length})`);
+const r = D.drain(file, arch, { corpus, now: Date.parse("2026-12-08T13:00:00Z") });
+const kept = JSON.parse(fs.readFileSync(file, "utf8")).items, a = JSON.parse(fs.readFileSync(arch, "utf8")).items;
+ok(kept.length <= 10 && r.kept === kept.length, `≤ 10 left (${kept.length})`);
+ok(kept.length + a.length === 96, "nothing lost: kept + archived = 96");
+const key = (i) => JSON.stringify([i.type, i.item, i.values, i.date]);
+ok(before.every((i) => kept.some((k) => key(k) === key(i)) || a.some((k) => key(k) === key(i))), "every removed item is present in the archive, with its original fields");
+ok(a.every((x) => x.archived_why && x.archived_at), "each archived item says why and when");
+ok(kept.filter((i) => ["photo_candidate", "needs-fill"].includes(i.type)).length === before.filter((i) => ["photo_candidate", "needs-fill"].includes(i.type)).length, "Bernardo's photo items are never auto-archived");
+ok(kept.some((i) => i.type === "event-time"), "genuinely ambiguous items (event-time with conflicting times) stay");
+const r2 = D.drain(file, arch, { corpus, now: Date.parse("2026-12-08T13:05:00Z") });
+ok(r2.archived === 0 && JSON.parse(fs.readFileSync(arch, "utf8")).items.length === a.length, "run twice: the second run changes nothing");
+ok(D.decide([{ type: "render-tense", item: "x", values: ["a"], date: "2026-12-08" }, { type: "render-tense", item: "x", values: ["a"], date: "2026-12-08" }], { corpus: "a" }).archive.length === 1, "an exact duplicate is archived once");
+ok(D.drain(file, arch, { corpus }).over === false, "no health warning at ≤ 10");
+console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

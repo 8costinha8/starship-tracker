@@ -1903,6 +1903,11 @@ async function run(opts = {}) {
     try {
       const sc = await SC.audit(road, { now: clock(), log, judge: mode === "live" && !opts.roadPath ? SC.grokJudge(log) : (opts.selfCheckJudge || null), dryRun: !save, root: scRoot });
       let added = 0; if (save) { added = SC.writeReview(sc.flags, path.join(scRoot, "data", "needs-review.json"), clock()); if (added) frameFiles.push("data/needs-review.json"); }
+      if (save) { try { // 8 Dec (R9/D12): the needs-review queue resolves itself in this same run; removed items go to data/needs-review-archive.json (nothing deleted)
+        const ND = require("./needs-review-drain.js"), dr = ND.drain(path.join(scRoot, "data", "needs-review.json"), path.join(scRoot, "data", "needs-review-archive.json"), { corpus: ND.corpusOf(scRoot), now: clock() });
+        if (dr.archived) { frameFiles.push("data/needs-review.json", "data/needs-review-archive.json"); changed = true; log(`needs-review: ${dr.archived} item(s) archived, ${dr.kept} left`); }
+        require("./health.js").note("needs_review", { size: dr.kept, cap: ND.CAP, over: !!dr.over, top: dr.over ? dr.top : [] }, { root: scRoot }); frameFiles.push("data/health.json");
+      } catch (e) { log(`needs-review drain failed (carrying on): ${e.message}`); } }
       frameFiles.push(...sc.files);
       if (save && sc.render) { require("./health.js").note("render_check", sc.render, { root: scRoot }); frameFiles.push("data/health.json"); changed = true; } // rendered-output result beside the run health (once a UK day; committed with this run so the CI tree is never left dirty)
       if (sc.fixes.length || added) changed = true;
