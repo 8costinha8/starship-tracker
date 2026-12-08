@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "8 Dec",
-  "updatedAt": "2026-12-08T06:20:35.702Z",
+  "updatedAt": "2026-12-08T10:05:42.080Z",
   "categories": [
     {
       "id": "cryo",
@@ -656,8 +656,67 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 fired all six engines.",
+      "latest": "Booster 23 placed on transport…",
       "history": [
+        {
+          "id": "x-2130240992095744105",
+          "date": "8 Dec",
+          "log_date": "8 Dec",
+          "at": "2026-12-08T10:00:05.000Z",
+          "text": "Booster 23 placed on transport ringwall at production site.",
+          "x_text": "Booster 23 placed on transport ringwall at production site.",
+          "push_text": "B23 on transport ringwall, awaiting static fire slot.",
+          "card_text": "Booster 23 placed on transport ringwall at production site.",
+          "log_text": "Booster 23 placed on transport ringwall at production site.",
+          "status_line": "Booster 23 static fire prep under way.",
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+          "src": "@RGVaerialphotos",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2130240992095744105",
+            "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+            "created_at": "2026-12-08T10:00:05.000Z",
+            "text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+            "author": {
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg",
+                "w": 1200,
+                "h": 800
+              }
+            ]
+          },
+          "x_posts": [
+            "2130240992095744105"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+            "post_id": "2130240992095744105",
+            "author": "RGVaerialphotos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg"
+          },
+          "tier": 3,
+          "reported": "progress",
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+            "at": "2026-12-08T10:00:05.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@RGVaerialphotos"
+        },
         {
           "id": "x-2129744439312875608",
           "date": "7 Dec",
@@ -1624,7 +1683,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire done."
+      "log_latest": "Booster 23 static fire prep under way."
     },
     {
       "id": "pad",
@@ -4764,6 +4823,29 @@
         "beatDate": "6 Sep"
       },
       {
+        "id": "pill-B23-static-f16-r2",
+        "box": "static",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "label": "Round 2 · 8 Dec",
+        "text": "Booster 23 placed on transport ringwall at production site.",
+        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+        "links": 1,
+        "at": "2026-12-08",
+        "endAt": "2026-12-08",
+        "sources": [
+          {
+            "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
+          }
+        ],
+        "sourceId": "x-2130240992095744105",
+        "sourceDate": "8 Dec",
+        "cardId": "rtf-static-B23",
+        "beatId": "x-2130240992095744105",
+        "beatDate": "8 Dec"
+      },
+      {
         "id": "pill-S43-static-f16-r1",
         "box": "static",
         "vehicle": "Ship 43",
@@ -4792,7 +4874,7 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 26 Nov",
+        "label": "Round 1 · 26 Nov",
         "text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
         "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
         "links": 1,

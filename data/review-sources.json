@@ -3352,7 +3352,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T08:05:46.251Z",
       "flight": 16
+    },
+    {
+      "id": "2130240992095744105",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+      "published_utc": "2026-12-08T10:00:05.000Z",
+      "text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T10:05:41.924Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T08:05:46.251Z"
+  "updated_at": "2026-12-08T10:05:41.924Z"
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-08T10:05:41.920Z",
+      "type": "summary_long",
+      "item": "x-2130240992095744105",
+      "values": [
+        "Booster 23 placed on transport ringwall at production site."
+      ],
+      "sources": [
+        "https://x.com/RGVaerialphotos/status/2130240992095744105"
+      ],
+      "reason": "card summary is 59 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2130240992095744105: Booster 23 placed on transport ringwall at production site."
+    },
+    {
       "date": "2026-12-08T06:05:29.872Z",
       "type": "render-duplicate",
       "item": "rtf-static-S43",
