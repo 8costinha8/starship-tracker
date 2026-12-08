@@ -4016,6 +4016,24 @@
       "where": "road",
       "verdict": "blocked: push has no body",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX rolled Booster 23 to Starbase Pad 2 ahead of Flight 16.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxenjgqw-4b9241",
+      "url": "https://www.youtube.com/watch?v=uwIf2XpimLg",
+      "at": "2026-12-08T12:04:53.000Z",
+      "sent_at": "2026-12-08T12:20:52.546Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "not an X tracker post",
+      "key": "B23|pad_work|8 Dec",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
