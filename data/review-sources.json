@@ -3231,7 +3231,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-07T21:36:13.914Z",
       "flight": 16
+    },
+    {
+      "id": "2130093559114305984",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2130093559114305984",
+      "published_utc": "2026-12-08T00:14:14.000Z",
+      "text": "Booster 24 has officially been loaded onto the Starship transport barge!! https://t.co/44gUgpOdwZ",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T00:20:40.693Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-07T21:36:13.914Z"
+  "updated_at": "2026-12-08T00:20:40.693Z"
 }

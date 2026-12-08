@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "7 Dec",
-  "updatedAt": "2026-12-07T10:00:27.552Z",
+  "updated": "8 Dec",
+  "updatedAt": "2026-12-08T00:20:40.852Z",
   "categories": [
     {
       "id": "cryo",
@@ -2827,6 +2827,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxdy5ka8-0e53bb",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was loaded onto the Starship transport barge.",
+      "url": "https://x.com/Blobifie/status/2130093559114305984",
+      "at": "2026-12-08T00:14:14.000Z",
+      "date": "8 Dec"
+    },
+    {
       "id": "news-mxcw88a0-801eb8",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3172,7 +3181,9 @@
       "url": "https://x.com/TrackingTheSB/status/2123658897949159619",
       "at": "2026-11-20T06:05:11.000Z",
       "date": "20 Nov",
-      "src": "@TrackingTheSB"
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mwo0j8u0-65a6e9",
@@ -3269,18 +3280,6 @@
       "flight": 15,
       "later_flight": true,
       "src": "@Blobifie"
-    },
-    {
-      "id": "news-mwi74kuw-8d54e6",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 42 was lowered from Pad 2 for rollback to the production site.",
-      "url": "https://x.com/NASASpaceflight/status/2122041138748231857",
-      "at": "2026-11-15T18:56:47.000Z",
-      "date": "15 Nov",
-      "flight": 15,
-      "later_flight": true,
-      "src": "@NASASpaceflight"
     }
   ],
   "hardware_flights": {
@@ -3431,6 +3430,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwi74kuw-8d54e6",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 42 was lowered from Pad 2 for rollback to the production site.",
+      "url": "https://x.com/NASASpaceflight/status/2122041138748231857",
+      "at": "2026-11-15T18:56:47.000Z",
+      "date": "15 Nov",
+      "flight": 15,
+      "later_flight": true,
+      "src": "@NASASpaceflight"
+    },
     {
       "id": "news-mwh67qw8-b034b5",
       "kind": "news",
