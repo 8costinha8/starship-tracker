@@ -23,6 +23,8 @@ const MILESTONES = [
   // "completed its first round of cryogenic proof testing", "completed 2 cryogenic proof tests", "has completed its 1st cryo test"
   ["cryo_complete", /\b(complet\w* (?:its |a |the )?(?:first |second |third |final |further |\d+(?:st|nd|rd|th)? |two |three )?(?:round (?:of )?|set (?:of )?|campaign (?:of )?)?cryo|cryo\w* (?:proof )?(?:test\w* )?(?:campaign )?(?:complete\w*|done|finished))/i, true],
   ["static_fire", /\bstatic[- ]?fir\w*\b/i, "sf"],
+  // 8 Dec (fix 8): a road closure / delay for a named vehicle is its own notify-only type (never "rollout": it would dedupe the real rollout push)
+  ["road_closure", /\broad (?:closure|delay|closed)s?\b/i, false],
   ["rollout", /\b(rolls?|rolled|rolling|heads?|headed|heading|arrives?|arrived|moved|moves) (?:out )?(?:back )?to (?:the )?(?:launch site|pad|launch pad|orbital launch|olm|pad \d|pad-\d)\b|\brolls? out\b|\brolled out\b/i, false],
 ];
 const SF_HEDGE = /\b(road closed?|closure|loading|begun|noted|activity|potential|could|may|might|expected|planned|ready for|ahead of (?:its |a |the )?(?:potential )?(?:full[- ]duration )?static|for (?:a |its |the )?(?:potential )?(?:full[- ]duration )?static)\b/i;
@@ -318,6 +320,7 @@ function classify(n, ctx0 = {}) {
     if (!type && isStaticFireHeadline(t)) type = "static_fire"; // 8 Dec fix 3: "Static fire of Booster 23" / "Booster 23 static fire"
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
+      if (k === "road_closure" && !require("./road-rules.js").isRoadClosureFor(t)) continue;
       if (k === "rollout" && require("./road-rules.js").isBuildingMove(t)) continue; // 8 Dec fix 6: a move between buildings (Gigabay, Mega Bay, Ring Yard) is never a rollout milestone
       if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t) && !SF_DOUBT.test(t)) { type = k; break; } continue; }
       if (mode === true && HEDGE.test(t)) continue;

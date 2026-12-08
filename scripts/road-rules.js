@@ -500,8 +500,13 @@
   const BUILDING_MOVE_RE = /\b(?:giga ?bay|mega ?bay ?\d?|megabay ?\d?|mb-?\d|ring yard|high ?bay|mid ?bay|production site|build site)\b/i;
   const isBuildingMove = (t) => BUILDING_MOVE_RE.test(String(t || "")) && !ROLL_TO_PAD_RE.test(String(t || ""));
   const wordMove = (line, source) => (isBuildingMove(source || line) ? String(line || "").replace(/\brolled out (?=of\b)/gi, "moved out ").replace(/\brolled out (?=(?:to|into|from)\b)/gi, "moved ").replace(/\brolled out\b/gi, "moved").replace(/\brolls out (?=(?:to|into|from)\b)/gi, "moves ").replace(/\brolls out\b/gi, "moves").replace(/\brolling out\b/gi, "moving") : String(line || ""));
+  // 8 Dec (Bernardo, B23 audit fix 8: "Road closures seems more like a notification only update"): a road closure / delay naming a vehicle is
+  // notify_only (a display tag only): no card row, no Static round. Its push text is one short sentence (closure-line.js).
+  const ROAD_CLOSURE_RE = /\broad (?:closure|delay|closed)s?\b[^.]{0,80}\b(?:production to pad|production (?:site )?to (?:the )?pad|to (?:the )?(?:launch|pad)|pad)\b|\b(?:production to pad|production (?:site )?to (?:the )?pad)\b[^.]{0,60}\broad (?:closure|delay)|\broad (?:closure|delay)s?\b[^.]{0,60}\b(?:for|ahead of)\b[^.]{0,40}\b(?:booster|ship|b\d{2}|s\d{2})/i;
+  const isRoadClosureFor = (t) => ROAD_CLOSURE_RE.test(String(t || "")) && VEH_RE.test(String(t || "")) && !/\b(?:rolled|arrived|reached)\b[^.]{0,30}\b(?:pad|launch site)\b/i.test(String(t || "")) && !/\b(?:fired|ignit\w*|static[- ]?fire (?:complet\w*|conduct\w*))\b/i.test(String(t || ""));
   function isLocationOnly(text, inVehicleCard) { // inVehicleCard: the row sits on a vehicle's own card, so it need not repeat the vehicle's name
     const t0 = String(text || "").trim();
+    if (t0 && isRoadClosureFor(t0)) return true; // fix 8: a road closure tied to a named vehicle is notify_only
     if (!t0 || (!inVehicleCard && !VEH_RE.test(t0.slice(0, 40)))) return false;      // starts with a vehicle (pad work and posts about no vehicle are never "location only")
     const t = stripPurpose(t0);
     if (PREP_LOCATION_RE.test(t) && !stateKindOf(t) && !/\b(?:static[- ]?fire (?:complet\w*|conduct\w*|test\w* complet\w*)|fired|ignit\w*|cryo\w*|complet\w*|spin[- ]?prime|began|started)\b/i.test(t)) return true; // fix 5
@@ -569,5 +574,5 @@
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
     isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
-    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
+    isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, isRoadClosureFor, ROAD_CLOSURE_RE, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });
