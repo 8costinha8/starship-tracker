@@ -588,6 +588,30 @@
     }
     return n;
   }
+  // 8 Dec (D9 confirmed-roll step, Bernardo approved 12:38 UK): a confirmed rollout of a vehicle to a launch pad (registry event type "rollout", shown on cards,
+  // from SpaceX or a trusted tier-1/2 X source) leads the Static fires card: "<Vehicle> rolled out to Pad N for its static fire." Never from building moves (fix 6).
+  const CR_BUILDING = /\b(?:giga ?bay|mega ?bay ?\d?|megabay ?\d?|mb-?\d|ring yard|high ?bay|mid ?bay|production site|build site|port of)\b/i;
+  const CR_NOT_SF = /\b(?:chopsticks?|catch|stack\w*|launch rehearsal|wet dress|WDR)\b/i;
+  const CR_TRUSTED = /^@?(?:SpaceX|NASASpaceflight|LabPadre|RGVaerialphotos|TrackingTheSB|StarshipGazer|StarbaseSurfer|Blobifie|StarbaseInfos|VickiCocks15|Flight2Starship)$/i;
+  function crPad(e) {
+    const m = /\bPad ?(\d)\b/i.exec(String(e.place || "")) || /\bPad ?(\d)\b/i.exec(String(e.text || ""));
+    if (m) return `Pad ${m[1]}`;
+    if (/\b(?:LC-?)?39A\b/i.test(`${e.place || ""} ${e.text || ""}`)) return "Pad 39A";
+    return null;
+  }
+  function isConfirmedPadRoll(e) {
+    if (!e || e.type !== "rollout" || e.backfill || e.display !== "card") return false;
+    const tier = e.tier != null && e.tier !== "" && Number.isFinite(Number(e.tier)) ? Number(e.tier) : (CR_TRUSTED.test(String(e.src || "")) ? 2 : 3);
+    if (tier > 2) return false;
+    const t = String(e.text || "");
+    if (CR_BUILDING.test(t) || CR_NOT_SF.test(t) || /\broll(?:ed|ing)? back\b/i.test(t)) return false;
+    return !!crPad(e) && Number.isFinite(Date.parse(e.at || ""));
+  }
+  function confirmedRoll(reg, v) {
+    const evs = (((reg && reg.vehicles) || {})[v] || {}).events || [];
+    return evs.filter(isConfirmedPadRoll).sort((a, b) => Date.parse(b.at) - Date.parse(a.at))[0] || null;
+  }
+  const crLeadText = (v, e) => `${v[0] === "S" ? "Ship" : "Booster"} ${v.slice(1)} rolled out to ${crPad(e)} for its static fire.`;
   const onCard = (u, opts) => classify(u, opts) === "card";
   // 7 Dec (S43 recap fix): the display class a NEW Cryo / Static row is stored with. A location-only move is notify_only; a
   // return or rollback (even a completed one: "Ship 43 rolled back to the production site after its static fire campaign")
@@ -602,6 +626,6 @@
 
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
-    isOffCategoryMove, NONEVENT, PREP_ROW, tidyRows, mergeChopLift, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
+    isOffCategoryMove, confirmedRoll, isConfirmedPadRoll, crLeadText, NONEVENT, PREP_ROW, tidyRows, mergeChopLift, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
     isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, isRoadClosureFor, ROAD_CLOSURE_RE, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

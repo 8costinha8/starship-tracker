@@ -1902,6 +1902,11 @@ async function run(opts = {}) {
   // notifications / vehicles.json / milestones / Flight Log. Reads nothing new, no schedule change.
   if (save && !opts.roadPath && String(process.env.PREDICT_MODE || "quiet").toLowerCase() !== "off") { try { const pr = require("./predict-seq.js").apply(road, { root: ROOT, now: clock() }); if (pr.changed || pr.log.length) { frameFiles.push(...pr.files); changed = true; log(`prediction: ${pr.predictions.length} shown, ${pr.log.length} log entr${pr.log.length === 1 ? "y" : "ies"} (cards only, no push)`); } } catch (e) { log(`prediction failed (carrying on): ${e.message}`); } }
 
+    try { // 8 Dec (D9): copy the newest confirmed pad rollout of each tracked vehicle from the registry into road.confirmed_rolls, so the Static fires card can lead with it. Card only, no push
+      const fp3 = opts.fleetPath || path.join(path.dirname(roadPath), "data", "vehicles.json"); const reg3 = JSON.parse(fs.readFileSync(fp3, "utf8")), RR3 = require("./road-rules.js"), cr = {};
+      for (const v of new Set([...(road.vehicles || []), ...Object.values(reg3.vehicles || {}).filter((x) => x && Number.isInteger(x.flight) && x.flight === road.flight + 1).map((x) => x.id)])) { const e = RR3.confirmedRoll(reg3, v); if (e) cr[v] = { id: e.id, at: e.at, date: e.date, url: e.url || "", src: e.src || "", text: RR3.crLeadText(v, e), ...(e.x_post ? { x_post: e.x_post } : {}) }; }
+      if (JSON.stringify(cr) !== JSON.stringify(road.confirmed_rolls || {})) { if (Object.keys(cr).length) road.confirmed_rolls = cr; else delete road.confirmed_rolls; changed = true; log(`confirmed pad rolls → road.confirmed_rolls: ${Object.keys(cr).join(", ") || "none"}`); }
+    } catch (e) { log(`confirmed pad rolls skipped: ${e.message}`); }
   // 4y. Card health (scripts/card-health.js, 8 Dec R8): grade this run's current + next flight cards; no read, no push, no timer. health.json is only rewritten when the open list changes.
   if (save && opts.cardHealth !== false && !opts.roadPath) { try { const ch = require("./card-health.js").record(road, ROOT, { now: clock() }); if (ch.changed) { frameFiles.push("data/health.json"); changed = true; log(`card health: ${ch.open} open`); } } catch (e) { log(`card health failed (carrying on): ${e.message}`); } }
 
@@ -1965,6 +1970,10 @@ async function run(opts = {}) {
       const unlocked = require("./media-lock.js").sanitizeRoad(road, (() => { try { return JSON.parse(fs.readFileSync(path.join(gRoot, "road-media.json"), "utf8")).picks || []; } catch { return []; } })());
       for (const u of unlocked) log(`media lock removed (no recorded Bernardo pick): ${u.where} ${u.id} ${u.flags.join("+")}`);
     } catch (e) { log(`pre-publish guards skipped: ${e.message}`); }
+    if (save && !opts.roadPath) { try { // 8 Dec (R9 (5)): the summary guard above runs after the daily self-check drain and re-listed summary_long items. Drain once more, after every writer of needs-review, every run
+      const ND2 = require("./needs-review-drain.js"), dr2 = ND2.drain(path.join(ROOT, "data", "needs-review.json"), path.join(ROOT, "data", "needs-review-archive.json"), { corpus: ND2.corpusOf(ROOT), now: clock() });
+      if (dr2.archived) { frameFiles.push("data/needs-review.json", "data/needs-review-archive.json"); changed = true; log(`needs-review (after summary guard): ${dr2.archived} item(s) archived, ${dr2.kept} left`); }
+    } catch (e) { log(`needs-review drain (late) failed (carrying on): ${e.message}`); } }
     // Regenerate road.review last so earlier guards cannot drop it. Default on; REVIEW=off skips.
     changed = require("./road-rules.js").fixPadSummary(road, log) || changed;
     { const rv = applyReviewLayer(road, opts, { xf, items, log, clock, save, frameFiles, root: opts.roadPath ? path.dirname(roadPath) : ROOT }); if (rv.changed) changed = true; }

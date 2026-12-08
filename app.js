@@ -4620,7 +4620,7 @@ function rtfCards(road) {
       const nt = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(), leadN = nt(own.card_text || own.text);
       for (let i = rows.length - 1; i >= 0; i--) if (rows[i].merged_from && leadN && nt(rows[i].card_text || rows[i].text) === leadN) { const [u] = rows.splice(i, 1); covered.push({ url: u.url || "", text: u.text, at: u.at || u.date || "", by: main.id || "headline" }, ...(u.merged || []).map((m) => ({ ...m, by: main.id || "headline" }))); } } } // 8 Dec (R4/R6): prep rows fold away once the step is done; at most 3 rows
     const likelyPred = ((road && road.predictions) || []).find((q) => q && q.card === `rtf-${cid}-${v}` && q.text && /\b(?:likely|expected)\b/i.test(q.text)); // 8 Dec (prediction layer, cards only): one "Likely" line under the lead, never a milestone
-    const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(likelyPred && !doneOne ? { likely: likelyPred.text } : {}), ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
+    let h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(likelyPred && !doneOne ? { likely: likelyPred.text } : {}), ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
     // picture, credit and View on X: when the card photo comes from an X post, the main button
     // opens that same X post ("View on X"). A headline article is not used just because the
     // top text was taken from that article.
@@ -4649,6 +4649,21 @@ function rtfCards(road) {
       const seen = new Set([nt(h)]), drop = new Set();
       for (const u of (h.updates || []).slice().sort((a, b) => (Date.parse(a.at || "") || 0) - (Date.parse(b.at || "") || 0))) { const k = nt(u); if (!k) continue; if (seen.has(k)) drop.add(u); else seen.add(k); }
       if (drop.size) h.updates = h.updates.filter((u) => !drop.has(u));
+    }
+    // 8 Dec (D9 confirmed-roll step): a confirmed pad rollout (road.confirmed_rolls, copied from the registry by the checker) newer than this Static fires card's lead becomes the lead:
+    // "<Vehicle> rolled out to Pad N for its static fire.", timed to the event, sourced to its post. The old lead drops to the rows. The photo is untouched. Display only.
+    if (cid === "static" && !doneOne && road && road.confirmed_rolls && road.confirmed_rolls[v]) {
+      const cr = road.confirmed_rolls[v], crAt = Date.parse(cr.at || ""), leadAt = Date.parse(h.at || "") || 0;
+      const doneLater = (bucket[cid + "|" + v] || []).some((e) => e && (e.complete || (e.milestone && e.milestone.phase === "completed")) && (Date.parse(e.at || "") || 0) > crAt);
+      if (Number.isFinite(crAt) && crAt > leadAt && !doneLater) {
+        const sid = (u) => (String(u || "").match(/status\/(\d+)/) || [])[1] || String(u || "");
+        const oldRows = (h.updates || []).filter((u) => sid(u.url) !== sid(cr.url));
+        const oldLead = { id: h.beatId || h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: h.at, date: h.date, url: h.url || "", src: h.src };
+        const rows2 = [oldLead, ...oldRows].filter((u, i, arr) => u && (u.text || u.card_text) && arr.findIndex((o) => String(o.card_text || o.text).replace(/\bwas preparing\b/, "preparing") === String(u.card_text || u.text).replace(/\bwas preparing\b/, "preparing")) === i);
+        const day = cr.date || h.date;
+        h = { ...h, text: cr.text, card_text: cr.text, x_text: cr.text, at: cr.at, date: day, url: cr.url || h.url, src: cr.src || h.src, time_known: undefined, date_span: undefined, span_start: undefined, span_end: undefined, pill_headline: undefined,
+          ...(cr.x_post ? { x_post: cr.x_post } : {}), updates: rows2, confirmed_roll: true };
+      }
     }
     out.push({ h, cat: { ...cat, name: `${cat.name} · ${vname(v)}` }, ci: 0, hi: 0, id: h.id, flight: road.flight, done: !!doneOne });
   }
@@ -5006,8 +5021,16 @@ function fleetRoad(r, fleet, n) {
       ...(e.media_override && e.media_override.image && e.media_override.keep_image && /\bBernardo\b/.test(String(e.media_override.picked_by || "") + " " + String(e.media_override.note || "")) ? { media_override: e.media_override } : {}), /* 24 Nov v6: Bernardo's recorded pick on a registry event (road-media.json) is that card's picture */
       milestone: { hardware: v.id, event: e.type, phase: done ? "completed" : "started" }, ...(done ? { complete: true } : {}) });
   } }
-  return { ...r, vehicles: [...new Set([...(r.vehicles || []), ...vs.map((v) => v.id)])], hardware_flights: { ...(r.hardware_flights || {}), ...Object.fromEntries(vs.map((v) => [v.id, n])) },
+  const cr = confirmedRollsOf(fleet, [...new Set([...(r.vehicles || []), ...vs.map((v) => v.id)])]);
+  return { ...r, ...(Object.keys(cr).length ? { confirmed_rolls: { ...(r.confirmed_rolls || {}), ...cr } } : {}), vehicles: [...new Set([...(r.vehicles || []), ...vs.map((v) => v.id)])], hardware_flights: { ...(r.hardware_flights || {}), ...Object.fromEntries(vs.map((v) => [v.id, n])) },
     categories: r.categories.map((c) => (add[c.id] ? { ...c, history: [...add[c.id], ...(c.history || [])].sort((a, b) => Date.parse(b.at || 0) - Date.parse(a.at || 0)) } : c)) };
+}
+// 8 Dec (D9): the newest confirmed pad rollout of each vehicle, copied by the checker from the registry into road.confirmed_rolls (card only, no push)
+function confirmedRollsOf(fleet, ids) {
+  const CR = (typeof globalThis !== "undefined" && globalThis.RoadRules) || null;
+  const out = {}; if (!CR || !CR.confirmedRoll || !fleet) return out;
+  for (const v of ids || []) { const e = CR.confirmedRoll(fleet, v); if (e) out[v] = { id: e.id, at: e.at, date: e.date, url: e.url || "", src: e.src || "", text: CR.crLeadText(v, e), ...(e.x_post ? { x_post: e.x_post } : {}) }; }
+  return out;
 }
 function useFleet() {
   const [fleet, setFleet] = React.useState(null);
