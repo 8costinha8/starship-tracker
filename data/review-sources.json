@@ -3297,7 +3297,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T04:05:57.871Z",
       "flight": 16
+    },
+    {
+      "id": "2130152994138440131",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2130152994138440131",
+      "published_utc": "2026-12-08T04:10:24.000Z",
+      "text": "Booster 24 and YTML has departed the port of brownsville and is now making its way to florida!! https://t.co/YzT5vJCL9u",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:20:35.783Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T04:05:57.871Z"
+  "updated_at": "2026-12-08T04:20:35.783Z"
 }
