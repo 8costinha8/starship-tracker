@@ -476,6 +476,18 @@ async function runXFirst(road, state, { token, fetchFn, ask, postCard, log = con
       return log(`X-first: mission-update/${v.topic} @${p.author.username} ${p.post_id} — ${v.text}`);
     }
     if (v.kind === "starship-news") newsItems.push({ key: `x:${p.post_id}`, title: p.text.slice(0, 200), text: p.text, url: p.url, publishedAt: p.created_at, src: `X @${p.author.username}`, source: `@${p.author.username}`, tier: OFFICIAL.has(p.author.username.toLowerCase()) ? "official" : "trusted" });
+    { // 8 Dec (Tusk live check of c0c7eea): a trusted spotter relaying a livestream ("LIVE:", "livestream shows", "on the stream") is not a confirmation.
+      // A roll to the pad it reports makes no Road card (no card switch); it goes to the news pushes as a fix 9 likely claim.
+      const LC = require("./likely-claim.js");
+      if (v.kind === "road" && !isOfficial(p) && LC.isStreamRelay(p.text)) {
+        const hw = hwKey(v.hardware) || (require("./fleet.js").idsIn(p.text)[0] || null);
+        const rc = hw ? LC.relayClaim(p.text, hw, { road }) : null;
+        if (rc) {
+          if (!newsItems.some((it) => it.key === `x:${p.post_id}`)) newsItems.push({ key: `x:${p.post_id}`, title: p.text.slice(0, 200), text: p.text, url: p.url, publishedAt: p.created_at, src: `X @${p.author.username}`, source: `@${p.author.username}`, tier: "trusted", stream_relay: true });
+          return log(`X-first: livestream relay @${p.author.username} ${p.post_id} → likely claim only ("${rc.line}"), no Road card`);
+        }
+      }
+    }
     if (v.kind !== "road") return log(`X-first: ${v.kind} @${p.author.username} ${p.post_id} — ${v.reason || ""}`);
     const g = guardPost(road, p, v);
     if (g.skip) return log(`X-first: guard skipped @${p.author.username} ${p.post_id} — ${g.skip}`);

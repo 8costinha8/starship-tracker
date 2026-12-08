@@ -140,6 +140,14 @@ const MOVE_HEDGE = /\b(rumou?rs?|reportedly|possibly|maybe|might|could|may|hopef
 // ("preparing to roll", "scheduled to roll", "expected to roll", "due to roll", "set to roll", "about to roll", "will roll", "plans to roll", "to roll to")
 // is a pending roll: stored as a plain move (not a milestone, never "rolled out", never a confirmed pad roll), and kept for the likely / confirmed logic (fix 9).
 const FUTURE_ROLL = /\b(?:prepar(?:ing|es|ed)|schedul(?:ed|e)|expect(?:ed|s)|due|set|about|getting ready|ready|going|plan(?:s|ning)?|slated|to be)\s+to\s+(?:roll|head|move)\b|\bwill\s+(?:roll|head|move)\b|\bto\s+roll(?:\s+out)?\s+to\b/i;
+// arrival at a launch pad: at / now at / arrived at / made it to / lifted onto the OLM (at Pad N). The pad is named in the clause, else in the
+// sentence, else a bare "the pad" at Starbase means Pad 2 (the only active orbital pad there; Pad 1 is retired).
+const ARRIVE = /\b(?:(?:is|are|has|have)?\s*now\s+(?:at|on)\s+(?:the\s+)?(?:pad|olm|orbital launch mount)|arriv(?:ed|es|ing)\s+(?:at|on)\s+(?:the\s+)?(?:pad|olm|orbital launch mount)|made it to\s+(?:the\s+)?(?:pad|olm|orbital launch mount)|lifted\s+(?:onto|on to|on)\s+(?:the\s+)?(?:olm|orbital launch mount)|placed\s+(?:onto|on)\s+(?:the\s+)?(?:olm|orbital launch mount))\b/i;
+function arrivalPad(c, sentence = c) {
+  if (!ARRIVE.test(String(c || ""))) return null;
+  for (const t of [c, sentence]) { const m = /\bPad ?([12])\b/i.exec(String(t || "")); if (m) return `Pad ${m[1]}`; if (/\b(?:lc-?)?39a\b/i.test(String(t || ""))) return "LC-39A"; }
+  return /\bflorida|cape|ksc\b/i.test(`${c} ${sentence}`) ? null : "Pad 2";
+}
 function eventsIn(clause, sentence = clause) {
   const out = [], c = clause, pl = placesIn(c), place = pl.to || (/\b(at|in)\b/i.test(sentence) ? placesIn(sentence).to : null);
   if (BUILD_PART.test(c) && BUILD_ACT.test(c)) { if (!HEDGE.test(c)) out.push({ type: "build", place }); return out; }
@@ -164,6 +172,9 @@ function eventsIn(clause, sentence = clause) {
   }
   const fr = FUTURE_ROLL.test(c);
   const mh = MOVE_HEDGE.test(c) || fr;
+  // 8 Dec (Tusk live check of c0c7eea): arrival wordings are a completed pad roll: "B23 is now at the pad", "Booster 23 has made it to Pad 2",
+  // "Booster 23 lifted onto the OLM at Pad 2" (this one was filed as a move "headed to the launch site" and hid the B23 Pad card).
+  if (!out.length && !mh && !doubt) { const arr = arrivalPad(c, sentence); if (arr) out.push({ type: "rollout", place: arr, hedged: false, arrival: true }); }
   if (!out.length && MOVE.test(c) && pl.to) out.push({ type: LAUNCH_PLACES.has(pl.to) && /\broll\w*|head\w*|move\w*|arriv\w*|transport\w*\b/i.test(c) && !mh ? "rollout" : "move", place: pl.to, hedged: mh, ...(fr ? { pending_roll: true } : {}) });
   else if (!out.length && MOVE.test(c) && pl.from && !mh) out.push({ type: "move", place: null, from: pl.from });
   if (!out.length && !hedged && CAUGHT.test(c)) out.push({ type: "caught", terminal: true });
@@ -349,7 +360,10 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
         if (!cids.length) continue;
         const pair = pairPlaces(c, cids); // "A and B … X and Y": each vehicle gets its own place
         for (const ev0 of eventsIn(c, s)) for (const id of cids) {
-          const ev = pair && ev0.place && (ev0.type === "move" || ev0.type === "rollout") ? { ...ev0, place: pair[id] } : ev0;
+          let ev = pair && ev0.place && (ev0.type === "move" || ev0.type === "rollout") ? { ...ev0, place: pair[id] } : ev0;
+          // 8 Dec (Tusk live check of c0c7eea): a trusted spotter RELAYING a livestream ("LIVE:", "livestream shows", "on the stream") is not a confirmation:
+          // a rollout it reports is stored as a plain move flagged stream_relay (never a milestone, never a confirmed pad roll, so no card switch).
+          if (ev.type === "rollout" && !ev.pending_roll && require("./likely-claim.js").isStreamRelay(p.text)) ev = { ...ev, type: "move", stream_relay: true };
           const v = V[id]; if (!v) continue;
           if (ev.terminal) {
             if (ev.type === "caught" || ev.type === "expended") { if (!(stateIdx(v.state) >= stateIdx("rollout"))) continue; } // only a vehicle that rolled out / flew can be caught or expended
@@ -384,7 +398,7 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
           if ((ev.type === "move" || ev.type === "rollout") && require("./road-rules.js").directionFlip(s, textFor(id, ev, c, v.flight))) {
             (res.review = res.review || []).push({ type: "move_direction", vehicle: id, post: p.url, source: clean(s).slice(0, 200), rewrite: textFor(id, ev, c, v.flight), at: p.created_at });
             log(`fleet: ${id} move held for review — rewrite "${textFor(id, ev, c, v.flight)}" flips the source's direction`); continue; }
-          e = { id: evId(key), key, vehicle: id, type: ev.type, milestone, at: p.created_at, date: ukDay(p.created_at), text: textFor(id, ev, c, v.flight), ...(ev.place ? { place: ev.place } : {}), ...(ev.barge ? { barge: ev.barge } : {}),
+          e = { id: evId(key), key, vehicle: id, type: ev.type, milestone, ...(ev.stream_relay ? { stream_relay: true } : {}), at: p.created_at, date: ukDay(p.created_at), text: textFor(id, ev, c, v.flight), ...(ev.place ? { place: ev.place } : {}), ...(ev.barge ? { barge: ev.barge } : {}),
             url: p.url, src: `@${handle}`, tier, post_id: p.post_id, flight: Number.isInteger(v.flight) ? v.flight : null, image: img, x_post: img ? xCard(p, img) : null, ...(img ? { image_src: p.url } : {}),
             sources: [{ post_id: p.post_id, url: p.url, src: `@${handle}`, at: p.created_at }], ...(backfill ? { backfill: true } : {}) };
           if (ev.type === "rollout" && p.text) e.source_text = clean(p.text).slice(0, 500); // the original post text, checked by isConfirmedPadRoll

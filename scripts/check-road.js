@@ -1938,6 +1938,25 @@ async function run(opts = {}) {
   changed = require("./road-rules.js").fixPadSummary(road, log) || changed; // 29 Nov: Pad box summary/status never from another pad (self-heals a stored "Work continued on Pad 1.")
   { const rv = applyReviewLayer(road, opts, { xf, items, log, clock, save: false, frameFiles, root: opts.roadPath ? path.dirname(roadPath) : ROOT }); if (rv.changed) changed = true; }
 
+  // 4z. Livestream relays (8 Dec, Tusk live check of c0c7eea): a trusted X spotter relaying a livestream ("LIVE:", "livestream shows", "on the stream")
+  //     that reports a roll to the pad gets the fix 9 likely push only, deterministically (no news-writer answer needed). The existing likely-claim dedupe
+  //     (push-sync → likely-claim.decide) keeps a repeat of a claim already pushed, or one already confirmed, silent. Its feed entry is flagged likely (never shown).
+  try {
+    const LCR = require("./likely-claim.js"), FLR = require("./fleet.js");
+    const histR = pushSync.readLog(notifLogPath).pushes;
+    for (const p of (xf && xf.posts) || []) {
+      if (!p || !LCR.isStreamRelay(p.text) || xFirstMod.isOfficial(p)) continue;
+      const veh = FLR.idsIn(p.text)[0]; if (!veh) continue;
+      const rc = LCR.relayClaim(p.text, veh, { road }); if (!rc) continue;
+      if (notifications.some((n) => n.likely && n.likely.claimKey === rc.claimKey) || (road.feed_items || []).some((f) => f && f.url && f.url === p.url && f.likely)) { log(`livestream relay ${veh} @${p.author.username} ${p.post_id}: likely claim already queued`); continue; }
+      const d = LCR.decide({ likely: rc, at: p.created_at, date: pushSync.ukDay(p.created_at) }, histR, { now: clock() });
+      if (!d.push) { log(`livestream relay ${veh} @${p.author.username} ${p.post_id}: no likely push — ${d.reason}`); continue; }
+      const np = pushSync.addFeedItem(road, { title: "🚀 Starship", body: rc.line, url: p.url || "", at: p.created_at, kind: "news", flight: road.flight, source_text: p.text, likely: rc });
+      notifications.push(np); changed = true;
+      log(`livestream relay ${veh} @${p.author.username} ${p.post_id}: likely push queued "${rc.line}"`);
+    }
+  } catch (e) { log(`livestream relay check skipped: ${e.message}`); }
+
   // 5. Save, commit, then notify (so the app already has the new card when the push lands)
   if (changed || predChanged) {
     { // guards: block / auto-fix known bug classes before road.json is written (logged as GUARD)
@@ -2048,7 +2067,8 @@ async function run(opts = {}) {
     } catch (e) { log(`fleet unmapped check skipped: ${e.message}`); }
     // Tusk live check of 202ebe6 (BLOCKER): a tracked-flight vehicle's rollout is left to the Road pipeline, but that pipeline only pushes a post it files as a
     // Road card. When a NEW confirmed pad rollout reached the registry this run and no rollout push for it went out (Road card, news or fleet), send the one short
-    // confirmed push here ("<Vehicle> rolled out to Pad N."). sendPush applies the shared policy, so an earlier sent rollout / likely claim still dedupes it.
+    // confirmed push here ("<Vehicle> rolled out to Pad N."). It only fires for a post from the last 6 hours (the fleet push age limit). An earlier SENT CONFIRMED rollout push
+    // stops it; a likely (fix 9) claim is skipped by this check and does not stop it, so the confirmed push still follows a likely one.
     try {
       const RR4 = require("./road-rules.js");
       const newRolls = fleetNewEvents.filter((e) => e && RR4.isConfirmedPadRoll(e));
@@ -2056,6 +2076,8 @@ async function run(opts = {}) {
         const shownRoad = save && fs.existsSync(roadPath) ? JSON.parse(fs.readFileSync(roadPath, "utf8")) : road;
         const pp4 = require("./push-policy.js");
         for (const e of newRolls) {
+          const ageH = (clock() - Date.parse(e.at || "")) / 3600000;
+          if (!(ageH <= 6)) { log(`confirmed rollout push ${e.vehicle}: ${e.id} is from a post older than 6h (${Number.isFinite(ageH) ? ageH.toFixed(1) + "h" : "no time"}) — no fallback push`); continue; }
           const already = [...pushSync.readLog(notifLogPath).pushes, ...pushLog].some((r) => { if (!r || r.verdict !== "sent" || r.likely) return false; if (r.url && e.url && r.url === e.url) return true; try { const c = pp4.classify(r, { vehicles: shownRoad.vehicles || [] }); return c.type === "rollout" && c.vehicle === e.vehicle && c.milestone; } catch { return false; } });
           if (already) { log(`confirmed rollout push ${e.vehicle}: already sent this run or earlier — no second push`); continue; }
           if (fleetPushes.some((n) => n.fleet_key === `${e.vehicle}|rollout`)) continue;

@@ -32,6 +32,24 @@ function claim(text, vehicle, { road = null, fleet } = {}) {
   }
   return null;
 }
+/* 8 Dec (Tusk live check of c0c7eea): a trusted X spotter that RELAYS a livestream ("LIVE:", "livestream shows", "Starbase Live stream",
+   "on the stream") reports what the stream shows, not a confirmation: it gets the fix 9 likely push only (no card switch, no confirmed push),
+   the same as the 12:20 YouTube case. A "Watch live:" link or a "📷 … | Starbase Live |" photo credit is not a relay. */
+const RELAY = /(?:^|\n)\s*(?:🔴\s*)?LIVE(?:STREAM)?\s*[:\-–—|]|\blive ?stream(?:s|ing)?\s+(?:show|shows|showed|showing|caught|captures?|captured|feed)\b|\bstarbase\s+live\s*stream\b|\bon\s+(?:the\s+)?(?:live\s*)?stream\b/i;
+function isStreamRelay(text) { return RELAY.test(String(text || "")); }
+/* the likely claim of a relayed post: a roll to a pad (or leaving a building) counts even when the post already says "expected"; */
+function relayClaim(text, vehicle, { road = null, fleet } = {}) {
+  if (!isStreamRelay(text)) return null;
+  const t = String(text || "").replace(RELAY, " ");
+  const c = claim(t, vehicle, { road, fleet });
+  if (c) return c;
+  if (!/^[BS]\d+$/.test(String(vehicle || ""))) return null;
+  const m = t.match(/\b(?:roll\w*|head\w*|on the move|move|moving|arriv\w*|made it)\b[^.]{0,40}\b(?:pad ?(\d)|launch (?:site|pad))\b/i) || t.match(/\b(?:pad ?(\d))\b/i);
+  if (!m) return null;
+  const dest = m[1] ? `Pad ${m[1]}` : "the launch site";
+  const purpose = m[1] && !hasSF(road, vehicle) ? ", likely for its static fire" : "";
+  return { vehicle, kind: "roll_to_pad", dest, claimKey: `${vehicle}|roll_to_pad|${dest}`, line: `${vName(vehicle)} expected to roll to ${dest} soon${purpose}.` };
+}
 const DAY = 24 * 3600000;
 /* one likely push per claim; none once the confirmed push for the same vehicle + event already went out (24h) */
 function decide(n, history, { now = Date.now() } = {}) {
@@ -43,4 +61,4 @@ function decide(n, history, { now = Date.now() } = {}) {
   if (confirmed) return { push: false, reason: `already confirmed (${confirmed.key})`, cls: { key, milestone: false, type: `${c.kind}_likely`, vehicle: c.vehicle } };
   return { push: true, reason: "likely claim from an unconfirmed source", cls: { key, milestone: false, type: `${c.kind}_likely`, vehicle: c.vehicle } };
 }
-module.exports = { claim, decide };
+module.exports = { claim, decide, isStreamRelay, relayClaim };
