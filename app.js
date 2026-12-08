@@ -4661,7 +4661,7 @@ function rtfCards(road) {
         const oldLead = { id: h.beatId || h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: h.at, date: h.date, url: h.url || "", src: h.src };
         const rows2 = [oldLead, ...oldRows].filter((u, i, arr) => u && (u.text || u.card_text) && arr.findIndex((o) => String(o.card_text || o.text).replace(/\bwas preparing\b/, "preparing") === String(u.card_text || u.text).replace(/\bwas preparing\b/, "preparing")) === i);
         const day = cr.date || h.date;
-        h = { ...h, text: cr.text, card_text: cr.text, x_text: cr.text, at: cr.at, date: day, url: cr.url || h.url, src: cr.src || h.src, time_known: undefined, date_span: undefined, span_start: undefined, span_end: undefined, pill_headline: undefined,
+        h = { ...h, text: cr.text, card_text: cr.text, x_text: cr.text, at: cr.at, date: day, beatId: cr.id || h.beatId, url: cr.url || h.url, src: cr.src || h.src, time_known: undefined, date_span: undefined, span_start: undefined, span_end: undefined, pill_headline: undefined,
           ...(cr.x_post ? { x_post: cr.x_post } : {}), updates: rows2, confirmed_roll: true };
       }
     }
