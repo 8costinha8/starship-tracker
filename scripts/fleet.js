@@ -364,7 +364,9 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
           const milestone = MILESTONES.includes(ev.type);
           const key = milestone ? `${id}|${ev.type}` : `${id}|${ev.type}|${ev.place || (ev.from ? "from " + ev.from : "-")}|${ukDay(p.created_at)}`;
           const img = bestImage(p);
-          let e = v.events.find((x) => x.key === key);
+          // Tusk live check of 202ebe6 (BLOCKER): a pending roll (a roll still ahead, e.g. "preparing to roll") is never the event a real rollout attaches to.
+          let e = v.events.find((x) => x.key === key && !(ev.type === "rollout" && x.pending_roll === true));
+          if (ev.pending_roll) { const real = v.events.find((x) => x.key === `${id}|rollout` && x.type === "rollout" && !x.pending_roll); if (real && !e) { log(`fleet: ${id} pending roll — @${handle} ${p.post_id}: the real rollout ${real.id} is already stored; not added`); continue; } }
           if (!e && ev.pending_roll) { // the same post already stored (e.g. an earlier run typed it as a completed rollout): never a second event for it
             const same = v.events.find((x) => String(x.post_id) === String(p.post_id) || (x.sources || []).some((y) => String(y.post_id) === String(p.post_id)));
             if (same) { log(`fleet: ${id} pending roll — @${handle} ${p.post_id} is already stored as ${same.key}; not added again`); continue; }
@@ -385,6 +387,10 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
           e = { id: evId(key), key, vehicle: id, type: ev.type, milestone, at: p.created_at, date: ukDay(p.created_at), text: textFor(id, ev, c, v.flight), ...(ev.place ? { place: ev.place } : {}), ...(ev.barge ? { barge: ev.barge } : {}),
             url: p.url, src: `@${handle}`, tier, post_id: p.post_id, flight: Number.isInteger(v.flight) ? v.flight : null, image: img, x_post: img ? xCard(p, img) : null, ...(img ? { image_src: p.url } : {}),
             sources: [{ post_id: p.post_id, url: p.url, src: `@${handle}`, at: p.created_at }], ...(backfill ? { backfill: true } : {}) };
+          if (ev.type === "rollout" && p.text) e.source_text = clean(p.text).slice(0, 500); // the original post text, checked by isConfirmedPadRoll
+          if (v.events.some((x) => x.id === e.id)) { // the id derived from this key belongs to an older event that was re-keyed (a pending roll): give the new event its own id
+            let nid = evId(`${key}|${p.post_id}`); for (let i = 2; v.events.some((x) => x.id === nid); i++) nid = evId(`${key}|${p.post_id}|${i}`);
+            e.id = nid; }
           if (img) addCandidate(e, p, img);
           e.display = ["barge_loaded", "shipping", "ringwall", "transport_start"].includes(e.type) ? "card" : RRs().classify(e); // R1: transport steps are status cards, never location-only; // card | notify_only (a location-only move: tag only, nothing about sending changes)
           v.events.push(e); res.events.push(e);
@@ -393,7 +399,12 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
           // pushes: one per vehicle + milestone
           if (!milestone) continue;
           const pk = `${id}|${ev.type}`;
-          if (reg.pushed[pk]) { res.pushes.push({ key: pk, push: false, reason: `already decided (${reg.pushed[pk].why})`, event: e.id }); continue; }
+          // Tusk live check of 202ebe6: a pushed record written for a PENDING roll (a roll still ahead) that never sent anything does not decide the real rollout
+          const prevDec = reg.pushed[pk];
+          const prevEv = prevDec && (v.events || []).find((x) => x.id === prevDec.event);
+          const stalePending = !!(prevDec && prevDec.why !== "push" && prevEv && prevEv.pending_roll === true && prevEv.id !== e.id);
+          if (prevDec && !stalePending) { res.pushes.push({ key: pk, push: false, reason: `already decided (${prevDec.why})`, event: e.id }); continue; }
+          if (stalePending) log(`fleet: ${pk} — earlier decision "${prevDec.why}" was for the pending roll ${prevEv.id}; the real rollout ${e.id} is decided on its own`);
           let why = null;
           if (backfill) why = "backfill (seeded, never pushed)";
           else if (cur.has(id)) why = `tracked-flight vehicle: the Road pipeline pushes it`;

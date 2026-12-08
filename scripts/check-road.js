@@ -1524,7 +1524,7 @@ async function run(opts = {}) {
   //     sent after the registry is committed (5d). Their news items are not pushed a second time.
   const fleetMod = require("./fleet.js");
   const fleetPath = opts.fleetPath || (opts.roadPath ? path.join(path.dirname(roadPath), "data", "vehicles.json") : fleetMod.FILE);
-  let fleetReg = null, fleetBefore = "", fleetPushes = [];
+  let fleetReg = null, fleetBefore = "", fleetPushes = [], fleetNewEvents = [];
   if (opts.fleet !== false) {
     try {
       fleetReg = fleetMod.load(fleetPath); fleetBefore = JSON.stringify(fleetReg);
@@ -1534,6 +1534,7 @@ async function run(opts = {}) {
         const fr = fleetMod.ingest(fleetReg, [...(xf.posts || []), ...feedFold], { road, now: clock(), log });
         { const tg = fleetMod.tagRegistry(fleetReg); if (tg) log(`fleet: ${tg} update(s) classified (card / notify_only / history_only; tags only)`); }
         fleetPushes = fr.pushes.filter((d) => d.push).map((d) => d.n);
+        fleetNewEvents = fr.events || [];
         for (const d of fr.pushes.filter((x) => !x.push)) log(`fleet: no push ${d.key} — ${d.reason}`);
         let fleetCands = [], fleetPicks = [];
         if (opts.fleetProbe !== false) { try { const sc = await fleetMod.screenImages(fleetReg, { log, ...(opts.fleetProbe ? { probe: opts.fleetProbe } : {}) }); fleetCands = sc.candidates || []; fleetPicks = sc.picks || []; } catch (e) { log(`fleet image check skipped: ${e.message}`); } }
@@ -1903,7 +1904,9 @@ async function run(opts = {}) {
   if (save && !opts.roadPath && String(process.env.PREDICT_MODE || "quiet").toLowerCase() !== "off") { try { const pr = require("./predict-seq.js").apply(road, { root: ROOT, now: clock() }); if (pr.changed || pr.log.length) { frameFiles.push(...pr.files); changed = true; log(`prediction: ${pr.predictions.length} shown, ${pr.log.length} log entr${pr.log.length === 1 ? "y" : "ies"} (cards only, no push)`); } } catch (e) { log(`prediction failed (carrying on): ${e.message}`); } }
 
     try { // 8 Dec (D9): copy the newest confirmed pad rollout of each tracked vehicle from the registry into road.confirmed_rolls, so the Static fires card can lead with it. Card only, no push
-      const fp3 = opts.fleetPath || path.join(path.dirname(roadPath), "data", "vehicles.json"); const reg3 = JSON.parse(fs.readFileSync(fp3, "utf8")), RR3 = require("./road-rules.js"), cr = {};
+      const fp3 = opts.fleetPath || path.join(path.dirname(roadPath), "data", "vehicles.json");
+      // Tusk live check of 202ebe6: the registry is written at 5d, AFTER this step, so read this run's in-memory registry (fleetReg) when there is one
+      const reg3 = fleetReg || JSON.parse(fs.readFileSync(fp3, "utf8")), RR3 = require("./road-rules.js"), cr = {};
       for (const v of new Set([...(road.vehicles || []), ...Object.values(reg3.vehicles || {}).filter((x) => x && Number.isInteger(x.flight) && x.flight === road.flight + 1).map((x) => x.id)])) { const e = RR3.confirmedRoll(reg3, v); if (e) cr[v] = { id: e.id, at: e.at, date: e.date, url: e.url || "", src: e.src || "", text: RR3.crLeadText(v, e), ...(e.x_post ? { x_post: e.x_post } : {}) }; }
       if (JSON.stringify(cr) !== JSON.stringify(road.confirmed_rolls || {})) { if (Object.keys(cr).length) road.confirmed_rolls = cr; else delete road.confirmed_rolls; changed = true; log(`confirmed pad rolls → road.confirmed_rolls: ${Object.keys(cr).join(", ") || "none"}`); }
     } catch (e) { log(`confirmed pad rolls skipped: ${e.message}`); }
@@ -2043,7 +2046,32 @@ async function run(opts = {}) {
         }
       }
     } catch (e) { log(`fleet unmapped check skipped: ${e.message}`); }
+    // Tusk live check of 202ebe6 (BLOCKER): a tracked-flight vehicle's rollout is left to the Road pipeline, but that pipeline only pushes a post it files as a
+    // Road card. When a NEW confirmed pad rollout reached the registry this run and no rollout push for it went out (Road card, news or fleet), send the one short
+    // confirmed push here ("<Vehicle> rolled out to Pad N."). sendPush applies the shared policy, so an earlier sent rollout / likely claim still dedupes it.
+    try {
+      const RR4 = require("./road-rules.js");
+      const newRolls = fleetNewEvents.filter((e) => e && RR4.isConfirmedPadRoll(e));
+      if (newRolls.length) {
+        const shownRoad = save && fs.existsSync(roadPath) ? JSON.parse(fs.readFileSync(roadPath, "utf8")) : road;
+        const pp4 = require("./push-policy.js");
+        for (const e of newRolls) {
+          const already = [...pushSync.readLog(notifLogPath).pushes, ...pushLog].some((r) => { if (!r || r.verdict !== "sent" || r.likely) return false; if (r.url && e.url && r.url === e.url) return true; try { const c = pp4.classify(r, { vehicles: shownRoad.vehicles || [] }); return c.type === "rollout" && c.vehicle === e.vehicle && c.milestone; } catch { return false; } });
+          if (already) { log(`confirmed rollout push ${e.vehicle}: already sent this run or earlier — no second push`); continue; }
+          if (fleetPushes.some((n) => n.fleet_key === `${e.vehicle}|rollout`)) continue;
+          const body = e.text;
+          // The push needs a visible copy in the app: an Updates feed entry with the same text (a tracked vehicle's registry event has no push title to point at).
+          const fp = pushSync.addFeedItem(road, { title: "🚀 Starship", body, url: e.url || "", at: e.at, kind: "news", flight: road.flight, source_text: e.source_text || "" });
+          fleetPushes.push({ ...fp, kind: "fleet", fleet_key: `${e.vehicle}|rollout`, confirmed_fallback: true, source_text: e.source_text || "", author: String(e.src || "").replace(/^@/, "") });
+          log(`confirmed rollout push ${e.vehicle}: the Road pipeline sent none for ${e.id} — queued "${body}"`);
+        }
+      }
+    } catch (e) { log(`confirmed rollout push skipped: ${e.message}`); }
     if (fleetPushes.length) {
+      if (fleetPushes.some((n) => n.confirmed_fallback) && save) { // road.json was written in step 5, before this feed entry existed
+        try { fs.writeFileSync(roadPath, JSON.stringify(road, null, 2) + "\n"); commit("road.json", `Auto: Road to Flight ${road.flight} — confirmed rollout in the Updates feed`); }
+        catch (e) { log(`confirmed rollout feed commit skipped: ${e.message}`); }
+      }
       const shownRoad = save && fs.existsSync(roadPath) ? JSON.parse(fs.readFileSync(roadPath, "utf8")) : road;
       const shownFleet = fleetWritable ? fleetMod.load(fleetPath) : fleetReg;
       const hist = pushSync.readLog(notifLogPath).pushes;

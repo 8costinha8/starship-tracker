@@ -54,7 +54,9 @@
       if (!c.move) { out[e.id] = { box: e.box || null, why: "not a move" }; continue; }
       // (b) duplicate of an earlier move: same kind + destination within DUP_MS, nothing else in between
       const prev = moves.length ? moves[moves.length - 1] : null;
-      if (prev && prev.kind === c.kind && (prev.dest || prev.from) && prev.dest === c.dest && prev.from === c.from && t - prev.at <= DUP_MS && prev.seq === list.indexOf(e) - 1) {
+      // Tusk live check of 202ebe6: a pending roll ("preparing to roll") and the later real rollout are two steps, not a repost of one move
+      const pendStep = (x) => !!(x && x.pending_roll === true); const rollStep = (x) => !!x && (x.type === "rollout" || x.fleet_type === "rollout");
+      if (prev && prev.kind === c.kind && (prev.dest || prev.from) && prev.dest === c.dest && prev.from === c.from && t - prev.at <= DUP_MS && prev.seq === list.indexOf(e) - 1 && !(pendStep(prev.ev) && rollStep(e))) {
         out[e.id] = { box: out[prev.id].box, why: "same move as " + prev.id, dupOf: prev.id }; continue;
       }
       let box, why;
@@ -67,7 +69,7 @@
       else { box = e.box || "pad"; why = "no test to inherit"; if (c.dest !== "Mega Bay 1" && c.dest !== "Mega Bay 2" && c.dest !== "Mega Bay") pending.push({ id: e.id, at: t }); }
       out[e.id] = { box, why };
       if (c.dest) atPad = PAD_PLACES.has(c.dest) || e.type === "rollout"; else if (c.from && PAD_PLACES.has(c.from)) atPad = false; else if (e.type === "rollout") atPad = true; else if (c.kind === "return" || c.kind === "leave") atPad = false;
-      moves.push({ id: e.id, kind: c.kind, dest: c.dest, from: c.from, at: t, seq: list.indexOf(e) });
+      moves.push({ id: e.id, kind: c.kind, dest: c.dest, from: c.from, at: t, seq: list.indexOf(e), ev: e });
       place = c.dest || place;
     }
     return out;

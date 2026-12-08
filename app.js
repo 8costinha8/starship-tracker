@@ -4373,7 +4373,7 @@ function rtfCards(road) {
   // 24 Nov (scripts/move-route.js): the same vehicle + move + destination within 3 days, nothing in between = one move; a later repost is not a second item
   const MR = (typeof window !== "undefined" && window.RoadMoveRoute) || (typeof globalThis !== "undefined" && globalThis.RoadMoveRoute) || null;
   const dupMove = new Set();
-  if (MR) { const byV = {}; for (const cid of ["cryo", "raptor", "static", "pad"]) for (const h of ((cats[cid] && cats[cid].history) || []).filter(mine)) { const hw = logHw(h); if (hw) (byV[hw] = byV[hw] || []).push({ id: h.id, at: h.at, text: h.text, box: cid }); }
+  if (MR) { const byV = {}; for (const cid of ["cryo", "raptor", "static", "pad"]) for (const h of ((cats[cid] && cats[cid].history) || []).filter(mine)) { const hw = logHw(h); if (hw) (byV[hw] = byV[hw] || []).push({ id: h.id, at: h.at, text: h.text, box: cid, ...(h.pending_roll ? { pending_roll: true } : {}), ...(h.fleet_type ? { fleet_type: h.fleet_type } : {}) }); } /* pending_roll / fleet_type: a pending roll and the real rollout are not one move */
     for (const evs of Object.values(byV)) { const rr = MR.routeEvents(evs); for (const [id, r] of Object.entries(rr)) if (r.dupOf && !(globalThis.RoadRules && globalThis.RoadRules.PENDING.has(id))) dupMove.add(id); /* PENDING: S43 Pad card left as is (Bernardo deciding) */ } }
   for (const cid of ["cryo", "raptor", "static", "pad"]) for (const h of ((cats[cid] && cats[cid].history) || []).filter(mine)) {
     if (typeof isRoadFlightEvent === "function" && isRoadFlightEvent(h, road)) continue;
@@ -4655,7 +4655,10 @@ function rtfCards(road) {
     if (cid === "static" && !doneOne && road && road.confirmed_rolls && road.confirmed_rolls[v]) {
       const cr = road.confirmed_rolls[v], crAt = Date.parse(cr.at || ""), leadAt = Date.parse(h.at || "") || 0;
       const doneLater = (bucket[cid + "|" + v] || []).some((e) => e && (e.complete || (e.milestone && e.milestone.phase === "completed")) && (Date.parse(e.at || "") || 0) > crAt);
-      if (Number.isFinite(crAt) && crAt > leadAt && !doneLater) {
+      // The shown time (h.at) can be a newer attached row's time (the same roll's Updates feed copy, 19:10) while the lead keeps older
+      // words, so "newer" is judged on the lead's own dated event: the later of its own source post time and its shown time.
+      const ownAt = Math.max(leadAt, (h.x_post && samePost(h.x_post.url || "", h.url || "") ? Date.parse(h.x_post.created_at || "") : 0) || 0);
+      if (Number.isFinite(crAt) && crAt >= ownAt && crAt > 0 && !h.confirmed_roll && !doneLater) {
         const sid = (u) => (String(u || "").match(/status\/(\d+)/) || [])[1] || String(u || "");
         const oldRows = (h.updates || []).filter((u) => sid(u.url) !== sid(cr.url));
         const oldLead = { id: h.beatId || h.id, text: h.text, ...(h.card_text ? { card_text: h.card_text } : {}), at: h.at, date: h.date, url: h.url || "", src: h.src };
@@ -5005,6 +5008,7 @@ function fleetRoad(r, fleet, n) {
   const vs = Object.values(fleet.vehicles || {}).filter((v) => v.type !== "pad" && v.flight === n && !FLEET_TERMINAL.includes(v.state) && v.state !== "flight");
   if (!vs.length) return r;
   const seen = new Set(r.categories.flatMap((c) => (c.history || []).map((h) => h.url).filter(Boolean)));
+  const seenBox = (b) => new Set((((r.categories || []).find((c) => c.id === b) || {}).history || []).map((h) => h.url).filter(Boolean));
   const add = {};
   const MR = (typeof window !== "undefined" && window.RoadMoveRoute) || (typeof globalThis !== "undefined" && globalThis.RoadMoveRoute) || null;
   for (const v of vs) { const route = MR ? MR.routeEvents((v.events || []).map((e) => ({ ...e, box: FLEET_ROAD_BOX[e.type] }))) : {}; for (const e of v.events || []) {
@@ -5013,9 +5017,12 @@ function fleetRoad(r, fleet, n) {
     const rr = route[e.id]; if (rr && rr.dupOf) continue;
     // 8 Dec (no same-claim rows): one row per one-off transport step (barge loaded, shipping, ringwall, transport start); two posts of the same step keep the one that names the barge, else the newest
     if (SINGLE_STEP.includes(e.type)) { const same = (v.events || []).filter((x) => x.type === e.type && x.text); const keep = same.slice().sort((x, y) => (y.barge ? 1 : 0) - (x.barge ? 1 : 0) || Date.parse(y.at || 0) - Date.parse(x.at || 0))[0]; if (keep && keep.id !== e.id) continue; }
-    const box = e.type === "move" && rr && rr.box ? rr.box : FLEET_ROAD_BOX[e.type]; if (!box || !e.id || !e.text || seen.has(e.url)) continue;
+    const box = e.type === "move" && rr && rr.box ? rr.box : FLEET_ROAD_BOX[e.type];
+    // Tusk live check of 202ebe6: a real pad rollout already shown on the Static fires card (the X-first card of the same post) still belongs on Pad activity
+    const seenHere = e.type === "rollout" && !e.pending_roll ? seenBox(box).has(e.url) : seen.has(e.url);
+    if (!box || !e.id || !e.text || seenHere) continue;
     const done = FLEET_DONE.includes(e.type);
-    (add[box] = add[box] || []).push({ id: e.id, date: e.date, at: e.at, text: e.text, x_text: e.text, src: e.src, url: e.url, trust: "trusted", ...(Array.isArray(e.sources) && e.sources.length ? { sources: e.sources } : {}), /* same-event posts: merged rows in a test-site trip */ flight: n, hardware: v.id, kind: "fleet", no_push: true, ...(e.official_state ? { official_state: true, state_kind: e.state_kind } : {}), ...(e.display ? { display: e.display } : {}),
+    (add[box] = add[box] || []).push({ id: e.id, date: e.date, at: e.at, text: e.text, x_text: e.text, src: e.src, url: e.url, trust: "trusted", ...(Array.isArray(e.sources) && e.sources.length ? { sources: e.sources } : {}), /* same-event posts: merged rows in a test-site trip */ flight: n, hardware: v.id, kind: "fleet", no_push: true, ...(e.pending_roll ? { pending_roll: true } : {}), ...(e.type ? { fleet_type: e.type } : {}), ...(e.official_state ? { official_state: true, state_kind: e.state_kind } : {}), ...(e.display ? { display: e.display } : {}),
       ...(e.x_post && (e.x_post.media || []).length && (!(globalThis.RoadRules || null) || (globalThis.RoadRules || null).photoFits(e, v.events, e.x_post.url)) ? { x_post: e.x_post, photo_date: (globalThis.RoadRules || null) ? (globalThis.RoadRules || null).photoIso(e.x_post.url) : null } : {}), /* the picture keeps its own post (credit + link); 24 Nov #2: only a post within 36 h of the event and before the next milestone, dated by its own post */
       ...(e.photo_gate ? { photo_gate: e.photo_gate } : {}),
       ...(e.media_override && e.media_override.image && e.media_override.keep_image && /\bBernardo\b/.test(String(e.media_override.picked_by || "") + " " + String(e.media_override.note || "")) ? { media_override: e.media_override } : {}), /* 24 Nov v6: Bernardo's recorded pick on a registry event (road-media.json) is that card's picture */
