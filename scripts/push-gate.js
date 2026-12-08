@@ -57,7 +57,7 @@ function staleCheck(n, history, { vehicles = [], flight = undefined } = {}) {
   // E3b (Tusk HOLD, Scripto 18:21 UK): for static fires an earlier-day row silenced as "silent: duplicate" is a KNOWN firing too (live 5 Dec
   // 16:15 six-engine row), so a later recap of it is stale. Never dedupe_only back-fill rows (they would break the real S42 28 Oct alert).
   const known = (r) => r.verdict === "sent" || (cls.type === "static_fire" && r.dedupe_only !== true && /^silent: duplicate\b/.test(r.verdict || ""));
-  const earlier = (history || []).filter((r) => r && !r.retracted && known(r)).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles }) }))
+  const earlier = (history || []).filter((r) => r && !r.retracted && known(r)).reverse().map((r) => ({ r, c: r.key ? { key: r.key } : pp.classify(r, { vehicles, flight }) })) // 8 Dec (Bernardo yes, B23 audit fix 1): a stored row with no key is re-keyed with the CURRENT flight context, as push-policy does, so B22's 25 Oct firing is never read as B23's
     .find(({ r, c }) => { const [v, t, d] = String(c.key).split("|"); if (!(v === cls.vehicle && t === cls.type && d !== cls.date && ms(r.sent_at || r.at) < ms(n.at || n.sent_at) + 3600000)) return false;
       if (sf && sf.bareFull) return false; // R5 (Scripto 18:06 UK): a bare full duration is that event day's multi firing — never stale against a previous day's firing
       if (!sf || sf.variants.includes("any")) return true; const row = pp.sfRow(r, vehicles); return !!row && sf.variants.every((x) => pp.sfCovers(row, x)); });
