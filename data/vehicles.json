@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T13:35:27.365Z",
+  "updated": "2026-12-08T14:35:38.392Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -3596,8 +3596,85 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-d1ea12780c",
+          "key": "S46|build|-|8 Dec",
+          "vehicle": "S46",
+          "type": "build",
+          "milestone": false,
+          "at": "2026-12-08T14:32:50.000Z",
+          "date": "8 Dec",
+          "text": "A view into MB-2 showed the transfer tube install jig leave the bay.",
+          "url": "https://x.com/VickiCocks15/status/2130309633978085596",
+          "src": "@VickiCocks15",
+          "tier": 2,
+          "post_id": "2130309633978085596",
+          "flight": null,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2130309526767259648/img/_vHueXKNr506g-mC.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2130309526767259648/vid/avc1/1280x720/BeGIV16onleRB0pc.mp4?tag=14",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/VickiCocks15/status/2130309633978085596",
+            "author": {
+              "username": "VickiCocks15"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130309526767259648/img/_vHueXKNr506g-mC.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2130309526767259648/vid/avc1/1280x720/BeGIV16onleRB0pc.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "image_src": "https://x.com/VickiCocks15/status/2130309633978085596",
+          "sources": [
+            {
+              "post_id": "2130309633978085596",
+              "url": "https://x.com/VickiCocks15/status/2130309633978085596",
+              "src": "@VickiCocks15",
+              "at": "2026-12-08T14:32:50.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2130309526767259648/img/_vHueXKNr506g-mC.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2130309526767259648/vid/avc1/1280x720/BeGIV16onleRB0pc.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/VickiCocks15/status/2130309633978085596",
+              "author": "VickiCocks15",
+              "at": "2026-12-08T14:32:50.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2130309526767259648/img/_vHueXKNr506g-mC.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2130309526767259648/vid/avc1/1280x720/BeGIV16onleRB0pc.mp4?tag=14",
+                  "w": 1280,
+                  "h": 720
+                }
+              ]
+            }
+          ],
+          "display": "card"
         }
       ]
+    },
+    "B26": {
+      "id": "B26",
+      "type": "booster",
+      "name": "Booster 26",
+      "state": "build",
+      "flight": null,
+      "flight_history": [],
+      "first_seen": "2026-12-08T14:33:47.000Z",
+      "first_src": "https://x.com/VickiCocks15/status/2130309870746247409",
+      "events": []
     }
   },
   "pads": {
