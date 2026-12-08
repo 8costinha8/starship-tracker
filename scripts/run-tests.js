@@ -47,6 +47,13 @@ if (process.argv.includes("--list")) {
 }
 const canUnshare = offline && spawnSync("unshare", ["-rn", "true"]).status === 0;
 if (offline && !canUnshare) console.log("(unshare not available: tests run with network access)");
+// 8 Dec: TMPDIR passes through to every test child. When it is not set, use a tmp on the /workspace filesystem (repo-local ../tmp),
+// because the root filesystem that holds /tmp ran out of inodes (ENOSPC on mkdtemp in test-commit-conflict / test-story-gate).
+if (!process.env.TMPDIR) {
+  const cand = [path.join(path.dirname(ROOT), "tmp"), path.join(ROOT, ".test-tmp")];
+  for (const d of cand) { try { fs.mkdirSync(d, { recursive: true }); fs.accessSync(d, fs.constants.W_OK); process.env.TMPDIR = d; break; } catch {} }
+}
+if (process.env.TMPDIR) console.log(`TMPDIR=${process.env.TMPDIR}`);
 const scrub = (env) => { for (const k of Object.keys(env)) {
   if (/^(FIREBASE|GOOGLE|FCM)/.test(k) || /^(FIREBASE_SERVICE_ACCOUNT|XAI_API_KEY|ANTHROPIC_API_KEY|X_BEARER_TOKEN|GITHUB_TOKEN|FCM_TOKEN)$/.test(k)) delete env[k];
 } return env; };
