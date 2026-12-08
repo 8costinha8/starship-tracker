@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T13:20:33.540Z",
+  "updated": "2026-12-08T13:23:49.902Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -400,7 +400,138 @@
         }
       ],
       "first_seen": "2026-11-13T22:47:36Z",
-      "events": []
+      "events": [
+        {
+          "id": "fv-6c7123ba1a",
+          "key": "B22|cryo_done",
+          "vehicle": "B22",
+          "type": "cryo_done",
+          "milestone": true,
+          "at": "2026-09-10T12:00:00.000Z",
+          "date": "10 Sep",
+          "text": "Booster 22 completed its first full cryo test.",
+          "url": "https://x.com/Blobifie/status/2097943705911193755",
+          "src": "@Blobifie",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/Blobifie/status/2097943705911193755",
+              "src": "@Blobifie",
+              "at": "2026-09-10T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-48bdef168f",
+          "key": "B22|rollout",
+          "vehicle": "B22",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-10-24T12:00:00.000Z",
+          "date": "24 Oct",
+          "text": "Booster 22 rolled out to Pad 2.",
+          "url": "https://x.com/Blobifie/status/2113955770337550391",
+          "src": "@Blobifie",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/Blobifie/status/2113955770337550391",
+              "src": "@Blobifie",
+              "at": "2026-10-24T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-a5c8cd9587",
+          "key": "B22|engines_installed",
+          "vehicle": "B22",
+          "type": "engines_installed",
+          "milestone": true,
+          "at": "2026-10-24T12:00:00.000Z",
+          "date": "24 Oct",
+          "text": "Booster 22's Raptors were all in before its rollout.",
+          "url": "https://x.com/SpaceX/status/2114444137067844004",
+          "src": "@SpaceX",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/SpaceX/status/2114444137067844004",
+              "src": "@SpaceX",
+              "at": "2026-10-24T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-0dfb04c281",
+          "key": "B22|static_fire",
+          "vehicle": "B22",
+          "type": "static_fire",
+          "milestone": true,
+          "at": "2026-10-25T12:00:00.000Z",
+          "date": "25 Oct",
+          "text": "Booster 22 conducted a static fire test on Pad 2.",
+          "url": "https://x.com/NASASpaceflight/status/2114347288739098706",
+          "src": "@NASASpaceflight",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/NASASpaceflight/status/2114347288739098706",
+              "src": "@NASASpaceflight",
+              "at": "2026-10-25T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-98cc3dc6a3",
+          "key": "B22|stacked",
+          "vehicle": "B22",
+          "type": "stacked",
+          "milestone": true,
+          "at": "2026-11-12T12:00:00.000Z",
+          "date": "12 Nov",
+          "text": "Ship 42 stacked on Booster 22 at Pad 2.",
+          "url": "https://x.com/efraser77/status/2121005568722964862",
+          "src": "@efraser77",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/efraser77/status/2121005568722964862",
+              "src": "@efraser77",
+              "at": "2026-11-12T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        }
+      ]
     },
     "S42": {
       "id": "S42",
@@ -416,7 +547,112 @@
         }
       ],
       "first_seen": "2026-11-13T22:47:36Z",
-      "events": []
+      "events": [
+        {
+          "id": "fv-f94818a9be",
+          "key": "S42|cryo_done",
+          "vehicle": "S42",
+          "type": "cryo_done",
+          "milestone": true,
+          "at": "2026-10-09T12:00:00.000Z",
+          "date": "9 Oct",
+          "text": "Ship 42 completed further cryo tests.",
+          "url": "https://x.com/LabPadre/status/2108486994401825101",
+          "src": "@LabPadre",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/LabPadre/status/2108486994401825101",
+              "src": "@LabPadre",
+              "at": "2026-10-09T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-8d36026f13",
+          "key": "S42|static_fire",
+          "vehicle": "S42",
+          "type": "static_fire",
+          "milestone": true,
+          "at": "2026-10-27T12:00:00.000Z",
+          "date": "27 Oct",
+          "text": "Ship 42 completed both its single- and six-engine static fire tests at Massey's.",
+          "url": "https://x.com/NASASpaceflight/status/2115231900961005856",
+          "src": "@NASASpaceflight",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/NASASpaceflight/status/2115231900961005856",
+              "src": "@NASASpaceflight",
+              "at": "2026-10-27T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-3f634620d6",
+          "key": "S42|stacked",
+          "vehicle": "S42",
+          "type": "stacked",
+          "milestone": true,
+          "at": "2026-11-12T12:00:00.000Z",
+          "date": "12 Nov",
+          "text": "Ship 42 stacked on Booster 22 at Pad 2.",
+          "url": "https://x.com/efraser77/status/2121005568722964862",
+          "src": "@efraser77",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/efraser77/status/2121005568722964862",
+              "src": "@efraser77",
+              "at": "2026-11-12T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-c4f250ff46",
+          "key": "S42|rollout",
+          "vehicle": "S42",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-11-12T12:00:00.000Z",
+          "date": "12 Nov",
+          "text": "Ship 42 rolled to Pad 2.",
+          "url": "https://x.com/SpaceflightNow/status/2120998355018957047",
+          "src": "@SpaceflightNow",
+          "tier": 2,
+          "flight": 15,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/SpaceflightNow/status/2120998355018957047",
+              "src": "@SpaceflightNow",
+              "at": "2026-11-12T12:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "at_approx": true,
+          "display": "history_only"
+        }
+      ]
     },
     "B23": {
       "id": "B23",
@@ -433,6 +669,58 @@
       ],
       "first_seen": "2026-11-23T15:55:29.195Z",
       "events": [
+        {
+          "id": "fv-e5e961dc72",
+          "key": "B23|cryo_start",
+          "vehicle": "B23",
+          "type": "cryo_start",
+          "milestone": true,
+          "at": "2026-10-13T08:49:28.000Z",
+          "date": "13 Oct",
+          "text": "Rolled out to Massey's for Booster 23 cryo testing (round 1).",
+          "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+          "src": "@StarshipGazer",
+          "tier": 2,
+          "post_id": "16-b23-2109929503925625050",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+              "src": "@StarshipGazer",
+              "at": "2026-10-13T08:49:28.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-228d6c1416",
+          "key": "B23|cryo_done",
+          "vehicle": "B23",
+          "type": "cryo_done",
+          "milestone": true,
+          "at": "2026-10-15T00:00:00.000Z",
+          "date": "15 Oct",
+          "text": "Booster 23 completed one extended cryo proof test at Massey's.",
+          "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+          "src": "@StarshipGazer",
+          "tier": 2,
+          "post_id": "2110889490336350574",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+              "src": "@StarshipGazer",
+              "at": "2026-10-15T00:00:00.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "history_only"
+        },
         {
           "id": "fv-682fe5c4ba",
           "key": "B23|rollout",
@@ -514,6 +802,84 @@
       ],
       "first_seen": "2026-11-23T15:55:29.195Z",
       "events": [
+        {
+          "id": "fv-137d8b6472",
+          "key": "S43|cryo_start",
+          "vehicle": "S43",
+          "type": "cryo_start",
+          "milestone": true,
+          "at": "2026-10-22T06:15:30.000Z",
+          "date": "22 Oct",
+          "text": "Rolled out to Massey's for Ship 43 cryo testing (round 1).",
+          "url": "https://x.com/Flight2Starship/status/2113152244635861491",
+          "src": "@Flight2Starship",
+          "tier": 2,
+          "post_id": "2113152244635861491",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/Flight2Starship/status/2113152244635861491",
+              "src": "@Flight2Starship",
+              "at": "2026-10-22T06:15:30.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-2b2efdd41f",
+          "key": "S43|cryo_done",
+          "vehicle": "S43",
+          "type": "cryo_done",
+          "milestone": true,
+          "at": "2026-10-23T21:17:48.000Z",
+          "date": "23 Oct",
+          "text": "Cryo proof testing completed at Massey's. NSF reports two tests that day. SpaceX has not stated a result.",
+          "url": "https://x.com/Blobifie/status/2113741703119253806",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "16-s43-2113741703119253806",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/Blobifie/status/2113741703119253806",
+              "src": "@Blobifie",
+              "at": "2026-10-23T21:17:48.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "history_only"
+        },
+        {
+          "id": "fv-7bf5e5ddf8",
+          "key": "S43|rollout",
+          "vehicle": "S43",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-10-26T19:17:26.000Z",
+          "date": "26 Oct",
+          "text": "Ship 43 rolled to Pad 2 for chopstick tests.",
+          "url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "16-s43-2114798577293635905",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "url": "https://x.com/NASASpaceflight/status/2114798577293635905",
+              "src": "@NASASpaceflight",
+              "at": "2026-10-26T19:17:26.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "history_only"
+        },
         {
           "id": "fv-7b76ac26f3",
           "key": "S43|move|Massey's|4 Dec",
@@ -3020,6 +3386,33 @@
           "display": "card"
         },
         {
+          "id": "fv-af3552434f",
+          "key": "B24|raptors_pending",
+          "vehicle": "B24",
+          "type": "raptors_pending",
+          "milestone": false,
+          "at": "2026-12-07T21:27:25.000Z",
+          "date": "7 Dec",
+          "text": "Booster 24 is shipping without its 33 Raptors, to be installed in Florida after its first tests at Pad 39A.",
+          "url": "https://x.com/SpaceX/status/2130051577142538496",
+          "src": "@SpaceX",
+          "tier": 1,
+          "post_id": "2130051577142538496",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "display": "card",
+          "sources": [
+            {
+              "post_id": "2130051577142538496",
+              "url": "https://x.com/SpaceX/status/2130051577142538496",
+              "src": "@SpaceX",
+              "at": "2026-12-07T21:27:25.000Z"
+            }
+          ],
+          "source_note": "SpaceX update 7 Dec 2026, spacex.com/updates#starship-to-florida: \"The Super Heavy for this first mission is being transported without its 33 Raptor 3 engines and will undergo an initial series of tests at the Florida launch site prior to engine installation.\" and \"The Cape Starship team ... will install its 33 Raptor 3 engines before the next milestone.\" (after the pad 39A tests, in Gigabay, ahead of the 33-engine static fire)"
+        },
+        {
           "id": "fv-a135f13f1b",
           "key": "B24|shipping|-|8 Dec",
           "vehicle": "B24",
@@ -3046,33 +3439,6 @@
           ],
           "backfill": true,
           "display": "card"
-        },
-        {
-          "id": "fv-af3552434f",
-          "key": "B24|raptors_pending",
-          "vehicle": "B24",
-          "type": "raptors_pending",
-          "milestone": false,
-          "at": "2026-12-07T21:27:25.000Z",
-          "date": "7 Dec",
-          "text": "Booster 24 is shipping without its 33 Raptors, to be installed in Florida after its first tests at Pad 39A.",
-          "url": "https://x.com/SpaceX/status/2130051577142538496",
-          "src": "@SpaceX",
-          "tier": 1,
-          "post_id": "2130051577142538496",
-          "flight": 17,
-          "image": null,
-          "x_post": null,
-          "display": "card",
-          "sources": [
-            {
-              "post_id": "2130051577142538496",
-              "url": "https://x.com/SpaceX/status/2130051577142538496",
-              "src": "@SpaceX",
-              "at": "2026-12-07T21:27:25.000Z"
-            }
-          ],
-          "source_note": "SpaceX update 7 Dec 2026, spacex.com/updates#starship-to-florida: \"The Super Heavy for this first mission is being transported without its 33 Raptor 3 engines and will undergo an initial series of tests at the Florida launch site prior to engine installation.\" and \"The Cape Starship team ... will install its 33 Raptor 3 engines before the next milestone.\" (after the pad 39A tests, in Gigabay, ahead of the 33-engine static fire)"
         }
       ],
       "state_at": "2026-11-23T07:22:00.000Z",
@@ -3230,6 +3596,76 @@
       "at": "2026-12-08T13:20:33.540Z",
       "event": "fv-682fe5c4ba",
       "why": "tracked-flight vehicle: the Road pipeline pushes it"
+    },
+    "B22|cryo_done": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-6c7123ba1a",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S42|cryo_done": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-f94818a9be",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B23|cryo_start": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-e5e961dc72",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B23|cryo_done": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-228d6c1416",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S43|cryo_start": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-137d8b6472",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S43|cryo_done": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-2b2efdd41f",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B22|rollout": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-48bdef168f",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B22|engines_installed": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-a5c8cd9587",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B22|static_fire": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-0dfb04c281",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S43|rollout": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-7bf5e5ddf8",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S42|static_fire": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-8d36026f13",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "B22|stacked": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-98cc3dc6a3",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S42|stacked": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-3f634620d6",
+      "why": "backfill (seeded, never pushed)"
+    },
+    "S42|rollout": {
+      "at": "2026-12-08T13:23:49.902Z",
+      "event": "fv-c4f250ff46",
+      "why": "backfill (seeded, never pushed)"
     }
   },
   "coverage": {

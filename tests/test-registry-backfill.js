@@ -1,0 +1,25 @@
+// SPEC D13 (8 Dec 2026): additive registry backfill of B23/S43 (road history) and B22/S42 (Flight 15 archive). Frozen: the 12:00 UK registry + road.json.
+"use strict";
+const fs = require("fs"), path = require("path");
+const { backfill } = require("../scripts/backfill-registry.js");
+const F = path.join(__dirname, "fixtures");
+const road = JSON.parse(fs.readFileSync(path.join(F, "prep-moves", "road.json"), "utf8")), reg = JSON.parse(fs.readFileSync(path.join(F, "registry-backfill", "vehicles.json"), "utf8"));
+let pass = 0, fail = 0;
+const ok = (c, m) => { if (c) pass++; else { fail++; console.log("❌ " + m); } };
+const before = JSON.parse(JSON.stringify(reg));
+const add = backfill(reg, road, { now: Date.parse("2026-12-08T13:00:00Z") });
+ok(add.length >= 10, `events added (${add.length})`);
+for (const v of Object.keys(before.vehicles)) ok(before.vehicles[v].events.every((e) => JSON.stringify(reg.vehicles[v].events.find((x) => x.id === e.id)) === JSON.stringify(e)), `${v}: every earlier event is byte-identical (additive only)`);
+ok(Object.keys(before.vehicles).every((v) => reg.vehicles[v].state === before.vehicles[v].state && reg.vehicles[v].flight === before.vehicles[v].flight), "no vehicle state or flight changed");
+ok(add.every((e) => e.backfill === true && e.display === "history_only"), "every added event is marked backfill and history_only");
+ok(add.filter((e) => e.milestone).every((e) => reg.pushed[`${e.vehicle}|${e.type}`] && /never pushed/.test(reg.pushed[`${e.vehicle}|${e.type}`].why)), "every milestone is recorded as 'backfill (seeded, never pushed)': nothing can send");
+const types = (v) => reg.vehicles[v].events.filter((e) => e.milestone).map((e) => e.type);
+ok(types("B23").indexOf("cryo_start") >= 0 && types("B23").indexOf("cryo_start") < types("B23").indexOf("cryo_done"), "B23 chain: cryo_start before cryo_done");
+ok(types("S43").includes("cryo_start") && types("S43").includes("cryo_done") && types("S43").includes("static_fire"), "S43 chain: cryo start, cryo done, static fire");
+ok(["cryo_done", "engines_installed", "static_fire"].every((t) => types("B22").includes(t)) && ["cryo_done", "static_fire"].every((t) => types("S42").includes(t)), "B22 and S42 chains from the Flight 15 archive");
+ok(!add.some((e) => e.vehicle === "B23" && e.type === "engines_installed") && !add.some((e) => e.vehicle === "S43" && e.type === "engines_installed"), "implied (inferred) Raptor rows are never copied in as facts");
+ok(!add.some((e) => /no visible|ahead of|potential|preparing/i.test(e.text)), "prep / non-event rows are not events");
+ok(add.filter((e) => e.at_approx).every((e) => /T12:00:00\.000Z$/.test(e.at)), "archive rows without a time are marked at_approx");
+const again = backfill(reg, road, { now: Date.parse("2026-12-08T13:05:00Z") });
+ok(again.length === 0, "idempotent: a second run adds nothing");
+console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
