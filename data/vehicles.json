@@ -2990,6 +2990,89 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-0d9e6f8b9b",
+          "key": "B24|barge_loaded|-|7 Dec",
+          "vehicle": "B24",
+          "type": "barge_loaded",
+          "milestone": false,
+          "at": "2026-12-07T17:48:16.000Z",
+          "date": "7 Dec",
+          "text": "Booster 24 was loaded onto the barge You'll Thank Me Later at the Port of Brownsville.",
+          "barge": "You'll Thank Me Later",
+          "url": "https://x.com/RGVaerialphotos/status/2129996427694604715",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2129996427694604715",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2129996427694604715",
+              "url": "https://x.com/RGVaerialphotos/status/2129996427694604715",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-07T17:48:16.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "card"
+        },
+        {
+          "id": "fv-a135f13f1b",
+          "key": "B24|shipping|-|8 Dec",
+          "vehicle": "B24",
+          "type": "shipping",
+          "milestone": false,
+          "at": "2026-12-08T02:37:14.000Z",
+          "date": "8 Dec",
+          "text": "Booster 24 is shipping to Florida on the barge You'll Thank Me Later.",
+          "barge": "You'll Thank Me Later",
+          "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+          "src": "@TrackingTheSB",
+          "tier": 2,
+          "post_id": "2130129548343656536",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2130129548343656536",
+              "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-08T02:37:14.000Z"
+            }
+          ],
+          "backfill": true,
+          "display": "card"
+        },
+        {
+          "id": "fv-af3552434f",
+          "key": "B24|raptors_pending",
+          "vehicle": "B24",
+          "type": "raptors_pending",
+          "milestone": false,
+          "at": "2026-12-07T21:27:25.000Z",
+          "date": "7 Dec",
+          "text": "Booster 24 is shipping without its 33 Raptors, to be installed in Florida after its first tests at Pad 39A.",
+          "url": "https://x.com/SpaceX/status/2130051577142538496",
+          "src": "@SpaceX",
+          "tier": 1,
+          "post_id": "2130051577142538496",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "display": "card",
+          "sources": [
+            {
+              "post_id": "2130051577142538496",
+              "url": "https://x.com/SpaceX/status/2130051577142538496",
+              "src": "@SpaceX",
+              "at": "2026-12-07T21:27:25.000Z"
+            }
+          ],
+          "source_note": "SpaceX update 7 Dec 2026, spacex.com/updates#starship-to-florida: \"The Super Heavy for this first mission is being transported without its 33 Raptor 3 engines and will undergo an initial series of tests at the Florida launch site prior to engine installation.\" and \"The Cape Starship team ... will install its 33 Raptor 3 engines before the next milestone.\" (after the pad 39A tests, in Gigabay, ahead of the 33-engine static fire)"
         }
       ],
       "state_at": "2026-11-23T07:22:00.000Z",

@@ -1,0 +1,29 @@
+// SPEC R1 + D1 + R13 (8 Dec 2026): barge / shipping vocabulary is Pad activity, never a rollout, never a push. Frozen: the real B24 posts of 7–8 Dec.
+"use strict";
+const fleet = require("../scripts/fleet.js");
+let pass = 0, fail = 0;
+const ok = (c, m) => { if (c) pass++; else { fail++; console.log("❌ " + m); } };
+const post = (id, h, at, text) => ({ post_id: id, url: `https://x.com/${h}/status/${id}`, text, created_at: at, author: { username: h }, media: [] });
+const reg = () => ({ version: 1, updated: null, vehicles: { B24: { id: "B24", type: "booster", name: "Booster 24", state: "cryo", flight: 17, flight_history: [], events: [] } }, pads: {}, pushed: {}, coverage: null });
+const posts = [
+  post("2129996427694604715", "RGVaerialphotos", "2026-12-07T17:48:16.000Z", "Booster 24 is inside You\u2019ll Thank Me Later"),
+  post("2130129548343656536", "TrackingTheSB", "2026-12-08T02:37:14.000Z", "You'll Thank Me Later is departing Brownsville and is now en route to the Cape Canaveral turn basin. Follow Our Journey: https://t.co/b1ZNQAwhGM #Tracking #Starship #Starbase #SpaceX"),
+  post("2130070000000000002", "TrackingTheSB", "2026-12-08T02:40:00.000Z", "Booster 24 will ship to Florida soon, maybe next week."),
+];
+const r = reg(), res = fleet.ingest(r, posts, { road: { vehicles: ["B24"], flight: 16 }, now: Date.parse("2026-12-08T13:00:00Z") });
+const ev = r.vehicles.B24.events;
+ok(ev.length === 2, `two transport events (got ${ev.length}: ${ev.map((e) => e.type)})`);
+const loaded = ev.find((e) => e.type === "barge_loaded"), ship = ev.find((e) => e.type === "shipping");
+ok(loaded && loaded.text === "Booster 24 was loaded onto the barge You'll Thank Me Later at the Port of Brownsville.", `loaded text: ${loaded && loaded.text}`);
+ok(ship && ship.text === "Booster 24 is shipping to Florida on the barge You'll Thank Me Later.", `shipping text (barge name carried from the loading post): ${ship && ship.text}`);
+ok(!ev.some((e) => e.type === "rollout"), "a barge / port is never a rollout");
+ok(res.pushes.length === 0 && ev.every((e) => !e.milestone && !e.push), "no push, not a milestone: sending is unchanged");
+ok(ev.every((e) => e.display === "card"), "both are card rows");
+ok(!ev.some((e) => /soon|maybe/.test(e.text)), "a hedged 'will ship … maybe' is not an event");
+const again = fleet.ingest(r, posts, { road: { vehicles: ["B24"], flight: 16 }, now: Date.parse("2026-12-08T13:00:00Z") });
+ok(again.events.length === 0 && r.vehicles.B24.events.length === 2, "idempotent: the same posts add nothing");
+ok(fleet.ROAD_BOX.barge_loaded === "pad" && fleet.ROAD_BOX.shipping === "pad", "both file under Pad activity");
+// R13: with the vocabulary missing the barge post produces nothing (the old behaviour), which the coverage metric counts as unmapped
+const none = fleet.ingest(reg(), [posts[0]].map((p) => ({ ...p, text: "Booster 24 is inside Tank Millator" })), { road: { vehicles: ["B24"] } });
+ok(none.events.length === 0, "an unknown word for the barge produces no event (this is what R13 counts as unmapped)");
+console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
