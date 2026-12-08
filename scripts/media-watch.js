@@ -28,7 +28,9 @@ function sourceTier(handle) {
   if (tiers.TIER2.some((a) => lc(a) === h)) return 2;
   return null;
 }
-const watchAccounts = () => [...new Set([...tiers.TIER1, ...tiers.TIER2, ...MEDIA_TRACKERS])];
+// 8 Dec: StarbaseInfos / VickiCocks15 / Flight2Starship (fix 7) are move and road-closure spotters, not photo sources: the photo search keeps its original accounts (query stays inside X's 512-char limit)
+const NOT_PHOTO_SOURCES = new Set(["starbaseinfos", "vickicocks15", "flight2starship"]);
+const watchAccounts = () => [...new Set([...tiers.TIER1, ...tiers.TIER2.filter((a) => !NOT_PHOTO_SOURCES.has(String(a).toLowerCase())), ...MEDIA_TRACKERS])];
 function engagement(pm = {}, media = []) {
   const views = Math.max(pm.impression_count || 0, ...media.map((m) => (m.public_metrics && m.public_metrics.view_count) || 0));
   return { likes: pm.like_count || 0, reposts: pm.retweet_count || pm.repost_count || 0, views };

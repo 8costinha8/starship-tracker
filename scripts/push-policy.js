@@ -181,7 +181,8 @@ function pointsElsewhere(text, ctx = {}) {
   if (RECAP_LEX.test(text)) return true;
   return !ctx.live && PAST_OUTCOME.test(text) && !FUTURE.test(text);
 }
-function vehicleOf(text, vehicles = [], ctx = {}) {
+function vehicleOf(text, vehicles = [], ctx0) {
+  const ctx = ctx0 || {}; // no ctx at all = an existing caller that never passed flight context: the old behaviour, unchanged (test-audit-regression)
   const flight = TA.flightVehiclesIn(text);
   if (flight.length) return flight[0]; // an undotted flight vehicle wins over a test tank in the same text
   const ta = TA.firstTestArticle(text);
@@ -196,7 +197,7 @@ function vehicleOf(text, vehicles = [], ctx = {}) {
   // 8 Dec (Bernardo yes + amendment, B23 audit fix 4): a bare "Super Heavy booster" / "the ship" is no longer guessed as the current flight's
   // vehicle. who-is-it.js works out which vehicle it is (quoted post, alt text, the vehicle's known state and location, the flight, same-day
   // posts); only a post that cannot be resolved stays unmapped ("booster" / "ship") and goes to needs-review.
-  const bare = (k, word) => { if (ctx.legacyBare) return cur.find((v) => v[0] === k) || (f0 ? `F${f0[1]}-${word}` : word); /* launch-day loss checks only ask whether the post is about a current vehicle */ let r = null; try { r = require("./who-is-it.js").resolveBare({ text, quoted_text: ctx.quoted_text, alt_text: ctx.alt_text, at: ctx.at }, { road: { vehicles: cur, flight: ctx.flight, hardware_flights: ctx.hardware_flights }, fleet: ctx.fleet, seenPosts: ctx.seenPosts, live: !!(ctx.liftoffAt || ctx.live) && cur.length > 0 }); } catch {} return r && r.vehicle && r.vehicle[0] === k ? r.vehicle : (f0 ? `F${f0[1]}-${word}` : word); };
+  const bare = (k, word) => { if (ctx.legacyBare || !ctx0) return cur.find((v) => v[0] === k) || (f0 ? `F${f0[1]}-${word}` : word); /* launch-day loss checks only ask whether the post is about a current vehicle */ let r = null; try { r = require("./who-is-it.js").resolveBare({ text, quoted_text: ctx.quoted_text, alt_text: ctx.alt_text, at: ctx.at }, { road: { vehicles: cur, flight: ctx.flight, hardware_flights: ctx.hardware_flights }, fleet: ctx.fleet, seenPosts: ctx.seenPosts, live: !!(ctx.liftoffAt || ctx.live) && cur.length > 0 }); } catch {} return r && r.vehicle && r.vehicle[0] === k ? r.vehicle : (f0 ? `F${f0[1]}-${word}` : word); };
   if (/\bbooster\b|super heavy/i.test(text)) return bare("B", "booster");
   if (/\bship\b/i.test(text)) return bare("S", "ship");
   const f = f0; if (f) return `F${f[1]}`;

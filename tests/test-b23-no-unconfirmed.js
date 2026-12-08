@@ -22,7 +22,8 @@ const R = appFns(["rtfCards", "friendlyUnconfirmed"], (F) => {
 });
 check(R.a === "Booster 23's second visit to Massey's showed no visible testing.", "friendlyUnconfirmed rewrites the line");
 check(R.b === "Ship 43 completed two cryo proof tests at Massey's.", "other lines are untouched");
-check(R.head === "Booster 23's second visit to Massey's showed no visible testing.", "Page 2 B23 cryo headline has no bracket (got " + R.head + ")");
+// 8 Dec (SPEC R5/D6): a non-event never leads, so the B23 cryo card leads with the 15 Oct completion (still no bracket)
+check(R.head === "Booster 23 completed one extended cryo proof test at Massey's." && !/[()]/.test(R.head), "Page 2 B23 cryo headline has no bracket and is not a non-event (got " + R.head + ")");
 check(/className="rev-pill-text">\{(?:plainText\()?friendlyUnconfirmed\(pillText2?\)\)?\}/.test(app), "Page 1 review pill text goes through friendlyUnconfirmed");
 console.log(`\n${n - fails}/${n} passed`);
 process.exit(fails ? 1 : 0);

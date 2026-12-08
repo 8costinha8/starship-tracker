@@ -108,7 +108,7 @@ const headOf = (c) => String((c && c.h && (c.h.card_text || c.h.text)) || "");
     "1p: with the Cryo roll refiled, its 06:47:09Z RGV report joins the group and its time wins");
   const c = card(r2, "rtf-static-S43"), rows = rowsOf(c);
   check(c && /completed its first single[- ]engine static fire/.test(headOf(c)) /* F: plain words on display */, "1q: Static fires · Ship 43 headline is the 5 Dec static fire");
-  check(rows.length === 2, "1r: Static fires · Ship 43 shows exactly 2 Earlier rows (6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): the 4 Dec roll to Massey's is a location move, hidden) (got " + rows.length + ": " + JSON.stringify(rows.map((r) => r.text)) + ")");
+  check(rows.length === 0 /* 8 Dec SPEC R6/D8, Bernardo-approved: the two prep rows (fuelling, airspace closures) fold away once the step is done; was 2 */, "1r: Static fires · Ship 43 shows no Earlier rows (was 2: fuelling / airspace prep rows, folded by R6) (6 Dec 19:28 (Bernardo: location-only moves never appear as card updates): the 4 Dec roll to Massey's is a location move, hidden) (got " + rows.length + ": " + JSON.stringify(rows.map((r) => r.text)) + ")");
   check(rows.filter((r) => /\b(?:rolled|left Mega Bay|moved from Mega Bay|moved towards)\b/.test(r.text)).length === 0, "1s: the S43 roll to Massey's is not a card row (notify_only, kept in the data)");
   const roll = rows.find((r) => /rolled to Massey/.test(r.text));
   check(!roll, "1t: no roll row is rendered");

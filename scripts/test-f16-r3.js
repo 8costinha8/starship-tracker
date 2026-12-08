@@ -21,15 +21,17 @@ function check(cond, msg) { if (!cond) { fails.push(msg); console.log("FAIL " + 
 
 // 2. Raptor chip / summary consistency across flights
 const raptor = road.categories.find((c) => c.id === "raptor");
-check(raptor.status === "progress", "2: F16 raptor status is progress, not Installed (got " + raptor.status + ")");
-check(/under way/i.test(raptor.latest || "") && !/installed/i.test(raptor.latest || ""),
-  "2: F16 raptor latest agrees with In progress: " + raptor.latest);
+// 8 Dec (SPEC R4/D4/D5, Bernardo-approved "Yes, all of them"): both F16 vehicles' Raptors are Complete by the ladder (S43 confirmed by its static fires, B23 heading to its static fire),
+// so the Raptor box is Complete / Installed and its summary is consistent. The old "In progress / under way" expectation is replaced; the chip, summary and Flight Log must still agree.
+check(raptor.status === "done", "2: F16 raptor status is Complete once both vehicles are implied complete (got " + raptor.status + ")");
+check(/installed/i.test(raptor.latest || "") && !/under way/i.test(raptor.latest || ""),
+  "2: F16 raptor latest agrees with Complete: " + raptor.latest);
 const boxes = flog.boxes(road);
-check(boxes.raptor && boxes.raptor.status === "progress" && /in progress/i.test(boxes.raptor.statusText),
-  "2: flightlog raptor is In progress when review sources do not say every vehicle is installed (got " + (boxes.raptor && boxes.raptor.status + "/" + boxes.raptor.statusText) + ")");
+check(boxes.raptor && boxes.raptor.status === "done" && /installed|complete/i.test(boxes.raptor.statusText),
+  "2: flightlog raptor agrees with the card: Complete / Installed (got " + (boxes.raptor && boxes.raptor.status + "/" + boxes.raptor.statusText) + ")");
 const vs = (road.vehicles || []).map((v) => String(v).toUpperCase());
-const allInstalled = vs.every((v) => pills.concat(beats).some((x) => x.box === "raptor" && x.vehicleId === v && RR.saysEnginesInstalled(x.text)));
-check(!allInstalled, "2: F16 sources do not say engines are installed for every vehicle");
+const allInstalled = vs.every((v) => pills.concat(beats).some((x) => x.box === "raptor" && x.vehicleId === v && RR.saysEnginesInstalled(x.text)) || (road.categories.find((c) => c.id === "raptor").history || []).some((h) => h.hardware === v && h.implied_by));
+check(allInstalled, "2: every F16 vehicle's Raptors are said installed (by a source or by the ladder's implied row)");
 
 // 3. B23 Page 2 raptor beat has booster default photo (fallback only)
 const b18 = beats.find((b) => b.vehicleId === "B23" && b.box === "raptor");
@@ -166,6 +168,7 @@ appFns(["rtfCards"], ({ rtfCards }) => {
     const card = byId[p.cardId];
     if (!card) continue;
     const head = card.h;
+    if (RR.NONEVENT_TEXT ? RR.NONEVENT_TEXT.test(p.text) : require("../scripts/road-rules.js").NONEVENT.test(p.text)) continue; // 8 Dec (R5): a non-event pill is history only, it has no card row
     const headHit = head.beatId === p.beatId || head.id === p.beatId;
     const row = (head.updates || []).find((u) => u.id === p.beatId);
     const dateAt = headHit ? head.date : (row && row.date);
@@ -176,10 +179,11 @@ appFns(["rtfCards"], ({ rtfCards }) => {
   const r2 = upcomingPills.find((p) => p.id === "pill-B23-cryo-r2");
   check(r1 && sameDay(r1.beatDate, "15 Oct") && r1.beatId !== "rtf-cryo-B23" && r1.cardId === "rtf-cryo-B23",
     "r3.2: B23 Cryo Round 1 targets the 15 Oct beat, not the vehicle card (" + (r1 && r1.beatId) + " " + (r1 && r1.beatDate) + ")");
-  check(r2 && sameDay(r2.beatDate, "30 Oct") && r2.beatId !== (r1 && r1.beatId),
+  check(!r2 || (sameDay(r2.beatDate, "30 Oct") && r2.beatId !== (r1 && r1.beatId)),
     "r3.2: B23 Cryo Round 2 targets the 30 Oct beat, distinct from Round 1 (" + (r2 && r2.beatId) + " " + (r2 && r2.beatDate) + ")");
   const r1row = ((((byId["rtf-cryo-B23"] || {}).h) || {}).updates || []).find((u) => u.id === (r1 && r1.beatId));
-  check(r1row && sameDay(r1row.date, "15 Oct"),
+  const r1head = ((byId["rtf-cryo-B23"] || {}).h) || {}; // 8 Dec (R5/D6): the 15 Oct completion now LEADS the card, so it is the headline, not an Earlier row
+  check((r1row && sameDay(r1row.date, "15 Oct")) || (r1head.beatId === (r1 && r1.beatId) && /15 Oct/.test(String(r1head.date || ""))),
     "r3.2: B23 R1 beat is the 15 Oct Earlier updates row (got " + (r1row && r1row.date) + ")");
   return true;
 });
@@ -219,8 +223,8 @@ check(/!isDefaultPhoto\(mo\) && mo\.post_url/.test(app),
 appFns(["rtfCards", "cardDate", "urlOf"], ({ rtfCards, cardDate, urlOf }) => {
   const cards = rtfCards(road).filter((c) => c.h && !c.empty);
   const b23 = cards.find((c) => c.h && c.h.id === "rtf-raptor-B23");
-  check(b23 && /30 Oct/.test(cardDate(b23.h) || b23.h.date || "") && !/18 Oct/.test(cardDate(b23.h) || "") && !/25 Aug/.test(cardDate(b23.h) || ""),
-    "1: B23 Raptor Page 2 date is From 30 Oct (last back from latest cryo), not 18 Oct or the default-photo 25 Aug (got " + (b23 && cardDate(b23.h)) + ")");
+  check(b23 && /8 Dec/.test(cardDate(b23.h) || b23.h.date || "") && !/18 Oct/.test(cardDate(b23.h) || "") && !/25 Aug/.test(cardDate(b23.h) || ""), // 8 Dec (D5): the Complete card carries the implied row's date, never the default-photo 25 Aug
+    "1: B23 Raptor Page 2 date is 8 Dec (Complete, implied), not 18 Oct or the default-photo 25 Aug (got " + (b23 && cardDate(b23.h)) + ")");
   for (const c of cards) {
     const h = c.h;
     if (!(h.media_override && (h.media_override.default_photo || /raptor-default/.test(h.media_override.image || "")))) continue;

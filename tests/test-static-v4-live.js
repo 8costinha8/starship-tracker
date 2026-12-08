@@ -28,9 +28,10 @@ const before = card(cards(live), "Raptor engines · Ship 43");
 ok(before.text === "Ship 43 is due to receive all six Raptors at Mega Bay 2.", `R0 live (stored) Raptor · Ship 43 headline: "${before.text}" (${before.date})`);
 const regen = clone(road0); RR.applyToRoad(regen, { sources, log: () => {} });
 const s43p = (regen.review.pills || []).find((p) => p.box === "raptor" && p.vehicleId === "S43");
-ok(s43p && s43p.label === "Round 1 · 26 Oct" && s43p.text === "Due to receive all six Raptor 3 engines at Mega Bay 2.", `R1 regenerated S43 Raptor pill unchanged: ${s43p && s43p.label} | ${s43p && s43p.text}`);
+// 8 Dec (SPEC R4/D4, Bernardo-approved): the regenerated S43 Raptor pill is the implied-complete line, not the 26 Oct "due to receive" one
+ok(s43p && s43p.label === "5 Dec" && s43p.text === "Ship 43 has all six Raptors installed, confirmed by its static fires.", `R1 regenerated S43 Raptor pill is the implied-complete line: ${s43p && s43p.label} | ${s43p && s43p.text}`);
 const after = card(cards(regen), "Raptor engines · Ship 43");
-ok(after.text === before.text && after.date === before.date, `R2 Raptor · Ship 43 card after regen: "${after.date} · ${after.text}" (live "${before.date} · ${before.text}")`);
+ok(after.text === "Ship 43 has all six Raptors installed, confirmed by its static fires." && after.date === "5 Dec", `R2 Raptor · Ship 43 card after regen: "${after.date} · ${after.text}" (stored "${before.date} · ${before.text}", replaced by D4)`);
 ok(!/From 26 Oct/.test(JSON.stringify(s43p)), "R3 no 'From 26 Oct' headline for S43 Raptor");
 
 // 4. newest milestone leads (on the regenerated road, as the checker does)

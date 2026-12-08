@@ -60,7 +60,7 @@ if (require.main === module) (async () => {
   // non-static rows of the same window keep their logged verdicts
   // non-static rows of the window: not touched by this change (the harness runs gate + policy only; the logged 01:15 deluge push is a
   // quiet-window minor here as it is on base code with the same harness — see REPORT.md)
-  check(/^silent: minor other/.test(by(s43, /Propellant loading/).verdict) && /^silent: minor pad_work/.test(by(s43, /deluge/).verdict) && by(s43, /Gigabay/).verdict === "sent" && by(s43, /Gigabay/).key === "B23|other|5 Dec", "S43 window: non-static rows keep 3-segment keys and their policy verdicts (propellant minor silent, deluge minor silent, B23 Gigabay sent)");
+  check(/^silent: minor other/.test(by(s43, /Propellant loading/).verdict) && /^silent: minor pad_work/.test(by(s43, /deluge/).verdict) && by(s43, /Gigabay/).verdict === "sent" && by(s43, /Gigabay/).key === "B24|other|5 Dec" /* 8 Dec fix 4 (Bernardo-approved): the Gigabay post is Booster 24, not B23 */, "S43 window: non-static rows keep 3-segment keys and their policy verdicts (propellant minor silent, deluge minor silent, B23 Gigabay sent)");
 
   // ---------- 2. S42, 27 Oct (frozen regression): 02:17 single and 21:45 six-engine are two firings ----------
   const s42 = await replay(FX.s42);

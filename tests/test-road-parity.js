@@ -75,7 +75,9 @@ for (const n of [14, 15, base.flight]) {
   const b23 = cards.find((p) => p.id === "rtf-cryo-B23");
   const b23rap = cards.find((p) => p.id === "rtf-raptor-B23");
   const onB23 = (re) => [b23, b23rap].some((c) => c && [c.h, ...(c.h.updates || [])].some((u) => re.test(u.text || u.card_text || "")));
-  check(b23 && /30 Oct/.test(A.cardDate(b23.h)) && /Left Massey's/i.test(b23.h.text || b23.h.card_text || "") && !b23.h.complete, `Booster 23 cryo leads with the 30 Oct leave (${b23 && A.cardDate(b23.h)}: ${b23 && b23.h.text}); unconfirmed, not a complete card`);
+  // 8 Dec (SPEC R4/D6/D7, Bernardo-approved): B23's 15 Oct completion makes its cryo card Complete. This harness renders WITHOUT road-rules.js (so the raw newest row, the 30 Oct leave, still heads
+  // the card here); with the rules, as in the app, the card leads with the completion (tests/test-card-tidy.js). Either way the card is Complete and the second visit never makes it "unconfirmed".
+  check(b23 && b23.h.complete === true && /Left Massey's|completed one extended cryo proof test/i.test(b23.h.text || b23.h.card_text || ""), `Booster 23 cryo card is Complete (${b23 && A.cardDate(b23.h)}: ${b23 && b23.h.text})`);
   // 29 Nov: after wording-batch checker heal 1e7809d, stored/display text uses the short
   // Flight 17 style ("Booster 23 rolled out to Massey's…", "Booster 23 returned to Mega Bay 1
   // for engine installation.") as well as the older long lines. The facts (28 Oct Massey's

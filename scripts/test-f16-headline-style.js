@@ -127,23 +127,22 @@ const b23c = byId(cards, "rtf-cryo-B23");
 }
 
 {
-  const b23Pill = RoadRules.newestPillForCard(applied.pills, "rtf-cryo-B23", 16)
-    || applied.pills.filter((p) => p.vehicleId === "B23" && p.box === "cryo").sort((a, b) => String(b.endAt || b.at).localeCompare(String(a.endAt || a.at)))[0];
-  check(b23Pill && b23Pill.text === B23_HEAD,
-    "B23 cryo Page 1 pill is the short unconfirmed second-visit line (got " + (b23Pill && b23Pill.text) + ")");
-  // 6 Dec (Bernardo): the card shows the stored line without the "(unconfirmed)" bracket (app.js friendlyUnconfirmed)
-  const B23_SHOWN = "Booster 23's second visit to Massey's showed no visible testing.";
-  check(headOf(b23c) === B23_SHOWN,
-    "B23 cryo Page 2 headline is its Page 1 pill, shown without the bracket (got " + headOf(b23c) + ")");
-  check(!/\(unconfirmed\)/.test(headOf(b23c)) && /no visible testing/i.test(headOf(b23c)),
-    "B23 cryo keeps the second-visit fact, said shortly, with no '(unconfirmed)' bracket");
+  // 8 Dec (SPEC R5/D6, Bernardo-approved: "never a non-event lead"): the second-visit "showed no visible testing" line can no longer lead the B23 cryo card; the card leads with the
+  // 15 Oct completion (one extended cryo proof test). The second-visit line stays in the data (pill, history), it is simply not the headline.
+  const b23Pill = RoadRules.newestPillForCard(applied.pills, "rtf-cryo-B23", 16);
+  check(b23Pill && /^Booster 23 completed one extended cryo proof test at Massey's\.$/.test(b23Pill.text) && !RoadRules.NONEVENT.test(b23Pill.text),
+    "B23 cryo leading pill is the 15 Oct completion, never the non-event (got " + (b23Pill && b23Pill.text) + ")");
+  check(applied.pills.some((p) => p.cardId === "rtf-cryo-B23" && p.text === B23_HEAD), "the second-visit pill is still kept in the data (history), just not the lead");
+  check(headOf(b23c) === "Booster 23 completed one extended cryo proof test at Massey's.",
+    "B23 cryo Page 2 headline is the completion (got " + headOf(b23c) + ")");
+  check(!/\(unconfirmed\)/.test(headOf(b23c)) && !/no visible testing/i.test(headOf(b23c)), "B23 cryo headline has no bracket and is not a non-event");
   const earlier = earlierOf(b23c);
-  check(earlier.length === 2, "B23 cryo has 2 Earlier rows, the status milestones only (its 3 location moves are hidden) (got " + earlier.length + ": " + earlier.join(" | ") + ")");
+  check(earlier.length === 0, "B23 cryo is Complete with no Earlier rows (D6: the stand lift and the location moves are history only) (got " + earlier.length + ": " + earlier.join(" | ") + ")");
   const long = /then returned|after an overnight|NSF reports|most likely a pass|SpaceX has not stated a result|of about 12 hours|ahead of the trip|Left Massey's for Mega Bay 1\.|the purpose is unconfirmed/;
   check(earlier.every((t) => /^Booster 23 /.test(t) && !long.test(t)),
     "B23 cryo Earlier rows are short \"Booster 23 + status\" lines with no stacked caveats (got " + earlier.join(" | ") + ")");
   check(!earlier.includes(B23_HEAD), "B23 cryo Earlier does not duplicate the headline");
-  check(A.cardDate(b23c.h) === "28–30 Oct", "B23 cryo date line stays 28–30 Oct (got " + A.cardDate(b23c.h) + ")");
+  check(A.cardDate(b23c.h) === "13–15 Oct", "B23 cryo date line is the completed round, 13–15 Oct (got " + A.cardDate(b23c.h) + ")"); // 8 Dec: was 28–30 Oct while the second visit led
 }
 
 {

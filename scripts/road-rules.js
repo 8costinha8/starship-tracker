@@ -42,7 +42,7 @@
   const MOVE_RE = /\b(arriv\w*|headed|heading|heads|moved?|moving|rolled|rolls?|left|leav\w*|return\w*|entered|transport\w*|is (?:now )?at|back (?:at|to|in))\b/i;
   const isMoveText = (t) => MOVE_RE.test(String(t || "")) && !/\b(cryo|static fire|stacked|installed|fired)\b.*\b(complet|done|finish)/i.test(String(t || ""));
   const unverified = (u) => !!(u && (u.unverified === true || /single[- ]source/i.test(String(u.note || "")) || u.trust === "unconfirmed"));
-  function headlineEligible(u) { return !!u && !unverified(u); }
+  function headlineEligible(u) { return !!u && !unverified(u) && !NONEVENT.test(String(u.card_text || u.text || "")); } // 8 Dec (R5): a non-event ("no visible testing") never takes the headline
   // an arrival / move is never a completion
   function fixMovePhase(u) { if (u && u.phase === "completed" && /\b(arriv\w*|headed|moved|rolled|left|is at|returned)\b/i.test(String(u.text || "")) && !/\b(complet\w*|finish\w*|done)\b/i.test(String(u.text || ""))) { u.phase = "progress"; return true; } return false; }
   const PLACE = /massey'?s?|mega ?bay ?\d?|pad ?\d|launch (?:site|pad|mount)|production(?: site)?|build site|cryo (?:stand|station)|highway ?4|rocket garden|sanchez|starfactory/i;

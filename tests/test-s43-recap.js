@@ -65,7 +65,10 @@ ok(hb && hb.status_line === "Ship 43 rolled back to the production site." && hb.
 const rb = (hb.updates || []).filter((u) => u.rollback_confirmed);
 ok(rb.length === 1 && rb[0].display === "history_only" && rb[0].text === "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.", "16 the completed rollback is kept as a history_only row on Ship 43");
 ok(card && !/rolled back/i.test(card.text), "17 the completed rollback never leads the Static card");
-ok(JSON.stringify(road.review.pills.filter((p) => p.box === "raptor" && p.vehicleId === "S43")) === raptor0, "18 the rollback does not restart the Raptor card ('under way since 7 Dec')");
+// 8 Dec (SPEC R4/D4, Bernardo-approved): the Raptor pill is now the implied-complete line ("has all six Raptors installed, confirmed by its static fire"), no longer the frozen 26 Oct "due to receive"
+// line; the rollback must still not restart it ('under way since 7 Dec') or add a 7 Dec Raptor pill.
+{ const rp = road.review.pills.filter((p) => p.box === "raptor" && p.vehicleId === "S43");
+  ok(rp.length === 1 && /has all six Raptors installed/.test(rp[0].text) && !/under way|since 7 Dec/i.test(JSON.stringify(rp)) && !/7 Dec/.test(String(rp[0].label || rp[0].date || "")), "18 the rollback does not restart the Raptor card ('under way since 7 Dec'): " + JSON.stringify(rp.map((p) => [p.label, p.text]))); }
 { const r = clone(road0); checkerPass(r, false); const h = stat(r).history.find((x) => x.id === "x-2129744439312875608");
   ok(h && !/rolled back|returned|done|complete/i.test(h.status_line || "") && !h.rollback_confirmed, `19 with no confirming post the status line never says it is done ("${h && h.status_line}")`); }
 ok(RR.testBoxDisplay("static", "Ship 43 heads back to production site.") === "notify_only" && RR.testBoxDisplay("static", "Ship 43 rolled back to the production site after its static fire campaign at Massey's.") === "history_only" && RR.testBoxDisplay("static", SIX) === null && RR.testBoxDisplay("pad", "Ship 43 heads back to production site.") === null, "20 testBoxDisplay: trip notify_only, completed rollback history_only, firing untouched, other boxes untouched");

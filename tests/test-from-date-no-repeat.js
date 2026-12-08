@@ -40,8 +40,10 @@ for (const p of road.review.pills) {
 }
 // 3. Raptor · Ship 43 stays exactly as live (S43 is at Massey's for static fire) before AND after the same-claim collapse
 const s43 = (r) => r.review.pills.filter((p) => p.vehicleId === "S43" && p.box === "raptor");
-check(s43(road).length === 1 && s43(road)[0].text === LIVE_S43_RAPTOR && s43(road)[0].label === "Round 1 · 26 Oct",
-  "S43 raptor pill as live: Round 1 · 26 Oct | " + LIVE_S43_RAPTOR + " (got " + JSON.stringify(s43(road).map((p) => p.label + " | " + p.text)) + ")");
+// 8 Dec (SPEC R4/D4, Bernardo-approved): the S43 Raptor pill is the implied-complete row ("confirmed by its static fire"), no longer the 26 Oct "due to receive" line; it must stay that way before AND after the collapse
+const NOW_S43_RAPTOR = "Ship 43 has all six Raptors installed, confirmed by its static fire.";
+check(s43(road).length === 1 && s43(road)[0].text === NOW_S43_RAPTOR && s43(road)[0].label === "5 Dec",
+  "S43 raptor pill: 5 Dec | " + NOW_S43_RAPTOR + " (got " + JSON.stringify(s43(road).map((p) => p.label + " | " + p.text)) + ")");
 {
   const r2 = fresh(), cryo = cat(r2, "cryo"), st = cat(r2, "static");
   const RID = "review-2128742888226103468", row = cryo.history.find((h) => h.id === RID);
@@ -51,7 +53,7 @@ check(s43(road).length === 1 && s43(road)[0].text === LIVE_S43_RAPTOR && s43(roa
   SC.collapseSameEvent(r2, CACHE);
   // the next checker run regenerates the review layer from the collapsed data: still as live
   RR.applyToRoad(r2, { sources: SRC, log: () => {} });
-  check(s43(r2).length === 1 && s43(r2)[0].text === LIVE_S43_RAPTOR, "after the collapse + a re-run, S43 raptor pill is still as live (got " + JSON.stringify(s43(r2).map((p) => p.label + " | " + p.text)) + ")");
+  check(s43(r2).length === 1 && s43(r2)[0].text === NOW_S43_RAPTOR, "after the collapse + a re-run, S43 raptor pill is unchanged (got " + JSON.stringify(s43(r2).map((p) => p.label + " | " + p.text)) + ")");
 }
 // 4. render-side guard: a stored pill that still repeats the date renders without the repeat (Page 2 headline)
 appFns(["rtfCards"], (F) => {
