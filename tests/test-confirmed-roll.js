@@ -8,9 +8,13 @@ const CH = require("../scripts/card-health.js");
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log("❌ " + m); } };
 const root = path.join(__dirname, "..");
 const road = JSON.parse(fs.readFileSync(path.join(root, "road.json"), "utf8")), reg = JSON.parse(fs.readFileSync(path.join(root, "data", "vehicles.json"), "utf8"));
-const nsf = reg.vehicles.B23.events.find((e) => e.id === "fv-682fe5c4ba");
+// 8 Dec (Tusk live check of c46fd2f): the NSF 13:18 post says "preparing to roll", so the stored event fv-682fe5c4ba is now a pending roll (tests/test-pending-roll.js).
+// The D9 positive cases use the same event as it would be if a trusted post had reported the actual roll.
+const stored = reg.vehicles.B23.events.find((e) => e.id === "fv-682fe5c4ba");
+const nsf = { ...stored, type: "rollout", milestone: true, text: "Booster 23 rolled out to Pad 2.", source_text: "Booster 23 rolled out to Pad 2 for its static fire test." }; delete nsf.pending_roll;
 // unit: which registry events count
-ok(R.isConfirmedPadRoll(nsf), "the NSF 13:18 B23 rollout (tier 1, display card, Pad 2) is a confirmed pad roll");
+ok(R.isConfirmedPadRoll(nsf), "a trusted post reporting the actual B23 roll to Pad 2 (tier 1, display card) is a confirmed pad roll");
+ok(!R.isConfirmedPadRoll(stored), "the stored NSF 13:18 event ('preparing to roll') is not a confirmed pad roll");
 ok(!R.isConfirmedPadRoll({ ...nsf, type: "move" }), "a plain move is not");
 ok(!R.isConfirmedPadRoll({ ...nsf, text: "Booster 23 rolled out of the Gigabay.", place: undefined }), "a building move is not (fix 6)");
 ok(!R.isConfirmedPadRoll({ ...nsf, tier: 3 }), "a tier-3 source is not");
@@ -20,7 +24,7 @@ ok(!R.isConfirmedPadRoll({ ...nsf, text: "Ship 43 rolled to Pad 2 for chopstick 
 ok(R.crLeadText("S43", { place: "Pad 2" }) === "Ship 43 rolled out to Pad 2 for its static fire.", "generic for a ship");
 ok(R.crLeadText("B23", nsf) === "Booster 23 rolled out to Pad 2 for its static fire.", "generic for a booster");
 const rolls = {}; for (const v of Object.keys(reg.vehicles)) { const e = R.confirmedRoll(reg, v); if (e) rolls[v] = e.id; }
-ok(Object.keys(rolls).length === 1 && rolls.B23 === "fv-682fe5c4ba", `only B23 has a confirmed pad roll in the live registry (${JSON.stringify(rolls)})`);
+ok(Object.keys(rolls).length === 0, `no confirmed pad roll in the live registry until a trusted post reports an actual roll (${JSON.stringify(rolls)})`);
 // rendered card
 const cards = (rd) => { const out = {}; appFns(["rtfRows", "cardDate"], (F) => { let on = false; for (const x of F.rtfRows(rd).rows) { if (x.section) { on = x.section.n === rd.flight; continue; } if (on && x.post) out[x.post.id] = { p: x.post, header: F.cardDate(x.post.h) }; } }); return out; };
 const withRoll = { ...road, confirmed_rolls: { B23: { id: nsf.id, at: nsf.at, date: nsf.date, url: nsf.url, src: nsf.src, text: R.crLeadText("B23", nsf) } } };
@@ -41,6 +45,6 @@ const stale = { ...road, confirmed_rolls: { B23: { ...withRoll.confirmed_rolls.B
 ok(lead(cards(stale), "rtf-static-B23") === lead(B, "rtf-static-B23"), "a roll older than the card lead does not take the lead");
 // lag flag
 const lag = (rd) => CH.grade(CH.renderCards(rd, reg), { now: Date.now(), posts: CH.lagPosts(root, { now: Date.now() }) }).filter((i) => /^lag:/.test(i.issue) && /rtf-static-B23/.test(i.card));
-ok(lag(without).length === 1, "before: the lag flag for rtf-static-B23 is raised");
+ok(lag(without).length === 0, "no lag flag for rtf-static-B23: the 13:18 NSF post is a pending roll, not a newer confirmed step");
 ok(lag(withRoll).length === 0, "after: the lag flag for rtf-static-B23 is cleared");
 console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

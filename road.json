@@ -5683,29 +5683,5 @@
       ],
       "shown_at": "2026-12-08T13:35:30.216Z"
     }
-  ],
-  "confirmed_rolls": {
-    "B23": {
-      "id": "fv-682fe5c4ba",
-      "at": "2026-12-08T13:18:54.000Z",
-      "date": "8 Dec",
-      "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
-      "src": "@NASASpaceflight",
-      "text": "Booster 23 rolled out to Pad 2 for its static fire.",
-      "x_post": {
-        "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
-        "author": {
-          "username": "NASASpaceflight"
-        },
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
-            "w": 1170,
-            "h": 666
-          }
-        ]
-      }
-    }
-  }
+  ]
 }

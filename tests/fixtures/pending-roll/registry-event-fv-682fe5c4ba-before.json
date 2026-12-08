@@ -1,0 +1,63 @@
+{
+  "id": "fv-682fe5c4ba",
+  "key": "B23|rollout",
+  "vehicle": "B23",
+  "type": "rollout",
+  "milestone": true,
+  "at": "2026-12-08T13:18:54.000Z",
+  "date": "8 Dec",
+  "text": "Booster 23 rolled out to Pad 2.",
+  "place": "Pad 2",
+  "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+  "src": "@NASASpaceflight",
+  "tier": 1,
+  "post_id": "2130291028787957961",
+  "flight": 16,
+  "image": {
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+    "score": 3.3
+  },
+  "x_post": {
+    "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+    "author": {
+      "username": "NASASpaceflight"
+    },
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+        "w": 1170,
+        "h": 666
+      }
+    ]
+  },
+  "image_src": "https://x.com/NASASpaceflight/status/2130291028787957961",
+  "sources": [
+    {
+      "post_id": "2130291028787957961",
+      "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+      "src": "@NASASpaceflight",
+      "at": "2026-12-08T13:18:54.000Z"
+    }
+  ],
+  "candidates": [
+    {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+      "score": 3.3,
+      "post_url": "https://x.com/NASASpaceflight/status/2130291028787957961",
+      "author": "NASASpaceflight",
+      "at": "2026-12-08T13:18:54.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZBQVXDWMAAVJnQ.jpg?name=orig",
+          "w": 1170,
+          "h": 666
+        }
+      ]
+    }
+  ],
+  "display": "card"
+}

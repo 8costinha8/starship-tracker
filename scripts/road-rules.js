@@ -593,6 +593,7 @@
   const CR_BUILDING = /\b(?:giga ?bay|mega ?bay ?\d?|megabay ?\d?|mb-?\d|ring yard|high ?bay|mid ?bay|production site|build site|port of)\b/i;
   const CR_NOT_SF = /\b(?:chopsticks?|catch|stack\w*|launch rehearsal|wet dress|WDR)\b/i;
   const CR_TRUSTED = /^@?(?:SpaceX|NASASpaceflight|LabPadre|RGVaerialphotos|TrackingTheSB|StarshipGazer|StarbaseSurfer|Blobifie|StarbaseInfos|VickiCocks15|Flight2Starship)$/i;
+  const CR_FUTURE_ROLL = /\b(?:prepar(?:ing|es|ed)|schedul(?:ed|e)|expect(?:ed|s)|due|set|about|getting ready|ready|going|plan(?:s|ning)?|slated|to be)\s+to\s+(?:roll|head|move)\b|\bwill\s+(?:roll|head|move)\b|\bto\s+roll(?:\s+out)?\s+to\b/i;
   function crPad(e) {
     const m = /\bPad ?(\d)\b/i.exec(String(e.place || "")) || /\bPad ?(\d)\b/i.exec(String(e.text || ""));
     if (m) return `Pad ${m[1]}`;
@@ -605,6 +606,12 @@
     if (tier > 2) return false;
     const t = String(e.text || "");
     if (CR_BUILDING.test(t) || CR_NOT_SF.test(t) || /\broll(?:ed|ing)? back\b/i.test(t)) return false;
+    // 8 Dec (Tusk live check of c46fd2f): the registry rewrites the text ("rolled out"), so check the ORIGINAL source post text when it is stored (e.source_text):
+    // a roll still ahead ("preparing to roll", "scheduled to roll", "to roll to", ...) is not a confirmed pad roll. A pending_roll flag also disqualifies.
+    if (e.pending_roll === true) return false;
+    const src = String(e.source_text || "");
+    if (src && CR_FUTURE_ROLL.test(src)) return false;
+    if (!src && CR_FUTURE_ROLL.test(t)) return false;
     return !!crPad(e) && Number.isFinite(Date.parse(e.at || ""));
   }
   function confirmedRoll(reg, v) {

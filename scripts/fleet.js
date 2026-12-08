@@ -136,6 +136,10 @@ const RINGWALL = /\b(?:placed|put|set|sitting|moved|lifted|loaded)\b[^.]{0,30}\b
 const TRANSPORT_START = /\b(?:entered|on|onto) (?:the )?(?:highway ?4|hwy ?4)\b[^.]{0,60}\b(?:port|brownsville)\b|\b(?:on its way|heading|headed|en route) to the port(?: of brownsville)?\b|\bleft (?:the )?(?:gigabay|production site|starbase) for the port\b/i;
 const BARGE_NAME = /\b(You['’]?ll Thank Me Later|Lone Star|Landing Platform|Just Read the Instructions|Of Course I Still Love You)\b/i;
 const MOVE_HEDGE = /\b(rumou?rs?|reportedly|possibly|maybe|might|could|may|hopefully|likely|expected|should|would|will|planned|plans? to|soon|due to|about to|set to|getting ready)\b|\?/i;
+// 8 Dec (Tusk live check of c46fd2f): "Booster 23 is preparing to roll to Pad 2" (NSF 13:18) was typed as a completed rollout. A roll that is still ahead
+// ("preparing to roll", "scheduled to roll", "expected to roll", "due to roll", "set to roll", "about to roll", "will roll", "plans to roll", "to roll to")
+// is a pending roll: stored as a plain move (not a milestone, never "rolled out", never a confirmed pad roll), and kept for the likely / confirmed logic (fix 9).
+const FUTURE_ROLL = /\b(?:prepar(?:ing|es|ed)|schedul(?:ed|e)|expect(?:ed|s)|due|set|about|getting ready|ready|going|plan(?:s|ning)?|slated|to be)\s+to\s+(?:roll|head|move)\b|\bwill\s+(?:roll|head|move)\b|\bto\s+roll(?:\s+out)?\s+to\b/i;
 function eventsIn(clause, sentence = clause) {
   const out = [], c = clause, pl = placesIn(c), place = pl.to || (/\b(at|in)\b/i.test(sentence) ? placesIn(sentence).to : null);
   if (BUILD_PART.test(c) && BUILD_ACT.test(c)) { if (!HEDGE.test(c)) out.push({ type: "build", place }); return out; }
@@ -158,8 +162,9 @@ function eventsIn(clause, sentence = clause) {
     out.push({ type: SHIPPING.test(c) && !BARGE_LOADED.test(c) ? "shipping" : "barge_loaded", place: null, barge: nm });
     return out;
   }
-  const mh = MOVE_HEDGE.test(c);
-  if (!out.length && MOVE.test(c) && pl.to) out.push({ type: LAUNCH_PLACES.has(pl.to) && /\broll\w*|head\w*|move\w*|arriv\w*|transport\w*\b/i.test(c) && !mh ? "rollout" : "move", place: pl.to, hedged: mh });
+  const fr = FUTURE_ROLL.test(c);
+  const mh = MOVE_HEDGE.test(c) || fr;
+  if (!out.length && MOVE.test(c) && pl.to) out.push({ type: LAUNCH_PLACES.has(pl.to) && /\broll\w*|head\w*|move\w*|arriv\w*|transport\w*\b/i.test(c) && !mh ? "rollout" : "move", place: pl.to, hedged: mh, ...(fr ? { pending_roll: true } : {}) });
   else if (!out.length && MOVE.test(c) && pl.from && !mh) out.push({ type: "move", place: null, from: pl.from });
   if (!out.length && !hedged && CAUGHT.test(c)) out.push({ type: "caught", terminal: true });
   if (!out.length && !hedged && EXPENDED.test(c)) out.push({ type: "expended", terminal: true });
@@ -241,7 +246,8 @@ function textFor(id, ev, sentence, flight) {
     case "barge_loaded": return `${N} was loaded onto ${ev.barge ? "the barge " + ev.barge : "a barge"} at the Port of Brownsville.`;
     case "shipping": return `${N} is shipping to Florida${ev.barge ? " on the barge " + ev.barge : ""}.`;
     case "rollout": return `${N} rolled out to ${ev.place}.`;
-    case "move": if (!ev.place && ev.from) return `${N} left ${ev.from}.`; return /\b(arriv\w*|joining|together at|at (?:the )?massey|stands?|returned to|back (?:in|at|inside))\b/i.test(sentence) ? `${N} is at ${ev.place}.` : `${N} headed to ${ev.place}.`;
+    case "move": if (ev.pending_roll && ev.place) return `${N} is preparing to roll to ${ev.place}.`;
+    if (!ev.place && ev.from) return `${N} left ${ev.from}.`; return /\b(arriv\w*|joining|together at|at (?:the )?massey|stands?|returned to|back (?:in|at|inside))\b/i.test(sentence) ? `${N} is at ${ev.place}.` : `${N} headed to ${ev.place}.`;
     default: { const s = RRs().stripBrackets(clean(sentence)).replace(/\s*(?:yesterday|today|tonight|this morning)\b/gi, "").replace(/[!]+/g, ".").replace(/\s+\./g, ".").trim(); return /[.]$/.test(s) ? s : `${s}.`; }
   }
 }
@@ -352,12 +358,17 @@ function ingest(reg, posts, { road = {}, now = Date.now(), backfill = false, log
           }
           if (stateIdx(v.state) >= stateIdx("flight")) continue; // a flown / retired vehicle only changes by a terminal event
           if (ev.type === "build" && stateIdx(v.state) > stateIdx("build")) continue;
-          if (ev.type === "move" && ev.hedged) continue;
+          // a pending roll is kept (stored, not a milestone) unless the clause is real doubt (may / likely / rumoured ...): R2 keeps doubt blocked
+          if (ev.type === "move" && ev.hedged && !(ev.pending_roll && !DOUBT.test(c))) continue;
           if (ev.type === "shipping" && !ev.barge) { const bl = (v.events || []).filter((x) => x.type === "barge_loaded" && x.barge).pop(); if (bl) ev.barge = bl.barge; }
           const milestone = MILESTONES.includes(ev.type);
           const key = milestone ? `${id}|${ev.type}` : `${id}|${ev.type}|${ev.place || (ev.from ? "from " + ev.from : "-")}|${ukDay(p.created_at)}`;
           const img = bestImage(p);
           let e = v.events.find((x) => x.key === key);
+          if (!e && ev.pending_roll) { // the same post already stored (e.g. an earlier run typed it as a completed rollout): never a second event for it
+            const same = v.events.find((x) => String(x.post_id) === String(p.post_id) || (x.sources || []).some((y) => String(y.post_id) === String(p.post_id)));
+            if (same) { log(`fleet: ${id} pending roll — @${handle} ${p.post_id} is already stored as ${same.key}; not added again`); continue; }
+          }
           if (e) {
             { // 24 Nov: group only posts within the event's window (36 h after / 12 h before) and before this vehicle's next milestone
               const RRf = require("./road-rules.js"), pt = Date.parse(p.created_at), et = Date.parse(e.at);

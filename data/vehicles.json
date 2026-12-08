@@ -736,11 +736,11 @@
           "id": "fv-682fe5c4ba",
           "key": "B23|rollout",
           "vehicle": "B23",
-          "type": "rollout",
-          "milestone": true,
+          "type": "move",
+          "milestone": false,
           "at": "2026-12-08T13:18:54.000Z",
           "date": "8 Dec",
-          "text": "Booster 23 rolled out to Pad 2.",
+          "text": "Booster 23 is preparing to roll to Pad 2.",
           "place": "Pad 2",
           "url": "https://x.com/NASASpaceflight/status/2130291028787957961",
           "src": "@NASASpaceflight",
@@ -793,7 +793,9 @@
               ]
             }
           ],
-          "display": "card"
+          "display": "card",
+          "pending_roll": true,
+          "source_text": "Starship Flight 16: Booster 23 is preparing to roll to Pad 2 for its pre-launch Static Fire test. Road closure opens at midday Central."
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
