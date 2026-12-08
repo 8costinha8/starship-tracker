@@ -19,7 +19,7 @@ const MILESTONES = [
   ["faa_licence", /\b(FAA (?:licen[cs]e|license) (?:issued|granted|approved|modified|modification approved)|licen[cs]e (?:issued|granted|approved)|FAA (?:issues|grants|approves))\b/i, true],
   ["wdr", /\b(wdr|wet dress)\b.*\b(complet\w*|conduct\w*|perform\w*|done|underway|begins?)\b|\b(complet\w*|conduct\w*)\b.*\b(wdr|wet dress)\b/i, true],
   ["stacking", /\b(full stack|fully stacked|stacked (?:on|atop) (?:booster|b\d+)|(?:ship|s\d+) (?:\w+ )?stacked|stacks? (?:ship|s\d+))\b/i, true],
-  ["raptors_installed", /\b(all (?:\d+ )?(?:raptors?|engines?) (?:installed|in)|engines? in\b|raptors? installed|full set of (?:raptors?|engines?))\b/i, true],
+  ["raptors_installed", /\b(all (?:\d+ )?(?:raptors?|engines?) installed|engines? installed|raptors? installed|full set of (?:raptors?|engines?))\b/i, true], // 8 Dec (Bernardo yes, B23 audit fix 3): "installed" is required; "fires all 33 Raptors in a static fire" is a static fire, never Raptors installed
   // "completed its first round of cryogenic proof testing", "completed 2 cryogenic proof tests", "has completed its 1st cryo test"
   ["cryo_complete", /\b(complet\w* (?:its |a |the )?(?:first |second |third |final |further |\d+(?:st|nd|rd|th)? |two |three )?(?:round (?:of )?|set (?:of )?|campaign (?:of )?)?cryo|cryo\w* (?:proof )?(?:test\w* )?(?:campaign )?(?:complete\w*|done|finished))/i, true],
   ["static_fire", /\bstatic[- ]?fir\w*\b/i, "sf"],
@@ -52,7 +52,7 @@ const SF_BOOSTER = /\b(?:33|thirty[- ]three)[- ]engines?\b|\ball 33\b|\b33 rapto
    R3 the vehicle is the SUBJECT of the firing verb ("After Ship 42's static fires…, Ship 43 completed…" → S43).
    R4 spin prime is its own milestone type: vehicle|spin_prime|EVENT day, alerts once, never static_fire, never "other".
    R5 full duration with no engine count = a multi-engine firing (ships): it never folds into single. */
-const SF_FIRE_LANG = /\b(?:fired|lit|ignited|test[- ]fired|hot[- ]?fired)\s+(?:up\s+)?(?:all\s+)?(?:(?:its|her|the|both)\s+)?(?:\d{1,2}\s+|one\s+|a single\s+|single\s+|two\s+|three\s+|six\s+|thirty[- ]three\s+)?(?:sea[- ]level\s+|vacuum\s+)?(?:raptors?|engines?|rvacs?)\b|\b(?:single|one|1|two|three|six|2|3|6|33|multi)[- ]engine (?:firing|test[- ]fire|hot[- ]?fire)\b|\bhot[- ]?fire(?:d)?\b|\b(?:all\s+)?(?:\d{1,2}\s+|one\s+|two\s+|three\s+|six\s+|thirty[- ]three\s+)?(?:sea[- ]level\s+|vacuum\s+)?(?:raptors?|engines?|rvacs?)\s+(?:were\s+|was\s+)?(?:fired|lit|ignited|test[- ]fired)\b/i; // last alternative: verb-second "All six Raptors fired on Ship 42" (Tusk 5h)
+const SF_FIRE_LANG = /\b(?:fired|fires|lit|ignited|test[- ]fired|hot[- ]?fired)\s+(?:up\s+)?(?:all\s+)?(?:(?:its|her|the|both)\s+)?(?:\d{1,2}\s+|one\s+|a single\s+|single\s+|two\s+|three\s+|six\s+|thirty[- ]three\s+)?(?:sea[- ]level\s+|vacuum\s+)?(?:raptors?|engines?|rvacs?)\b|\b(?:single|one|1|two|three|six|2|3|6|33|multi)[- ]engine (?:firing|test[- ]fire|hot[- ]?fire)\b|\bhot[- ]?fire(?:d)?\b|\b(?:all\s+)?(?:\d{1,2}\s+|one\s+|two\s+|three\s+|six\s+|thirty[- ]three\s+)?(?:sea[- ]level\s+|vacuum\s+)?(?:raptors?|engines?|rvacs?)\s+(?:were\s+|was\s+)?(?:fired|lit|ignited|test[- ]fired)\b/i; // last alternative: verb-second "All six Raptors fired on Ship 42" (Tusk 5h)
 const SF_FLIGHT_CTX = /\b(?:launch\w*|lift(?:s|ed)?[- ]?off|liftoff|in[- ]flight|during (?:the |its )?flight|in space|orbit\w*|re-?entry|deorbit|boost-?back|landing|landed|lands|splash\w*|catch\w*|caught|ascent|flip|relight|relit|burn\w*)\b/i;
 const SF_FIRE_HEDGE = /\b(?:will|plans?|planned|set to|scheduled|expected|could|may|might|potential\w*|preparing|ready to|aims? to|going to|attempt\w*|scrub\w*|abort\w*|stood down|stand down|tomorrow)\b|\bahead of (?:its |a |the )?(?:potential )?(?:static|fir|test)/i;
 // R2: "Yesterday's / today's / last night's … static fire" or "the static fire was a success" = it happened
@@ -74,6 +74,15 @@ const SF_DOUBT = /\b(?:not confirmed|unconfirmed|unverified|may have|might have|
 const SF_PURPOSE = /\bfor (?:a |its |the )?(?:full[- ]duration )?static(?:[- ]?fir\w*)?/i; // unhedged purpose only; "for a potential static fire" stays a hedge
 const hedgeBlocks = (t) => SF_DOUBT.test(t) || SF_FIRE_HEDGE.test(t) || SF_HEDGE.test(hasCompletedFiringVerb(t) ? String(t).replace(SF_PURPOSE, " ") : t);
 const isFiringLang = (t) => SF_FIRE_LANG.test(t) && !SF_FLIGHT_CTX.test(t) && !hedgeBlocks(t);
+// 8 Dec (Bernardo yes, B23 audit fix 3): an official caption that is only "Static fire of <vehicle>" or "<vehicle> static fire" (SpaceX's own
+// style, no verb) names a firing that happened. Only the bare headline counts (optionally with the engine count and a place); any hedge,
+// plan, scrub, doubt or extra noun ("static fire stand", "static fire tomorrow", "static fire prep") keeps the old minor handling.
+const SF_VEH_PHRASE = "(?:the\\s+)?(?:(?:super heavy\\s+)?(?:booster|ship)\\s*\\d{1,3}|starship\\s+\\d{1,3}|super heavy(?:\\s+booster)?|booster|ship|[BS]\\d{1,3})";
+const SF_ENG = "(?:(?:full[- ]duration|single[- ]engine|\\d{1,2}[- ]engine|(?:one|two|three|six|thirty[- ]three)[- ]engine)\\s+)?";
+const SF_PLACE = "(?:\\s+(?:at|on|in)\\s+(?:the\\s+)?[A-Za-z0-9'][A-Za-z0-9' ]{0,30})?";
+const SF_HEADLINE_A = new RegExp("^" + SF_ENG + "static[- ]?fire\\s+(?:of|with|for)\\s+" + SF_VEH_PHRASE + SF_PLACE + "$", "i");
+const SF_HEADLINE_B = new RegExp("^" + SF_VEH_PHRASE + "\\s+" + SF_ENG + "static[- ]?fire" + SF_PLACE + "$", "i");
+const isStaticFireHeadline = (t) => { const h = String(t || "").replace(/https?:\/\/\S+/g, " ").replace(/#\w+|@\w+/g, " ").replace(/\s+/g, " ").trim().replace(/[.!\s]+$/, ""); return (SF_HEADLINE_A.test(h) || SF_HEADLINE_B.test(h)) && !hedgeBlocks(h) && !SF_FUTURE.test(h) && !SF_DOUBT.test(h) && !SF_SCRUB.test(h) && !SF_FLIGHT_CTX.test(h) && !/\b(?:stand|tower|prep|preparations?|campaign|window|slot|activity|attempt|test article)\b/i.test(h); };
 const isPastFiring = (t) => /\bstatic[- ]?fir/i.test(t) && SF_PAST.test(t) && !SF_PAST_HEDGE.test(t) && !SF_HEDGE.test(t) && !SF_DOUBT.test(t);
 /* Follow-up 3 (Scripto rulings, 6 Dec 18:16 UK), LOCAL CANDIDATE:
    G3 one post naming a spin prime for one vehicle and a static fire for ANOTHER ("Booster 19 completed a spin prime and Ship 44
@@ -302,6 +311,7 @@ function classify(n, ctx0 = {}) {
     if (!type && isSpinPrime(t)) { split = splitSpinAndFire(t, vehicles); type = split ? "static_fire" : "spin_prime"; } // R4 (G3: other vehicle's static fire wins)
     if (!type && isFiringLang(t)) type = "static_fire"; // R1 (18:38: also when the text already names "static fire"; a purpose "for a static fire" after a completed firing verb is not a hedge)
     if (!type && isPastFiring(t)) type = "static_fire"; // R2
+    if (!type && isStaticFireHeadline(t)) type = "static_fire"; // 8 Dec fix 3: "Static fire of Booster 23" / "Booster 23 static fire"
     if (!type) for (const [k, re, mode] of MILESTONES) {
       if (!re.test(t)) continue;
       if (mode === "sf") { if (SF_DONE.test(t) && !SF_HEDGE.test(t) && !isSfScrub(t) && !SF_FUTURE.test(t) && !SF_DOUBT.test(t)) { type = k; break; } continue; }
