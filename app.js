@@ -3890,7 +3890,7 @@ function buildFeed(road) {
       const known = ids.map((v) => hw[v]).find((n) => Number.isInteger(n));
       fl = known != null ? known : null; // named vehicles that are not this Road's hardware never default to it
     }
-    posts.push({ h: { id: f.id, date: f.date, text: (typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.plainWordsLog ? globalThis.RoadRules.plainWordsLog(f.body) : f.body) /* 6 Dec fix-forward 5: plain words in the Updates feed */, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed" },
+    posts.push({ h: { id: f.id, date: f.date, text: (typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.plainWordsLog ? globalThis.RoadRules.plainWordsLog(f.body) : f.body) /* 6 Dec fix-forward 5: plain words in the Updates feed */, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed", ...(f.statement ? { statement: true, ...(f.statement_lead ? { statement_lead: f.statement_lead } : {}) } : {}) },
       cat: own || { id: "feed-" + (f.kind || "news"), name: m ? m[2] : t, icon: m ? m[1] : "", color: "#AAB6D6" }, ci: 99, hi: fi, id: f.id,
       day: at, at, flight: fl, when: at });
   });
@@ -4114,7 +4114,8 @@ const pillParts = (name) => String(name || "").split(/\s+·\s+/).filter(Boolean)
 
 function FeedPost({ p, onPhotoTap, idx, st }) {
   const { h, cat } = p;
-  const mo1 = roadMediaOf(h, cat), pair = splitOf(h, mo1);
+  const noPhoto = isRoadLaunchDatePost(p); // 8 Dec: a Launch date card is just a date update: never a picture (stored media files stay in the data)
+  const mo1 = noPhoto ? null : roadMediaOf(h, cat), pair = splitOf(h, mo1);
   const crop = mo1 && (mo1.crop || (window.RoadPick ? window.RoadPick.cropOf(cat.id, `${h.text || ""} ${h.card_text || ""}`) : "top"));
   const mo = mo1 ? (pair ? { ...mo1, crop, road: true, pair: pair.map((m) => ({ ...m, crop })), onPhotoTap, alt: scrub(h.card_text || h.x_text || h.text) } : { ...mo1, crop, road: true }) : mo1; // two-photo split rides on the picked picture
   return (
@@ -4126,7 +4127,7 @@ function FeedPost({ p, onPhotoTap, idx, st }) {
         <span className="post-date">{cardDate(h)}</span>
       </div>
       <p className="post-text">{h.review_source ? (h.card_text || h.x_text || h.text) : scrub(h.card_text || h.x_text || h.text)}</p>
-      {mo ? <PickMedia mo={mo} /> : h.media_context ? <ContextMedia mc={h.media_context} /> : !h.milestone && h.x_post && <XMedia x={h.x_post} />}
+      {noPhoto ? null : mo ? <PickMedia mo={mo} /> : h.media_context ? <ContextMedia mc={h.media_context} /> : !h.milestone && h.x_post && <XMedia x={h.x_post} />}
       {/* 24 Nov footer: one row, "Earlier updates ⌄" toggle left, one link to the headline post right */}
       <div className="card-foot">
         {String(h.id || "").startsWith("rtf-") ? <RtfCredit h={h} /> : <CreditLine h={h} />}
@@ -4429,7 +4430,7 @@ function rtfCards(road) {
         at: b.time_known === false ? undefined : (b.at && String(b.at).length > 10 ? b.at : undefined),
         time_known: b.time_known,
         text: b.text, card_text: b.text, url: b.url, src: b.source ? b.source : "",
-        hardware: v, review_source: b.source, no_push: true,
+        hardware: v, review_source: b.source, no_push: true, ...(b.complete ? { complete: true } : {}), /* 8 Dec: a Raptor row implied by a static fire completes the card */
         media_override: b.media_override, x_post: b.x_post, image: b.image, image_src: b.image_src, keep_image: b.keep_image, photo: b.photo
       })); }
     }
@@ -4729,9 +4730,24 @@ function launchDateCat(road) {
   const c = ((road && road.categories) || []).find((x) => x.id === "date");
   return c ? { id: c.id, name: c.name, icon: c.icon, color: c.color } : { id: "date", name: "Launch date", icon: "🗓️", color: "#FFC93D" };
 }
+// 8 Dec (Bernardo: "the PLR says estimated, so there's no need for the wording unofficial ... no picture needed", then "the best
+// phrase here as standard would be flight 16 estimated net 16th of December"): a Launch date card reads exactly
+// "Flight NN estimated NET D Mon" while the date is estimated and "Flight NN NET D Mon" once SpaceX has made it official
+// (road.official_date). "unofficial", "expected", "targets", "(was ...)" and any other qualifier are dropped and the card never
+// has a photo; the pill carries Estimated / Official. Display only: the stored line and the push text are untouched. Text without a
+// recognisable "NET <date>" line is left exactly as it is, so no date is ever made up.
+const LAUNCH_DATE_LINE = /^\s*(?:Flight\s+(\d+)\s+)?(?:(?:now|currently|estimated|expected|targets?|targeting|unofficially|is)\s+)*NET\s+(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?:\s+20\d\d)?)\s*(?:\((?:was|from)[^)]*\))?\s*(?:[·•|-]\s*(?:unofficial|estimated|expected|estimate))?\s*\.?\s*$/i;
+const launchDateLine = (t, flight, official) => { const m = LAUNCH_DATE_LINE.exec(String(t || "")); if (!m) return t; const n = m[1] || flight; const d = m[2].replace(/\s+/g, " ").replace(/^(\d{1,2} [A-Za-z]{3})[a-z]*/, "$1"); return `${n != null && n !== "" ? `Flight ${n} ` : ""}${official ? "" : "estimated "}NET ${d}`; };
+function dateOnlyCard(p, road) {
+  if (!p || !p.h) return p;
+  const h = { ...p.h }, official = !!(road && road.official_date), fl = Number.isInteger(p.flight) ? p.flight : road && road.flight;
+  for (const k of ["text", "card_text", "x_text"]) if (typeof h[k] === "string") h[k] = launchDateLine(h[k], fl, official);
+  return { ...p, h };
+}
 function asLaunchDatePost(p, road) {
-  if (!p || (p.cat && p.cat.id === "date")) return p;
-  return { ...p, cat: launchDateCat(road) };
+  if (!p) return p;
+  if (p.cat && p.cat.id === "date") return dateOnlyCard(p, road);
+  return dateOnlyCard({ ...p, cat: launchDateCat(road) }, road);
 }
 // Display only: a SpaceX-published window with no official_date and no FAA
 // licence yet shows "Pending approval" (Estimated / progress style) on the
@@ -4759,6 +4775,11 @@ function launchDateCardBadge(road, post, flog) {
   }
   return base;
 }
+function statementDateCard(p, road) {
+  const h = p.h, lead = h.statement_lead;
+  const row = { id: `${h.id}-row`, date: h.date, at: h.publishedAt, text: h.text, card_text: h.text, x_text: h.text, url: h.url, src: h.src, review_source: h.review_source };
+  return { ...p, cat: launchDateCat(road), flight: p.flight, stmtSt: { id: p.id, status: "progress", text: "Estimated" }, h: { ...h, text: lead, card_text: lead, x_text: lead, updates: [row, ...(h.updates || [])], milestone: false, media_override: undefined, x_post: undefined, image: undefined } };
+}
 function rtfRows(road) {
   const { posts, rows } = buildFeed(road);
   if (!road) return { posts, rows };
@@ -4775,6 +4796,13 @@ function rtfRows(road) {
     }
     if (inCur && r.post.cat.id === "faa") { tail.push(r); continue; } // FAA: at the bottom, Launch date after it
     if (inCur && isMilestoneItem(r.post)) { head.push(r); continue; } // Liftoff, result, "Road to Flight N": on top, newest first
+    if (inCur && r.post.h && r.post.h.statement) {
+      // 8 Dec (Bernardo, fix 10): a Musk / SpaceX forward statement is filed on the relevant card. A month-level one for a flight with no dated
+      // Launch date card becomes that flight's Launch date card: lead "Flight 17 estimated NET January", Estimated pill, no photo, the statement
+      // as the row under it. An exact date (a real Launch date card for the flight) replaces it; the statement then stays a plain headline card.
+      if (r.post.h.statement_lead && !keepDateId && !rows.some((x) => x.post && x.post !== r.post.h && isRoadLaunchDatePost(x.post) && x.post.flight === r.post.flight)) { tail.push({ ...r, post: statementDateCard(r.post, road) }); continue; }
+      head.push(r); continue; // no photo, never a NET
+    }
     if (inCur) continue;
     flush(); res.push(r);
   }
@@ -5039,7 +5067,7 @@ function UpdatesFeed({ road, wide, shown, onBack, scrollRef, onPhotoTap, peekOpe
           {peekN && (
             <RoadFlightSection flight={peekN} items={peekItems} open={peekOpen} onToggle={onTogglePeek} shortCount deckReady={deckReady} deckId="rtf-peek">
               {peekCards.length
-                ? peekCards.map((c) => <ErrorBoundary key={c.id} where={"feed:" + c.id}><FeedPost p={c} onPhotoTap={onPhotoTap} idx={idx} st={null} /></ErrorBoundary>)
+                ? peekCards.map((c) => <ErrorBoundary key={c.id} where={"feed:" + c.id}><FeedPost p={c} onPhotoTap={onPhotoTap} idx={idx} st={c.stmtSt || null} /></ErrorBoundary>)
                 : <p className="rtf-soon">Nothing reported yet</p>}
             </RoadFlightSection>
           )}

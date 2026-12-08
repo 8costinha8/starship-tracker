@@ -89,6 +89,7 @@ async function evaluate(n, { history = [], state = {}, now = Date.now(), seenPos
   // decided this run (correction / stale): leave the held list, or it is re-queued and re-logged every run (10 Nov loop)
   if (corr || staleCheck(n, history, { vehicles, flight }).stale) state.pending = pend.filter((x) => x.key !== key);
   if (corr) return { action: "send", n: { ...n, title: `Correction · ${n.title.replace(/^Correction · /, "")}` }, reason: `corrects "${corr.body}" (${corr.sent_at})`, correction: true, big: true };
+  if (n.statement) return { action: "send", n, reason: "forward statement from Musk / SpaceX (fix 10)", statement: n.statement };
   const st = staleCheck(n, history, { vehicles, flight });
   if (st.stale) return { action: st.media_only ? "media_only" : "drop", n, reason: `stale: ${st.reason}` };
   if (n.likely) return { action: "send", n, reason: "likely wording: unconfirmed claim from a non-X source (fix 9)", likely: n.likely };

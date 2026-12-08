@@ -2913,13 +2913,17 @@
       "id": "news-mxdz5z8o-fddec9",
       "kind": "news",
       "title": "🚀 Starship",
-      "body": "Elon Musk announced the first Starship launch from Cape Canaveral next month.",
+      "body": "Musk said Starship could launch from Cape Canaveral sometime next month, in January, which points to Flight 17 with Booster 24.",
       "url": "https://x.com/elonmusk/status/2130100684318290370",
       "at": "2026-12-08T00:42:33.000Z",
       "date": "8 Dec",
-      "flight": 15,
+      "flight": 17,
       "later_flight": true,
-      "src": "@elonmusk"
+      "src": "@elonmusk",
+      "statement": true,
+      "statement_key": "statement|f17|in january",
+      "statement_lead": "Flight 17 estimated NET January",
+      "statement_flight": 17
     },
     {
       "id": "news-mxdy5ka8-0e53bb",

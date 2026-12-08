@@ -52,12 +52,13 @@ function checkVisible(road, n, fleet = null) {
 // App text never names public data sources (credit stays in the @handle label). Idempotent.
 const SOURCE_NAMES = /\s*(?:[·•|—–-]\s*|,?\s*(?:per|via|according to)\s+)?\b(?:NSF|NASA ?Spaceflight(?:\.com)?|Spaceflight Now|SpaceNews|Teslarati|Launch Library(?: 2)?|LL2|Spaceflight News API)\b(?:\s*(?:reports?|says|said)\b)?/gi;
 const cleanText = (s) => typeof s === "string" ? s.replace(/\((?:per |via )?(?:NSF|NASA ?Spaceflight)(?:, )?/gi, "(").replace(/\(\s*\)/g, "").replace(SOURCE_NAMES, "").replace(/\(\s*,\s*/g, "(").replace(/\s{2,}/g, " ").replace(/\s+([.,;:)])/g, "$1").trim() : s;
-function addFeedItem(road, { title, body, url, at, kind, flight, source_text, event_at, hold_key, likely }) {
+function addFeedItem(road, { title, body, url, at, kind, flight, source_text, event_at, hold_key, likely, statement }) {
   title = cleanText(title); body = cleanText(body);
   const id = `${kind || "news"}-${Date.parse(at).toString(36)}-${require("crypto").createHash("sha1").update(title + body).digest("hex").slice(0, 6)}`;
   const list = (road.feed_items = road.feed_items || []);
   if (!list.some((x) => x.id === id)) {
     const item = { id, kind: kind || "news", title, body, ...(url ? { url } : {}), at, date: ukDay(event_at && Number.isFinite(Date.parse(event_at)) ? event_at : at) }; // date = the day the source points to when it says "yesterday" (at stays the post time)
+    if (statement) { item.statement = true; item.statement_key = statement.key; if (statement.lead) item.statement_lead = statement.lead; if (Number.isInteger(statement.flight)) item.statement_flight = statement.flight; } // fix 10: a forward statement: filed on its flight's Road card, never a NET
     if (likely) item.likely = true; // fix 9: an unconfirmed claim's feed entry exists (the push needs a visible copy) but is never rendered
     if (Number.isInteger(flight)) item.flight = flight;
     else if ((kind || "news") === "news") {
@@ -67,7 +68,7 @@ function addFeedItem(road, { title, body, url, at, kind, flight, source_text, ev
     list.unshift(item);
   }
   list.sort((a, b) => Date.parse(b.at) - Date.parse(a.at)); require("./compact.js").archiveOverflow(road, FEED_KEEP); // overflow is archived in road.feed_archive, not deleted
-  return { title, body, url, at, link: `${SITE}?feed=1&item=${encodeURIComponent(id)}`, kind: kind || "news", visible: { where: "feed", id }, ...(hold_key ? { hold_key } : {}), ...(likely ? { likely } : {}) }; // PREVIEW p16: the checker's hold key rides to sendPush (push-log row key)
+  return { title, body, url, at, link: `${SITE}?feed=1&item=${encodeURIComponent(id)}`, kind: kind || "news", visible: { where: "feed", id }, ...(hold_key ? { hold_key } : {}), ...(likely ? { likely } : {}), ...(statement ? { statement } : {}) }; // PREVIEW p16: the checker's hold key rides to sendPush (push-log row key)
 }
 // Stamps a Road entry with its push (title/link/source/time), so the entry and push are one item.
 function stampRoadEntry(box, entry, n) {
@@ -105,10 +106,11 @@ async function sendPush(n, { road, send, save = true, logRows, log = console.log
   const why = checkVisible(road, n, fleet);
   const row = { title: n.title, body: n.body, link: n.link || "", url: n.url || "", at: n.at || "", sent_at: new Date(now()).toISOString(), where: (n.visible || {}).where || "", verdict: "" };
   // shared policy for every feed: dedupe (vehicle + event type + UK day), milestones push, minor updates silent unless 24h quiet
-  const pol = n.likely && policy && !why ? require("./likely-claim.js").decide({ ...n, date: ukDay(n.at) }, allHist, { now: now() }) : policy && !why ? require("./push-policy.js").decide(n, allHist, { now: now(), vehicles: (road && road.vehicles) || [], big: !!(g && g.big), flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual), liftoffAt: require("./push-policy.js").recordedLiftoff(road, now()) }) : null; // W1: losses count from the recorded liftoff, not only the liftoff push
+  const pol = n.statement && policy && !why ? require("./statements.js").decide(n, allHist) : n.likely && policy && !why ? require("./likely-claim.js").decide({ ...n, date: ukDay(n.at) }, allHist, { now: now() }) : policy && !why ? require("./push-policy.js").decide(n, allHist, { now: now(), vehicles: (road && road.vehicles) || [], big: !!(g && g.big), flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual), liftoffAt: require("./push-policy.js").recordedLiftoff(road, now()) }) : null; // W1: losses count from the recorded liftoff, not only the liftoff push
   if (g) row.gate = g.reason;
   if (pol) row.key = pol.cls.key;
   if (n.likely) { row.likely = true; row.claim_key = n.likely.claimKey; }
+  if (n.statement) row.statement_key = n.statement.key;
   if (n.fleet_key) row.fleet_key = n.fleet_key; // one push per vehicle + milestone (fleet.js), any flight
   // push-guards.js (batch 1 / P1): idempotency, recap, cross-flight, plan claim, night. Only ever turns a push into in-app-only.
   const guard = guards && policy && !why ? require("./push-guards.js").evaluate(n, { history: allHist, now: now(), road, sourceText: n.source_text || (g && g.n && g.n.source_text) || "" }) : null;

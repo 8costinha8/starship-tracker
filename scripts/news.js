@@ -125,18 +125,22 @@ function decideNews(items, reply, news, now, log = () => {}, { road = null } = {
     if (!grounded(headline.replace(/[.!?]$/, ""), `${it.title} ${it.text}`)) { log(`news: skip "${it.title}" — headline not grounded in the item: "${headline}"`); continue; }
     // Batch 1 (22 Nov audit): deterministic checks the model cannot talk its way around.
     if (pp.RECAP_LEX.test(`${it.title || ""} ${it.text || ""}`)) { log(`news: skip "${it.title}" (${it.src}) — recap wording`); continue; }
+    // 8 Dec (Bernardo; fix 10): a Musk / SpaceX forward statement ("next month", "in 3 weeks") is worded as one plain, attributed sentence with the
+    // timing written out and, when exactly one flight matches, linked to that flight. Text only: never a NET or a date field here.
+    let statement = null;
+    try { statement = require("./statements.js").statementFor(it, { road }); } catch { statement = null; }
     const rel = require("./scope.js").relativeMarker(`${it.title || ""} ${it.text || ""}`);
-    let headline2 = headline;
-    if (rel && !new RegExp(`\\b${rel}\\b`, "i").test(headline) && headline.length + rel.length + 1 <= 100) headline2 = headline.replace(/\.$/, ` ${rel}.`); // keep the source's own relative date
+    let headline2 = statement ? statement.line : headline;
+    if (!statement && rel && !new RegExp(`\\b${rel}\\b`, "i").test(headline) && headline.length + rel.length + 1 <= 100) headline2 = headline.replace(/\.$/, ` ${rel}.`); // keep the source's own relative date
     let flight = null, event = null, likelyClaim = null;
-    try { const cls = pp.classify({ title: "🚀 Starship", body: headline2, at: it.publishedAt }, { vehicles: (road && road.vehicles) || [], flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual) }); event = cls.type; if (it.tier !== "official" && !/x\.com\//i.test(it.url || "")) likelyClaim = require("./likely-claim.js").claim(headline2, cls.vehicle, { road }); /* fix 9: an unconfirmed non-X claim notifies in likely wording */ if (road) flight = require("./scope.js").feedFlight(road, headline2, it.text || "").flight; } catch {}
+    try { const cls = pp.classify({ title: "🚀 Starship", body: headline2, at: it.publishedAt }, { vehicles: (road && road.vehicles) || [], flight: road && road.flight, live: !!(road && road.mission_alerts && road.mission_alerts.liftoff_actual) }); event = cls.type; if (!statement && it.tier !== "official" && !/x\.com\//i.test(it.url || "")) likelyClaim = require("./likely-claim.js").claim(headline2, cls.vehicle, { road }); /* fix 9: an unconfirmed non-X claim notifies in likely wording */ if (road) flight = require("./scope.js").feedFlight(road, headline2, it.text || "").flight; } catch {}
     const fkey = flight != null && OUTCOME_EVENTS.has(event) ? `F${flight}|${event}` : null; // outcomes are one event per flight, whichever vehicle or account reports it
     if (fkey && news.sent.some((x) => x.fkey === fkey && now - new Date(x.at).getTime() < NEWS_MEMORY_H * H)) { log(`news: skip "${it.title}" — ${fkey} already pushed in the last 14 days`); continue; }
     if (news.count >= NEWS_DAILY_CAP) { log(`news: daily cap (${NEWS_DAILY_CAP}) reached — not sent: "${headline2}"`); continue; }
     news.count++;
     news.sent.push({ key: it.key, url: it.url || undefined, story: sid, headline: headline2, src: it.src, at: new Date(now).toISOString(), ...(fkey ? { fkey } : {}), ...(flight != null ? { flight } : {}), ...(event ? { event } : {}) });
     const eventAt = require("./scope.js").resolveRelativeDay(rel, it.publishedAt);
-    pushes.push({ title: "🚀 Starship", body: likelyClaim ? likelyClaim.line : headline2, ...(likelyClaim ? { likely: likelyClaim } : {}), source_text: String(it.text || "").slice(0, 700), ...(eventAt ? { event_at: eventAt } : {}), link: NEWS_LINK, kind: "news", url: it.url || "", at: it.publishedAt && Number.isFinite(Date.parse(it.publishedAt)) ? new Date(it.publishedAt).toISOString() : new Date(now).toISOString() }); // at: the source post's own time; body = the feed line (one source)
+    pushes.push({ title: "🚀 Starship", body: likelyClaim ? likelyClaim.line : headline2, ...(likelyClaim ? { likely: likelyClaim } : {}), ...(statement ? { statement: { key: statement.key, flight: statement.flight, vehicle: statement.vehicle, lead: statement.lead, attr: statement.attr } } : {}), source_text: String(it.text || "").slice(0, 700), ...(eventAt ? { event_at: eventAt } : {}), link: NEWS_LINK, kind: "news", url: it.url || "", at: it.publishedAt && Number.isFinite(Date.parse(it.publishedAt)) ? new Date(it.publishedAt).toISOString() : new Date(now).toISOString() }); // at: the source post's own time; body = the feed line (one source)
   }
   return pushes;
 }
