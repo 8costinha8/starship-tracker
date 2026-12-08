@@ -8,6 +8,7 @@
 import { createRequire } from "node:module";
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 
 const args = process.argv.slice(2);
 const opt = (k, d = null) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
@@ -203,14 +204,15 @@ async function main() {
   }
 
   { // H7: a logged story may not claim more than the confirmed stage outcomes (14 Nov dac2d2b: "both stages returned" while the booster splashed down)
-    try { const tmp = fs.mkdtempSync("/tmp/tusk-h7-"); if (REPO) { fs.cpSync(path.join(path.resolve(REPO), "scripts"), path.join(tmp, "scripts"), { recursive: true });
+    let h7tmp = null; try { const tmp = h7tmp = fs.mkdtempSync(path.join(os.tmpdir(), "tusk-h7-")); if (REPO) { fs.cpSync(path.join(path.resolve(REPO), "scripts"), path.join(tmp, "scripts"), { recursive: true });
       const req = createRequire(path.join(tmp, "scripts", "x.js")); const HS = req("./hero-story.js"), SG = req("./story-gate.js");
       for (const f of FLIGHTS) { const hd = HS.heroDataFor(road, f.n); if (!hd.hero_lines && !hd.mission_updates) continue;
         const veh = (road.archive && road.archive[f.n] && road.archive[f.n].vehicles) || (Number(road.flight) === f.n ? road.vehicles : []) || [];
         const r = HS.loggedStory(road, f.n, { vehicles: veh, appSrc: appjs }); if (!r.results || r.results.length < 2) continue;
         const v = SG.verifyStory(f.story.replace(/\\"/g, '"'), r.results);
         for (const pr of v.problems.filter((x) => !/^no confirmed outcome/.test(x))) ERR("H7-story-claims", `Flight ${f.n} story says more than the confirmed outcomes: ${pr}`); } } }
-    catch (e) { WARN("Z-h7", `story-claims check unavailable (${String(e.message).slice(0, 80)})`); } }
+    catch (e) { WARN("Z-h7", `story-claims check unavailable (${String(e.message).slice(0, 80)})`); }
+    finally { if (h7tmp) { try { fs.rmSync(h7tmp, { recursive: true, force: true }); } catch {} } } }
 
   /* ── I. Push ↔ app ── */
   const pushes = (notif && notif.pushes) || [];

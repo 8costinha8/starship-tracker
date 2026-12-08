@@ -27,7 +27,8 @@ const WORKFLOW = firstExisting([
 ]);
 let pass = 0, fail = 0; const rows = [];
 const ok = (c, m) => { c ? pass++ : fail++; console.log(`${c ? "✅" : "❌"} ${m}`); return c; };
-const tmp = (n) => fs.mkdtempSync(path.join(os.tmpdir(), `gt-${n}-`));
+const tmp = (n) => mkTmp(`gt-${n}-`);
+const TMP_DIRS = []; const mkTmp = (pre) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), pre)); TMP_DIRS.push(d); return d; }; process.on("exit", () => { for (const d of TMP_DIRS) { try { fs.rmSync(d, { recursive: true, force: true }); } catch {} } }); // temp dirs removed when the test exits
 const FILES = ["app.js", "road.json", "road-media.json", "notifications.json", "index.html", "data/health.json", "data/needs-review.json"];
 function snapshot(dest, from = ROOT) { for (const f of FILES) { fs.mkdirSync(path.dirname(path.join(dest, f)), { recursive: true }); try { fs.copyFileSync(path.join(from, f), path.join(dest, f)); } catch {} }
   fs.cpSync(path.join(ROOT, "scripts"), path.join(dest, "scripts"), { recursive: true });

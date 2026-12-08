@@ -19,12 +19,13 @@
 "use strict";
 const fs = require("fs"), os = require("os"), path = require("path");
 const { execFileSync } = require("child_process");
+const TMP_DIRS = []; const mkTmp = (pre) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), pre)); TMP_DIRS.push(d); return d; }; process.on("exit", () => { for (const d of TMP_DIRS) { try { fs.rmSync(d, { recursive: true, force: true }); } catch {} } }); // temp dirs removed when the test exits
 const SC = require("./safe-commit.js");
 
 let pass = 0; const fails = [];
 function check(cond, msg) { if (cond) { pass++; console.log("ok   " + msg); } else { fails.push(msg); console.log("FAIL " + msg); } }
 
-const ENV = { ...process.env, GIT_CONFIG_NOSYSTEM: "1", GIT_TERMINAL_PROMPT: "0", HOME: fs.mkdtempSync(path.join(os.tmpdir(), "cc-home-")) };
+const ENV = { ...process.env, GIT_CONFIG_NOSYSTEM: "1", GIT_TERMINAL_PROMPT: "0", HOME: mkTmp("cc-home-") };
 for (const k of Object.keys(ENV)) if (/^GIT_(DIR|WORK_TREE|INDEX_FILE|AUTHOR|COMMITTER)/.test(k)) delete ENV[k];
 const git = (cwd, ...args) => execFileSync("git", args, { cwd, env: ENV, stdio: ["ignore", "pipe", "pipe"], encoding: "utf8" });
 const tryG = (cwd, ...args) => { try { return { ok: true, out: git(cwd, ...args) }; } catch (e) { return { ok: false, err: e }; } };
@@ -40,7 +41,7 @@ const showMain = (bare, f) => JSON.parse(git(bare, "show", `main:${f}`));
 const inRebase = (dir) => fs.existsSync(path.join(dir, ".git", "rebase-merge")) || fs.existsSync(path.join(dir, ".git", "rebase-apply")) || fs.existsSync(path.join(dir, ".git", "MERGE_HEAD"));
 
 function setup() {
-  const t = fs.mkdtempSync(path.join(os.tmpdir(), "commit-conflict-"));
+  const t = mkTmp("commit-conflict-");
   const bare = path.join(t, "remote.git"), seed = path.join(t, "seed"), A = path.join(t, "A"), B = path.join(t, "B");
   git(t, "init", "-q", "--bare", "-b", "main", bare);
   git(bare, "config", "receive.denyNonFastForwards", "true");
@@ -219,7 +220,7 @@ console.log("== (7) deploy gate after a re-apply merge: warn only, logged, never
   }
   { // the real scripts/gate.js (validate.mjs --ratchet) in its default warn mode, on a copy of the real data files
     const saved = process.env.PIPELINE_GATE; delete process.env.PIPELINE_GATE;
-    const ROOT = path.join(__dirname, ".."), t = fs.mkdtempSync(path.join(os.tmpdir(), "commit-conflict-real-"));
+    const ROOT = path.join(__dirname, ".."), t = mkTmp("commit-conflict-real-");
     const bare = path.join(t, "remote.git"), seed = path.join(t, "seed"), A = path.join(t, "A"), B = path.join(t, "B");
     git(t, "init", "-q", "--bare", "-b", "main", bare); git(bare, "config", "receive.denyNonFastForwards", "true");
     git(t, "init", "-q", "-b", "main", seed); git(seed, "config", "user.name", "seed"); git(seed, "config", "user.email", "seed@example.invalid");

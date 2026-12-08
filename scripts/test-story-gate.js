@@ -1,5 +1,6 @@
 // Replays the 14 Nov dac2d2b case offline (fake LL2, fake state, fake git, fake push) and the result-story gate.
 const fs = require("fs"), path = require("path"), os = require("os");
+const TMP_DIRS = []; const mkTmp = (pre) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), pre)); TMP_DIRS.push(d); return d; }; process.on("exit", () => { for (const d of TMP_DIRS) { try { fs.rmSync(d, { recursive: true, force: true }); } catch {} } }); // temp dirs removed when the test exits
 const flights = require("./check-flights.js"), SG = require("./story-gate.js"), gate = require("./gate.js");
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : fail++; console.log(`${c ? "✅" : "❌"} ${m}`); };
 const FX = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "fixtures", "road-f15-hero-at-dac2d2b.json"), "utf8"));
@@ -57,7 +58,7 @@ async function logRun({ road, label }) {
   ok(/story: ""/.test(e.appJs) && e.sent.length === 0, "plan / rumour lines never become a result story");
 
   // F. deploy gate: the same false story in FLIGHTS of the CURRENT tree is a NEW validator error → commit blocked
-  const mk = (story) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), "sg-")); for (const f of ["app.js", "road.json", "road-media.json", "notifications.json", "index.html"]) fs.copyFileSync(path.join(__dirname, "..", f), path.join(d, f));
+  const mk = (story) => { const d = mkTmp("sg-"); for (const f of ["app.js", "road.json", "road-media.json", "notifications.json", "index.html"]) fs.copyFileSync(path.join(__dirname, "..", f), path.join(d, f));
     fs.mkdirSync(path.join(d, "data")); for (const f of ["health.json", "needs-review.json"]) fs.copyFileSync(path.join(__dirname, "..", "data", f), path.join(d, "data", f)); fs.cpSync(__dirname, path.join(d, "scripts"), { recursive: true });
     const rj = JSON.parse(fs.readFileSync(path.join(d, "road.json"), "utf8")); rj.archive["15"].hero = { hero_lines: FX.hero_lines["15"], mission_updates: FX.mission_updates["15"] }; // what rollover (heroArchive) keeps for a flight
     fs.writeFileSync(path.join(d, "road.json"), JSON.stringify(rj)); let app = fs.readFileSync(path.join(d, "app.js"), "utf8"); const re = /(\{\s*n:\s*15,[^]*?story:\s*")((?:[^"\\]|\\.)*)(")/; if (!re.test(app)) throw new Error("F15 not in FLIGHTS"); app = app.replace(re, (_, a, _s, c) => a + story.replace(/"/g, '\\"') + c); fs.writeFileSync(path.join(d, "app.js"), app); return d; };
