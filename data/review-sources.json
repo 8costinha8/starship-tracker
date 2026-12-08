@@ -3385,7 +3385,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T13:21:07.018Z",
       "flight": 16
+    },
+    {
+      "id": "2130302716169650201",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2130302716169650201",
+      "published_utc": "2026-12-08T14:05:21.000Z",
+      "text": "16 years ago today, SpaceX launched the first Dragon spacecraft on NASA's COTS Demo Flight 1. The Dragon C1 launched atop Falcon 9 B0004 (second F9 flight, v1.0 version) from SLC-40 at Cape Canaveral. Dragon C1 reached orbit and splashed down in the Pacific off Baja California a little over three hours later.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T14:06:28.463Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T13:21:07.018Z"
+  "updated_at": "2026-12-08T14:06:28.463Z"
 }
