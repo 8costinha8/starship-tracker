@@ -55,10 +55,13 @@ const VEH_CREDIT = /^@?(?:Booster|Ship)\s?\d+$|^@?[BS]\d{2,3}$/i;
 
 async function runBaseline(dir) { // validate the baseline tree in a child process (same flags, no ratchet)
   const { spawnSync } = await import("node:child_process");
-  const tmpOut = path.join(fs.mkdtempSync("/tmp/tusk-base-"), "b.json");
-  const a = ["--dir", dir, "--no-images", "--offline", "--now", new Date(NOW).toISOString(), "--json", tmpOut]; if (REPO) a.push("--repo", REPO);
-  spawnSync(process.execPath, [new URL(import.meta.url).pathname, ...a], { encoding: "utf8" });
-  try { return JSON.parse(fs.readFileSync(tmpOut, "utf8")).findings; } catch { return []; }
+  const baseTmp = fs.mkdtempSync(path.join(os.tmpdir(), "tusk-base-"));
+  try {
+    const tmpOut = path.join(baseTmp, "b.json");
+    const a = ["--dir", dir, "--no-images", "--offline", "--now", new Date(NOW).toISOString(), "--json", tmpOut]; if (REPO) a.push("--repo", REPO);
+    spawnSync(process.execPath, [new URL(import.meta.url).pathname, ...a], { encoding: "utf8" });
+    try { return JSON.parse(fs.readFileSync(tmpOut, "utf8")).findings; } catch { return []; }
+  } finally { try { fs.rmSync(baseTmp, { recursive: true, force: true }); } catch {} }
 }
 async function main() {
   const t0 = Date.now();
@@ -220,10 +223,12 @@ async function main() {
   const archUrls = new Set(Object.values(road.archive || {}).flatMap((a) => (a.entries || []).map((e) => e.url)));
   const histIds = new Set(allHist.map((h) => h.id)), feedIds = new Set(feed.map((f) => f.id));
   let appModel = null;
-  if (REPO) { try { const tmp = fs.mkdtempSync("/tmp/tusk-vmodel-"); fs.cpSync(path.join(path.resolve(REPO), "scripts"), path.join(tmp, "scripts"), { recursive: true }); fs.writeFileSync(path.join(tmp, "app.js"), appjs);
+  let vmTmp = null;
+  if (REPO) { try { const tmp = vmTmp = fs.mkdtempSync(path.join(os.tmpdir(), "tusk-vmodel-")); fs.cpSync(path.join(path.resolve(REPO), "scripts"), path.join(tmp, "scripts"), { recursive: true }); fs.writeFileSync(path.join(tmp, "app.js"), appjs);
       const req = createRequire(path.join(tmp, "scripts", "x.js")); const RC = req("./render-check.js"); const repoApp = appjs;
       const v = RC.view(road); const app = RC.appFns(repoApp); appModel = { view: v, RC, app }; }
-    catch (e) { WARN("Z-app-model", `app model unavailable (${e.message})`); } }
+    catch (e) { WARN("Z-app-model", `app model unavailable (${e.message})`); }
+    finally { if (vmTmp) { const d = vmTmp; process.on("exit", () => { try { fs.rmSync(d, { recursive: true, force: true }); } catch {} }); } } } // the app model reads this copy later: removed when the process exits
   const rendered = appModel ? new Set(appModel.view.cards.flatMap((c) => [c.id, ...c.rows.map((r) => r.url)]).concat(appModel.view.cards.map((c) => c.url))) : null;
   const renderedText = appModel ? appModel.view.cards.map((c) => c.text + " " + c.rows.map((r) => r.text).join(" ")).join(" ") : "";
   for (const p of recent) {
