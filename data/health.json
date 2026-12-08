@@ -54,5 +54,51 @@
     "error": null,
     "gaps": 0,
     "items": []
+  },
+  "bernardo_errors": {
+    "open": 0,
+    "last_30d": 5,
+    "items": [
+      {
+        "date": "2026-12-08",
+        "card": "F17 Pad activity · Booster 24",
+        "words": "The B24 card still leads with the 5 Dec Gigabay caption although the barge left Brownsville (RGV 'Booster 24 is inside You'll Thank Me Later').",
+        "rule": "R1 barge / shipping vocabulary; R11 barge-only posts belong to the vehicle loaded onto it",
+        "fixture": "tests/test-fleet-transport.js"
+      },
+      {
+        "date": "2026-12-08",
+        "card": "F16 Raptor engines · Ship 43",
+        "words": "Ship 43 is due to receive all six Raptors at Mega Bay 2. (shown In progress after its static fires)",
+        "rule": "R4 milestone ladder: a later milestone implies earlier ones Complete; R6 future-tense rows fold away",
+        "fixture": "tests/test-raptor-implied.js"
+      },
+      {
+        "date": "2026-12-08",
+        "card": "F16 Launch date",
+        "words": "Flight 16 estimated NET 16 Dec · unofficial",
+        "rule": "R10 Launch date wording: no qualifier words, the pill carries certainty",
+        "fixture": "tests/test-launch-date-card.js"
+      },
+      {
+        "date": "2026-12-08",
+        "card": "F17 Launch date",
+        "words": "The Musk 'next month' statement did not reach Flight 17.",
+        "rule": "R11 flight linking through quoted vehicles; month-only statement gives 'estimated NET <Month>'",
+        "fixture": "tests/test-timing-statement.js"
+      },
+      {
+        "date": "2026-12-08",
+        "card": "Notification · Booster 23 ringwall",
+        "words": "The B23 ringwall post never pushed ('push has no body').",
+        "rule": "NB1(a) / fix 2: a push with no body falls back to the condensed card text",
+        "fixture": "tests/test-push-condensed.js"
+      }
+    ]
+  },
+  "card_health": {
+    "open": 0,
+    "items": [],
+    "at": "2026-12-08T13:35:30.223Z"
   }
 }

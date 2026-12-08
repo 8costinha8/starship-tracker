@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-08T13:35:30.216Z",
+  "chains": {
+    "booster": [
+      "cryo_done",
+      "engines_installed",
+      "static_fire",
+      "rollback",
+      "stacked"
+    ],
+    "ship": [
+      "cryo_done",
+      "engines_installed",
+      "static_fire",
+      "rollback",
+      "rollout",
+      "stacked"
+    ],
+    "florida_booster": [
+      "shipped",
+      "arrival",
+      "tanking_tests",
+      "engines_installed",
+      "static_fire"
+    ]
+  },
+  "gaps": {
+    "booster:cryo_done>engines_installed": {
+      "days": 35,
+      "n": 1,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "booster:engines_installed>static_fire": {
+      "days": 1,
+      "n": 1,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "booster:static_fire>rollback": {
+      "days": 1,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "booster:rollback>stacked": {
+      "days": 15,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "ship:cryo_done>engines_installed": {
+      "days": 20,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "ship:engines_installed>static_fire": {
+      "days": 1,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "ship:static_fire>rollback": {
+      "days": 2,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "ship:rollback>rollout": {
+      "days": 14,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "florida_booster:shipped>arrival": {
+      "days": 7,
+      "n": 0,
+      "from": "seed (tracker's own F15/F16 history)"
+    },
+    "ship:rollout>stacked": {
+      "n": 1,
+      "from": "seed (tracker's own F15/F16 history)"
+    }
+  }
+}

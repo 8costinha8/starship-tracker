@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "8 Dec",
-  "updatedAt": "2026-12-08T13:21:07.132Z",
+  "updatedAt": "2026-12-08T13:35:30.812Z",
   "categories": [
     {
       "id": "cryo",
@@ -5646,5 +5646,37 @@
       }
     ],
     "updatedAt": "2026-12-06T21:01:01.293Z"
-  }
+  },
+  "predictions": [
+    {
+      "vehicle": "B23",
+      "card": "rtf-static-B23",
+      "step": "static_fire",
+      "text": "Static fire likely in the coming days.",
+      "confidence": 0.7,
+      "signals": [
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
+        }
+      ],
+      "shown_at": "2026-12-08T13:35:30.216Z"
+    },
+    {
+      "vehicle": "B24",
+      "card": "rtf-pad-B24",
+      "step": "arrival",
+      "text": "Arrival in Florida expected within a week, according to SpaceX.",
+      "confidence": 0.6,
+      "signals": [
+        {
+          "kind": "marine_notice",
+          "weight": 0.2,
+          "url": "https://x.com/Blobifie/status/2130152994138440131"
+        }
+      ],
+      "shown_at": "2026-12-08T13:35:30.216Z"
+    }
+  ]
 }

@@ -1,0 +1,39 @@
+{
+  "_about": "Append-only prediction accuracy log (scripts/predict-seq.js, P6). Never edited, never read by any push path.",
+  "entries": [
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-08",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-08T13:35:30.216Z",
+      "confidence": 0.7,
+      "signals": [
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
+        }
+      ]
+    },
+    {
+      "type": "shown",
+      "id": "B24|arrival|2026-12-08",
+      "vehicle": "B24",
+      "step": "arrival",
+      "kind": "florida_booster",
+      "prev": "shipped",
+      "shown_at": "2026-12-08T13:35:30.216Z",
+      "confidence": 0.6,
+      "signals": [
+        {
+          "kind": "marine_notice",
+          "weight": 0.2,
+          "url": "https://x.com/Blobifie/status/2130152994138440131"
+        }
+      ]
+    }
+  ]
+}
