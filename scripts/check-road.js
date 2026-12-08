@@ -1206,10 +1206,10 @@ function notificationFor(road, ch) {
   const img = (ch.entry.media_override && ch.entry.media_override.image) || (m && imageOf(m));
   const prefer = ch.entry.push_text || ch.entry.log_text || ch.entry.x_text;
   const cardLine = ch.entry.card_text || ch.entry.text || "";
-  let body = String(prefer || n.body || cardLine || "").trim();
+  let body = String(n.unconfirmed ? (n.body || prefer) : (prefer || n.body) || cardLine || "").trim(); // unconfirmed: the likely wording from notificationText is the push body
   { const src = ch.entry.x_post && ch.entry.x_post.text; // 8 Dec fix 2: facts of the post only (no "awaiting static fire slot"), no brackets, never empty
-    if (src && (!body || /[()\[\]]/.test(body) || CONDENSE.unsupported(body, src).length)) body = CONDENSE.safeLine({ line: body, source: src, card: cardLine }).line; }
-  { const src0 = (ch.entry.x_post && ch.entry.x_post.text) || ch.entry.text || ""; const cl = require("./closure-line.js").line(src0, (ch.entry.x_post && ch.entry.x_post.created_at) || ch.entry.at); if (cl) body = cl; } // 8 Dec fix 8: a road closure for a named vehicle: one short sentence
+    if (!n.unconfirmed && src && (!body || /[()\[\]]/.test(body) || CONDENSE.unsupported(body, src).length)) body = CONDENSE.safeLine({ line: body, source: src, card: cardLine }).line; } // unconfirmed: keep the likely wording
+  { const src0 = (ch.entry.x_post && ch.entry.x_post.text) || ch.entry.text || ""; const cl = n.unconfirmed ? null : require("./closure-line.js").line(src0, (ch.entry.x_post && ch.entry.x_post.created_at) || ch.entry.at); if (cl) body = cl; } // 8 Dec fix 8: a road closure for a named vehicle: one short sentence
   { const src = (ch.entry.x_post && ch.entry.x_post.text) || ch.entry.text || ""; body = require("./road-rules.js").wordMove(body, `${src} ${body}`); } // 8 Dec fix 6: a building-to-building move is never worded "rolled out"
   return { ...n, ...(body ? { body } : {}), /* the push says the visible Flight Log line, or the card line if that would be empty */ link: ch.entry.id ? `${FEED_LINK}&entry=${encodeURIComponent(ch.entry.id)}` : FEED_LINK, ...(img ? { image: img } : {}),
     url: ch.entry.url || (ch.entry.x_post && ch.entry.x_post.url) || "", at: (ch.entry.x_post && ch.entry.x_post.created_at) || ch.entry.at || new Date().toISOString(),
@@ -1221,7 +1221,14 @@ function notificationText(road, ch) {
   const label = (s) => (s === "done" || s === "complete" ? doneLabel(box) : STATUS_TEXT[s]);
   if (ch.phase && ch.phase.from) return { title: `${box.icon} ${box.name}: ${PHASE_TEXT[ch.phase.to]}`, body: TXS.pushText(entry, entry.x_text || entry.text) };
   if (ch.to !== ch.from) return { title: `${box.icon} ${box.name}: ${label(ch.to)}`, body: TXS.pushText(entry) };
-  if (entry.trust === "unconfirmed") return { title: `${box.icon} ${box.name} (unconfirmed)`, body: TXS.pushText(entry) };
+  // 8 Dec (Tusk check of 23edadb): no brackets in push titles. An unconfirmed entry keeps the plain box title; its body uses likely wording (fix 9 style).
+  if (entry.trust === "unconfirmed") {
+    const body0 = TXS.pushText(entry);
+    const src = (entry.x_post && entry.x_post.text) || "";
+    const hwN = String(entry.hardware || "").toUpperCase().replace(/^SHIP\s*/, "S").replace(/^BOOSTER\s*/, "B").replace(/\s+/g, "");
+    const veh = (/^[BS]\d+$/.test(hwN) ? hwN : null) || (require("./fleet.js").idsIn(`${body0} ${src}`)[0] || null);
+    return { title: `${box.icon} ${box.name}`, body: require("./likely-claim.js").likelyBody(body0, veh, { road, box: box.id }), unconfirmed: true };
+  }
   return { title: `${box.icon} ${box.name} · Flight ${Number.isInteger(entry.flight) ? entry.flight : road.flight}`, body: TXS.pushText(entry) };
 }
 
@@ -2029,6 +2036,38 @@ async function run(opts = {}) {
     const shown = save ? JSON.parse(fs.readFileSync(roadPath, "utf8")) : JSON.parse(json);
     const hist = pushSync.readLog(notifLogPath).pushes; notifications.splice(0, notifications.length, ...require("./push-policy.js").orderBatch(notifications, { vehicles: shown.vehicles })); // milestones first, then the most significant minor
     const gate = !gateOn(opts) ? null : pushGateFor(state, shown, xf, { token: opts.xToken !== undefined ? opts.xToken : process.env.X_BEARER_TOKEN, fetchFn: opts.xFetch, ask: opts.askXFirst, log, now: clock(), roadPath, save });
+    // 8 Dec (Tusk check of 23edadb): a Road-pipeline push from a post older than 6h is skipped (same limit as the fleet rule and the confirmed-rollout
+    // fallback); the card update is already saved. Covered: Road card pushes (visible.where "road") and Starship news pushes (kind news, Updates feed).
+    // Not covered: launch-day pushes from check-flights / mission alerts (kind flight / mission_alert), launch-date pushes (kind launch_date), rollover handover
+    // notices, mission-update lines, scheduled pushes, fleet pushes and the confirmed-rollout fallback (that one has its own 6h check).
+    // An unconfirmed Road item whose post the registry recorded as a confirmed pad rollout (e.g. "B23 is now at the pad."): the push keeps the confirmed rollout
+    // wording. Live at 23edadb that push came from the confirmed-rollout fallback; here the Road push itself says it (same text, same Updates-free Road link), and
+    // the fallback's "same url already sent" check then sends no second push. Its visible copy is the Road entry, as for that confirmed fallback before.
+    try {
+      const RR5 = require("./road-rules.js");
+      for (const n of notifications) {
+        const v = (n && n.visible) || {}; if (!n || !n.unconfirmed || v.where !== "road") continue;
+        const roll = fleetNewEvents.find((e) => e && e.url && n.url && e.url === n.url && RR5.isConfirmedPadRoll(e)); if (!roll) continue;
+        n.body = roll.text; delete n.unconfirmed;
+        for (const rd0 of new Set([shown, road])) { const c = ((rd0.categories || []).find((x) => x.id === v.box) || {}).history || []; const h = c.find((x) => x.id === v.id);
+          if (h && h.push) { h.push.body = roll.text; delete h.push.unconfirmed; } } // both copies: the fallback may write `road` later
+        log(`unconfirmed Road item is a confirmed pad rollout in the registry (${roll.id}) — push keeps the confirmed wording "${roll.text}"`);
+      }
+    } catch (e) { log(`confirmed-roll wording check skipped: ${e.message}`); }
+    for (let i = notifications.length - 1; i >= 0; i--) {
+      const n = notifications[i]; if (!n) continue;
+      const k = n.kind || "";
+      if (k && k !== "road" && k !== "news") continue; // launch-day (flight / mission_alert), launch-date, handover notices, mission lines: no 6h limit here
+      if (["handover", "mission", "fleet"].includes((n.visible || {}).where)) continue;
+      const isRoad = (n.visible || {}).where === "road", isNews = !isRoad && k === "news" && (n.visible || {}).where === "feed";
+      if (!isRoad && !isNews) continue;
+      const t = Date.parse(n.at || ""); if (!Number.isFinite(t)) continue;
+      const ageH = (clock() - t) / 3600000;
+      if (ageH > 6) { notifications.splice(i, 1); log(`${isRoad ? "Road" : "news"} push skipped: source post older than 6h (${ageH.toFixed(1)}h) — "${n.title}" / "${n.body}" (card update kept)`);
+        // logged as a final decision, so a push the gate held earlier leaves the held list (next run's "already decided" filter) instead of being re-checked forever
+        pushLog.push({ title: n.title || "", body: n.body || "", link: n.link || "", url: n.url || "", at: n.at || "", sent_at: new Date(clock()).toISOString(), where: (n.visible || {}).where || "", verdict: `silent: source post older than 6h (${ageH.toFixed(1)}h)` });
+        const pgS = state.pushGate; if (pgS && Array.isArray(pgS.pending)) pgS.pending = pgS.pending.filter((x) => !(x && x.n && x.n.url === n.url && x.n.body === n.body)); }
+    }
     for (const n of notifications) await pushSync.sendPush(n, { road: shown, send: deps.push, save, logRows: pushLog, log, now: clock, history: hist, policy: opts.pushPolicy !== false, gate, onRow: save ? (r) => pushSync.appendLogRow(notifLogPath, r) : null });
     if (gate && save && gate.dirty) { fs.writeFileSync(roadPath, JSON.stringify(shown, null, 2) + "\n"); commit("road.json", `Auto: Road to Flight ${shown.flight} — source post edited before send, card updated`); }
     if (!save) console.log("\nroad.json would become:\n" + json);

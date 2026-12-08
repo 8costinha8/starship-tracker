@@ -16,6 +16,7 @@
   "tests/test-pending-roll.js",
   "tests/test-real-roll.js",
   "tests/test-roll-wordings.js",
+  "tests/test-push-no-brackets-6h.js",
   "tests/test-display-lock.js",
   "tests/test-card-lag.js",
   "tests/test-confirmed-roll.js",

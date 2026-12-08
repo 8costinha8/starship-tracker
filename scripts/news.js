@@ -71,8 +71,23 @@ Reply with ONLY a JSON array, one entry per item: [{"item": 1, "push": true, "du
 // Deterministic post-process: proper caps, past-tense nudges for common present verbs, always a full stop.
 // Fragments with no finite verb are flagged (ok:false) so decideNews skips them rather than inventing facts.
 const FINITE = /\b(?:was|were|is|are|had|has|have|did|does|do|could|would|should|will|may|might|can|said|says|made|took|went|came|left|ran|began|rose|got|held|saw|set|put|lit|led|sat|met|told|kept|brought|found|gave|shot|stood|spun|fell|drove|flew|built|sent|won|hit|cut|let|shut|split|struck|wound|swung|tore|wore|threw|grew|knew|drew|broke|chose|rode|spoke|stuck|hung|dug|slid|bent|lost|paid|read|heard|meant|felt|caught|bought|fought|taught|thought|sought|lay|laid|appears?|shows?|remains?|took place|took place)\b|\b\w{3,}ed\b/i;
+// 8 Dec (Tusk check of 23edadb): no brackets in anything Bernardo sees. "(…)" and "[…]" segments are removed cleanly: no double spaces, no space before
+// punctuation, no dangling separator ("Ship 43 stacked (video)." → "Ship 43 stacked."). An unmatched bracket character is dropped on its own.
+function stripBrackets(s) {
+  let t = String(s || "");
+  // a bracketed piece that carries a fact (a number or a date: "(Flight 16)", "(NET 15 Dec)") keeps its words and only loses the brackets
+  const KEEP = /\d|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w*\b/i;
+  const SEG = /(\s*[,;:]\s*)?[(\[]([^()\[\]]*)\s*[)\]](\s*[,;:])?/g; // the bracketed piece plus one punctuation mark glued to it
+  for (let i = 0; i < 5 && /[(\[][^()\[\]]*[)\]]/.test(t); i++) t = t.replace(SEG, (m, leadP, inner, tailP) => {
+    inner = String(inner || "").trim();
+    if (!KEEP.test(inner)) return " ";
+    const lead = leadP ? leadP.trim()[0] + " " : " ", tail = tailP && !leadP ? tailP.trim()[0] + " " : " ";
+    return `${lead}${inner}${tail}`;
+  });
+  return t.replace(/[()\[\]]/g, "").replace(/([,;:])\s*[,;:]+/g, "$1").replace(/[,;:]\s*([.!?])/g, "$1").replace(/^\s*[,;:]\s*/, "").replace(/\s+([.,;:!?])/g, "$1").replace(/\s{2,}/g, " ").replace(/\s*[·•|—–-]\s*([.!?]?)$/, "$1").replace(/^\s*[·•|—–-]\s*/, "").trim();
+}
 function finishHeadline(s) {
-  let t = String(s || "").replace(/\s+/g, " ").trim();
+  let t = stripBrackets(String(s || "").replace(/\s+/g, " ").trim());
   if (!t) return { ok: false, reason: "empty", text: "" };
   t = TA.rewriteTestTanks(t); // Ship 43.1 / S43.1 → "Test tank S43.1"; never "Ship 43.1"
   t = t.replace(/\bpad\s+(\d+[a-z]?)\b/gi, (_, p) => `Pad ${p.toUpperCase()}`)
@@ -155,4 +170,4 @@ function trimNews(news, now) {
   return news;
 }
 
-module.exports = { NEWS_MEMORY_H, NEWS_DAILY_CAP, NEWS_LINK, londonDay, freshNewsState, newsCandidates, buildNewsPrompt, finishHeadline, grounded, decideNews, trimNews };
+module.exports = { NEWS_MEMORY_H, NEWS_DAILY_CAP, NEWS_LINK, londonDay, freshNewsState, newsCandidates, buildNewsPrompt, finishHeadline, stripBrackets, grounded, decideNews, trimNews };

@@ -61,10 +61,13 @@ const xReply = (posts, newest) => ({ ok: true, status: 200, json: async () => ({
   xPage = xReply([P("5004", "5", "2026-10-22T16:20:00.000Z", "Pad 2 chopsticks catch tests complete #5004")], "5004");
   res = await road.run({ ...base, askXFirst: ask, now: () => NOW + 900000 });
 
+  const pad6h = (r) => ((r.categories.find((c) => c.id === "pad") || {}).history || []).some((h) => (h.x_posts || []).includes("5001") || String(h.id).includes("5001"));
   const saved = JSON.parse(fs.readFileSync(roadPath, "utf8")), log = ps.readLog(logPath).pushes;
   const byTitle = (re) => sent.find((n) => re.test(n.title));
   const card = byTitle(/Pad activity · Flight 15|Pad activity: In progress/), mis = byTitle(/^Flight 15 update$/), nws = byTitle(/Starship$/), stat = byTitle(/Pad activity: Complete/), fl = byTitle(/Launch time confirmed/);
-  check(sent.length === 5 && card && mis && nws && stat && fl, `5 pushes sent: road card, mission line, news, merge status, flight-checker (${sent.map((n) => n.title).join(" | ")})`);
+  // 8 Dec (Tusk check of 23edadb): a Road-pipeline push from a post older than 6h is skipped, the card update stays. The 09:12 road card post is 8.8h old at 18:00.
+  const oldRoad = pad6h(saved);
+  check(sent.length === 4 && !card && mis && nws && stat && fl && oldRoad, `4 pushes sent: mission line, news, merge status, flight-checker; the 8.8h-old road card push is skipped by the 6h limit, its card entry kept (${sent.map((n) => n.title).join(" | ")})`);
   for (const n of sent) check(ps.checkVisible(saved, n) === "", `"${n.title}": identical item visible in road.json (${n.visible.where})`);
   const pad = saved.categories.find((c) => c.id === "pad");
   check(stat && stat.body === "Pad activity: Complete (22 Oct)" && pad.history.some((h) => h.kind === "status" && h.text === stat.body && h.at === "2026-10-22T16:20:00.000Z"), `merge-only status: dated line "${stat && stat.body}" in the Pad activity box, push says the same`);
@@ -73,7 +76,8 @@ const xReply = (posts, newest) => ({ ok: true, status: 200, json: async () => ({
   check(/\(SpaceX, 22 Oct\)\.$/.test(ml.line), "21 Oct 23:05 UTC is 22 Oct 00:05 in UK time → UK day 22 Oct");
   const fi = (saved.feed_items || []).find((f) => nws && f.id === nws.visible.id);
   check(fi && fi.body === nws.body && fi.at === "2026-10-22T14:40:00.000Z" && fi.url === nws.url && nws.link.endsWith(`&item=${fi.id}`), "news: Updates feed item with the push's text, source link, the post's time; push opens that item");
-  check(log.length === 5 && log.every((r) => r.verdict === "sent" && r.title && r.body && r.at && "link" in r && "url" in r), `notifications.json: ${log.length} rows with title/body/link/source/time/verdict`);
+  const sentRows = log.filter((r) => r.verdict === "sent"), skipRows = log.filter((r) => /^silent: source post older than 6h/.test(r.verdict || ""));
+  check(sentRows.length === 4 && skipRows.length === 1 && log.length === 5 && log.every((r) => r.title && r.body && r.at && "link" in r && "url" in r), `notifications.json: ${sentRows.length} sent rows + ${skipRows.length} logged 6h skip, with title/body/link/source/time/verdict`);
   const cIdx = commits.findIndex((c) => /^road\.json/.test(c)), lIdx = commits.findIndex((c) => /^notifications\.json/.test(c));
   check(cIdx >= 0 && lIdx > cIdx, "road.json committed before the pushes, push log committed after");
   // a writer that tries to push without the visible copy is stopped

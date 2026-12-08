@@ -11,8 +11,8 @@ const ID = process.env.E2E_ID || "2999000000000000001";
 const posts = JSON.parse(process.env.E2E_POSTS || "null") || [{ id: ID, at: "2026-12-08T19:10:00.000Z", text: `Booster 23 has rolled out to Pad 2 for its static fire test ahead of Flight 16. #${ID}` }];
 const users = [{ id: "10", username: "NASASpaceflight", name: "NSF" }];
 const xPage = { ok: true, status: 200, json: async () => ({ data: posts.map((p) => ({ id: p.id, author_id: "10", created_at: p.at, text: p.text })), meta: { newest_id: ID }, includes: { users, media: [] } }) };
-const verdict = kind === "road" ? { kind: "road", stage: "pad", hardware: "B23", text: "Booster 23 rolled out to Pad 2.", event: "rollout", phase: "completed" }
-  : { kind: "starship-news", stage: null, hardware: "B23", text: "Booster 23 rolled out to Pad 2.", event: "rollout", phase: "completed" };
+const verdict = Object.assign({}, process.env.E2E_INFERRED ? { inferred: true } : {}, kind === "road" ? { kind: "road", stage: "pad", hardware: "B23", text: "Booster 23 rolled out to Pad 2.", event: "rollout", phase: "completed" }
+  : { kind: "starship-news", stage: null, hardware: "B23", text: "Booster 23 rolled out to Pad 2.", event: "rollout", phase: "completed" });
 const ask = async (prompt) => { const ids = [...prompt.matchAll(/^(\d+)\. @\S+ \S+ \[[^\]]*\]: .*?#(\d+)/gm)]; return { entries: ids.map((m) => ({ item: +m[1], kind: "skip", stage: null, hardware: null, text: null, reason: "x", ...(m[2] === ID ? verdict : {}) })) }; };
 let stored = { seen: [], news: { seen: [], pending: [], sent: [], count: 0, day: "2026-12-08" }, xFirst: { sinceId: "2130291028787957961", seen: [] }, lastRun: "2026-12-08T19:00:00.000Z" };
 if (process.env.E2E_STORED) stored = JSON.parse(process.env.E2E_STORED);

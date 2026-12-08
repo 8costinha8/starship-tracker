@@ -50,6 +50,31 @@ function relayClaim(text, vehicle, { road = null, fleet } = {}) {
   const purpose = m[1] && !hasSF(road, vehicle) ? ", likely for its static fire" : "";
   return { vehicle, kind: "roll_to_pad", dest, claimKey: `${vehicle}|roll_to_pad|${dest}`, line: `${vName(vehicle)} expected to roll to ${dest} soon${purpose}.` };
 }
+/* 8 Dec (Tusk check of 23edadb): a Road push whose entry is unconfirmed gets no "(unconfirmed)" in its title; its body says the item is likely instead.
+   Movement claims use the fix 9 line ("Booster 23 expected to roll to Pad 2 soon, likely for its static fire."); other lines get a clear "likely":
+   "<Vehicle> likely <verb> …". A line that already hedges (likely / expected / may …) is kept. No brackets. */
+const LIKELY_RULES = [
+  [/\bcompleted (?:a |an |its |another |the )?((?:\w+[- ])*?static[- ]fire(?: test)?)/i, (m) => `likely completed ${/^(?:a|an|its|the)\b/i.test(m[1]) ? "" : "a "}${m[1]}`],
+  [/\b(?:fired|fires) (all \w+ engines|\w+ engines?|its engines?)/i, (m) => `likely fired ${m[1]}`],
+  [/\b(?:completed|finished) (?:a |an |its |another |the )?((?:(?!\b(?:one|two|three|\d+)\b)\w+ )*?(?:cryo\w*|proof)(?: test\w*)?)/i, (m) => `likely completed ${/^(?:a|an|its|the)\b/i.test(m[1]) ? "" : "a "}${m[1]}`],
+  [/\b(?:(?:was|has been|had been|been) )?stacked (on|atop|onto) /i, (m) => `is likely stacked ${m[1].toLowerCase()} `],
+  [/\b(?:is |are |was |were )?(?:heads|headed|head|heading) (to|back|for) /i, (m) => `is likely heading ${m[1].toLowerCase()} `],
+  [/\breturned (to) /i, () => "likely returned to "],
+  [/\b(?:(?:was|has been|had been|been) )?lift(?:ed)? (onto|on) /i, (m) => `was likely lifted ${m[1].toLowerCase()} `],
+];
+function likelyBody(body, vehicle, { road = null, box = null } = {}) {
+  const b = String(body || "").trim();
+  if (!b) return b;
+  if (/\b(?:likely|expected|could|may|might|reportedly|possibly)\b/i.test(b)) return b;
+  const v = /^[BS]\d+$/.test(String(vehicle || "")) ? vehicle : null;
+  if (v) { const c = claim(b, v, { road }); if (c) return c.line; }
+  for (const [re, fn] of LIKELY_RULES) { const m = re.exec(b); if (m) return (b.slice(0, m.index) + fn(m) + b.slice(m.index + m[0].length)).replace(/\s{2,}/g, " "); }
+  // no verb rule matched: one clear "likely" sentence for the box, naming the vehicle when known
+  const BOX_LIKELY = { cryo: "cryo test progress", static: "static fire activity", raptor: "Raptor work", pad: "pad activity" };
+  const what = BOX_LIKELY[box];
+  if (!what) return b;
+  return v ? `${vName(v)} is likely to see ${what}.` : `Likely ${what}.`;
+}
 const DAY = 24 * 3600000;
 /* one likely push per claim; none once the confirmed push for the same vehicle + event already went out (24h) */
 function decide(n, history, { now = Date.now() } = {}) {
@@ -61,4 +86,4 @@ function decide(n, history, { now = Date.now() } = {}) {
   if (confirmed) return { push: false, reason: `already confirmed (${confirmed.key})`, cls: { key, milestone: false, type: `${c.kind}_likely`, vehicle: c.vehicle } };
   return { push: true, reason: "likely claim from an unconfirmed source", cls: { key, milestone: false, type: `${c.kind}_likely`, vehicle: c.vehicle } };
 }
-module.exports = { claim, decide, isStreamRelay, relayClaim };
+module.exports = { claim, decide, isStreamRelay, relayClaim, likelyBody };

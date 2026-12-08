@@ -24,7 +24,7 @@ function visibleFor(road, n, fleet = null) {
   if (v.where === "road") {
     const c = (road.categories || []).find((x) => x.id === v.box);
     const h = c && (c.history || []).find((e) => e.id === v.id);
-    return h && { title: h.push && h.push.title, body: h.log_text || h.x_text || h.text, url: h.push && h.push.url, at: h.push && h.push.at };
+    return h && { title: h.push && h.push.title, body: (h.push && h.push.body) || h.log_text || h.x_text || h.text, url: h.push && h.push.url, at: h.push && h.push.at, unconfirmed: !!(h.push && h.push.unconfirmed) }; // push.body: only set for unconfirmed Road pushes (likely wording)
   }
   if (v.where === "mission") {
     const u = ((road.mission_updates || {})[v.flight] || []).find((x) => x.line === n.body);
@@ -73,7 +73,8 @@ function addFeedItem(road, { title, body, url, at, kind, flight, source_text, ev
 // Stamps a Road entry with its push (title/link/source/time), so the entry and push are one item.
 function stampRoadEntry(box, entry, n) {
   entry.push = { title: n.title, ...(n.url ? { url: n.url } : {}), at: n.at };
-  return { ...n, visible: { where: "road", box: box.id, id: entry.id } };
+  if (n.unconfirmed && n.body) { entry.push.body = n.body; entry.push.unconfirmed = true; } // 8 Dec: an unconfirmed Road push carries its own likely wording; the card keeps its text
+  return { ...n, visible: { where: "road", box: box.id, id: entry.id, ...(n.unconfirmed ? { unconfirmed: true } : {}) } };
 }
 
 function readLog(p) { try { const j = JSON.parse(fs.readFileSync(p, "utf8")); return Array.isArray(j.pushes) ? j : { pushes: [] }; } catch { return { pushes: [] }; } }
