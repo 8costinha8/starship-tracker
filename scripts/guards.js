@@ -143,7 +143,10 @@ function run(road, { prev = null, log = console.log, review = null, now = Date.n
       const raw = slipPush({ flight: Number(b.flight), from: same ? a.net : null, to: b.net }, now);
       const moved = !same || a.net !== b.net;
       // 8 Dec: "· unofficial" and the bracketed "(was ...)" were dropped from the wording; an older stored item with the old wording still counts as the same slip (no second push)
-      const normSlip = (t) => String(t || "").replace(/\s*·\s*unofficial\s*$/i, "").replace(/\s*\(was [^)]*\)/, "").replace(/,\s*moved from \d{1,2} \w+/, "").trim();
+      // 8 Dec (Tusk live check of c46fd2f): stripping ", moved from X" made the return leg (16 → 18 → 16 Dec: "now NET 16 Dec, moved from 18 Dec")
+      // look like the earlier "estimated NET 16 Dec", so it was never pushed. Compare the full body; only "· unofficial" is stripped and the old
+      // bracketed "(was X)" is mapped to ", moved from X", so old stored items still match the same slip and a real change always differs.
+      const normSlip = (t) => String(t || "").replace(/\s*·\s*unofficial\s*$/i, "").replace(/\s*\(was ([^)]*)\)/, ", moved from $1").trim();
       if (moved && !(road.feed_items || []).some((f) => f.kind === "launch_date" && normSlip(f.body) === normSlip(raw.body))) {
         pushes.push(addFeedItem(road, { title: raw.title, body: raw.body, at: raw.at, kind: "launch_date", flight: Number(b.flight) }));
         fix("date-slip", `"${raw.body}" was missing → added to the Updates feed and pushed`);
