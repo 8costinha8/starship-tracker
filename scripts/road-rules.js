@@ -251,9 +251,22 @@
     const re = BOX_RELEVANT[box];
     return !(re && re.test(t));
   }
+  // 8 Dec (SPEC R5, D6): a non-event ("showed no visible testing", "nothing seen", "still waiting") never leads a card while a real event exists.
+  const NONEVENT = /\b(?:no visible (?:testing|activity|progress)|showed no visible|nothing (?:seen|visible|to report)|still waiting|no (?:update|news|activity) (?:yet|seen))\b/i;
+  // 8 Dec (SPEC R4/R6, D4/D6/D8): once a card's step is done, the rows that were only preparation for it ("fuelling started ahead of ...", TFR / airspace
+  // closures, "preparing", "lifted onto the cryo stand", "due to receive ...", "under way", "potential ...") fold away (history_only in effect: kept in the data,
+  // not shown), and a card shows at most 3 rows. Display only: stored rows are never edited or deleted.
+  const PREP_ROW = /\b(?:fuel(?:l)?ing|propellant loading|tanking|TFRs?|temporary flight restrictions?|airspace closures?|road closures?|preparing|preparation|potential|ahead of|lifted onto the cryo stand|moved to the cryo stand|due to (?:receive|get|be)|will (?:receive|get|be)|expected to|under way|underway|heads? to|headed to)\b/i;
+  const MAX_ROWS = 3;
+  function tidyRows(rows, { done = false } = {}) {
+    let out = (rows || []).filter((r) => r && !(r.display === "history_only") && !(NONEVENT.test(String(r.card_text || r.text || ""))));
+    if (done) out = out.filter((r) => !PREP_ROW.test(String(r.card_text || r.text || "")));
+    return out.slice(0, MAX_ROWS);
+  }
   function newestPillForCard(pills, cardId, flight) {
-    const mine = (pills || []).filter((p) => p && p.cardId === cardId && p.text
+    let mine = (pills || []).filter((p) => p && p.cardId === cardId && p.text
       && (p.flight == null || flight == null || Number(p.flight) === Number(flight)));
+    { const real = mine.filter((p) => !NONEVENT.test(String(p.text))); if (real.length) mine = real; }
     mine.sort((a, b) => String(b.endAt || b.at || "").localeCompare(String(a.endAt || a.at || "")));
     return mine[0] || null;
   }
@@ -573,6 +586,6 @@
 
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
-    isOffCategoryMove, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
+    isOffCategoryMove, NONEVENT, PREP_ROW, tidyRows, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
     isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, isRoadClosureFor, ROAD_CLOSURE_RE, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });

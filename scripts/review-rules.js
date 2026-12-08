@@ -1529,7 +1529,17 @@
     const dated = ms.dates.map((d, i) => ({ iso: d, url: (ms.src || [])[i] || "" })).filter((x) => Number.isFinite(Date.parse(x.iso))).sort((a, b) => Date.parse(a.iso) - Date.parse(b.iso));
     return dated.length ? { iso: dated[0].iso, url: dated[0].url || (ms.src || [])[0] || "", count: Number(ms.count) } : null;
   }
+  // 8 Dec (SPEC R4, D5): a vehicle that HEADS to its static fire (placed on its transport ringwall for it, rolled / rolling to Pad N) has its Raptors in. Transport,
+  // barge and Gigabay moves are never this evidence (B24 ships WITHOUT its Raptors).
+  const HEAD_FOR_STATIC = /\btransport ring ?wall\b|\broll(?:ed|ing|s)?(?: out)?(?: back)? to (?:the )?pad ?\d?\b/i;
+  function headingEvidence(road, v) {
+    const cat = (road.categories || []).find((c) => c.id === "static");
+    const rows = ((cat && cat.history) || []).filter((h) => h && h.kind !== "check" && String(h.hardware || "").replace(/^Booster\s*/i, "B").replace(/^Ship\s*/i, "S") === v && HEAD_FOR_STATIC.test(String(h.text || "")) && Number.isFinite(Date.parse(h.at || "")));
+    rows.sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+    return rows.length ? { iso: new Date(rows[0].at).toISOString(), url: rows[0].url || "", count: 0, heading: true } : null;
+  }
   function impliedRaptorLine(v, count) {
+    if (!count) return `${vName(v)} has all ${v[0] === "S" ? "six" : "33"} Raptors installed.`; // implied by heading to its static fire (no firing yet)
     return `${vName(v)} has all ${v[0] === "S" ? "six" : "33"} Raptors installed, confirmed by its static fire${count >= 2 ? "s" : ""}.`;
   }
   function applyImpliedRaptors(road, pills, beats, facts, log) {
@@ -1537,7 +1547,7 @@
     const vs = (road.vehicles || []).map((v) => String(v).toUpperCase()).filter((v) => /^[SB]\d+$/.test(v));
     const cat = (road.categories || []).find((c) => c.id === "raptor");
     for (const v of vs) {
-      const ev = staticFireEvidence(road, v);
+      const ev = staticFireEvidence(road, v) || headingEvidence(road, v);
       if (!ev) continue;
       const day = ukDate(ev.iso);
       const reopened = (facts || []).some((f) => !f.drop && f.vehicle === v && f.eventDate && f.eventDate.iso > day.iso && /\b(?:remov\w*|swap\w*|pulled|taken off|reinstall\w*|replac\w*)\b/i.test(f.text || "") && /raptor|engine/i.test(f.text || ""));
@@ -1560,7 +1570,7 @@
         const id = `raptor-implied-${v}`, hist = (cat.history = cat.history || []);
         const handle = (String(ev.url).match(/(?:x|twitter)\.com\/(\w+)\//) || [])[1];
         const old = hist.find((h) => h && h.id === id);
-        const row = { id, date: fmtDay(day), at: ev.iso, time_known: true, text, x_text: text, card_text: text, log_text: text, ...(handle ? { src: "@" + handle, source: "@" + handle, review_source: "@" + handle } : {}), url: ev.url, trust: "trusted", no_push: true, tier: 2, hardware: v, stage: "raptor", flight: flightGuess(v), complete: true, implied_by: "static_fire" };
+        const row = { id, date: fmtDay(day), at: ev.iso, time_known: true, text, x_text: text, card_text: text, log_text: text, ...(handle ? { src: "@" + handle, source: "@" + handle, review_source: "@" + handle } : {}), url: ev.url, trust: "trusted", no_push: true, tier: 2, hardware: v, stage: "raptor", flight: flightGuess(v), complete: true, implied_by: ev.heading ? "static_prep" : "static_fire" };
         if (old) Object.assign(old, row); else hist.unshift(row);
         { const tgt = old || row; if (!hasPhoto(tgt)) tgt.media_override = { ...RAPTOR_DEFAULT[v[0]] }; }
         hist.sort((a, b) => (Date.parse(b.at || "") || 0) - (Date.parse(a.at || "") || 0));
@@ -1709,6 +1719,7 @@
           sourceHandle: link ? sourceHandleOf(link) : "",
           sources: uniqueSources(g),
           kindEvent: kind,
+          ...(kind === "cryo_complete" ? { complete: true } : {}), // 8 Dec (R4/D7): a completed cryo test makes the card Complete
           publishedMs: link && link.publishedMs ? link.publishedMs : (g.reduce((m, f) => Math.max(m, f.publishedMs || 0), 0)),
           ...photos
         });

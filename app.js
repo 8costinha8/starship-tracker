@@ -4614,6 +4614,7 @@ function rtfCards(road) {
     const face = (face0.pic || !def) ? face0 : { pic: { ...def, type: "photo" }, fallback: true, ev: own, date: null };
     const pic = face.pic;
     const srcBeat = own.beatId || (own.id && !String(own.id).startsWith("rtf-") ? own.id : null);
+    { const RRt = globalThis.RoadRules || null; if (RRt && RRt.tidyRows) { const t = RRt.tidyRows(rows, { done: !!doneOne }); rows.splice(0, rows.length, ...t); } } // 8 Dec (R4/R6): prep rows fold away once the step is done; at most 3 rows
     const h = { ...own, id: `rtf-${cid}-${v}`, beatId: srcBeat || undefined, updates: rows, ...(covered.length ? { covered } : {}), alt_media: null, complete: !!doneOne, milestone: doneOne ? own.milestone : { phase: "progress" }, ...(own.date_span ? { date_span: own.date_span } : {}), ...(own.span_start ? { span_start: own.span_start, span_end: own.span_end } : {}) };
     // picture, credit and View on X: when the card photo comes from an X post, the main button
     // opens that same X post ("View on X"). A headline article is not used just because the

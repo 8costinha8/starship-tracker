@@ -21,8 +21,14 @@ ok(row && row.complete === true && row.implied_by === "static_fire" && row.at ==
 ok(road.milestones.S43.static_fire.dates[0] === "2026-12-05T00:12:41.000Z" || Date.parse(road.milestones.S43.static_fire.dates[0]) === Date.parse("2026-12-05T00:12:41.000Z"), "evidence = the first static fire in road.milestones");
 // older lines stay as rows
 ok(JSON.stringify(road).includes("due to receive all six Raptor"), "the 26 Oct 'due to receive' line is kept (as an earlier row)");
-// B23 has no static fire yet: unchanged, never inferred from the ringwall / transport row
-ok(!(road.review.beats || []).some((b) => b.id === "beat-implied-B23") && !cat.history.some((h) => h.id === "raptor-implied-B23"), "B23 (no static fire; ringwall / transport only) is not marked installed");
+// B23 has no static fire yet, but it HEADS to one (placed on its transport ringwall for it): Raptors in, worded without "confirmed by"
+const b23 = (road.review.beats || []).find((b) => b.id === "beat-implied-B23");
+ok(b23 && b23.text === "Booster 23 has all 33 Raptors installed." && b23.complete === true && b23.date === "8 Dec", `B23 heading to static fire → ${b23 && b23.text}`);
+// a vehicle that only moves / ships (B24: Gigabay, port, barge) is NOT marked installed: it ships without its Raptors
+const r4 = load(); r4.vehicles = ["B24", "S44"]; r4.hardware_flights = { B24: 16, S44: 16 };
+const sf = r4.categories.find((c) => c.id === "static"); sf.history = [{ id: "t1", date: "7 Dec", at: "2026-12-07T17:48:00.000Z", text: "Booster 24 is inside You'll Thank Me Later.", hardware: "B24", stage: "static", flight: 16 }, { id: "t2", date: "8 Dec", at: "2026-12-08T02:37:00.000Z", text: "Booster 24 departed Brownsville en route to Cape Canaveral.", hardware: "B24", stage: "static", flight: 16 }];
+r4.milestones = {}; run(r4);
+ok(!(r4.review.beats || []).some((b) => b.id === "beat-implied-B24") && !r4.categories.find((c) => c.id === "raptor").history.some((h) => h.id === "raptor-implied-B24"), "B24 (barge / transport only) is not marked installed");
 // run-twice guard: a second pass changes nothing
 const once = JSON.stringify(road); run(road); ok(JSON.stringify(road) === once, "run twice: identical");
 // no revert: a later transport / move row after the static fire cannot undo it

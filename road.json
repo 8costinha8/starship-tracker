@@ -572,9 +572,39 @@
       "icon": "🔥",
       "name": "Raptor engines",
       "color": "#0E0F11",
-      "status": "progress",
-      "latest": "Engine installation under way.",
+      "status": "done",
+      "latest": "Both vehicles' engines are installed.",
       "history": [
+        {
+          "id": "raptor-implied-B23",
+          "date": "8 Dec",
+          "at": "2026-12-08T10:00:05.000Z",
+          "time_known": true,
+          "text": "Booster 23 has all 33 Raptors installed.",
+          "x_text": "Booster 23 has all 33 Raptors installed.",
+          "card_text": "Booster 23 has all 33 Raptors installed.",
+          "log_text": "Booster 23 has all 33 Raptors installed.",
+          "src": "@RGVaerialphotos",
+          "source": "@RGVaerialphotos",
+          "review_source": "@RGVaerialphotos",
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+          "trust": "trusted",
+          "no_push": true,
+          "tier": 2,
+          "hardware": "B23",
+          "stage": "raptor",
+          "flight": 16,
+          "complete": true,
+          "implied_by": "static_prep",
+          "media_override": {
+            "image": "images/booster-raptor-default.jpg",
+            "author": "StarshipGazer",
+            "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
+            "crop": "center",
+            "default_photo": true,
+            "fallback": true
+          }
+        },
         {
           "id": "raptor-implied-S43",
           "date": "5 Dec",
@@ -677,7 +707,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Engine installation under way."
+      "log_latest": "Both vehicles' engines are installed."
     },
     {
       "id": "static",
@@ -4760,10 +4790,10 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 30 Oct",
-        "text": "Engine installation under way since 30 Oct.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-        "at": "2026-10-30",
+        "label": "8 Dec",
+        "text": "Booster 23 has all 33 Raptors installed.",
+        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+        "at": "2026-12-08T10:00:05.000Z",
         "sources": [
           {
             "handle": "NASASpaceFlight",
@@ -4794,11 +4824,12 @@
             "band": 3
           }
         ],
-        "milestoneKind": "return_engines",
+        "milestoneKind": "engines_implied",
         "links": 1,
+        "implied": true,
         "cardId": "rtf-raptor-B23",
-        "beatId": "beat-nsf-2026-10-18-spacex-flight-15-16-milestones",
-        "beatDate": "18 Oct"
+        "beatId": "beat-implied-B23",
+        "beatDate": "8 Dec"
       },
       {
         "id": "pill-S43-raptor-f16-r1",
@@ -5053,6 +5084,29 @@
         }
       },
       {
+        "id": "beat-implied-B23",
+        "box": "raptor",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "date": "8 Dec",
+        "at": "2026-12-08T10:00:05.000Z",
+        "time_known": true,
+        "text": "Booster 23 has all 33 Raptors installed.",
+        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+        "source": "@RGVaerialphotos",
+        "kindEvent": "engines_implied",
+        "complete": true,
+        "media_override": {
+          "image": "images/booster-raptor-default.jpg",
+          "author": "StarshipGazer",
+          "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
+          "crop": "center",
+          "default_photo": true,
+          "fallback": true
+        }
+      },
+      {
         "id": "beat-2116198873345544505",
         "box": "cryo",
         "vehicle": "Booster 23",
@@ -5194,6 +5248,7 @@
         "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
         "source": "NASASpaceFlight.com",
         "kindEvent": "cryo_complete",
+        "complete": true,
         "media_override": {
           "post_url": "https://x.com/Blobifie/status/2113741703119253806",
           "post_id": "2113741703119253806",
@@ -5295,6 +5350,7 @@
         "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
         "source": "NASASpaceFlight.com",
         "kindEvent": "cryo_complete",
+        "complete": true,
         "media_override": {
           "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
           "post_id": "2110889490336350574",
@@ -5450,7 +5506,8 @@
         "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
         "url": "https://x.com/Blobifie/status/2108857024977268944",
         "source": "@Blobifie",
-        "kindEvent": "cryo_complete"
+        "kindEvent": "cryo_complete",
+        "complete": true
       },
       {
         "id": "beat-2096501401845178706",
@@ -5465,6 +5522,7 @@
         "url": "https://x.com/RaptorRoostTX/status/2096501401845178706",
         "source": "@RaptorRoostTX",
         "kindEvent": "cryo_complete",
+        "complete": true,
         "media_override": {
           "image": "images/ship-raptor-default.jpg",
           "author": "SpaceX",
@@ -5509,6 +5567,7 @@
         "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
         "source": "SpaceBytes",
         "kindEvent": "cryo_complete",
+        "complete": true,
         "media_override": {
           "image": "images/ship-raptor-default.jpg",
           "author": "SpaceX",
