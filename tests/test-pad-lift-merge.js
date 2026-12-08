@@ -27,5 +27,9 @@ appFns(["rtfRows"], (A) => {
   for (const x of A.rtfRows(road).rows) { if (x.section) { on = x.section.n === road.flight; continue; } if (!on || !x.post) continue; const n = ((x.post.h.updates || []).filter((u) => /chopstick/i.test(u.text) && /lift|airborne|roll/i.test(u.text))).length; worst = Math.max(worst, n); if (x.post.id === "rtf-pad-S43") s43 = x.post; }
   ok(worst <= 1, `no rendered Road card has two chopstick-lift rows (max ${worst})`);
   ok(s43 && (s43.h.updates || []).length <= 1, `F16 Pad · Ship 43 renders ${s43 && (s43.h.updates || []).length} row(s) (was 3)`);
+  // the frozen pin (fixtures/live-pin-bc6b193): at most one lift row. Where the lift row says what the headline says it folds into the headline's covered posts (test-trip-live.js checks no post is lost)
+  const pin = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "fixtures", "live-pin-bc6b193", "road.json"), "utf8")); let on2 = false, pc = null;
+  for (const x of A.rtfRows(pin).rows) { if (x.section) { on2 = x.section.n === pin.flight; continue; } if (on2 && x.post && x.post.id === "rtf-pad-S43") pc = x.post.h; }
+  ok(pc && (pc.updates || []).filter((u) => /chopstick/i.test(u.text)).length <= 1, `pinned road: Pad · Ship 43 shows at most one lift row (${pc && (pc.updates || []).map((u) => u.text.slice(0, 44))})`);
   console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
 });

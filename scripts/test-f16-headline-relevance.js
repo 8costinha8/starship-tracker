@@ -128,8 +128,8 @@ const baseCards = cardsOf(fix, 16); // original committed pills/headlines (befor
 const bPadS = byId(baseCards, "rtf-pad-S43"), bStat = byId(baseCards, "rtf-static-B23"), bPadP = byId(baseCards, "rtf-pad-pad");
 check(headOf(padS) === "Ship 43 lifted on the chopsticks at Pad 2.",
   "Pad · Ship 43 keeps the current headline (pill is single-source / PENDING Bernardo) (got " + headOf(padS) + ")");
-check(dateOf(padS) === dateOf(bPadS) && earlierOf(padS).length === 3,
-  "Pad · Ship 43 date unchanged and 3 Earlier rows (the 4 location moves are hidden) (date " + dateOf(padS) + ", rows " + earlierOf(padS).length + ")");
+check(dateOf(padS) === dateOf(bPadS) && earlierOf(padS).length === 1,
+  "Pad · Ship 43 date unchanged and 1 Earlier row (8 Dec D10: the three chopstick-lift rows are one lift; the 4 location moves are hidden) (date " + dateOf(padS) + ", rows " + earlierOf(padS).length + ")");
 check(headOf(stat) === headOf(bStat) && dateOf(stat) === dateOf(bStat),
   "Static · B23 wording and date stay unchanged (got " + dateOf(stat) + " | " + headOf(stat) + ")");
 check(headOf(padP) === "Pad 2 work has resumed." && dateOf(padP) === dateOf(bPadP),

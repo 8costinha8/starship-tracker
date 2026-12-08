@@ -67,7 +67,7 @@ const f16 = app.rtfRows(road).rows.filter((x) => x.post && x.post.flight === 16)
 const s43 = f16.find((p) => p.h.id === "rtf-pad-S43");
 check(s43 && /lifted on the chopsticks at Pad 2/.test(s43.h.text), "S43 Pad still leads with the chopstick lift");
 const s43r = s43 ? app.earlierNewestFirst(s43.h.updates) : [];
-check(s43r.length > 2 && ms(s43r[0]) > ms(s43r[s43r.length - 1]), `S43 Pad Earlier updates: newest (${s43r[0] && s43r[0].text}) first, oldest (${s43r.length && s43r[s43r.length - 1].text}) last`);
+check(s43r.length >= 1 && s43r.length <= 3 /* 8 Dec D10: the chopstick-lift rows fold into one */ && s43r.every((u, i) => i === 0 || ms(s43r[i - 1]) >= ms(u)), `S43 Pad Earlier updates: newest (${s43r[0] && s43r[0].text}) first, oldest (${s43r.length && s43r[s43r.length - 1].text}) last`);
 const f17 = app.upcomingFlight(road, 17, fleet).posts;
 for (const v of ["B24", "S44"]) { const c = f17.find((p) => p.h.id === `rtf-cryo-${v}`); const rr = c ? app.earlierNewestFirst(c.h.updates) : [];
   check(c && rr.length >= 1 && desc(rr.map(ms)) && !rr.some((u) => /Mega Bay|left Massey/.test(u.text)), `F17 ${v} cryo: newest first, status milestones only (the return to the bay is a hidden location move) (${rr.map((u) => u.text).join(" | ")})`); }

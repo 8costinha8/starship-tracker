@@ -267,7 +267,7 @@
     const newest = lifts.slice().sort((a, b) => (Date.parse(b.at || "") || 0) - (Date.parse(a.at || "") || 0))[0];
     const who = (String(lifts.map((r) => r.card_text || r.text).join(" ")).match(/\b(Ship|Booster) \d{1,3}\b/) || [])[0];
     const text = who ? `${who} lifted on the chopsticks at Pad 2.` : String(newest.card_text || newest.text);
-    const merged = { ...newest, text, ...(newest.card_text ? { card_text: text } : {}), merged_from: lifts.length };
+    const merged = { ...newest, text, ...(newest.card_text ? { card_text: text } : {}), merged_from: lifts.length, merged: [...(newest.merged || []), ...lifts.filter((r) => r !== newest).flatMap((r) => [r, ...(r.merged || [])]).map((r) => ({ id: r.id, at: r.at, date: r.date, text: r.text, url: r.url, src: r.src }))] }; // the folded posts stay on the row (same convention as condenseRows)
     let placed = false; const out = [];
     for (const r of rows) { if (!isChopLift(r)) out.push(r); else if (!placed) { out.push(merged); placed = true; } } // the merged row takes the first (newest) lift row's place
     return out;
