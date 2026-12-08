@@ -4005,6 +4005,17 @@
       "gate": "second trusted source agrees",
       "key": "starship|other|8 Dec",
       "guard": "G6 (warn): minor update at 02:xx UK (held for the app)"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130240992095744105",
+      "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+      "at": "2026-12-08T10:00:05.000Z",
+      "sent_at": "2026-12-08T10:36:04.620Z",
+      "where": "road",
+      "verdict": "blocked: push has no body",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
