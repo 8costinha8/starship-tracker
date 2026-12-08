@@ -3330,7 +3330,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T05:35:35.815Z",
       "flight": 16
+    },
+    {
+      "id": "2130210789017444405",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130210789017444405",
+      "published_utc": "2026-12-08T08:00:04.000Z",
+      "text": "The Massey's test site, crushing cans since 2022.",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T08:05:46.251Z",
+      "flight": 16
+    },
+    {
+      "id": "2130210775847637487",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130210775847637487",
+      "published_utc": "2026-12-08T08:00:01.000Z",
+      "text": "Pad 1 yesterday. Wen launch?",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T08:05:46.251Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T05:35:35.815Z"
+  "updated_at": "2026-12-08T08:05:46.251Z"
 }
