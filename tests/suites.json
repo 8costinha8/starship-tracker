@@ -13,6 +13,8 @@
   "tests/test-launch-date-card.js",
   "tests/test-slip-wording.js",
   "tests/test-display-lock.js",
+  "tests/test-card-lag.js",
+  "tests/test-pad-lift-merge.js",
   "tests/test-timing-statement.js",
   "tests/test-likely-claims.js",
   "tests/test-road-closure.js",

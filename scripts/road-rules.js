@@ -258,9 +258,24 @@
   // not shown), and a card shows at most 3 rows. Display only: stored rows are never edited or deleted.
   const PREP_ROW = /\b(?:fuel(?:l)?ing|propellant loading|tanking|TFRs?|temporary flight restrictions?|airspace closures?|road closures?|preparing|preparation|potential|ahead of|lifted onto the cryo stand|moved to the cryo stand|due to (?:receive|get|be)|will (?:receive|get|be)|expected to|under way|underway|heads? to|headed to)\b/i;
   const MAX_ROWS = 3;
+  // 8 Dec (SPEC D10): the rows that report one chopstick lift ("rolled to Pad 2 for chopstick tests", "lifted ... to the top of the tower", "airborne on the chopsticks") are one
+  // item: two or more of them show as ONE row (the newest one's date and link, "<Vehicle> lifted on the chopsticks at Pad 2."). Display only: stored rows are untouched.
+  const CHOP_LIFT = /\bchopsticks?\b/i, CHOP_ACT = /\b(?:lift\w*|airborne|hung|hanging|roll\w*)\b/i;
+  const isChopLift = (r) => { const t = String(r.card_text || r.text || ""); return CHOP_LIFT.test(t) && CHOP_ACT.test(t); };
+  function mergeChopLift(rows) {
+    const lifts = rows.filter(isChopLift); if (lifts.length < 2) return rows;
+    const newest = lifts.slice().sort((a, b) => (Date.parse(b.at || "") || 0) - (Date.parse(a.at || "") || 0))[0];
+    const who = (String(lifts.map((r) => r.card_text || r.text).join(" ")).match(/\b(Ship|Booster) \d{1,3}\b/) || [])[0];
+    const text = who ? `${who} lifted on the chopsticks at Pad 2.` : String(newest.card_text || newest.text);
+    const merged = { ...newest, text, ...(newest.card_text ? { card_text: text } : {}), merged_from: lifts.length };
+    let placed = false; const out = [];
+    for (const r of rows) { if (!isChopLift(r)) out.push(r); else if (!placed) { out.push(merged); placed = true; } } // the merged row takes the first (newest) lift row's place
+    return out;
+  }
   function tidyRows(rows, { done = false } = {}) {
     let out = (rows || []).filter((r) => r && !(r.display === "history_only") && !(NONEVENT.test(String(r.card_text || r.text || ""))));
     if (done) out = out.filter((r) => !PREP_ROW.test(String(r.card_text || r.text || "")));
+    out = mergeChopLift(out);
     return out.slice(0, MAX_ROWS);
   }
   function newestPillForCard(pills, cardId, flight) {
@@ -587,6 +602,6 @@
 
   return { padScoped, fixPadSummary, isOtherPad, condenseRows, claimKey, sourceRank, CLAIM_WIN, PENDING, MERGE_MS, MOVE_MERGE_MS, PHOTO_WIN, PHOTO_LEAD, TEST_BOXES, statusText, mergeStatus, stickyRoad, headlineEligible, unverified, fixMovePhase, isMoveText,
     direction, directionFlip, snowMs, photoIso, photoFits, rowUrl, actionKey, mergeRows,
-    isOffCategoryMove, NONEVENT, PREP_ROW, tidyRows, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
+    isOffCategoryMove, NONEVENT, PREP_ROW, tidyRows, mergeChopLift, newestPillForCard, pillHeadlineOk, pillDateSpan, lastRelevantCategoryRow, sameClaimText, shortStatusText, vehicleNameOf,
     isStatusOrPlaceholder, latestAllowed, noRepeatFromDate, plainWords, plainWordsLog, isLocationOnly, isRoadClosureFor, ROAD_CLOSURE_RE, ROLL_TO_PAD_RE, BUILDING_MOVE_RE, isBuildingMove, wordMove, stateKindOf, STATE_KINDS, stripBrackets, classify, tagDisplay, onCard, testBoxDisplay, isReturnText, LOG_SUBS, PLAIN_SUBS, STATUS_LINE_RE, PLACEHOLDER_RE, TFR_RE, sameClaim };
 });
