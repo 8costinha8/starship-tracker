@@ -3506,7 +3506,7 @@ function heroSourceLines(road, n) {
     if (!f || !f.body) continue;
     if (Number.isInteger(f.flight) && Number(f.flight) !== Number(n)) continue;
     if (!Number.isInteger(f.flight) && Number(road && road.flight) !== Number(n)) continue;
-    out.push({ line: f.body, at: f.at, post_id: f.id || f.post_id, via: "feed" });
+    out.push({ line: typeof feedBody === "function" ? feedBody(f, road) : f.body, at: f.at, post_id: f.id || f.post_id, via: "feed" });
   }
   const seen = new Set();
   return out.filter((u) => {
@@ -3890,7 +3890,7 @@ function buildFeed(road) {
       const known = ids.map((v) => hw[v]).find((n) => Number.isInteger(n));
       fl = known != null ? known : null; // named vehicles that are not this Road's hardware never default to it
     }
-    posts.push({ h: { id: f.id, date: f.date, text: (typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.plainWordsLog ? globalThis.RoadRules.plainWordsLog(f.body) : f.body) /* 6 Dec fix-forward 5: plain words in the Updates feed */, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed", ...(f.statement ? { statement: true, ...(f.statement_lead ? { statement_lead: f.statement_lead } : {}) } : {}) },
+    posts.push({ h: { id: f.id, date: f.date, text: (typeof globalThis !== "undefined" && globalThis.RoadRules && globalThis.RoadRules.plainWordsLog ? globalThis.RoadRules.plainWordsLog(typeof feedBody === "function" ? feedBody(f, road) : f.body) : (typeof feedBody === "function" ? feedBody(f, road) : f.body)) /* 6 Dec fix-forward 5: plain words in the Updates feed */, src: f.src || (String(f.url || "").match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//) ? "@" + String(f.url).match(/x\.com\/([A-Za-z0-9_]{1,15})\/status\//)[1] : ""), url: f.url, publishedAt: f.event_at || f.at, trust: "trusted", kind: "feed", ...(f.statement ? { statement: true, ...(f.statement_lead ? { statement_lead: f.statement_lead } : {}) } : {}) },
       cat: own || { id: "feed-" + (f.kind || "news"), name: m ? m[2] : t, icon: m ? m[1] : "", color: "#AAB6D6" }, ci: 99, hi: fi, id: f.id,
       day: at, at, flight: fl, when: at });
   });
@@ -4740,6 +4740,8 @@ function launchDateCat(road) {
 // has a photo; the pill carries Estimated / Official. Display only: the stored line and the push text are untouched. Text without a
 // recognisable "NET <date>" line is left exactly as it is, so no date is ever made up.
 const LAUNCH_DATE_LINE = /^\s*(?:Flight\s+(\d+)\s+)?(?:(?:now|currently|estimated|expected|targets?|targeting|unofficially|is)\s+)*NET\s+(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*(?:\s+20\d\d)?)\s*(?:\((?:was|from)[^)]*\))?\s*(?:[·•|-]\s*(?:unofficial|estimated|expected|estimate))?\s*\.?\s*$/i;
+// 8 Dec (Bernardo 12:17: "no need for the wording unofficial"): a launch_date feed item's body goes through launchDateLine wherever a feed body is shown. Display only; stored text untouched.
+const feedBody = (f, road) => (f && f.kind === "launch_date" && typeof f.body === "string" ? launchDateLine(f.body, Number.isInteger(f.flight) ? f.flight : road && road.flight, !!(road && road.official_date)) : f && f.body);
 const launchDateLine = (t, flight, official) => { const m = LAUNCH_DATE_LINE.exec(String(t || "")); if (!m) return t; const n = m[1] || flight; const d = m[2].replace(/\s+/g, " ").replace(/^(\d{1,2} [A-Za-z]{3})[a-z]*/, "$1"); return `${n != null && n !== "" ? `Flight ${n} ` : ""}${official ? "" : "estimated "}NET ${d}`; };
 function dateOnlyCard(p, road) {
   if (!p || !p.h) return p;
