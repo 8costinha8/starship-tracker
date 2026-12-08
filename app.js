@@ -2248,7 +2248,7 @@ function useRoad() {
   }, []);
   // Raptor engines box shows the custom engine image instead of its data emoji (road.json and push text keep the emoji).
   return React.useMemo(() => (road && Array.isArray(road.categories)
-    ? { ...road, categories: road.categories.map((c) => (isRaptorCat(c) ? { ...c, icon: <CatIcon c={c} /> } : roadPadScoped(road, c))) } : road), [road]);
+    ? { ...road, ...(Array.isArray(road.feed_items) ? { feed_items: road.feed_items.filter((f) => !(f && f.likely)) } : {}), /* 8 Dec fix 9: an unconfirmed (likely) claim's entry is never shown: cards show confirmed items only */ categories: road.categories.map((c) => (isRaptorCat(c) ? { ...c, icon: <CatIcon c={c} /> } : roadPadScoped(road, c))) } : road), [road]);
 }
 
 // 9 Nov: "X feed offline" chip on the Road card. Shown only while check-road's last run recorded the X read failing with
