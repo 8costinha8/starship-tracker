@@ -26,6 +26,12 @@ ok(new Set(r.predictions.map((p) => p.vehicle)).size === r.predictions.length, "
 // G5: no finer timing than 'in the coming days' without a dated source
 ok(!/\b(mon|tues|wednes|thurs|fri|satur|sun)day\b|\btoday\b|\d{1,2} (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(b23.text), "G5: no weekday / date / 'today' without a dated source");
 ok(/today/.test(P.wording("B23", "rollout", [{ kind: "road_delay", dated: true }])) && !/today/.test(P.wording("B23", "rollout", [{ kind: "road_delay", dated: false }])), "G5: 'today' only when a dated road-delay source gives the day");
+// G5 (8 Dec): the arrival step has no attribution and no finer timing than 'in the coming days'
+{ const w = P.wording("B24", "arrival", []);
+  ok(w === "Arrival in Florida likely in the coming days.", `G5: arrival wording: ${w}`);
+  ok(!/according to|SpaceX|within a week|[()\[\]]/i.test(w) && !/\b(?:today|tomorrow)\b|\d{1,2} (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(w), "G5: arrival has no attribution, no 'within a week', no date, no brackets");
+  const b24 = r.predictions.find((p) => p.vehicle === "B24");
+  ok(!b24 || (b24.step === "arrival" ? b24.text === w : true), "G5: the live B24 arrival line uses that wording"); }
 // G4: never on history alone (S44 'static fire early January' has no fresh signal); S43 has none either
 ok(!r.predictions.some((p) => p.vehicle === "S44") && !r.predictions.some((p) => p.vehicle === "S43"), "G4: S44 / S43 have no fresh signal → no prediction");
 ok(ev({ sources: [] }).predictions.length === 0, "G4: with no fresh posts at all nothing is shown (history alone is never enough)");

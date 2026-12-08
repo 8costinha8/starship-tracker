@@ -87,7 +87,7 @@ function wording(v, step, sig) {
   const dated = sig.some((s) => s.kind === "road_delay" && s.dated);
   if (step === "static_fire") return dated ? `${nameOf(v)} is likely heading for a static fire.` : "Static fire likely in the coming days.";
   if (step === "rollout") return dated ? "Rollout to the pad expected today." : "Rollout to the pad likely in the coming days.";
-  if (step === "arrival") return "Arrival in Florida expected within a week, according to SpaceX.";
+  if (step === "arrival") return "Arrival in Florida likely in the coming days."; // no attribution and no finer timing: nothing dated is attached to this step (G5)
   if (step === "rollback") return `${nameOf(v)} is likely to roll back to the production site soon.`;
   return `${nameOf(v)}: ${STEP_LABEL[step] || step} likely next.`;
 }
