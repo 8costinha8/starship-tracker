@@ -3308,7 +3308,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T04:20:35.783Z",
       "flight": 16
+    },
+    {
+      "id": "2130155799683154042",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130155799683154042",
+      "published_utc": "2026-12-08T04:21:33.000Z",
+      "text": "Timelapse of Booster 24 going to the Port last night. https://t.co/hogxs3kbwj",
+      "tier": "2",
+      "retrieved_at": "2026-12-08T04:35:48.069Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T04:20:35.783Z"
+  "updated_at": "2026-12-08T04:35:48.069Z"
 }
