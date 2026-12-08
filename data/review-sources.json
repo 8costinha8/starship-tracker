@@ -3242,7 +3242,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T00:20:40.693Z",
       "flight": 16
+    },
+    {
+      "id": "2130100684318290370",
+      "kind": "x_post",
+      "handle_or_outlet": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
+      "published_utc": "2026-12-08T00:42:33.000Z",
+      "text": "Starship launches from Cape Canaveral for the first time next month",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-08T00:51:49.540Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T00:20:40.693Z"
+  "updated_at": "2026-12-08T00:51:49.540Z"
 }
