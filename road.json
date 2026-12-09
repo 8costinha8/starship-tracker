@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T13:36:16.652Z",
+  "updatedAt": "2026-12-09T13:50:48.374Z",
   "categories": [
     {
       "id": "cryo",
@@ -757,7 +757,8 @@
           },
           "x_posts": [
             "2130652573166157877",
-            "2130651281060417830"
+            "2130651281060417830",
+            "2130658129322897805"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -3270,6 +3271,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxg69wpc-2afec8",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a static fire of Booster 23.",
+      "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
+      "at": "2026-12-09T13:37:06.000Z",
+      "date": "9 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxg5bld4-89f047",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3466,7 +3477,9 @@
       "date": "5 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@Blobifie"
+      "src": "@Blobifie",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx9ns0iw-bcd8fa",
@@ -3726,18 +3739,6 @@
       "at": "2026-11-20T13:44:56.000Z",
       "date": "20 Nov",
       "src": "@NASASpaceflight"
-    },
-    {
-      "id": "news-mwokrjyw-87ace3",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 entered Highway 4 and headed to Massey's.",
-      "url": "https://x.com/TrackingTheSB/status/2123658897949159619",
-      "at": "2026-11-20T06:05:11.000Z",
-      "date": "20 Nov",
-      "src": "@TrackingTheSB",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -3891,6 +3892,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwokrjyw-87ace3",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 entered Highway 4 and headed to Massey's.",
+      "url": "https://x.com/TrackingTheSB/status/2123658897949159619",
+      "at": "2026-11-20T06:05:11.000Z",
+      "date": "20 Nov",
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwo0j8u0-65a6e9",
       "kind": "news",
