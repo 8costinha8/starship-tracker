@@ -3484,7 +3484,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T06:06:16.973Z",
       "flight": 16
+    },
+    {
+      "id": "2130549786864648648",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+      "published_utc": "2026-12-09T06:27:07.000Z",
+      "text": "Booster 23 is on its way to the Launch Site Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T06:38:13.059Z",
+      "flight": 16
+    },
+    {
+      "id": "2130549530026201257",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2130549530026201257",
+      "published_utc": "2026-12-09T06:26:06.000Z",
+      "text": "🚧 NEW · Starbase road delay Production to Pad 🕒 Dec 8, 11:59 PM → Dec 9, 4:00 AM CT 🌐 Dec 9, 05:59 → 10:00 UTC ⏳ In progress, ends in 3h 33 Likely vehicle transport between the build site and the launch site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T06:38:13.059Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T06:06:16.973Z"
+  "updated_at": "2026-12-09T06:38:13.059Z"
 }

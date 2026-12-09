@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T06:20:34.732Z",
+  "updatedAt": "2026-12-09T06:38:13.177Z",
   "categories": [
     {
       "id": "cryo",
@@ -572,39 +572,9 @@
       "icon": "🔥",
       "name": "Raptor engines",
       "color": "#0E0F11",
-      "status": "done",
-      "latest": "Both vehicles' engines are installed.",
+      "status": "progress",
+      "latest": "Engine installation under way.",
       "history": [
-        {
-          "id": "raptor-implied-B23",
-          "date": "8 Dec",
-          "at": "2026-12-08T10:00:05.000Z",
-          "time_known": true,
-          "text": "Booster 23 has all 33 Raptors installed.",
-          "x_text": "Booster 23 has all 33 Raptors installed.",
-          "card_text": "Booster 23 has all 33 Raptors installed.",
-          "log_text": "Booster 23 has all 33 Raptors installed.",
-          "src": "@RGVaerialphotos",
-          "source": "@RGVaerialphotos",
-          "review_source": "@RGVaerialphotos",
-          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 2,
-          "hardware": "B23",
-          "stage": "raptor",
-          "flight": 16,
-          "complete": true,
-          "implied_by": "static_prep",
-          "media_override": {
-            "image": "images/booster-raptor-default.jpg",
-            "author": "StarshipGazer",
-            "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
-            "crop": "center",
-            "default_photo": true,
-            "fallback": true
-          }
-        },
         {
           "id": "raptor-implied-S43",
           "date": "5 Dec",
@@ -707,7 +677,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Both vehicles' engines are installed."
+      "log_latest": "Engine installation under way."
     },
     {
       "id": "static",
@@ -720,103 +690,19 @@
       "history": [
         {
           "id": "x-2130543586831921395",
-          "date": "9 Dec",
-          "log_date": "9 Dec",
-          "at": "2026-12-09T06:02:29.000Z",
-          "text": "Booster 23 moved out of the ringyard.",
-          "x_text": "Booster 23 moved out of the ringyard.",
-          "push_text": "B23 rolling toward Pad 2.",
-          "card_text": "Booster 23 rolled out of the ringyard.",
-          "log_text": "Booster 23 rolled out of the ringyard.",
-          "status_line": "Booster 23 rolling to Pad 2.",
-          "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
-          "src": "@TrackingTheSB",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "B23",
-          "x_post": {
-            "post_id": "2130543586831921395",
-            "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
-            "created_at": "2026-12-09T06:02:29.000Z",
-            "text": "The road delay was just removed from the website but it could be a mistake. Booster 23 just took a short walk out of the ringyard so it looks like it could still be going out to Pad 2 tonight. Follow Our Journey: https://t.co/7M81jpsR3W 📸@NASASpaceflight | Starbase Live | https://t.co/CAVBNbNjq1 #Tracking ⁠#Starship #Starbase #SpaceX",
-            "author": {
-              "name": "StarshipTracking",
-              "username": "TrackingTheSB",
-              "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZE1m50bAAA8ROf.jpg",
-                "w": 1012,
-                "h": 818
-              }
-            ],
-            "link": {
-              "url": "https://starship-tracking.com/",
-              "title": "Starship Tracking",
-              "description": "Starship Tracking follows SpaceX Starship activity across LC-39A, Starbase Texas, and Starbase Louisiana.",
-              "image": "https://pbs.twimg.com/news_img/2129787926951206912/-vpii2_3?format=jpg&name=orig"
-            }
-          },
-          "x_posts": [
-            "2130543586831921395",
-            "2130542850400211252"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
-            "post_id": "2130542850400211252",
-            "author": "RGVaerialphotos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZE1OmzagAAm6cc.jpg"
-          },
-          "tier": 3,
-          "reported": "progress",
-          "display": "notify_only",
-          "milestone": {
-            "key": "rollout|16|B23",
-            "type": "rollout",
-            "flight": 16,
-            "hardware": "B23",
-            "phase": "expected"
-          },
-          "push": {
-            "title": "💥 Static fires · Flight 16",
-            "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
-            "at": "2026-12-09T06:02:29.000Z"
-          },
-          "frameChecked": true,
-          "review_source": "@TrackingTheSB",
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/media/HZE1m50bAAA8ROf.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
-              "author": "RGVaerialphotos"
-            }
-          ]
-        },
-        {
-          "id": "x-2130240992095744105",
           "date": "8 Dec",
           "log_date": "8 Dec",
           "at": "2026-12-08T10:00:05.000Z",
-          "text": "Booster 23 placed on transport ringwall at production site.",
-          "x_text": "Booster 23 placed on transport ringwall at production site.",
-          "push_text": "B23 on transport ringwall, awaiting static fire slot.",
-          "card_text": "Booster 23 placed on transport ringwall at production site.",
-          "log_text": "Booster 23 placed on transport ringwall at production site.",
-          "status_line": "Booster 23 static fire prep under way.",
+          "text": "Booster 23 is on its way to the launch site.",
+          "x_text": "Booster 23 is on its way to the launch site.",
+          "log_text": "Booster 23 rolled out to the launch site.",
+          "status_line": "Booster 23 rolling out to launch site.",
           "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
           "src": "@RGVaerialphotos",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
-          "flight": 16,
           "x_post": {
             "post_id": "2130240992095744105",
             "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
@@ -837,6 +723,9 @@
             ]
           },
           "x_posts": [
+            "2130543586831921395",
+            "2130542850400211252",
+            "2130549786864648648",
             "2130240992095744105",
             "2130291028787957961",
             "2130441583241662808",
@@ -846,22 +735,167 @@
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-            "post_id": "2130240992095744105",
-            "author": "RGVaerialphotos",
+            "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+            "post_id": "2130549786864648648",
+            "author": "TrackingTheSB",
             "type": "photo",
-            "image": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg"
+            "image": "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg"
           },
-          "tier": 3,
-          "reported": "progress",
+          "tier": 2,
+          "display": "notify_only",
+          "milestone": {
+            "key": "rollout|16|B23",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "progress"
+          },
           "push": {
-            "title": "💥 Static fires · Flight 16",
+            "title": "💥 Static fires: In progress",
             "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
             "at": "2026-12-08T10:00:05.000Z"
           },
-          "frameChecked": true,
           "review_source": "@RGVaerialphotos",
-          "display": "notify_only"
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+              "author": "TrackingTheSB"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
+              "author": "RGVaerialphotos"
+            }
+          ],
+          "updates": [
+            {
+              "id": "x-2130240992095744105",
+              "date": "8 Dec",
+              "log_date": "8 Dec",
+              "at": "2026-12-08T10:00:05.000Z",
+              "text": "Booster 23 placed on transport ringwall at production site.",
+              "x_text": "Booster 23 placed on transport ringwall at production site.",
+              "push_text": "B23 on transport ringwall, awaiting static fire slot.",
+              "card_text": "Booster 23 placed on transport ringwall at production site.",
+              "log_text": "Booster 23 placed on transport ringwall at production site.",
+              "status_line": "Booster 23 static fire prep under way.",
+              "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+              "src": "@RGVaerialphotos",
+              "trust": "trusted",
+              "x_first": true,
+              "stage": "static",
+              "hardware": "B23",
+              "flight": 16,
+              "x_post": {
+                "post_id": "2130240992095744105",
+                "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+                "created_at": "2026-12-08T10:00:05.000Z",
+                "text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+                "author": {
+                  "name": "RGV Aerial Photography",
+                  "username": "RGVaerialphotos",
+                  "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg",
+                    "w": 1200,
+                    "h": 800
+                  }
+                ]
+              },
+              "x_posts": [
+                "2130240992095744105",
+                "2130291028787957961",
+                "2130441583241662808",
+                "2130455289895768152",
+                "2130454904485359638"
+              ],
+              "xChecked": true,
+              "imageChecked2": true,
+              "media_override": {
+                "post_url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+                "post_id": "2130240992095744105",
+                "author": "RGVaerialphotos",
+                "type": "photo",
+                "image": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg"
+              },
+              "tier": 3,
+              "reported": "progress",
+              "push": {
+                "title": "💥 Static fires · Flight 16",
+                "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+                "at": "2026-12-08T10:00:05.000Z"
+              },
+              "frameChecked": true,
+              "review_source": "@RGVaerialphotos",
+              "display": "notify_only",
+              "same_event": true,
+              "folded_from": "x-2130240992095744105"
+            },
+            {
+              "date": "9 Dec",
+              "log_date": "9 Dec",
+              "at": "2026-12-09T06:02:29.000Z",
+              "text": "Booster 23 moved out of the ringyard.",
+              "push_text": "B23 rolling toward Pad 2.",
+              "card_text": "Booster 23 rolled out of the ringyard.",
+              "log_text": "Booster 23 rolled out of the ringyard.",
+              "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+              "src": "@TrackingTheSB",
+              "phase": "expected",
+              "tier": 3
+            },
+            {
+              "date": "9 Dec",
+              "log_date": "9 Dec",
+              "at": "2026-12-09T06:27:07.000Z",
+              "text": "Booster 23 is on its way to the launch site.",
+              "card_text": "Booster 23 rolled out to the launch site.",
+              "url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+              "src": "@TrackingTheSB",
+              "x_post": {
+                "post_id": "2130549786864648648",
+                "url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+                "created_at": "2026-12-09T06:27:07.000Z",
+                "text": "Booster 23 is on its way to the Launch Site Follow Our Journey: https://t.co/UqJI1NQiUk 📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0 #Tracking ⁠#Starship #Starbase #SpaceX",
+                "author": {
+                  "name": "StarshipTracking",
+                  "username": "TrackingTheSB",
+                  "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "photo",
+                    "url": "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg",
+                    "w": 693,
+                    "h": 905
+                  }
+                ],
+                "link": {
+                  "url": "https://starship-tracking.com/",
+                  "title": "Starship Tracking",
+                  "description": "Starship Tracking follows SpaceX Starship activity across LC-39A, Starbase Texas, and Starbase Louisiana.",
+                  "image": "https://pbs.twimg.com/news_img/2129787926951206912/-vpii2_3?format=jpg&name=orig"
+                }
+              },
+              "tier": 2,
+              "same_event": true,
+              "folded_from": "x-2130543586831921395",
+              "own_post": true
+            }
+          ],
+          "push_text": "Booster 23 heading to launch site.",
+          "card_text": "Booster 23 rolled out to the launch site.",
+          "first_report": "x-2130240992095744105",
+          "folded_rows": [
+            "x-2130240992095744105"
+          ],
+          "frameChecked": true
         },
         {
           "id": "x-2129744439312875608",
@@ -1829,7 +1863,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Booster 23 rolling to Pad 2."
+      "log_latest": "Booster 23 rolling out to launch site."
     },
     {
       "id": "pad",
@@ -4907,10 +4941,10 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "8 Dec",
-        "text": "Booster 23 has all 33 Raptors installed.",
-        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-        "at": "2026-12-08T10:00:05.000Z",
+        "label": "From 30 Oct",
+        "text": "Engine installation under way since 30 Oct.",
+        "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
+        "at": "2026-10-30",
         "sources": [
           {
             "handle": "NASASpaceFlight",
@@ -4941,12 +4975,11 @@
             "band": 3
           }
         ],
-        "milestoneKind": "engines_implied",
+        "milestoneKind": "return_engines",
         "links": 1,
-        "implied": true,
         "cardId": "rtf-raptor-B23",
-        "beatId": "beat-implied-B23",
-        "beatDate": "8 Dec"
+        "beatId": "beat-nsf-2026-10-18-spacex-flight-15-16-milestones",
+        "beatDate": "18 Oct"
       },
       {
         "id": "pill-S43-raptor-f16-r1",
@@ -5195,29 +5228,6 @@
           "image": "images/ship-raptor-default.jpg",
           "author": "SpaceX",
           "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
-        "id": "beat-implied-B23",
-        "box": "raptor",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "date": "8 Dec",
-        "at": "2026-12-08T10:00:05.000Z",
-        "time_known": true,
-        "text": "Booster 23 has all 33 Raptors installed.",
-        "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-        "source": "@RGVaerialphotos",
-        "kindEvent": "engines_implied",
-        "complete": true,
-        "media_override": {
-          "image": "images/booster-raptor-default.jpg",
-          "author": "StarshipGazer",
-          "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
           "crop": "center",
           "default_photo": true,
           "fallback": true
