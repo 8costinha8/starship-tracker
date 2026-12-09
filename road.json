@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T11:36:01.565Z",
+  "updatedAt": "2026-12-09T11:50:40.655Z",
   "categories": [
     {
       "id": "cryo",
@@ -3212,7 +3212,8 @@
       "url": "https://x.com/Flight2Starship/status/2130626932022681750",
       "at": "2026-12-09T11:33:40.000Z",
       "date": "9 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxg1v674-c02bee",
@@ -3222,7 +3223,8 @@
       "url": "https://x.com/Flight2Starship/status/2130626932022681750",
       "at": "2026-12-09T11:33:40.000Z",
       "date": "9 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxfpxhu0-f1245b",
@@ -3424,7 +3426,9 @@
       "date": "4 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@LabPadre"
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx8mgnew-13174a",
@@ -5936,6 +5940,26 @@
     "updatedAt": "2026-12-06T21:01:01.293Z"
   },
   "predictions": [
+    {
+      "vehicle": "B23",
+      "card": "rtf-static-B23",
+      "step": "static_fire",
+      "text": "Booster 23 is likely heading for a static fire.",
+      "confidence": 1,
+      "signals": [
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
+        },
+        {
+          "kind": "road_delay",
+          "weight": 0.3,
+          "url": "https://x.com/StarbaseInfos/status/2130566640093864397"
+        }
+      ],
+      "shown_at": "2026-12-08T13:35:30.216Z"
+    },
     {
       "vehicle": "B24",
       "card": "rtf-pad-B24",
