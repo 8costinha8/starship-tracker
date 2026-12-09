@@ -4103,6 +4103,19 @@
       "sent_at": "2026-12-09T06:38:16.337Z",
       "where": "road",
       "verdict": "silent: source post older than 6h (20.6h)"
+    },
+    {
+      "title": "💥 Static fires",
+      "body": "Likely static fire activity.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130566640093864397",
+      "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+      "at": "2026-12-09T07:34:05.000Z",
+      "sent_at": "2026-12-09T08:05:35.335Z",
+      "where": "road",
+      "verdict": "silent: minor other — a push went out 2.0h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "starship|other|9 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
     }
   ]
 }
