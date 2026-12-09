@@ -3528,7 +3528,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T11:36:01.418Z",
       "flight": 16
+    },
+    {
+      "id": "2130636124020183409",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2130636124020183409",
+      "published_utc": "2026-12-09T12:10:11.000Z",
+      "text": "📋 Starbase today · Wed, Dec 9 🏖️ Beach: closure Dec 10, 12:00 PM → 10:00 PM CT 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16, date not firm yet #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T12:21:26.774Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T11:36:01.418Z"
+  "updated_at": "2026-12-09T12:21:26.774Z"
 }
