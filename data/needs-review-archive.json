@@ -10250,6 +10250,86 @@
       "msg": "summary_long F16 cryo review-2116198873345544505: Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
       "archived_at": "2026-12-09T22:35:30.139Z",
       "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-09T22:50:47.094Z",
+      "type": "summary_long",
+      "item": "x-2130756469276524867",
+      "values": [
+        "Booster 23 released by chopsticks at Pad 2."
+      ],
+      "sources": [
+        "https://x.com/VickiCocks15/status/2130756469276524867"
+      ],
+      "reason": "card summary is 43 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 pad x-2130756469276524867: Booster 23 released by chopsticks at Pad 2.",
+      "archived_at": "2026-12-09T22:50:47.099Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-09T22:50:47.094Z",
+      "type": "summary_long",
+      "item": "x-2130756469276524867",
+      "values": [
+        "Booster 23 released by chopsticks with gridfin test at pad."
+      ],
+      "sources": [
+        "https://x.com/VickiCocks15/status/2130756469276524867"
+      ],
+      "reason": "card summary is 59 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 pad x-2130756469276524867: Booster 23 released by chopsticks with gridfin test at pad.",
+      "archived_at": "2026-12-09T22:50:47.099Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-09T22:50:47.094Z",
+      "type": "summary_long",
+      "item": "x-2130769004234985531",
+      "values": [
+        "Booster 23 mounted on the OLM at Pad 2."
+      ],
+      "sources": [
+        "https://x.com/TrackingTheSB/status/2130777430373830692"
+      ],
+      "reason": "card summary is 39 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2130769004234985531: Booster 23 mounted on the OLM at Pad 2.",
+      "archived_at": "2026-12-09T22:50:47.099Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-09T22:50:47.094Z",
+      "type": "summary_long",
+      "item": "raptor-implied-B23",
+      "values": [
+        "Booster 23 has all 33 Raptors installed."
+      ],
+      "sources": [
+        "https://x.com/Flight2Starship/status/2130626932022681750"
+      ],
+      "reason": "card summary is 40 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 raptor raptor-implied-B23: Booster 23 has all 33 Raptors installed.",
+      "archived_at": "2026-12-09T22:50:47.099Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-09T22:50:47.094Z",
+      "type": "summary_long",
+      "item": "review-2116198873345544505",
+      "values": [
+        "Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed."
+      ],
+      "sources": [
+        "https://x.com/YouTubeify/status/2116198873345544505"
+      ],
+      "reason": "card summary is 117 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 cryo review-2116198873345544505: Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
+      "archived_at": "2026-12-09T22:50:47.099Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
     }
   ],
   "_about": "Append-only archive of needs-review items resolved by scripts/needs-review-drain.js (R9). Nothing is deleted: each item keeps its original fields plus archived_at and archived_why."
