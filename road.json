@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T21:05:55.936Z",
+  "updatedAt": "2026-12-09T21:36:25.520Z",
   "categories": [
     {
       "id": "cryo",
@@ -722,52 +722,55 @@
           "id": "x-2130769004234985531",
           "date": "9 Dec",
           "log_date": "9 Dec",
-          "at": "2026-12-09T20:58:13.000Z",
-          "text": "Pad check-outs underway ahead of B23 booster testing.",
-          "x_text": "Pad check-outs underway ahead of B23 booster testing.",
-          "push_text": "Pad check-outs underway for B23 testing.",
-          "card_text": "Booster 23 pad check-outs underway at Pad 2.",
-          "log_text": "Booster 23 pad check-outs underway at Pad 2.",
-          "status_line": "B23 static fire prep in progress.",
-          "url": "https://x.com/VickiCocks15/status/2130769004234985531",
-          "src": "@VickiCocks15",
+          "at": "2026-12-09T21:31:41.000Z",
+          "text": "Booster 23 mounted on OLM at Pad 2.",
+          "x_text": "Booster 23 mounted on OLM at Pad 2.",
+          "log_text": "Booster 23 mounted on the OLM at Pad 2.",
+          "status_line": "Booster 23 on OLM at Pad 2.",
+          "url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+          "src": "@TrackingTheSB",
           "trust": "unconfirmed",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
           "flight": 16,
           "x_post": {
-            "post_id": "2130769004234985531",
-            "url": "https://x.com/VickiCocks15/status/2130769004234985531",
-            "created_at": "2026-12-09T20:58:13.000Z",
-            "text": "With a scheduled closure for booster testing tomorrow, Pad check-outs are underway. Both LR11000s are laid low and the LM-2 blast doors are locked down. @LabPadre",
+            "post_id": "2130777430373830692",
+            "url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+            "created_at": "2026-12-09T21:31:41.000Z",
+            "text": "With Booster 23 now mounted on the OLM at Pad 2, all eyes are turned towards the scheduled beach closures.",
             "author": {
-              "name": "VixXi",
-              "username": "VickiCocks15",
-              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+              "name": "StarshipTracking",
+              "username": "TrackingTheSB",
+              "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
             },
             "media": [
               {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130768611174158337/img/N59bL89ODCtO0aYy.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2130768611174158337/vid/avc1/1280x720/yIVlXHeoeKwhleFJ.mp4?tag=14",
-                "w": 1280,
-                "h": 720
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZIKuToWUAAjxZp.jpg",
+                "w": 1920,
+                "h": 1080
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+                "w": 1920,
+                "h": 1080
               }
             ]
           },
           "x_posts": [
-            "2130769004234985531"
+            "2130769004234985531",
+            "2130777430373830692"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/VickiCocks15/status/2130769004234985531",
-            "post_id": "2130769004234985531",
-            "author": "VickiCocks15",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2130768611174158337/img/N59bL89ODCtO0aYy.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2130768611174158337/vid/avc1/1280x720/yIVlXHeoeKwhleFJ.mp4?tag=14"
+            "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+            "post_id": "2130777430373830692",
+            "author": "TrackingTheSB",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZIKuToWUAAjxZp.jpg"
           },
           "tier": 2,
           "milestone": {
@@ -775,22 +778,20 @@
             "type": "pad_work",
             "flight": 16,
             "hardware": "B23",
-            "phase": "progress"
+            "phase": "completed"
           },
           "push": {
-            "title": "💥 Static fires",
-            "url": "https://x.com/VickiCocks15/status/2130769004234985531",
-            "at": "2026-12-09T20:58:13.000Z",
-            "body": "Booster 23 is likely to see static fire activity.",
-            "unconfirmed": true
+            "title": "💥 Static fires: Completed",
+            "url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+            "at": "2026-12-09T21:31:41.000Z"
           },
           "review_source": "@VickiCocks15",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2130768611174158337/img/N59bL89ODCtO0aYy.jpg",
-              "type": "video",
-              "post_url": "https://x.com/VickiCocks15/status/2130769004234985531",
-              "author": "VickiCocks15"
+              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+              "author": "TrackingTheSB"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg",
@@ -799,12 +800,38 @@
               "author": "VickiCocks15"
             },
             {
+              "image": "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+              "author": "TrackingTheSB"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
               "type": "photo",
               "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
               "author": "TrackingTheSB"
             }
-          ]
+          ],
+          "updates": [
+            {
+              "date": "9 Dec",
+              "log_date": "9 Dec",
+              "at": "2026-12-09T20:58:13.000Z",
+              "text": "Pad check-outs underway ahead of B23 booster testing.",
+              "push_text": "Pad check-outs underway for B23 testing.",
+              "card_text": "Booster 23 pad check-outs underway at Pad 2.",
+              "log_text": "Booster 23 pad check-outs underway at Pad 2.",
+              "url": "https://x.com/VickiCocks15/status/2130769004234985531",
+              "src": "@VickiCocks15",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "Booster 23 mounted on OLM at Pad 2.",
+          "card_text": "Booster 23 mounted on the OLM at Pad 2.",
+          "complete": true,
+          "completed_at": "2026-12-09T21:31:41.000Z",
+          "completed_src": "https://x.com/TrackingTheSB/status/2130777430373830692"
         },
         {
           "id": "x-2130652573166157877",
@@ -938,16 +965,22 @@
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2130768611174158337/img/N59bL89ODCtO0aYy.jpg",
-              "type": "video",
-              "post_url": "https://x.com/VickiCocks15/status/2130769004234985531",
-              "author": "VickiCocks15"
+              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+              "author": "TrackingTheSB"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg",
               "type": "video",
               "post_url": "https://x.com/VickiCocks15/status/2130652573166157877",
               "author": "VickiCocks15"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
+              "author": "TrackingTheSB"
             },
             {
               "image": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",

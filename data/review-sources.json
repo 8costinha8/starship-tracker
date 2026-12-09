@@ -3594,7 +3594,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T20:21:18.732Z",
       "flight": 16
+    },
+    {
+      "id": "2130777430373830692",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+      "published_utc": "2026-12-09T21:31:41.000Z",
+      "text": "With Booster 23 now mounted on the OLM at Pad 2, all eyes are turned towards the scheduled beach closures.",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T21:36:25.398Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T20:21:18.732Z"
+  "updated_at": "2026-12-09T21:36:25.398Z"
 }
