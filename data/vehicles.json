@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T14:35:38.392Z",
+  "updated": "2026-12-09T11:35:36.227Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -796,6 +796,70 @@
           "display": "card",
           "pending_roll": true,
           "source_text": "Starship Flight 16: Booster 23 is preparing to roll to Pad 2 for its pre-launch Static Fire test. Road closure opens at midday Central."
+        },
+        {
+          "id": "fv-b781c15a6e",
+          "key": "B23|rollout",
+          "vehicle": "B23",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-12-09T11:33:40.000Z",
+          "date": "9 Dec",
+          "text": "Booster 23 rolled out to Pad 2.",
+          "place": "Pad 2",
+          "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+          "src": "@Flight2Starship",
+          "tier": 2,
+          "post_id": "2130626932022681750",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+            "author": {
+              "username": "Flight2Starship"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg?name=orig",
+                "w": 2048,
+                "h": 1053
+              }
+            ]
+          },
+          "image_src": "https://x.com/Flight2Starship/status/2130626932022681750",
+          "sources": [
+            {
+              "post_id": "2130626932022681750",
+              "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+              "src": "@Flight2Starship",
+              "at": "2026-12-09T11:33:40.000Z"
+            }
+          ],
+          "source_text": "Booster 23 has been rolled out to Pad 2 for a 33 engine static fire. Road closures have been posted for December 10th and 11th.",
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Flight2Starship/status/2130626932022681750",
+              "author": "Flight2Starship",
+              "at": "2026-12-09T11:33:40.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg?name=orig",
+                  "w": 2048,
+                  "h": 1053
+                }
+              ]
+            }
+          ],
+          "display": "card"
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
@@ -3745,8 +3809,8 @@
       "why": "tracked-flight vehicle: the Road pipeline pushes it"
     },
     "B23|rollout": {
-      "at": "2026-12-08T13:20:33.540Z",
-      "event": "fv-682fe5c4ba",
+      "at": "2026-12-09T11:35:36.227Z",
+      "event": "fv-b781c15a6e",
       "why": "tracked-flight vehicle: the Road pipeline pushes it"
     },
     "B22|cryo_done": {
