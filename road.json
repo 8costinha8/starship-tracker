@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T11:50:40.655Z",
+  "updatedAt": "2026-12-09T13:20:39.772Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,74 +716,66 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Ship 43 fired all six engines.",
+      "latest": "Booster 23 lifted to launch mount for…",
       "history": [
         {
-          "id": "x-2130566640093864397",
+          "id": "x-2130652573166157877",
           "date": "9 Dec",
           "log_date": "9 Dec",
-          "at": "2026-12-09T07:34:05.000Z",
-          "text": "Road closure for production to pad lifted early.",
-          "x_text": "Road closure for production to pad lifted early.",
-          "push_text": "Road delay to pad lifted early.",
-          "card_text": "Road delay to pad was lifted early.",
-          "log_text": "Road delay to pad was lifted early.",
-          "status_line": "Road delay to pad lifted early.",
-          "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-          "src": "@StarbaseInfos",
-          "trust": "unconfirmed",
+          "at": "2026-12-09T13:15:33.000Z",
+          "text": "Booster 23 lifted to launch mount for static fire tests.",
+          "x_text": "Booster 23 lifted to launch mount for static fire tests.",
+          "push_text": "Booster 23 lifted to launch mount ahead of static fires.",
+          "card_text": "Booster 23 lifted to launch mount ahead of static fire tests.",
+          "log_text": "Booster 23 lifted to launch mount ahead of static fire tests.",
+          "status_line": "Booster 23 on mount for static fire.",
+          "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
           "x_first": true,
           "stage": "static",
-          "hardware": null,
-          "flight": 16,
+          "hardware": "B23",
           "x_post": {
-            "post_id": "2130566640093864397",
-            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "created_at": "2026-12-09T07:34:05.000Z",
-            "text": "✅ LIFTED EARLY · Starbase road delay Production to Pad Was: Dec 8, 11:59 PM → Dec 9, 4:00 AM CT Removed from the city's list 2h 25 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+            "post_id": "2130652573166157877",
+            "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+            "created_at": "2026-12-09T13:15:33.000Z",
+            "text": "Booster 23 left Production over night and, following a few failed attempts trying to engage the stabiliser arms, was quite quickly lifted up to the launch mount. SF tests in the coming days, pending deluge work... @LabPadre",
             "author": {
-              "name": "Starbase Infos 🚀",
-              "username": "StarbaseInfos",
-              "avatar": "https://pbs.twimg.com/profile_images/1956861500074717184/xIOPqN3J_normal.jpg"
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
             },
             "media": [
               {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png",
-                "w": 1200,
-                "h": 675
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2130651632694120448/vid/avc1/1280x720/D5Z5iArsVQPVFL4t.mp4?tag=14",
+                "w": 1280,
+                "h": 720
               }
             ]
           },
           "x_posts": [
-            "2130566640093864397"
+            "2130652573166157877",
+            "2130651281060417830"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "post_id": "2130566640093864397",
-            "author": "StarbaseInfos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png"
+            "post_url": "https://x.com/VickiCocks15/status/2130652573166157877",
+            "post_id": "2130652573166157877",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2130651632694120448/vid/avc1/1280x720/D5Z5iArsVQPVFL4t.mp4?tag=14"
           },
           "tier": 2,
-          "milestone": {
-            "key": "rollout|16|-",
-            "type": "rollout",
-            "flight": 16,
-            "hardware": null,
-            "phase": "expected"
-          },
           "push": {
-            "title": "💥 Static fires",
-            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "at": "2026-12-09T07:34:05.000Z",
-            "body": "Likely static fire activity.",
-            "unconfirmed": true
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+            "at": "2026-12-09T13:15:33.000Z"
           },
-          "frameChecked": true,
-          "review_source": "@StarbaseInfos"
+          "review_source": "@VickiCocks15"
         },
         {
           "id": "x-2130543586831921395",
@@ -855,6 +847,12 @@
           },
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg",
+              "type": "video",
+              "post_url": "https://x.com/VickiCocks15/status/2130652573166157877",
+              "author": "VickiCocks15"
+            },
             {
               "image": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
               "type": "photo",
@@ -1011,6 +1009,73 @@
               }
             ]
           }
+        },
+        {
+          "id": "x-2130566640093864397",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T07:34:05.000Z",
+          "text": "Road closure for production to pad lifted early.",
+          "x_text": "Road closure for production to pad lifted early.",
+          "push_text": "Road delay to pad lifted early.",
+          "card_text": "Road delay to pad was lifted early.",
+          "log_text": "Road delay to pad was lifted early.",
+          "status_line": "Road delay to pad lifted early.",
+          "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+          "src": "@StarbaseInfos",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "static",
+          "hardware": null,
+          "flight": 16,
+          "x_post": {
+            "post_id": "2130566640093864397",
+            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "created_at": "2026-12-09T07:34:05.000Z",
+            "text": "✅ LIFTED EARLY · Starbase road delay Production to Pad Was: Dec 8, 11:59 PM → Dec 9, 4:00 AM CT Removed from the city's list 2h 25 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+            "author": {
+              "name": "Starbase Infos 🚀",
+              "username": "StarbaseInfos",
+              "avatar": "https://pbs.twimg.com/profile_images/1956861500074717184/xIOPqN3J_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png",
+                "w": 1200,
+                "h": 675
+              }
+            ]
+          },
+          "x_posts": [
+            "2130566640093864397"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "post_id": "2130566640093864397",
+            "author": "StarbaseInfos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "rollout|16|-",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": null,
+            "phase": "expected"
+          },
+          "push": {
+            "title": "💥 Static fires",
+            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "at": "2026-12-09T07:34:05.000Z",
+            "body": "Likely static fire activity.",
+            "unconfirmed": true
+          },
+          "frameChecked": true,
+          "review_source": "@StarbaseInfos"
         },
         {
           "id": "x-2129744439312875608",
@@ -1978,7 +2043,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Booster 23 static fire campaign started."
+      "log_latest": "Booster 23 on mount for static fire."
     },
     {
       "id": "pad",
@@ -3205,6 +3270,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxg5bld4-89f047",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
+      "url": "https://x.com/LabPadre/status/2130651281060417830",
+      "at": "2026-12-09T13:10:25.000Z",
+      "date": "9 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxg1v674-a669d7",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3402,7 +3477,9 @@
       "date": "5 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@LabPadre"
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx9h9okg-fdb386",
@@ -3660,18 +3737,6 @@
       "src": "@TrackingTheSB",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwo0j8u0-65a6e9",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Super Heavy booster performed safe abort and splashed down off Starbase.",
-      "url": "https://x.com/SpaceX/status/2123516375805379040",
-      "at": "2026-11-19T20:38:51.000Z",
-      "date": "19 Nov",
-      "flight": 15,
-      "src": "@SpaceX",
-      "later_flight": true
     }
   ],
   "hardware_flights": {
@@ -3825,6 +3890,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwo0j8u0-65a6e9",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Super Heavy booster performed safe abort and splashed down off Starbase.",
+      "url": "https://x.com/SpaceX/status/2123516375805379040",
+      "at": "2026-11-19T20:38:51.000Z",
+      "date": "19 Nov",
+      "flight": 15,
+      "src": "@SpaceX",
+      "later_flight": true
+    },
     {
       "id": "news-mwnvdvzs-cfb68e",
       "kind": "news",
@@ -5237,6 +5314,29 @@
         "beatDate": "6 Sep"
       },
       {
+        "id": "pill-B23-static-f16-r2",
+        "box": "static",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "label": "Round 2 · 9 Dec",
+        "text": "Booster 23 lifted to launch mount for static fire tests.",
+        "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+        "links": 1,
+        "at": "2026-12-09",
+        "endAt": "2026-12-09",
+        "sources": [
+          {
+            "url": "https://x.com/VickiCocks15/status/2130652573166157877"
+          }
+        ],
+        "sourceId": "x-2130652573166157877",
+        "sourceDate": "9 Dec",
+        "cardId": "rtf-static-B23",
+        "beatId": "x-2130652573166157877",
+        "beatDate": "9 Dec"
+      },
+      {
         "id": "pill-S43-static-f16-r1",
         "box": "static",
         "vehicle": "Ship 43",
@@ -5265,7 +5365,7 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 26 Nov",
+        "label": "Round 1 · 26 Nov",
         "text": "Booster 23 preparing for static fire testing ahead of Flight 16.",
         "url": "https://x.com/RGVaerialphotos/status/2125798344182075667",
         "links": 1,

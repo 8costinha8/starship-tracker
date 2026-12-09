@@ -3539,7 +3539,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T12:21:26.774Z",
       "flight": 16
+    },
+    {
+      "id": "2130652573166157877",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+      "published_utc": "2026-12-09T13:15:33.000Z",
+      "text": "Booster 23 left Production over night and, following a few failed attempts trying to engage the stabiliser arms, was quite quickly lifted up to the launch mount. SF tests in the coming days, pending deluge work... @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T13:20:39.686Z",
+      "flight": 16
+    },
+    {
+      "id": "2130651281060417830",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2130651281060417830",
+      "published_utc": "2026-12-09T13:10:25.000Z",
+      "text": "Following an early morning move to the pad, Booster 23 has been lifted up to the launch mount ahead of upcoming static fire tests.",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T13:20:39.686Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T12:21:26.774Z"
+  "updated_at": "2026-12-09T13:20:39.686Z"
 }
