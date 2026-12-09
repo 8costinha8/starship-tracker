@@ -4186,6 +4186,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 released by chopsticks at Pad 2.\" vs push \"B23 deployed by chopsticks after gridfin wiggle.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires",
+      "body": "Booster 23 is likely to see static fire activity.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130769004234985531",
+      "url": "https://x.com/VickiCocks15/status/2130769004234985531",
+      "at": "2026-12-09T20:58:13.000Z",
+      "sent_at": "2026-12-09T21:36:29.024Z",
+      "where": "road",
+      "verdict": "blocked: visible title differs: \"💥 Static fires: Completed\" vs push \"💥 Static fires\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
