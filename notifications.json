@@ -4047,6 +4047,28 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Pad 2 SQD test completed.\" vs push \"SQD tested at Pad-2.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from production to pad was cancelled.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxfp8hdc-f5aaac",
+      "url": "https://x.com/StarbaseInfos/status/2130537952736387091",
+      "at": "2026-12-09T05:40:06.000Z",
+      "sent_at": "2026-12-09T06:06:20.611Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "starship|pad_work|9 Dec",
+      "guard": "G6 (warn): minor update at 06:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 7,
+        "success": 6,
+        "failure": 1,
+        "removed": 1,
+        "failed_codes": {
+          "messaging/registration-token-not-registered": 1
+        }
+      }
     }
   ]
 }
