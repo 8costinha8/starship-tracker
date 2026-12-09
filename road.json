@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T07:36:02.487Z",
+  "updatedAt": "2026-12-09T11:36:01.565Z",
   "categories": [
     {
       "id": "cryo",
@@ -572,9 +572,39 @@
       "icon": "🔥",
       "name": "Raptor engines",
       "color": "#0E0F11",
-      "status": "progress",
-      "latest": "Engine installation under way.",
+      "status": "done",
+      "latest": "Both vehicles' engines are installed.",
       "history": [
+        {
+          "id": "raptor-implied-B23",
+          "date": "9 Dec",
+          "at": "2026-12-09T11:33:40.000Z",
+          "time_known": true,
+          "text": "Booster 23 has all 33 Raptors installed.",
+          "x_text": "Booster 23 has all 33 Raptors installed.",
+          "card_text": "Booster 23 has all 33 Raptors installed.",
+          "log_text": "Booster 23 has all 33 Raptors installed.",
+          "src": "@Flight2Starship",
+          "source": "@Flight2Starship",
+          "review_source": "@Flight2Starship",
+          "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+          "trust": "trusted",
+          "no_push": true,
+          "tier": 2,
+          "hardware": "B23",
+          "stage": "raptor",
+          "flight": 16,
+          "complete": true,
+          "implied_by": "static_prep",
+          "media_override": {
+            "image": "images/booster-raptor-default.jpg",
+            "author": "StarshipGazer",
+            "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
+            "crop": "center",
+            "default_photo": true,
+            "fallback": true
+          }
+        },
         {
           "id": "raptor-implied-S43",
           "date": "5 Dec",
@@ -677,7 +707,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Engine installation under way."
+      "log_latest": "Both vehicles' engines are installed."
     },
     {
       "id": "static",
@@ -757,35 +787,35 @@
         },
         {
           "id": "x-2130543586831921395",
-          "date": "8 Dec",
-          "log_date": "8 Dec",
-          "at": "2026-12-08T10:00:05.000Z",
-          "text": "Booster 23 is on its way to the launch site.",
-          "x_text": "Booster 23 is on its way to the launch site.",
-          "log_text": "Booster 23 rolled out to the launch site.",
-          "status_line": "Booster 23 rolling out to launch site.",
-          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-          "src": "@RGVaerialphotos",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T11:33:40.000Z",
+          "text": "Booster 23 rolled out to Pad 2 for static fire.",
+          "x_text": "Booster 23 rolled out to Pad 2 for static fire.",
+          "log_text": "Booster 23 rolled out to Pad 2 for static fire.",
+          "status_line": "Booster 23 static fire campaign started.",
+          "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+          "src": "@Flight2Starship",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
           "x_post": {
-            "post_id": "2130240992095744105",
-            "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
-            "created_at": "2026-12-08T10:00:05.000Z",
-            "text": "Views into the Mega Bays were rather limited this week, but we can spot a Booster Transport Ringwall that Booster 23 was placed atop just a few hours ago. With no road delay scheduled for the production site, SpaceX may simply be relocating Booster 23 to the Rocket Garden or Giga Bay for temporary storage until Pad 2 is ready for static fire testing.",
+            "post_id": "2130626932022681750",
+            "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+            "created_at": "2026-12-09T11:33:40.000Z",
+            "text": "Booster 23 has been rolled out to Pad 2 for a 33 engine static fire. Road closures have been posted for December 10th and 11th. 📸NSF https://t.co/XIklY9usrA",
             "author": {
-              "name": "RGV Aerial Photography",
-              "username": "RGVaerialphotos",
-              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+              "name": "Ship 25",
+              "username": "Flight2Starship",
+              "avatar": "https://pbs.twimg.com/profile_images/2056010843922345984/OdcJJwHy_normal.jpg"
             },
             "media": [
               {
                 "type": "photo",
-                "url": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg",
-                "w": 1200,
-                "h": 800
+                "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
+                "w": 2048,
+                "h": 1053
               }
             ]
           },
@@ -797,7 +827,8 @@
             "2130291028787957961",
             "2130441583241662808",
             "2130455289895768152",
-            "2130454904485359638"
+            "2130454904485359638",
+            "2130626932022681750"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -825,19 +856,26 @@
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg",
+              "image": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
               "type": "photo",
               "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
               "author": "TrackingTheSB"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
-              "author": "RGVaerialphotos"
             }
           ],
           "updates": [
+            {
+              "date": "8 Dec",
+              "log_date": "8 Dec",
+              "at": "2026-12-08T10:00:05.000Z",
+              "text": "Booster 23 is on its way to the launch site.",
+              "push_text": "Booster 23 heading to launch site.",
+              "card_text": "Booster 23 rolled out to the launch site.",
+              "log_text": "Booster 23 rolled out to the launch site.",
+              "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+              "src": "@RGVaerialphotos",
+              "phase": "progress",
+              "tier": 2
+            },
             {
               "id": "x-2130240992095744105",
               "date": "8 Dec",
@@ -956,13 +994,23 @@
               "own_post": true
             }
           ],
-          "push_text": "Booster 23 heading to launch site.",
-          "card_text": "Booster 23 rolled out to the launch site.",
           "first_report": "x-2130240992095744105",
           "folded_rows": [
             "x-2130240992095744105"
           ],
-          "frameChecked": true
+          "push_text": "Booster 23 rolled out to Pad 2 for static fire.",
+          "card_text": "Booster 23 rolled out to Pad 2 for static fire.",
+          "cascade": {
+            "first_at": "2026-12-09T11:33:40.000Z",
+            "sources": [
+              {
+                "post_id": "2130626932022681750",
+                "author": "Flight2Starship",
+                "tier": 3,
+                "at": "2026-12-09T11:33:40.000Z"
+              }
+            ]
+          }
         },
         {
           "id": "x-2129744439312875608",
@@ -1930,7 +1978,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Booster 23 rolling out to launch site."
+      "log_latest": "Booster 23 static fire campaign started."
     },
     {
       "id": "pad",
@@ -3157,6 +3205,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxg1v674-c02bee",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was rolled out to Pad 2 for a static fire.",
+      "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+      "at": "2026-12-09T11:33:40.000Z",
+      "date": "9 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxfpxhu0-f1245b",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3368,7 +3426,9 @@
       "date": "4 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@Blobifie"
+      "src": "@Blobifie",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx8hnj5s-960b56",
@@ -3610,18 +3670,6 @@
       "src": "@TrackingTheSB",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwnuq2qo-6ef1e6",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 44 stood at the edge of Hwy4 before Massey testing.",
-      "url": "https://x.com/LabPadre/status/2123475444376773003",
-      "at": "2026-11-19T17:56:12.000Z",
-      "date": "19 Nov",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -3775,6 +3823,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwnuq2qo-6ef1e6",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 44 stood at the edge of Hwy4 before Massey testing.",
+      "url": "https://x.com/LabPadre/status/2123475444376773003",
+      "at": "2026-11-19T17:56:12.000Z",
+      "date": "19 Nov",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwl8vr54-0b81de",
       "kind": "news",
@@ -5008,10 +5068,10 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 30 Oct",
-        "text": "Engine installation under way since 30 Oct.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-        "at": "2026-10-30",
+        "label": "9 Dec",
+        "text": "Booster 23 has all 33 Raptors installed.",
+        "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+        "at": "2026-12-09T11:33:40.000Z",
         "sources": [
           {
             "handle": "NASASpaceFlight",
@@ -5042,11 +5102,12 @@
             "band": 3
           }
         ],
-        "milestoneKind": "return_engines",
+        "milestoneKind": "engines_implied",
         "links": 1,
+        "implied": true,
         "cardId": "rtf-raptor-B23",
-        "beatId": "beat-nsf-2026-10-18-spacex-flight-15-16-milestones",
-        "beatDate": "18 Oct"
+        "beatId": "beat-implied-B23",
+        "beatDate": "9 Dec"
       },
       {
         "id": "pill-S43-raptor-f16-r1",
@@ -5295,6 +5356,29 @@
           "image": "images/ship-raptor-default.jpg",
           "author": "SpaceX",
           "post_url": "https://x.com/SpaceX/status/1543289714022678528",
+          "crop": "center",
+          "default_photo": true,
+          "fallback": true
+        }
+      },
+      {
+        "id": "beat-implied-B23",
+        "box": "raptor",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "date": "9 Dec",
+        "at": "2026-12-09T11:33:40.000Z",
+        "time_known": true,
+        "text": "Booster 23 has all 33 Raptors installed.",
+        "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+        "source": "@Flight2Starship",
+        "kindEvent": "engines_implied",
+        "complete": true,
+        "media_override": {
+          "image": "images/booster-raptor-default.jpg",
+          "author": "StarshipGazer",
+          "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
           "crop": "center",
           "default_photo": true,
           "fallback": true
@@ -5857,5 +5941,29 @@
       ],
       "shown_at": "2026-12-08T13:35:30.216Z"
     }
-  ]
+  ],
+  "confirmed_rolls": {
+    "B23": {
+      "id": "fv-b781c15a6e",
+      "at": "2026-12-09T11:33:40.000Z",
+      "date": "9 Dec",
+      "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+      "src": "@Flight2Starship",
+      "text": "Booster 23 rolled out to Pad 2 for its static fire.",
+      "x_post": {
+        "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+        "author": {
+          "username": "Flight2Starship"
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg?name=orig",
+            "w": 2048,
+            "h": 1053
+          }
+        ]
+      }
+    }
+  }
 }
