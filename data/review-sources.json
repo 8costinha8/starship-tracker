@@ -3583,7 +3583,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T18:20:48.517Z",
       "flight": 16
+    },
+    {
+      "id": "2130756469276524867",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+      "published_utc": "2026-12-09T20:08:24.000Z",
+      "text": "The Chopsticks have released Booster 23, the SQD arm has reset and we've had a cute little wiggle test from the gridfins. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T20:21:18.732Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T18:20:48.517Z"
+  "updated_at": "2026-12-09T20:21:18.732Z"
 }

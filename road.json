@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T18:35:32.077Z",
+  "updatedAt": "2026-12-09T20:21:18.899Z",
   "categories": [
     {
       "id": "cryo",
@@ -2052,9 +2052,162 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "complete",
-      "latest": "Complete",
+      "status": "progress",
+      "latest": "Booster 23 released by chopsticks with gridfin test at pad.",
       "history": [
+        {
+          "id": "x-2130756469276524867",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T20:08:24.000Z",
+          "text": "Booster 23 released by chopsticks with gridfin test at pad.",
+          "x_text": "Booster 23 released by chopsticks with gridfin test at pad.",
+          "push_text": "B23 deployed by chopsticks after gridfin wiggle.",
+          "card_text": "Booster 23 released by chopsticks at Pad 2.",
+          "log_text": "Booster 23 released by chopsticks at Pad 2.",
+          "status_line": "Booster 23 pad activity ongoing.",
+          "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2130756469276524867",
+            "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+            "created_at": "2026-12-09T20:08:24.000Z",
+            "text": "The Chopsticks have released Booster 23, the SQD arm has reset and we've had a cute little wiggle test from the gridfins. @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130756281984077825/img/dfw_N6TusY2yQCK2.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2130756281984077825/vid/avc1/1280x720/vtqzD844QG7x3MUP.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2130756469276524867"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2130756469276524867",
+            "post_id": "2130756469276524867",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2130756281984077825/img/dfw_N6TusY2yQCK2.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2130756281984077825/vid/avc1/1280x720/vtqzD844QG7x3MUP.mp4?tag=14"
+          },
+          "tier": 2,
+          "push": {
+            "title": "🏗️ Pad activity: In progress",
+            "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+            "at": "2026-12-09T20:08:24.000Z"
+          },
+          "review_source": "@VickiCocks15"
+        },
+        {
+          "id": "x-2123269690457780726",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T01:02:29.000Z",
+          "text": "The SQD has been tested at Pad-2 this evening.",
+          "x_text": "The SQD has been tested at Pad-2 this evening.",
+          "log_text": "Pad 2 SQD test completed.",
+          "status_line": "Pad 2 SQD tested.",
+          "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 2",
+          "x_post": {
+            "post_id": "2130468090463056343",
+            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+            "created_at": "2026-12-09T01:02:29.000Z",
+            "text": "The SQD has been tested at Pad-2 this evening. @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2130467638732005376/vid/avc1/1280x720/XPd9oq2n2w8pjZ6N.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2123269690457780726",
+            "2130468090463056343"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+            "post_id": "2123269690457780726",
+            "author": "TrackingTheSB",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "push": {
+            "title": "🏗️ Pad activity: Completed",
+            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+            "at": "2026-12-09T01:02:29.000Z"
+          },
+          "edited_from": "Crews resume work on Pad 2 after Flight 15.",
+          "edited": true,
+          "review_source": "@TrackingTheSB",
+          "updates": [
+            {
+              "date": "19 Nov",
+              "log_date": "19 Nov",
+              "at": "2026-11-19T04:18:37.000Z",
+              "text": "Pad 2 work has resumed.",
+              "push_text": "Pad 2 work has resumed.",
+              "card_text": "Pad 2 work has resumed.",
+              "log_text": "Pad 2 work has resumed.",
+              "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+              "src": "@TrackingTheSB",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "SQD tested at Pad-2.",
+          "card_text": "Pad 2 SQD test completed.",
+          "complete": true,
+          "completed_at": "2026-12-09T01:02:29.000Z",
+          "completed_src": "https://x.com/VickiCocks15/status/2130468090463056343",
+          "frameChecked": true,
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
+              "type": "video",
+              "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+              "author": "TrackingTheSB"
+            }
+          ]
+        },
         {
           "id": "x-2129021485515690174",
           "date": "5 Dec",
@@ -2181,100 +2334,6 @@
           "review_source": "@RGVaerialphotos",
           "edited_from": "Work continues on Pad 1.",
           "edited": true
-        },
-        {
-          "id": "x-2123269690457780726",
-          "date": "9 Dec",
-          "log_date": "9 Dec",
-          "at": "2026-12-09T01:02:29.000Z",
-          "text": "The SQD has been tested at Pad-2 this evening.",
-          "x_text": "The SQD has been tested at Pad-2 this evening.",
-          "log_text": "Pad 2 SQD test completed.",
-          "status_line": "Pad 2 SQD tested.",
-          "url": "https://x.com/VickiCocks15/status/2130468090463056343",
-          "src": "@VickiCocks15",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "pad",
-          "hardware": "Pad 2",
-          "x_post": {
-            "post_id": "2130468090463056343",
-            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
-            "created_at": "2026-12-09T01:02:29.000Z",
-            "text": "The SQD has been tested at Pad-2 this evening. @LabPadre",
-            "author": {
-              "name": "VixXi",
-              "username": "VickiCocks15",
-              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2130467638732005376/vid/avc1/1280x720/XPd9oq2n2w8pjZ6N.mp4?tag=14",
-                "w": 1280,
-                "h": 720
-              }
-            ]
-          },
-          "x_posts": [
-            "2123269690457780726",
-            "2130468090463056343"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-            "post_id": "2123269690457780726",
-            "author": "TrackingTheSB",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "pad_work|16|PAD2",
-            "type": "pad_work",
-            "flight": 16,
-            "hardware": "PAD2",
-            "phase": "completed"
-          },
-          "push": {
-            "title": "🏗️ Pad activity: Completed",
-            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
-            "at": "2026-12-09T01:02:29.000Z"
-          },
-          "edited_from": "Crews resume work on Pad 2 after Flight 15.",
-          "edited": true,
-          "review_source": "@TrackingTheSB",
-          "updates": [
-            {
-              "date": "19 Nov",
-              "log_date": "19 Nov",
-              "at": "2026-11-19T04:18:37.000Z",
-              "text": "Pad 2 work has resumed.",
-              "push_text": "Pad 2 work has resumed.",
-              "card_text": "Pad 2 work has resumed.",
-              "log_text": "Pad 2 work has resumed.",
-              "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-              "src": "@TrackingTheSB",
-              "phase": "progress",
-              "tier": 2
-            }
-          ],
-          "push_text": "SQD tested at Pad-2.",
-          "card_text": "Pad 2 SQD test completed.",
-          "complete": true,
-          "completed_at": "2026-12-09T01:02:29.000Z",
-          "completed_src": "https://x.com/VickiCocks15/status/2130468090463056343",
-          "frameChecked": true,
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
-              "type": "video",
-              "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-              "author": "TrackingTheSB"
-            }
-          ]
         },
         {
           "id": "f16-s43-2115315741709001123",
@@ -2565,7 +2624,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 2 SQD tested."
+      "log_latest": "Booster 23 pad activity ongoing."
     },
     {
       "id": "faa",
@@ -5034,6 +5093,29 @@
         "cardId": "rtf-faa-faa",
         "beatId": "rtf-faa-faa",
         "beatDate": ""
+      },
+      {
+        "id": "pill-B23-pad-f16-r1",
+        "box": "pad",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "label": "9 Dec",
+        "text": "Booster 23 released by chopsticks with gridfin test at pad.",
+        "url": "https://x.com/VickiCocks15/status/2130756469276524867",
+        "links": 1,
+        "at": "2026-12-09",
+        "endAt": "2026-12-09",
+        "sources": [
+          {
+            "url": "https://x.com/VickiCocks15/status/2130756469276524867"
+          }
+        ],
+        "sourceId": "x-2130756469276524867",
+        "sourceDate": "9 Dec",
+        "cardId": "rtf-pad-B23",
+        "beatId": "x-2130756469276524867",
+        "beatDate": "9 Dec"
       },
       {
         "id": "pill-PAD-pad-f16-r1",
