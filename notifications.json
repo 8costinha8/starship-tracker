@@ -4197,6 +4197,17 @@
       "where": "road",
       "verdict": "blocked: visible title differs: \"💥 Static fires: Completed\" vs push \"💥 Static fires\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires: Completed",
+      "body": "Booster 23 mounted on OLM at Pad 2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130769004234985531",
+      "url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+      "at": "2026-12-09T21:31:41.000Z",
+      "sent_at": "2026-12-09T22:05:34.307Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 mounted on the OLM at Pad 2.\" vs push \"Booster 23 mounted on OLM at Pad 2.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
