@@ -4116,6 +4116,24 @@
       "gate": "hold passed (1 run)",
       "key": "starship|other|9 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 was rolled out to Pad 2 for a static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxg1v674-c02bee",
+      "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+      "at": "2026-12-09T11:33:40.000Z",
+      "sent_at": "2026-12-09T12:05:37.925Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "B23|rollout|9 Dec",
+      "delivery": {
+        "tokens": 6,
+        "success": 6,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
