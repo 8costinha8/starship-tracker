@@ -4069,6 +4069,40 @@
           "messaging/registration-token-not-registered": 1
         }
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 moved out of the ringyard.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxfpxhu0-f1245b",
+      "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+      "at": "2026-12-09T05:59:33.000Z",
+      "sent_at": "2026-12-09T06:38:16.483Z",
+      "where": "feed",
+      "verdict": "silent: minor transport — a push went out 0.5h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "B23|transport|9 Dec",
+      "guard": "G6 (warn): minor update at 06:xx UK (held for the app)"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "B23 rolling toward Pad 2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130543586831921395",
+      "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+      "at": "2026-12-09T06:02:29.000Z",
+      "sent_at": "2026-12-09T06:38:16.584Z",
+      "where": "road",
+      "verdict": "blocked: visible title differs: \"💥 Static fires: In progress\" vs push \"💥 Static fires · Flight 16\"",
+      "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires: In progress",
+      "body": "Booster 23 heading to launch site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130543586831921395",
+      "url": "https://x.com/RGVaerialphotos/status/2130240992095744105",
+      "at": "2026-12-08T10:00:05.000Z",
+      "sent_at": "2026-12-09T06:38:16.337Z",
+      "where": "road",
+      "verdict": "silent: source post older than 6h (20.6h)"
     }
   ]
 }
