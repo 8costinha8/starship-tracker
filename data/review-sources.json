@@ -3462,7 +3462,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T05:51:09.816Z",
       "flight": 16
+    },
+    {
+      "id": "2130543586831921395",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+      "published_utc": "2026-12-09T06:02:29.000Z",
+      "text": "The road delay was just removed from the website but it could be a mistake. Booster 23 just took a short walk out of the ringyard so it looks like it could still be going out to Pad 2 tonight. Follow Our Journey: https://t.co/7M81jpsR3W 📸@NASASpaceflight | Starbase Live | https://t.co/CAVBNbNjq1 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T06:06:16.973Z",
+      "flight": 16
+    },
+    {
+      "id": "2130542850400211252",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+      "published_utc": "2026-12-09T05:59:33.000Z",
+      "text": "Booster 23 has moved out of the ringyard. The road delay was just removed but it could just be a website glitch as it has happened before. Watch B23 live: https://t.co/dKkcMf32In",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T06:06:16.973Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T05:51:09.816Z"
+  "updated_at": "2026-12-09T06:06:16.973Z"
 }

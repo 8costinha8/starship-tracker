@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T05:51:09.968Z",
+  "updatedAt": "2026-12-09T06:06:17.057Z",
   "categories": [
     {
       "id": "cryo",
@@ -718,6 +718,87 @@
       "status": "progress",
       "latest": "Ship 43 fired all six engines.",
       "history": [
+        {
+          "id": "x-2130543586831921395",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T06:02:29.000Z",
+          "text": "Booster 23 moved out of the ringyard.",
+          "x_text": "Booster 23 moved out of the ringyard.",
+          "push_text": "B23 rolling toward Pad 2.",
+          "card_text": "Booster 23 rolled out of the ringyard.",
+          "log_text": "Booster 23 rolled out of the ringyard.",
+          "status_line": "Booster 23 rolling to Pad 2.",
+          "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+          "src": "@TrackingTheSB",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "x_post": {
+            "post_id": "2130543586831921395",
+            "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+            "created_at": "2026-12-09T06:02:29.000Z",
+            "text": "The road delay was just removed from the website but it could be a mistake. Booster 23 just took a short walk out of the ringyard so it looks like it could still be going out to Pad 2 tonight. Follow Our Journey: https://t.co/7M81jpsR3W 📸@NASASpaceflight | Starbase Live | https://t.co/CAVBNbNjq1 #Tracking ⁠#Starship #Starbase #SpaceX",
+            "author": {
+              "name": "StarshipTracking",
+              "username": "TrackingTheSB",
+              "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZE1m50bAAA8ROf.jpg",
+                "w": 1012,
+                "h": 818
+              }
+            ],
+            "link": {
+              "url": "https://starship-tracking.com/",
+              "title": "Starship Tracking",
+              "description": "Starship Tracking follows SpaceX Starship activity across LC-39A, Starbase Texas, and Starbase Louisiana.",
+              "image": "https://pbs.twimg.com/news_img/2129787926951206912/-vpii2_3?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2130543586831921395",
+            "2130542850400211252"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+            "post_id": "2130542850400211252",
+            "author": "RGVaerialphotos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZE1OmzagAAm6cc.jpg"
+          },
+          "tier": 3,
+          "reported": "progress",
+          "display": "notify_only",
+          "milestone": {
+            "key": "rollout|16|B23",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "expected"
+          },
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/TrackingTheSB/status/2130543586831921395",
+            "at": "2026-12-09T06:02:29.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@TrackingTheSB",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HZE1m50bAAA8ROf.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+              "author": "RGVaerialphotos"
+            }
+          ]
+        },
         {
           "id": "x-2130240992095744105",
           "date": "8 Dec",
@@ -1748,7 +1829,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Ship 43 static fire done."
+      "log_latest": "Booster 23 rolling to Pad 2."
     },
     {
       "id": "pad",
@@ -2975,6 +3056,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mxfpxhu0-f1245b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 moved out of the ringyard.",
+      "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+      "at": "2026-12-09T05:59:33.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "src": "@RGVaerialphotos"
+    },
+    {
       "id": "news-mxfp8hdc-f5aaac",
       "kind": "news",
       "title": "🚀 Starship",
@@ -2982,7 +3074,9 @@
       "url": "https://x.com/StarbaseInfos/status/2130537952736387091",
       "at": "2026-12-09T05:40:06.000Z",
       "date": "9 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxenjgqw-4b9241",
@@ -3086,7 +3180,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@LabPadre"
     },
     {
@@ -3100,7 +3194,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@NASASpaceflight"
     },
     {
@@ -3195,7 +3289,9 @@
       "at": "2026-12-04T02:44:28.000Z",
       "date": "4 Dec",
       "flight": 16,
-      "src": "@NASASpaceflight"
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx8ctcbs-da74d5",
@@ -3424,18 +3520,6 @@
       "src": "@LabPadre",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwl8vr54-0b81de",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starbase tower chopsticks caught their first Starship.",
-      "url": "https://x.com/SpaceX/status/2122814338893332591",
-      "at": "2026-11-17T22:09:13.000Z",
-      "date": "17 Nov",
-      "flight": 15,
-      "src": "@SpaceX",
-      "later_flight": true
     }
   ],
   "hardware_flights": {
@@ -3521,31 +3605,35 @@
     "https://pbs.twimg.com/amplify_video_thumb/2129021124889509888/img/wZPSbCX_tkVk1ZHu.jpg": "images/cache/amplify_video_thumb_2129021124889509888_img_wZPSbCX_tkVk1ZHu.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg": "images/cache/amplify_video_thumb_2129329740519784449_img_PXkjfnwTx2yC6Cws.jpg",
     "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg": "images/cache/media_HY5fMPUa8AA-pPu.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg": "images/cache/amplify_video_thumb_2129824764789403648_img_VrDKUzq9O_N8bxlV.jpg"
+    "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg": "images/cache/amplify_video_thumb_2129824764789403648_img_VrDKUzq9O_N8bxlV.jpg",
+    "https://pbs.twimg.com/media/HZE1OmzagAAm6cc.jpg": "images/cache/media_HZE1OmzagAAm6cc.jpg",
+    "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg": "images/cache/media_HY_pCAAaEAAbMBY.jpg"
   },
   "self_check": {
-    "at": "2026-12-08T06:05:24.940Z",
-    "fixes": 8,
-    "flags": 8,
+    "at": "2026-12-09T06:06:11.502Z",
+    "fixes": 7,
+    "flags": 10,
     "counts": {
       "event-time": 3,
-      "source-badge": 4,
-      "image-cache": 1
+      "source-badge": 2,
+      "image-cache": 2
     },
     "judge_calls": 1,
     "flagged": [
       "[event-time] x-2129248360901030299 card \"Ship 43 fired all six engines in a full-length static fire.\" 2026-12-05T16:15:43.000Z vs feed news-mx9ns0iw-bcd8fa \"Ship 43 completed a single engine static fire.\" 2026-12-05T00:12:41.000Z: not provably the same event; both kept (tiers 1/2)",
+      "[missing-row] feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Road card Static fires · Ship 43 › 4 Dec · 13:51: \"TFRs active for potential Flight 16 static fires.\" has no verb (fragment)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-duplicate] Static fires · Ship 43: \"Ship 43 completed a single-engine static fire at Massey's.\" and \"Ship 43 completed its first single engine static fire test.\" (5 Dec · 00:11) are the same event",
-      "[render-mismatch] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" ≠ Road card Raptor engines · Ship 43: \"Ship 43 is due to receive all six Raptors at Mega Bay 2.\" (same post https://x.com/Blobifie/status/2114673311045353935)"
+      "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
+      "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
+      "[render-shorthand] Road card Pad activity · Launch pad › 9 Dec · 01:02: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
+      "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
+      "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)"
     ],
     "render": {
       "status": "failed",
-      "failures": 6
+      "failures": 7
     }
   },
   "mission_updates": {
@@ -3585,6 +3673,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwl8vr54-0b81de",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starbase tower chopsticks caught their first Starship.",
+      "url": "https://x.com/SpaceX/status/2122814338893332591",
+      "at": "2026-11-17T22:09:13.000Z",
+      "date": "17 Nov",
+      "flight": 15,
+      "src": "@SpaceX",
+      "later_flight": true
+    },
     {
       "id": "news-mwk4o8sw-9a293e",
       "kind": "news",
@@ -5679,7 +5779,7 @@
         {
           "kind": "road_delay",
           "weight": 0.3,
-          "url": "https://x.com/StarbaseInfos/status/2130308946523046243"
+          "url": "https://x.com/StarbaseInfos/status/2130537952736387091"
         }
       ],
       "shown_at": "2026-12-08T13:35:30.216Z"
