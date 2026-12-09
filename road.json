@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T06:50:34.652Z",
+  "updatedAt": "2026-12-09T07:36:02.487Z",
   "categories": [
     {
       "id": "cryo",
@@ -688,6 +688,73 @@
       "status": "progress",
       "latest": "Ship 43 fired all six engines.",
       "history": [
+        {
+          "id": "x-2130566640093864397",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T07:34:05.000Z",
+          "text": "Road closure for production to pad lifted early.",
+          "x_text": "Road closure for production to pad lifted early.",
+          "push_text": "Road delay to pad lifted early.",
+          "card_text": "Road delay to pad was lifted early.",
+          "log_text": "Road delay to pad was lifted early.",
+          "status_line": "Road delay to pad lifted early.",
+          "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+          "src": "@StarbaseInfos",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "static",
+          "hardware": null,
+          "flight": 16,
+          "x_post": {
+            "post_id": "2130566640093864397",
+            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "created_at": "2026-12-09T07:34:05.000Z",
+            "text": "✅ LIFTED EARLY · Starbase road delay Production to Pad Was: Dec 8, 11:59 PM → Dec 9, 4:00 AM CT Removed from the city's list 2h 25 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+            "author": {
+              "name": "Starbase Infos 🚀",
+              "username": "StarbaseInfos",
+              "avatar": "https://pbs.twimg.com/profile_images/1956861500074717184/xIOPqN3J_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png",
+                "w": 1200,
+                "h": 675
+              }
+            ]
+          },
+          "x_posts": [
+            "2130566640093864397"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "post_id": "2130566640093864397",
+            "author": "StarbaseInfos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "rollout|16|-",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": null,
+            "phase": "expected"
+          },
+          "push": {
+            "title": "💥 Static fires",
+            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
+            "at": "2026-12-09T07:34:05.000Z",
+            "body": "Likely static fire activity.",
+            "unconfirmed": true
+          },
+          "frameChecked": true,
+          "review_source": "@StarbaseInfos"
+        },
         {
           "id": "x-2130543586831921395",
           "date": "8 Dec",
