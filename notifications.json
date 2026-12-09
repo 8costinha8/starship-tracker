@@ -4134,6 +4134,29 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxg5bld4-89f047",
+      "url": "https://x.com/LabPadre/status/2130651281060417830",
+      "at": "2026-12-09T13:10:25.000Z",
+      "sent_at": "2026-12-09T13:36:19.514Z",
+      "where": "feed",
+      "verdict": "silent: minor transport — a push went out 1.5h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "B23|transport|9 Dec"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Booster 23 lifted to launch mount ahead of static fires.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2130652573166157877",
+      "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+      "at": "2026-12-09T13:15:33.000Z",
+      "sent_at": "2026-12-09T13:36:19.604Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 lifted to launch mount ahead of static fire tests.\" vs push \"Booster 23 lifted to launch mount ahead of static fires.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
