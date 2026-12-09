@@ -4036,6 +4036,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🏗️ Pad activity: Completed",
+      "body": "SQD tested at Pad-2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2123269690457780726",
+      "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+      "at": "2026-12-09T01:02:29.000Z",
+      "sent_at": "2026-12-09T01:35:33.838Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Pad 2 SQD test completed.\" vs push \"SQD tested at Pad-2.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
