@@ -4157,6 +4157,24 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 lifted to launch mount ahead of static fire tests.\" vs push \"Booster 23 lifted to launch mount ahead of static fires.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a static fire of Booster 23.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxg69wpc-2afec8",
+      "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
+      "at": "2026-12-09T13:37:06.000Z",
+      "sent_at": "2026-12-09T13:50:51.804Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "not an X tracker post",
+      "key": "B23|static_fire|9 Dec|booster",
+      "delivery": {
+        "tokens": 6,
+        "success": 6,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
