@@ -612,6 +612,24 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2130626932022681750": {
+     "id": "2130626932022681750",
+     "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+     "author": "Flight2Starship",
+     "at": "2026-12-09T11:33:40.000Z",
+     "text": "Booster 23 has been rolled out to Pad 2 for a 33 engine static fire. Road closures have been posted for December 10th and 11th. 📸NSF https://t.co/XIklY9usrA",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
+       "w": 2048,
+       "h": 1053
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
