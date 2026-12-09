@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T13:50:48.374Z",
+  "updatedAt": "2026-12-09T14:05:50.264Z",
   "categories": [
     {
       "id": "cryo",
@@ -3278,7 +3278,8 @@
       "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
       "at": "2026-12-09T13:37:06.000Z",
       "date": "9 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxg5bld4-89f047",
