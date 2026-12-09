@@ -98,9 +98,16 @@
     ]
   },
   "card_health": {
-    "open": 0,
-    "items": [],
-    "at": "2026-12-08T14:20:37.191Z"
+    "open": 1,
+    "items": [
+      {
+        "card": "B23 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/VickiCocks15/status/2130652573166157877",
+        "first_seen": "2026-12-09T13:36:16.051Z"
+      }
+    ],
+    "at": "2026-12-09T13:36:16.051Z"
   },
   "needs_review": {
     "size": 13,

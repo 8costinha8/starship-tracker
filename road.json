@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T13:20:39.772Z",
+  "updatedAt": "2026-12-09T13:36:16.652Z",
   "categories": [
     {
       "id": "cryo",
@@ -3277,7 +3277,8 @@
       "url": "https://x.com/LabPadre/status/2130651281060417830",
       "at": "2026-12-09T13:10:25.000Z",
       "date": "9 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxg1v674-a669d7",
@@ -6056,6 +6057,11 @@
           "kind": "road_delay",
           "weight": 0.3,
           "url": "https://x.com/StarbaseInfos/status/2130566640093864397"
+        },
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/LabPadre/status/2130651281060417830"
         }
       ],
       "shown_at": "2026-12-08T13:35:30.216Z"
