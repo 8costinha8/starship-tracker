@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "9 Dec",
-  "updatedAt": "2026-12-09T00:20:52.462Z",
+  "updatedAt": "2026-12-09T01:05:51.578Z",
   "categories": [
     {
       "id": "cryo",
@@ -1755,8 +1755,8 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "progress",
-      "latest": "Pad 2 deluge system part-testing completed.",
+      "status": "complete",
+      "latest": "Complete",
       "history": [
         {
           "id": "x-2129021485515690174",
@@ -1887,46 +1887,42 @@
         },
         {
           "id": "x-2123269690457780726",
-          "date": "19 Nov",
-          "log_date": "19 Nov",
-          "at": "2026-11-19T04:18:37.000Z",
-          "text": "Pad 2 work has resumed.",
-          "x_text": "Pad 2 work has resumed.",
-          "push_text": "Pad 2 work has resumed.",
-          "card_text": "Pad 2 work has resumed.",
-          "log_text": "Pad 2 work has resumed.",
-          "status_line": "Pad 2 repairs underway.",
-          "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-          "src": "@TrackingTheSB",
+          "date": "9 Dec",
+          "log_date": "9 Dec",
+          "at": "2026-12-09T01:02:29.000Z",
+          "text": "The SQD has been tested at Pad-2 this evening.",
+          "x_text": "The SQD has been tested at Pad-2 this evening.",
+          "log_text": "Pad 2 SQD test completed.",
+          "status_line": "Pad 2 SQD tested.",
+          "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+          "src": "@VickiCocks15",
           "trust": "trusted",
           "x_first": true,
           "stage": "pad",
           "hardware": "Pad 2",
           "x_post": {
-            "post_id": "2123269690457780726",
-            "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-            "created_at": "2026-11-19T04:18:37.000Z",
-            "text": "Crews are quickly back at work on Pad 2 following Starship Flight 15.\n\nFollow Our Journey: https://t.co/b1ZNQAwhGM \n\n📸Casper Harris | Starship Tracking  \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/jLoTTI2H4v",
+            "post_id": "2130468090463056343",
+            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+            "created_at": "2026-12-09T01:02:29.000Z",
+            "text": "The SQD has been tested at Pad-2 this evening. @LabPadre",
             "author": {
-              "name": "StarshipTracking",
-              "username": "TrackingTheSB",
-              "avatar": "https://pbs.twimg.com/profile_images/2122552796767555584/PBxiOqGV_normal.jpg"
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
             },
             "media": [
               {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HXdeREuXIAAswmd.jpg"
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2130467638732005376/vid/avc1/1280x720/XPd9oq2n2w8pjZ6N.mp4?tag=14",
+                "w": 1280,
+                "h": 720
               }
-            ],
-            "link": {
-              "url": "https://starship-tracking.com",
-              "title": "Starship Tracking",
-              "description": "Starship Tracking follows SpaceX Starship activity across LC-39A, Starbase Texas, and Starbase Louisiana.",
-              "image": "https://pbs.twimg.com/news_img/2123269739740852224/qvs2jWvA?format=jpg&name=orig"
-            }
+            ]
           },
           "x_posts": [
-            "2123269690457780726"
+            "2123269690457780726",
+            "2130468090463056343"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -1943,17 +1939,45 @@
             "type": "pad_work",
             "flight": 16,
             "hardware": "PAD2",
-            "phase": "progress"
+            "phase": "completed"
           },
           "push": {
-            "title": "🏗️ Pad activity: In progress",
-            "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-            "at": "2026-11-19T04:18:37.000Z"
+            "title": "🏗️ Pad activity: Completed",
+            "url": "https://x.com/VickiCocks15/status/2130468090463056343",
+            "at": "2026-12-09T01:02:29.000Z"
           },
-          "frameChecked": true,
           "edited_from": "Crews resume work on Pad 2 after Flight 15.",
           "edited": true,
-          "review_source": "@TrackingTheSB"
+          "review_source": "@TrackingTheSB",
+          "updates": [
+            {
+              "date": "19 Nov",
+              "log_date": "19 Nov",
+              "at": "2026-11-19T04:18:37.000Z",
+              "text": "Pad 2 work has resumed.",
+              "push_text": "Pad 2 work has resumed.",
+              "card_text": "Pad 2 work has resumed.",
+              "log_text": "Pad 2 work has resumed.",
+              "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+              "src": "@TrackingTheSB",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "SQD tested at Pad-2.",
+          "card_text": "Pad 2 SQD test completed.",
+          "complete": true,
+          "completed_at": "2026-12-09T01:02:29.000Z",
+          "completed_src": "https://x.com/VickiCocks15/status/2130468090463056343",
+          "frameChecked": true,
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2130467638732005376/img/HnUz9hrKzz2iGDov.jpg",
+              "type": "video",
+              "post_url": "https://x.com/TrackingTheSB/status/2123269690457780726",
+              "author": "TrackingTheSB"
+            }
+          ]
         },
         {
           "id": "f16-s43-2115315741709001123",
@@ -2244,7 +2268,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 2 deluge system tested."
+      "log_latest": "Pad 2 SQD tested."
     },
     {
       "id": "faa",
@@ -4631,17 +4655,17 @@
         "beatDate": ""
       },
       {
-        "id": "pill-PAD-pad-f16-r2",
+        "id": "pill-PAD-pad-f16-r1",
         "box": "pad",
         "vehicle": "Pad 2",
         "vehicleId": "PAD",
         "flight": 16,
-        "label": "5 Dec",
+        "label": "5–9 Dec",
         "text": "Pad 2 deluge system part-testing completed.",
         "url": "https://x.com/LabPadre/status/2129021485515690174",
         "links": 1,
         "at": "2026-12-05",
-        "endAt": "2026-12-05",
+        "endAt": "2026-12-09",
         "sources": [
           {
             "url": "https://x.com/LabPadre/status/2129021485515690174"
@@ -4652,29 +4676,6 @@
         "cardId": "rtf-pad-pad",
         "beatId": "x-2129021485515690174",
         "beatDate": "5 Dec"
-      },
-      {
-        "id": "pill-PAD-pad-f16-r1",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 16,
-        "label": "19 Nov",
-        "text": "Pad 2 work has resumed.",
-        "url": "https://x.com/TrackingTheSB/status/2123269690457780726",
-        "links": 1,
-        "at": "2026-11-19",
-        "endAt": "2026-11-19",
-        "sources": [
-          {
-            "url": "https://x.com/TrackingTheSB/status/2123269690457780726"
-          }
-        ],
-        "sourceId": "x-2123269690457780726",
-        "sourceDate": "19 Nov",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2123269690457780726",
-        "beatDate": "19 Nov"
       },
       {
         "id": "pill-S42-pad-f15-r1",
