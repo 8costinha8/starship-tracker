@@ -3429,7 +3429,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-08T14:36:30.446Z",
       "flight": 16
+    },
+    {
+      "id": "2130455289895768152",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2130455289895768152",
+      "published_utc": "2026-12-09T00:11:37.000Z",
+      "text": "🚧 New beach closure — Boca Chica Beach Thursday, December 10th 2026 12:00 → 22:00 CST — Primary Friday, December 11th 2026 06:00 → 18:00 CST — Backup https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T00:20:52.375Z",
+      "flight": 16
+    },
+    {
+      "id": "2130454904485359638",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2130454904485359638",
+      "published_utc": "2026-12-09T00:10:05.000Z",
+      "text": "🏖️ NEW · Boca Chica Beach closure 🕒 Primary: Dec 10, 12:00 PM → 10:00 PM CT 🕒 Backup: Dec 11, 6:00 AM → 6:00 PM CT 🌐 Dec 10, 18:00 → Dec 11, 04:00 UTC ⏳ Starts in 1d 17h Beach closures usually signal testing or a launch attempt. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-09T00:20:52.375Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-08T14:36:30.446Z"
+  "updated_at": "2026-12-09T00:20:52.375Z"
 }
