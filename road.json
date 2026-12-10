@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T13:50:54.241Z",
+  "updatedAt": "2026-12-10T15:06:02.787Z",
   "categories": [
     {
       "id": "cryo",
@@ -3487,6 +3487,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxhogtq8-1a0391",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A NOTAM for a Hawaii contingency splashdown was posted for Flight 16.",
+      "url": "https://x.com/Flight2Starship/status/2131039771380404533",
+      "at": "2026-12-10T14:54:08.000Z",
+      "date": "10 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxg69wpc-2afec8",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3685,7 +3695,9 @@
       "at": "2026-12-05T15:58:16.000Z",
       "date": "5 Dec",
       "flight": 16,
-      "src": "@SpaceX"
+      "src": "@SpaceX",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mx9nw0tc-c763d5",
@@ -3949,16 +3961,6 @@
       "refiled_pin": "22 Nov reliability-b1: Starship news (Flight 16 vehicle plan), not a static fire; keeps purpose.js from re-filing it into Static fires",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mwp16sow-322d70",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 44 and Booster 24 were together at Massey's for testing.",
-      "url": "https://x.com/NASASpaceflight/status/2123774597967540724",
-      "at": "2026-11-20T13:44:56.000Z",
-      "date": "20 Nov",
-      "src": "@NASASpaceflight"
     }
   ],
   "hardware_flights": {
@@ -4120,6 +4122,16 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwp16sow-322d70",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 44 and Booster 24 were together at Massey's for testing.",
+      "url": "https://x.com/NASASpaceflight/status/2123774597967540724",
+      "at": "2026-11-20T13:44:56.000Z",
+      "date": "20 Nov",
+      "src": "@NASASpaceflight"
+    },
     {
       "id": "news-mwokrjyw-87ace3",
       "kind": "news",
