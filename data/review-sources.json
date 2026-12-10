@@ -3715,7 +3715,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T15:20:52.651Z",
       "flight": 16
+    },
+    {
+      "id": "2131074846255726986",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131074846255726986",
+      "published_utc": "2026-12-10T17:13:31.000Z",
+      "text": "A SpaceX \"Sharing the Sky\" update notes Starship airspace closures should shrink as it reaches full operations. Notes that most Falcon 9 closures are down about 45 percent since 2022, and Flight 15's launch airspace reopened within 11 minutes. Also offering a free \"Cleared\" tool to provide airlines with real-time launch data.",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T17:20:56.860Z",
+      "flight": 16
+    },
+    {
+      "id": "2131073455600636276",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2131073455600636276",
+      "published_utc": "2026-12-10T17:07:59.000Z",
+      "text": "Starship is fundamentally changing how humanity launches to outer space. With full and rapid reusability, space access will look similar to air travel today, where thousands of vehicles simultaneously move people and cargo safely through the skies → https://t.co/UNy3SQpNrv",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T17:20:56.860Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T15:20:52.651Z"
+  "updated_at": "2026-12-10T17:20:56.860Z"
 }
