@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T03:20:29.206Z",
+  "updatedAt": "2026-12-10T04:20:38.222Z",
   "categories": [
     {
       "id": "cryo",
@@ -6301,21 +6301,6 @@
           "kind": "spotter_ahead_of",
           "weight": 0.2,
           "url": "https://x.com/RGVaerialphotos/status/2130858454449545586"
-        }
-      ],
-      "shown_at": "2026-12-08T13:35:30.216Z"
-    },
-    {
-      "vehicle": "B24",
-      "card": "rtf-pad-B24",
-      "step": "arrival",
-      "text": "Arrival in Florida likely in the coming days.",
-      "confidence": 0.6,
-      "signals": [
-        {
-          "kind": "marine_notice",
-          "weight": 0.2,
-          "url": "https://x.com/Blobifie/status/2130152994138440131"
         }
       ],
       "shown_at": "2026-12-08T13:35:30.216Z"
