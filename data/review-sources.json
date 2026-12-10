@@ -3638,7 +3638,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T00:05:52.755Z",
       "flight": 16
+    },
+    {
+      "id": "2130832303555576203",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2130832303555576203",
+      "published_utc": "2026-12-10T01:09:44.000Z",
+      "text": "NASA has announced that they plan on rolling the Artemis III SLS Short Stack to LC-39B on the 28th of december for its WDR!! The short stack consists of only the twin SRB's and the core stage as Artemis III wont be using an upper stage. Once at LC-39B, a tanking test will be performed to validate the core stage and the new redesigned LH2 umbilical plates.",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T01:20:36.813Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T00:05:52.755Z"
+  "updated_at": "2026-12-10T01:20:36.813Z"
 }
