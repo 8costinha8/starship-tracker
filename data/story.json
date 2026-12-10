@@ -630,6 +630,25 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2130848917550252339": {
+     "id": "2130848917550252339",
+     "url": "https://x.com/Blobifie/status/2130848917550252339",
+     "author": "Blobifie",
+     "at": "2026-12-10T02:15:45.000Z",
+     "text": "Booster 23 was rolled out to the launch site and lifed onto Pad-2 last night ahead of its static fire campaign! This might also be the last time this booster rolls out to the pad prior to FLT-16 (If they are really determined to launch on DEC 16) https://t.co/zJHlsTHpot",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2130848540050288640/img/WmbOht_OpVbgLz7r.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2130848540050288640/vid/avc1/1920x1080/ZhzbvznTNfrJSM5W.mp4",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
