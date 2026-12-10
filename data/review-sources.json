@@ -3770,7 +3770,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T22:20:57.407Z",
       "flight": 16
+    },
+    {
+      "id": "2131159952542810358",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131159952542810358",
+      "published_utc": "2026-12-10T22:51:42.000Z",
+      "text": "We'll know if they've fixed the deluge system soon. Water trucks are refilling the tanks. A deluge test is required before Booster 23's Static Fire test. https://t.co/HSumkyMNOs",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T23:05:53.367Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T22:20:57.407Z"
+  "updated_at": "2026-12-10T23:05:53.367Z"
 }
