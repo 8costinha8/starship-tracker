@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T04:20:38.222Z",
+  "updatedAt": "2026-12-10T06:05:32.187Z",
   "categories": [
     {
       "id": "cryo",
@@ -2205,7 +2205,7 @@
           "text": "Booster 23 released by chopsticks with gridfin test at pad.",
           "x_text": "Booster 23 released by chopsticks with gridfin test at pad.",
           "push_text": "B23 deployed by chopsticks after gridfin wiggle.",
-          "card_text": "Booster 23 released by chopsticks at Pad 2.",
+          "card_text": "Booster 23 deployed by chopsticks at Pad 2.",
           "log_text": "Booster 23 released by chopsticks at Pad 2.",
           "status_line": "Booster 23 pad activity ongoing.",
           "url": "https://x.com/VickiCocks15/status/2130756469276524867",
@@ -2254,7 +2254,21 @@
             "url": "https://x.com/VickiCocks15/status/2130756469276524867",
             "at": "2026-12-09T20:08:24.000Z"
           },
-          "review_source": "@VickiCocks15"
+          "review_source": "@VickiCocks15",
+          "updates": [
+            {
+              "date": "9 Dec",
+              "at": "2026-12-09T13:10:25.000Z",
+              "text": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
+              "card_text": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
+              "url": "https://x.com/LabPadre/status/2130651281060417830",
+              "src": "@LabPadre",
+              "handle": "LabPadre",
+              "phase": "progress",
+              "tier": 2,
+              "self_check": "from feed news-mxg5bld4-89f047"
+            }
+          ]
         },
         {
           "id": "x-2123269690457780726",
@@ -3492,7 +3506,8 @@
       "at": "2026-12-09T13:10:25.000Z",
       "date": "9 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mxg1v674-a669d7",
@@ -3503,7 +3518,8 @@
       "at": "2026-12-09T11:33:40.000Z",
       "date": "9 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@Flight2Starship"
     },
     {
       "id": "news-mxg1v674-c02bee",
@@ -3514,7 +3530,8 @@
       "at": "2026-12-09T11:33:40.000Z",
       "date": "9 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@Flight2Starship"
     },
     {
       "id": "news-mxfpxhu0-f1245b",
@@ -3642,7 +3659,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@LabPadre"
     },
     {
@@ -3656,7 +3673,7 @@
       "flight": 16,
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
+      "event_card": "x-2129006007086989559",
       "src": "@NASASpaceflight"
     },
     {
@@ -4029,21 +4046,27 @@
     "https://pbs.twimg.com/media/HY5fMPUa8AA-pPu.jpg": "images/cache/media_HY5fMPUa8AA-pPu.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg": "images/cache/amplify_video_thumb_2129824764789403648_img_VrDKUzq9O_N8bxlV.jpg",
     "https://pbs.twimg.com/media/HZE1OmzagAAm6cc.jpg": "images/cache/media_HZE1OmzagAAm6cc.jpg",
-    "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg": "images/cache/media_HY_pCAAaEAAbMBY.jpg"
+    "https://pbs.twimg.com/media/HY_pCAAaEAAbMBY.jpg": "images/cache/media_HY_pCAAaEAAbMBY.jpg",
+    "https://pbs.twimg.com/media/HZIKuToWUAAjxZp.jpg": "images/cache/media_HZIKuToWUAAjxZp.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2130651632694120448/img/ADdvovk0sgKxo83K.jpg": "images/cache/amplify_video_thumb_2130651632694120448_img_ADdvovk0sgKxo83K.jpg",
+    "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg": "images/cache/media_HZE7mTKasAAa2zl.jpg",
+    "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png": "images/cache/media_HZFLEZZX0AA6vVH.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2130756281984077825/img/dfw_N6TusY2yQCK2.jpg": "images/cache/amplify_video_thumb_2130756281984077825_img_dfw_N6TusY2yQCK2.jpg"
   },
   "self_check": {
-    "at": "2026-12-09T06:06:11.502Z",
-    "fixes": 7,
-    "flags": 10,
+    "at": "2026-12-10T06:05:25.933Z",
+    "fixes": 15,
+    "flags": 11,
     "counts": {
       "event-time": 3,
-      "source-badge": 2,
-      "image-cache": 2
+      "missing-row": 3,
+      "past-tense": 1,
+      "source-badge": 3,
+      "image-cache": 5
     },
     "judge_calls": 1,
     "flagged": [
       "[event-time] x-2129248360901030299 card \"Ship 43 fired all six engines in a full-length static fire.\" 2026-12-05T16:15:43.000Z vs feed news-mx9ns0iw-bcd8fa \"Ship 43 completed a single engine static fire.\" 2026-12-05T00:12:41.000Z: not provably the same event; both kept (tiers 1/2)",
-      "[missing-row] feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
@@ -4051,11 +4074,13 @@
       "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
       "[render-shorthand] Road card Pad activity · Launch pad › 9 Dec · 01:02: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
-      "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)"
+      "[render-mismatch] Flight Log raptor Booster 23 9 Dec: \"Booster 23 rolled out to Pad 2.\" ≠ Road card Raptor engines · Booster 23: \"Booster 23 has all 33 Raptors installed.\" (same post https://x.com/Flight2Starship/status/2130626932022681750)",
+      "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)",
+      "[render-mismatch] Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 released by chopsticks with gridfin test at pad.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)"
     ],
     "render": {
       "status": "failed",
-      "failures": 7
+      "failures": 9
     }
   },
   "mission_updates": {

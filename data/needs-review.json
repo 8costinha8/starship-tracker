@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "date": "2026-12-10T06:05:31.867Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/VickiCocks15/status/2130756469276524867",
+      "values": [
+        "Booster 23 released by chopsticks at Pad 2.",
+        "Booster 23 released by chopsticks with gridfin test at pad."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 released by chopsticks with gridfin test at pad.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)"
+    },
+    {
+      "date": "2026-12-10T06:05:31.867Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/Flight2Starship/status/2130626932022681750",
+      "values": [
+        "Booster 23 rolled out to Pad 2.",
+        "Booster 23 has all 33 Raptors installed."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log raptor Booster 23 9 Dec: \"Booster 23 rolled out to Pad 2.\" ≠ Road card Raptor engines · Booster 23: \"Booster 23 has all 33 Raptors installed.\" (same post https://x.com/Flight2Starship/status/2130626932022681750)"
+    },
+    {
       "date": "2026-12-09T06:06:16.832Z",
       "type": "render-mismatch",
       "item": "https://x.com/Blobifie/status/2114880263264346277",
