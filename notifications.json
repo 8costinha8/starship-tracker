@@ -4208,6 +4208,25 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 mounted on the OLM at Pad 2.\" vs push \"Booster 23 mounted on OLM at Pad 2.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A NOTAM for a Hawaii contingency splashdown was posted for Flight 16.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxhogtq8-1a0391",
+      "url": "https://x.com/Flight2Starship/status/2131039771380404533",
+      "at": "2026-12-10T14:54:08.000Z",
+      "sent_at": "2026-12-10T15:35:36.775Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "F16|flight_results|10 Dec",
+      "guard": "G3 (warn): \"flight_results\" claim but no Flight 16 liftoff in the last 72h",
+      "delivery": {
+        "tokens": 6,
+        "success": 6,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
