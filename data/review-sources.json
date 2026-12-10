@@ -3616,7 +3616,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-09T23:50:57.461Z",
       "flight": 16
+    },
+    {
+      "id": "2130815648267731440",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130815648267731440",
+      "published_utc": "2026-12-10T00:03:33.000Z",
+      "text": "Starbase Xpanded is live in 10 minutes",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T00:05:52.755Z",
+      "flight": 16
+    },
+    {
+      "id": "2130814904550785199",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2130814904550785199",
+      "published_utc": "2026-12-10T00:00:36.000Z",
+      "text": "Starship Update with Max Evans (@_MaxQ_) ➡️https://t.co/TPoJNWqIO8",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T00:05:52.755Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-09T23:50:57.461Z"
+  "updated_at": "2026-12-10T00:05:52.755Z"
 }
