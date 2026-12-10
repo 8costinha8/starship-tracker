@@ -3704,7 +3704,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T15:06:02.662Z",
       "flight": 16
+    },
+    {
+      "id": "2131044792507253115",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131044792507253115",
+      "published_utc": "2026-12-10T15:14:06.000Z",
+      "text": "🔄 UPDATED · Boca Chica Beach closure 🕒 Dec 11, 6:00 AM → 6:00 PM CT 🌐 Dec 11, 12:00 → Dec 12, 00:00 UTC ⏳ Starts in 20h Was: Dec 10, 12:00 PM → 10:00 PM CT Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T15:20:52.651Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T15:06:02.662Z"
+  "updated_at": "2026-12-10T15:20:52.651Z"
 }
