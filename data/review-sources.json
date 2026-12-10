@@ -3682,7 +3682,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T12:06:36.216Z",
       "flight": 16
+    },
+    {
+      "id": "2131014284356272515",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2131014284356272515",
+      "published_utc": "2026-12-10T13:12:52.000Z",
+      "text": "SpaceX predicts rapid increase in Starship launches https://t.co/XlBMRFsPqy",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T13:21:26.856Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T12:06:36.216Z"
+  "updated_at": "2026-12-10T13:21:26.856Z"
 }

@@ -52,7 +52,7 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-10T07:20:24.951Z",
+    "at": "2026-12-10T13:20:34.910Z",
     "ok": true,
     "error": null,
     "gaps": 0,
@@ -100,14 +100,8 @@
     ]
   },
   "card_health": {
-    "open": 2,
+    "open": 1,
     "items": [
-      {
-        "card": "B23 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/VickiCocks15/status/2130652573166157877",
-        "first_seen": "2026-12-09T13:36:16.051Z"
-      },
       {
         "card": "B23 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
@@ -115,7 +109,7 @@
         "first_seen": "2026-12-09T21:50:29.867Z"
       }
     ],
-    "at": "2026-12-09T21:50:29.867Z"
+    "at": "2026-12-10T13:21:26.307Z"
   },
   "needs_review": {
     "size": 15,
