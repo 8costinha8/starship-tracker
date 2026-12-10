@@ -34,6 +34,15 @@
           "url": "https://x.com/Blobifie/status/2130152994138440131"
         }
       ]
+    },
+    {
+      "type": "outcome",
+      "id": "B23|static_fire|2026-12-08",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "outcome": "expired",
+      "outcome_at": "2026-12-10T13:35:45.527Z",
+      "lag_h": null
     }
   ]
 }
