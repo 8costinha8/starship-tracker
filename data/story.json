@@ -649,6 +649,24 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2131039771380404533": {
+     "id": "2131039771380404533",
+     "url": "https://x.com/Flight2Starship/status/2131039771380404533",
+     "author": "Flight2Starship",
+     "at": "2026-12-10T14:54:08.000Z",
+     "text": "A NOTAM for a Hawaii contingency splashdown has been posted for Starship Flight 16!! Launch is still set for December 16th. https://t.co/Vv0mtu3X1v",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZL5XzVXsAApcdW.jpg",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "splashdown"
+     ]
     }
    }
   },
