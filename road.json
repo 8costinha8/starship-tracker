@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T21:05:53.551Z",
+  "updatedAt": "2026-12-10T21:20:29.301Z",
   "categories": [
     {
       "id": "cryo",
@@ -718,6 +718,82 @@
       "status": "progress",
       "latest": "Booster 23 lifted to launch mount for…",
       "history": [
+        {
+          "id": "x-2126775393306968158",
+          "date": "10 Dec",
+          "log_date": "10 Dec",
+          "at": "2026-12-10T20:53:33.000Z",
+          "text": "Steel trench floor pieces lifted at Pad 1.",
+          "x_text": "Steel trench floor pieces lifted at Pad 1.",
+          "log_text": "Steel pieces lifted into Pad 1 trench.",
+          "status_line": "Pad 1 trench work in progress.",
+          "url": "https://x.com/VickiCocks15/status/2131130218492420115",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "Pad 1",
+          "x_post": {
+            "post_id": "2131130218492420115",
+            "url": "https://x.com/VickiCocks15/status/2131130218492420115",
+            "created_at": "2026-12-10T20:53:33.000Z",
+            "text": "...and Larry's woken up again and is back to lifting steel trench floor pieces to the Pad-1 trench. Currently, tomorrow's testing closure still stands... @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131129939462144000/img/4wJsUAwYetD9x2mf.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131129939462144000/vid/avc1/1280x720/CuBpir_RGk57iQgO.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2126775393306968158",
+            "2131130218492420115"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+            "post_id": "2126775393306968158",
+            "author": "RGVaerialphotos",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD1",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD1",
+            "phase": "progress"
+          },
+          "push": {
+            "title": "🏗️ Pad activity · Flight 16",
+            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+            "at": "2026-11-28T20:29:01.000Z"
+          },
+          "review_source": "@RGVaerialphotos",
+          "edited_from": "Work continues on Pad 1.",
+          "edited": true,
+          "push_text": "Trench work ongoing at Pad 1.",
+          "card_text": "Steel pieces lifted into Pad 1 trench.",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131129939462144000/img/4wJsUAwYetD9x2mf.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+              "author": "RGVaerialphotos"
+            }
+          ],
+          "refiled_from": "pad"
+        },
         {
           "id": "x-2130769004234985531",
           "date": "9 Dec",
@@ -2426,94 +2502,21 @@
           "edited": true
         },
         {
-          "id": "x-2126775393306968158",
-          "date": "10 Dec",
-          "log_date": "10 Dec",
-          "at": "2026-12-10T20:53:33.000Z",
-          "text": "Steel trench floor pieces lifted at Pad 1.",
-          "x_text": "Steel trench floor pieces lifted at Pad 1.",
-          "log_text": "Steel pieces lifted into Pad 1 trench.",
-          "status_line": "Pad 1 trench work in progress.",
-          "url": "https://x.com/VickiCocks15/status/2131130218492420115",
-          "src": "@VickiCocks15",
           "trust": "trusted",
-          "x_first": true,
-          "stage": "pad",
-          "hardware": "Pad 1",
-          "x_post": {
-            "post_id": "2131130218492420115",
-            "url": "https://x.com/VickiCocks15/status/2131130218492420115",
-            "created_at": "2026-12-10T20:53:33.000Z",
-            "text": "...and Larry's woken up again and is back to lifting steel trench floor pieces to the Pad-1 trench. Currently, tomorrow's testing closure still stands... @LabPadre",
-            "author": {
-              "name": "VixXi",
-              "username": "VickiCocks15",
-              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131129939462144000/img/4wJsUAwYetD9x2mf.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2131129939462144000/vid/avc1/1280x720/CuBpir_RGk57iQgO.mp4?tag=14",
-                "w": 1280,
-                "h": 720
-              }
-            ]
-          },
-          "x_posts": [
-            "2126775393306968158",
-            "2131130218492420115"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-            "post_id": "2126775393306968158",
-            "author": "RGVaerialphotos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HYPS7fQasAAlzzP.jpg"
-          },
+          "src": "@RGVaerialphotos",
           "tier": 2,
-          "milestone": {
-            "key": "pad_work|16|PAD1",
-            "type": "pad_work",
-            "flight": 16,
-            "hardware": "PAD1",
-            "phase": "progress"
-          },
-          "push": {
-            "title": "🏗️ Pad activity · Flight 16",
-            "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-            "at": "2026-11-28T20:29:01.000Z"
-          },
-          "review_source": "@RGVaerialphotos",
-          "edited_from": "Work continues on Pad 1.",
-          "edited": true,
-          "updates": [
-            {
-              "date": "28 Nov",
-              "log_date": "28 Nov",
-              "at": "2026-11-28T20:29:01.000Z",
-              "text": "Work continued on Pad 1.",
-              "push_text": "Work continued on Pad 1.",
-              "card_text": "Work continued on Pad 1.",
-              "log_text": "Work continued on Pad 1.",
-              "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-              "src": "@RGVaerialphotos",
-              "phase": "progress",
-              "tier": 2
-            }
-          ],
-          "push_text": "Trench work ongoing at Pad 1.",
-          "card_text": "Steel pieces lifted into Pad 1 trench.",
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131129939462144000/img/4wJsUAwYetD9x2mf.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-              "author": "RGVaerialphotos"
-            }
-          ]
+          "date": "28 Nov",
+          "log_date": "28 Nov",
+          "at": "2026-11-28T20:29:01.000Z",
+          "text": "Work continued on Pad 1.",
+          "push_text": "Work continued on Pad 1.",
+          "card_text": "Work continued on Pad 1.",
+          "log_text": "Work continued on Pad 1.",
+          "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
+          "phase": "progress",
+          "id": "x-2126775393306968158-pad",
+          "split_from": "x-2126775393306968158",
+          "review_source": "@RGVaerialphotos"
         },
         {
           "id": "f16-s43-2115315741709001123",
