@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T02:20:37.135Z",
+  "updated": "2026-12-10T03:05:42.167Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -844,6 +844,12 @@
               "url": "https://x.com/Blobifie/status/2130848917550252339",
               "src": "@Blobifie",
               "at": "2026-12-10T02:15:45.000Z"
+            },
+            {
+              "post_id": "2130858454449545586",
+              "url": "https://x.com/RGVaerialphotos/status/2130858454449545586",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-10T02:53:39.000Z"
             }
           ],
           "source_text": "Booster 23 has been rolled out to Pad 2 for a 33 engine static fire. Road closures have been posted for December 10th and 11th.",
@@ -879,6 +885,24 @@
                   "video_url": "https://video.twimg.com/amplify_video/2130848540050288640/vid/avc1/1920x1080/ZhzbvznTNfrJSM5W.mp4",
                   "w": 1920,
                   "h": 1080
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2130858247414554624/img/jUPtggwkzjdB5qHJ.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2130858247414554624/vid/avc1/3840x2160/M1qmFCBpopq58gY2.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2130858454449545586",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-10T02:53:39.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2130858247414554624/img/jUPtggwkzjdB5qHJ.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2130858247414554624/vid/avc1/3840x2160/M1qmFCBpopq58gY2.mp4",
+                  "w": 3840,
+                  "h": 2160
                 }
               ]
             }
