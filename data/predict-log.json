@@ -43,6 +43,23 @@
       "outcome": "expired",
       "outcome_at": "2026-12-10T13:35:45.527Z",
       "lag_h": null
+    },
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-10",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-10T13:50:53.125Z",
+      "confidence": 0.6,
+      "signals": [
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/RGVaerialphotos/status/2130858454449545586"
+        }
+      ]
     }
   ]
 }

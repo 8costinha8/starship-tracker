@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T13:35:46.382Z",
+  "updatedAt": "2026-12-10T13:50:54.241Z",
   "categories": [
     {
       "id": "cryo",
@@ -6304,7 +6304,23 @@
     ],
     "updatedAt": "2026-12-06T21:01:01.293Z"
   },
-  "predictions": [],
+  "predictions": [
+    {
+      "vehicle": "B23",
+      "card": "rtf-static-B23",
+      "step": "static_fire",
+      "text": "Static fire likely in the coming days.",
+      "confidence": 0.6,
+      "signals": [
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/RGVaerialphotos/status/2130858454449545586"
+        }
+      ],
+      "shown_at": "2026-12-10T13:50:53.125Z"
+    }
+  ],
   "confirmed_rolls": {
     "B23": {
       "id": "fv-b781c15a6e",
