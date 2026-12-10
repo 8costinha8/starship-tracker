@@ -3759,7 +3759,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T21:05:53.457Z",
       "flight": 16
+    },
+    {
+      "id": "2131150110524428631",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131150110524428631",
+      "published_utc": "2026-12-10T22:12:35.000Z",
+      "text": "Oooh...a Ship on the transport stand inside MB-2? Is it 42 preppin' to make room for 46 to get raceways and/or 47 to start stacking ops? Or is it Ship 43 preppin' for sat loading? @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T22:20:57.407Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T21:05:53.457Z"
+  "updated_at": "2026-12-10T22:20:57.407Z"
 }
