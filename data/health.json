@@ -100,16 +100,9 @@
     ]
   },
   "card_health": {
-    "open": 1,
-    "items": [
-      {
-        "card": "B23 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
-        "first_seen": "2026-12-09T21:50:29.867Z"
-      }
-    ],
-    "at": "2026-12-10T13:21:26.307Z"
+    "open": 0,
+    "items": [],
+    "at": "2026-12-10T21:35:30.717Z"
   },
   "needs_review": {
     "size": 15,
