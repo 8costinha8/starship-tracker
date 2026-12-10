@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "10 Dec",
-  "updatedAt": "2026-12-10T06:20:33.754Z",
+  "updatedAt": "2026-12-10T10:05:34.310Z",
   "categories": [
     {
       "id": "cryo",
@@ -6309,19 +6309,9 @@
       "vehicle": "B23",
       "card": "rtf-static-B23",
       "step": "static_fire",
-      "text": "Booster 23 is likely heading for a static fire.",
-      "confidence": 1,
+      "text": "Static fire likely in the coming days.",
+      "confidence": 0.6,
       "signals": [
-        {
-          "kind": "ringwall_or_mb_exit",
-          "weight": 0.3,
-          "url": "https://x.com/RGVaerialphotos/status/2130240992095744105"
-        },
-        {
-          "kind": "road_delay",
-          "weight": 0.3,
-          "url": "https://x.com/StarbaseInfos/status/2130566640093864397"
-        },
         {
           "kind": "spotter_ahead_of",
           "weight": 0.2,
