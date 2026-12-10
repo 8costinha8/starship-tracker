@@ -3660,7 +3660,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T02:20:56.239Z",
       "flight": 16
+    },
+    {
+      "id": "2130858454449545586",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2130858454449545586",
+      "published_utc": "2026-12-10T02:53:39.000Z",
+      "text": "Timelapse of Booster 23 heading to the Launch Site last night ahead of Static Fire testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-10T03:06:05.450Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T02:20:56.239Z"
+  "updated_at": "2026-12-10T03:06:05.450Z"
 }
