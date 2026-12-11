@@ -3781,7 +3781,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-10T23:05:53.367Z",
       "flight": 16
+    },
+    {
+      "id": "2131188561873678801",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131188561873678801",
+      "published_utc": "2026-12-11T00:45:23.000Z",
+      "text": "All about the Starship boosters as B24 heads to Florida and B23 prepares for its Static Fire at Starbase. ➡️https://t.co/15DgxRMSMh",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T00:50:55.714Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-10T23:05:53.367Z"
+  "updated_at": "2026-12-11T00:50:55.714Z"
 }
