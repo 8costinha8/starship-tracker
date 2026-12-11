@@ -4111,7 +4111,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T21:51:11.450Z",
       "flight": 16
+    },
+    {
+      "id": "2131509885070172597",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131509885070172597",
+      "published_utc": "2026-12-11T22:02:12.000Z",
+      "text": "Booster 23 has been fired up this afternoon! Clip has the entire prop load (sped up and silent) and the static fire (real speed, with audio). Deluge system looked just fine, as did the entire test.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T22:08:42.659Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T21:51:11.450Z"
+  "updated_at": "2026-12-11T22:08:42.659Z"
 }
