@@ -99,9 +99,16 @@
     ]
   },
   "card_health": {
-    "open": 0,
-    "items": [],
-    "at": "2026-12-11T19:05:44.728Z"
+    "open": 1,
+    "items": [
+      {
+        "card": "F16 rtf-static-B23",
+        "issue": "lag: a newer post from @efraser77, 11 Dec 21:32 UK, is not on the card",
+        "evidence_url": "https://x.com/efraser77/status/2131502464277123526",
+        "first_seen": "2026-12-11T21:51:10.758Z"
+      }
+    ],
+    "at": "2026-12-11T21:51:10.758Z"
   },
   "needs_review": {
     "size": 15,

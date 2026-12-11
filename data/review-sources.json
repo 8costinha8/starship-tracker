@@ -4089,7 +4089,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T21:36:00.814Z",
       "flight": 16
+    },
+    {
+      "id": "2131504986152742950",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131504986152742950",
+      "published_utc": "2026-12-11T21:42:44.000Z",
+      "text": "Booster 23 has conducted a static fire at Pad-2 ahead of Flight 16, now NET 12/20.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:51:11.450Z",
+      "flight": 16
+    },
+    {
+      "id": "2131504816329253139",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131504816329253139",
+      "published_utc": "2026-12-11T21:42:04.000Z",
+      "text": "Booster 26 has conducted a static fire at Pad-2 ahead of Flight 16, now NET 12/20.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:51:11.450Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T21:36:00.814Z"
+  "updated_at": "2026-12-11T21:51:11.450Z"
 }
