@@ -4346,6 +4346,19 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 static fire preparations started with transport stand moving.\" vs push \"Booster 23 static fire prep: transport stand moving.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Boca Chica Beach closure was announced for December 12.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjdu5zs-e6bbba",
+      "url": "https://x.com/StarbaseInfos/status/2131472115664564707",
+      "at": "2026-12-11T19:32:07.000Z",
+      "sent_at": "2026-12-11T19:36:00.264Z",
+      "where": "feed",
+      "verdict": "silent: duplicate starship|other|11 Dec",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|11 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
     }
   ]
 }
