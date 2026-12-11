@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T22:08:42.816Z",
+  "updatedAt": "2026-12-11T22:20:46.247Z",
   "categories": [
     {
       "id": "cryo",
@@ -6114,6 +6114,13 @@
     ]
   },
   "predicted_candidates": [
+    {
+      "flight": 16,
+      "source": "X @StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2131513138533015928",
+      "date": "2026-12-20",
+      "seen_at": "2026-12-11T22:15:08.000Z"
+    },
     {
       "flight": 16,
       "source": "X @TrackingTheSB",

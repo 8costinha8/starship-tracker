@@ -4122,7 +4122,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T22:08:42.659Z",
       "flight": 16
+    },
+    {
+      "id": "2131513138533015928",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2131513138533015928",
+      "published_utc": "2026-12-11T22:15:08.000Z",
+      "text": "Super Heavy Booster 23 has completed static fire testing at Starbase TX pad 2 in preparation for upcoming Starship flight 16 launching as soon as Dec. 20th. 12/11/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T22:20:46.122Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T22:08:42.659Z"
+  "updated_at": "2026-12-11T22:20:46.122Z"
 }
