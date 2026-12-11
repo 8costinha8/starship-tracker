@@ -4144,7 +4144,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T23:36:03.885Z",
       "flight": 16
+    },
+    {
+      "id": "2131536973881856224",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+      "published_utc": "2026-12-11T23:49:51.000Z",
+      "text": "SpaceX has been busy with Super Heavy boosters for its Starship program. On Friday, it performed a static fire test of Booster 23 while Booster 24 was on a barge heading into the final stretch of its journey to Florida ahead of the first Starship launch from the Sunshine State.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T23:50:54.605Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T23:36:03.885Z"
+  "updated_at": "2026-12-11T23:50:54.605Z"
 }
