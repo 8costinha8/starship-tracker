@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T09:35:30.265Z",
+  "updatedAt": "2026-12-11T12:20:54.709Z",
   "categories": [
     {
       "id": "cryo",
@@ -1299,7 +1299,8 @@
             "2130728944986951830",
             "2131159952542810358",
             "2131188561873678801",
-            "2131315380283191715"
+            "2131315380283191715",
+            "2131362083425984689"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -3931,6 +3932,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxiy7whc-128b0b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "NOTAM was set to start on December 20th after last night's deluge test.",
+      "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+      "at": "2026-12-11T12:14:54.000Z",
+      "date": "10 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxihfy74-e06de7",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4127,7 +4138,9 @@
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
       "event_card": "x-2129248360901030299",
-      "src": "@LabPadre"
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxam6heg-22b0b9",
@@ -4396,16 +4409,6 @@
       "flight": 15,
       "src": "@SpaceX",
       "later_flight": true
-    },
-    {
-      "id": "news-mwpi6yi0-998e69",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Frost was visible on Ship 44's methane tank at Massey's.",
-      "url": "https://x.com/efraser77/status/2123894391177949549",
-      "at": "2026-11-20T21:40:57.000Z",
-      "date": "20 Nov",
-      "src": "@efraser77"
     }
   ],
   "hardware_flights": {
@@ -4569,6 +4572,16 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwpi6yi0-998e69",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Frost was visible on Ship 44's methane tank at Massey's.",
+      "url": "https://x.com/efraser77/status/2123894391177949549",
+      "at": "2026-11-20T21:40:57.000Z",
+      "date": "20 Nov",
+      "src": "@efraser77"
+    },
     {
       "id": "news-mwpe749c-226041",
       "kind": "news",

@@ -3858,7 +3858,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T12:06:08.324Z",
       "flight": 16
+    },
+    {
+      "id": "2131362083425984689",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+      "published_utc": "2026-12-11T12:14:54.000Z",
+      "text": "This NOTAM is now set to start December 20th. Last night a deluge test was conducted and everything is looking good for today’s Booster 23 static fire. https://t.co/leXgkgRbbB",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T12:20:54.547Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T12:06:08.324Z"
+  "updated_at": "2026-12-11T12:20:54.547Z"
 }
