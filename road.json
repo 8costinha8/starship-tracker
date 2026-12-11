@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T21:20:48.759Z",
+  "updatedAt": "2026-12-11T21:36:00.894Z",
   "categories": [
     {
       "id": "cryo",
@@ -3327,6 +3327,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxjhxneo-fa1791",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 completed a static fire test.",
+      "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
+      "at": "2026-12-11T21:26:48.000Z",
+      "date": "11 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxjgtec0-794d25",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3461,7 +3471,9 @@
       "at": "2026-12-08T12:04:53.000Z",
       "date": "8 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxe39gnk-1a1300",
@@ -3796,18 +3808,6 @@
       "at": "2026-11-23T07:22:05.000Z",
       "date": "23 Nov",
       "src": "@RGVaerialphotos"
-    },
-    {
-      "id": "news-mwsfo068-909740",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 entered full cryo testing for Flight 17.",
-      "url": "https://x.com/NASASpaceflight/status/2124637434797346916",
-      "at": "2026-11-22T22:53:32.000Z",
-      "date": "22 Nov",
-      "flight": 17,
-      "later_flight": true,
-      "src": "@NASASpaceflight"
     }
   ],
   "hardware_flights": {
@@ -3971,6 +3971,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwsfo068-909740",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 entered full cryo testing for Flight 17.",
+      "url": "https://x.com/NASASpaceflight/status/2124637434797346916",
+      "at": "2026-11-22T22:53:32.000Z",
+      "date": "22 Nov",
+      "flight": 17,
+      "later_flight": true,
+      "src": "@NASASpaceflight"
+    },
     {
       "id": "news-mwqygy1k-5cfda7",
       "kind": "news",

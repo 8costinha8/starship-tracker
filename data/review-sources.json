@@ -4034,7 +4034,62 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T21:20:48.653Z",
       "flight": 16
+    },
+    {
+      "id": "2131502464277123526",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2131502464277123526",
+      "published_utc": "2026-12-11T21:32:43.000Z",
+      "text": "FIRE! Booster 23 has performed what looked like a pretty clean, full duration static fire test. @NASASpaceflight is still live with our launch stream, and we'll be talking about it on the Flame Trench later as well. https://t.co/DOds5r39rU",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:36:00.814Z",
+      "flight": 16
+    },
+    {
+      "id": "2131502048994812045",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2131502048994812045",
+      "published_utc": "2026-12-11T21:31:04.000Z",
+      "text": "Booster 23 has successfully completed a full duration static fire test! Congrats to the pad team for recovering so quickly! 🎥: @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:36:00.814Z",
+      "flight": 16
+    },
+    {
+      "id": "2131501605635965157",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131501605635965157",
+      "published_utc": "2026-12-11T21:29:18.000Z",
+      "text": "Booster 23 Static Fire!",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:36:00.814Z",
+      "flight": 16
+    },
+    {
+      "id": "2131501168627273786",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2131501168627273786",
+      "published_utc": "2026-12-11T21:27:34.000Z",
+      "text": "Booster 23 has conducted a 33 engine full duration static fire ahead flight!!! 📸NSF https://t.co/p9tXG33Aci",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:36:00.814Z",
+      "flight": 16
+    },
+    {
+      "id": "2131500974233534973",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
+      "published_utc": "2026-12-11T21:26:48.000Z",
+      "text": "STATIC FIRE! Booster 23 fires up ahead of Starship Flight 16 from Starbase Pad 2. ➡️https://t.co/IxkZArJcZh https://t.co/WOI3JnoawB",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:36:00.814Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T21:20:48.653Z"
+  "updated_at": "2026-12-11T21:36:00.814Z"
 }
