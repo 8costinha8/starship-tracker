@@ -3836,7 +3836,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T09:20:52.478Z",
       "flight": 16
+    },
+    {
+      "id": "2131354909974855763",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131354909974855763",
+      "published_utc": "2026-12-11T11:46:23.000Z",
+      "text": "As expected, even if SpaceX conducts a successful Static Fire today, the 16th was way too tight.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T11:50:42.460Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T09:20:52.478Z"
+  "updated_at": "2026-12-11T11:50:42.460Z"
 }
