@@ -4227,6 +4227,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🏗️ Pad activity",
+      "body": "Likely pad activity.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131245620631679265",
+      "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+      "at": "2026-12-11T04:32:07.000Z",
+      "sent_at": "2026-12-11T04:35:53.898Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|pad_work|11 Dec",
+      "guard": "G6 (warn): minor update at 04:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 6,
+        "success": 6,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
