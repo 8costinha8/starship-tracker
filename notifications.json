@@ -4335,6 +4335,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 static fire road closure at launch site.\" vs push \"Road closed for B23 static fire.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Booster 23 static fire prep: transport stand moving.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131461098629198094",
+      "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+      "at": "2026-12-11T18:48:21.000Z",
+      "sent_at": "2026-12-11T19:21:06.057Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 static fire preparations started with transport stand moving.\" vs push \"Booster 23 static fire prep: transport stand moving.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
