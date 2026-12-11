@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T21:35:41.645Z",
+  "updated": "2026-12-11T23:50:35.319Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1000,6 +1000,12 @@
               "url": "https://x.com/CSI_Starbase/status/2131502048994812045",
               "src": "@CSI_Starbase",
               "at": "2026-12-11T21:31:04.000Z"
+            },
+            {
+              "post_id": "2131536973881856224",
+              "url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+              "src": "@SpaceflightNow",
+              "at": "2026-12-11T23:49:51.000Z"
             }
           ],
           "candidates": [
@@ -1032,6 +1038,24 @@
                   "url": "https://pbs.twimg.com/media/HZSdA2cWgAAwPlu.jpg?name=orig",
                   "w": 1256,
                   "h": 1170
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+              "author": "SpaceflightNow",
+              "at": "2026-12-11T23:49:51.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+                  "w": 2160,
+                  "h": 3840
                 }
               ]
             }
@@ -3810,6 +3834,72 @@
             }
           ],
           "display": "card"
+        },
+        {
+          "id": "fv-2108b4dc9f",
+          "key": "B24|barge_loaded|-|11 Dec",
+          "vehicle": "B24",
+          "type": "barge_loaded",
+          "milestone": false,
+          "at": "2026-12-11T23:49:51.000Z",
+          "date": "11 Dec",
+          "text": "Booster 24 was loaded onto a barge at the Port of Brownsville.",
+          "url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+          "src": "@SpaceflightNow",
+          "tier": 1,
+          "post_id": "2131536973881856224",
+          "flight": 17,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+            "score": 2.3
+          },
+          "x_post": {
+            "url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+            "author": {
+              "username": "SpaceflightNow"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+                "w": 2160,
+                "h": 3840
+              }
+            ]
+          },
+          "image_src": "https://x.com/SpaceflightNow/status/2131536973881856224",
+          "sources": [
+            {
+              "post_id": "2131536973881856224",
+              "url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+              "src": "@SpaceflightNow",
+              "at": "2026-12-11T23:49:51.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+              "author": "SpaceflightNow",
+              "at": "2026-12-11T23:49:51.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131534962583064577/vid/avc1/2160x3840/JjQbl_yfMjLBaUIC.mp4",
+                  "w": 2160,
+                  "h": 3840
+                }
+              ]
+            }
+          ],
+          "display": "history_only"
         }
       ],
       "state_at": "2026-11-23T07:22:00.000Z",
