@@ -3968,7 +3968,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T19:35:56.511Z",
       "flight": 16
+    },
+    {
+      "id": "2131473899212726564",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131473899212726564",
+      "published_utc": "2026-12-11T19:39:13.000Z",
+      "text": "SpaceX Conducts Static Fire of Booster 23",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T19:51:28.832Z",
+      "flight": 16
+    },
+    {
+      "id": "2131473871651909978",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131473871651909978",
+      "published_utc": "2026-12-11T19:39:06.000Z",
+      "text": "SpaceX Conducts Static Fire of Booster 23",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T19:51:28.832Z",
+      "flight": 16
+    },
+    {
+      "id": "2131473233912140161",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131473233912140161",
+      "published_utc": "2026-12-11T19:36:34.000Z",
+      "text": "🚧 New beach closure — Boca Chica Beach Friday, December 11th 2026 06:00 → 22:00 CST — Primary Saturday, December 12th 2026 06:00 → 18:00 CST — Primary https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T19:51:28.832Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T19:35:56.511Z"
+  "updated_at": "2026-12-11T19:51:28.832Z"
 }
