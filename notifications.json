@@ -4324,6 +4324,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Road closed for B23 static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131452998324834692",
+      "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+      "at": "2026-12-11T18:16:09.000Z",
+      "sent_at": "2026-12-11T18:52:04.372Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 static fire road closure at launch site.\" vs push \"Road closed for B23 static fire.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
