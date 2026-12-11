@@ -3880,7 +3880,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T13:35:55.701Z",
       "flight": 16
+    },
+    {
+      "id": "2131452998324834692",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+      "published_utc": "2026-12-11T18:16:09.000Z",
+      "text": "The road has been closed for today’s Booster 23 static fire!!! 📸NSF https://t.co/sBr9XXMe72",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T18:21:26.585Z",
+      "flight": 16
+    },
+    {
+      "id": "2131452070720848296",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131452070720848296",
+      "published_utc": "2026-12-11T18:12:28.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Friday, December 11th 2026 23:59 → 12th 04:00 CST — Masseys to Production https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T18:21:26.585Z",
+      "flight": 16
+    },
+    {
+      "id": "2131451468544659571",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131451468544659571",
+      "published_utc": "2026-12-11T18:10:05.000Z",
+      "text": "🚧 NEW · Starbase road delay Masseys to Production 🕒 Dec 11, 11:59 PM → Dec 12, 4:00 AM CT 🌐 Dec 12, 05:59 → 10:00 UTC ⏳ Starts in 11h Likely vehicle transport to/from the Massey's test site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T18:21:26.585Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T13:35:55.701Z"
+  "updated_at": "2026-12-11T18:21:26.585Z"
 }

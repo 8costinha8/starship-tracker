@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T18:05:40.424Z",
+  "updatedAt": "2026-12-11T18:21:26.708Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,99 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Sheriff arrives at LBJ enforcing road…",
+      "latest": "Road closed for Booster 23 static…",
       "history": [
+        {
+          "id": "x-2131452998324834692",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T18:16:09.000Z",
+          "text": "Road closed for Booster 23 static fire.",
+          "x_text": "Road closed for Booster 23 static fire.",
+          "push_text": "Road closed for B23 static fire.",
+          "card_text": "Booster 23 static fire road closure at launch site.",
+          "log_text": "Booster 23 static fire road closure at launch site.",
+          "status_line": "Booster 23 static fire in progress.",
+          "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+          "src": "@Flight2Starship",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131452998324834692",
+            "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+            "created_at": "2026-12-11T18:16:09.000Z",
+            "text": "The road has been closed for today’s Booster 23 static fire!!! 📸NSF https://t.co/sBr9XXMe72",
+            "author": {
+              "name": "Ship 25",
+              "username": "Flight2Starship",
+              "avatar": "https://pbs.twimg.com/profile_images/2056010843922345984/OdcJJwHy_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
+                "w": 617,
+                "h": 361
+              }
+            ]
+          },
+          "x_posts": [
+            "2131452998324834692"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
+            "post_id": "2131452998324834692",
+            "author": "Flight2Starship",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "static_fire|16|B23",
+            "type": "static_fire",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "progress"
+          },
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+            "at": "2026-12-11T18:16:09.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@Flight2Starship",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "author": "Flight2Starship"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
+              "author": "VickiCocks15"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            }
+          ]
+        },
         {
           "id": "x-2131448362360881473",
           "date": "11 Dec",
@@ -851,6 +942,12 @@
           "refiled_from": "pad",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "author": "Flight2Starship"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
               "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
@@ -953,6 +1050,12 @@
           "review_source": "@CSI_Starbase",
           "refiled_from": "pad",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "author": "Flight2Starship"
+            },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
@@ -1096,6 +1199,12 @@
           },
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "author": "Flight2Starship"
+            },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
@@ -1979,24 +2088,6 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
               "author": "RGVaerialphotos"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
             }
           ],
           "cascade": {
@@ -2011,194 +2102,9 @@
             ]
           },
           "card_text": "Ship 43 fired all six engines in a full-length static fire."
-        },
-        {
-          "id": "x-2129006007086989559",
-          "date": "5 Dec",
-          "log_date": "5 Dec",
-          "at": "2026-12-05T00:30:22.000Z",
-          "text": "Ship 43 completed its first single engine static fire test.",
-          "x_text": "Ship 43 completed its first single engine static fire test.",
-          "log_text": "Ship 43 completed its first single engine static fire test.",
-          "status_line": "Ship 43 static fire done.",
-          "url": "https://x.com/Blobifie/status/2129010455108800630",
-          "src": "@Blobifie",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "S43",
-          "flight": 16,
-          "x_post": {
-            "post_id": "2129010455108800630",
-            "url": "https://x.com/Blobifie/status/2129010455108800630",
-            "created_at": "2026-12-05T00:30:22.000Z",
-            "text": "Ship 43 has completed its 1st single engine static fire test!! (The tweet before this was actually the ship being detanked because i suck at my job) https://t.co/Syy5zvJmNl",
-            "author": {
-              "name": "Blobifi",
-              "username": "Blobifie",
-              "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2129009763270938624/vid/avc1/1970x1106/WsHy8KDJOMCSOWE0.mp4",
-                "w": 1970,
-                "h": 1106
-              },
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2129010247956406272/vid/avc1/1968x1104/b5T2r5AgWIxfIb8d.mp4",
-                "w": 1968,
-                "h": 1104
-              }
-            ]
-          },
-          "x_posts": [
-            "2129006007086989559",
-            "2129005592698384886",
-            "2129010455108800630",
-            "2129017149859807627",
-            "2129248390932275695",
-            "2129248360901030299",
-            "2129278621407981867",
-            "2129283095127851485",
-            "2129303008249106546",
-            "2129329857956110835"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-            "post_id": "2129329857956110835",
-            "author": "Blobifie",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129329740519784449/vid/avc1/1920x1080/lVGTCERGtjBfebt5.mp4"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "static_fire|16|S43",
-            "type": "static_fire",
-            "flight": 16,
-            "hardware": "S43",
-            "phase": "completed"
-          },
-          "complete": true,
-          "updates": [
-            {
-              "date": "5 Dec",
-              "log_date": "5 Dec",
-              "at": "2026-12-05T00:11:02.000Z",
-              "text": "Ship 43 completed a single-engine static fire at Massey's.",
-              "push_text": "Ship 43 completed a single-engine static fire at Massey's.",
-              "card_text": "Ship 43 completed a single-engine static fire at Massey's.",
-              "log_text": "Ship 43 completed a single-engine static fire at Massey's.",
-              "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-              "src": "@NASASpaceflight",
-              "phase": "completed",
-              "tier": 1
-            },
-            {
-              "date": "5 Dec",
-              "log_date": "5 Dec",
-              "at": "2026-12-05T00:12:41.000Z",
-              "text": "Single engine static fire of Ship 43 complete.",
-              "push_text": "Single engine static fire of Ship 43 complete.",
-              "card_text": "Ship 43 completed a single-engine static fire.",
-              "log_text": "Ship 43 completed a single-engine static fire.",
-              "url": "https://x.com/LabPadre/status/2129006007086989559",
-              "src": "@LabPadre",
-              "phase": "completed",
-              "tier": 2
-            }
-          ],
-          "completed_at": "2026-12-05T00:11:02.000Z",
-          "completed_src": "https://x.com/NASASpaceflight/status/2129005592698384886",
-          "push": {
-            "title": "💥 Static fires: In progress",
-            "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-            "at": "2026-12-05T00:11:02.000Z"
-          },
-          "review_source": "NASASpaceFlight.com",
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129329740519784449/img/PXkjfnwTx2yC6Cws.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129009763270938624/img/Zb7_mGTmnizn_Dax.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129010247956406272/img/mtHcH2nuCxVrTUJL.jpg",
-              "type": "video",
-              "post_url": "https://x.com/Blobifie/status/2129329857956110835",
-              "author": "Blobifie"
-            }
-          ],
-          "edited_from": "Starship Flight 16 Ship 43 single-engine static fire test at Massey's.",
-          "edited": true,
-          "push_text": "Ship 43 completes first single engine static fire.",
-          "card_text": "Ship 43 completed its first single engine static fire test.",
-          "cascade": {
-            "first_at": "2026-12-05T00:30:22.000Z",
-            "sources": [
-              {
-                "post_id": "2129010455108800630",
-                "author": "Blobifie",
-                "tier": 2,
-                "at": "2026-12-05T00:30:22.000Z"
-              },
-              {
-                "post_id": "2129017149859807627",
-                "author": "RGVaerialphotos",
-                "tier": 2,
-                "at": "2026-12-05T00:56:58.000Z"
-              },
-              {
-                "post_id": "2129248390932275695",
-                "author": "NASASpaceflight",
-                "tier": 2,
-                "at": "2026-12-05T16:15:50.000Z"
-              },
-              {
-                "post_id": "2129248360901030299",
-                "author": "NASASpaceflight",
-                "tier": 2,
-                "at": "2026-12-05T16:15:43.000Z"
-              },
-              {
-                "post_id": "2129278621407981867",
-                "author": "NASASpaceflight",
-                "tier": 2,
-                "at": "2026-12-05T18:15:58.000Z"
-              },
-              {
-                "post_id": "2129303008249106546",
-                "author": "RGVaerialphotos",
-                "tier": 2,
-                "at": "2026-12-05T19:52:52.000Z"
-              },
-              {
-                "post_id": "2129329857956110835",
-                "author": "Blobifie",
-                "tier": 2,
-                "at": "2026-12-05T21:39:33.000Z"
-              }
-            ],
-            "confirmed": true,
-            "confirmed_at": "2026-12-05T00:45:33.561Z"
-          },
-          "text_locked": true
         }
       ],
-      "log_latest": "Static fire road closure in progress."
+      "log_latest": "Booster 23 static fire in progress."
     },
     {
       "id": "pad",
@@ -5655,45 +5561,22 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 1 · 9 Dec",
-        "text": "Booster 23 lifted to launch mount for static fire tests.",
-        "url": "https://x.com/VickiCocks15/status/2130652573166157877",
+        "label": "Round 1 · 9–11 Dec",
+        "text": "Road closed for Booster 23 static fire.",
+        "url": "https://x.com/Flight2Starship/status/2131452998324834692",
         "links": 1,
         "at": "2026-12-09",
-        "endAt": "2026-12-09",
+        "endAt": "2026-12-11",
         "sources": [
           {
-            "url": "https://x.com/VickiCocks15/status/2130652573166157877"
+            "url": "https://x.com/Flight2Starship/status/2131452998324834692"
           }
         ],
-        "sourceId": "x-2130652573166157877",
-        "sourceDate": "9 Dec",
+        "sourceId": "x-2131452998324834692",
+        "sourceDate": "11 Dec",
         "cardId": "rtf-static-B23",
-        "beatId": "x-2130652573166157877",
-        "beatDate": "9 Dec"
-      },
-      {
-        "id": "pill-S43-static-f16-r1",
-        "box": "static",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "label": "Round 1 · 5 Dec",
-        "text": "Ship 43 completed its first single engine static fire test.",
-        "url": "https://x.com/Blobifie/status/2129010455108800630",
-        "links": 1,
-        "at": "2026-12-05",
-        "endAt": "2026-12-05",
-        "sources": [
-          {
-            "url": "https://x.com/Blobifie/status/2129010455108800630"
-          }
-        ],
-        "sourceId": "x-2129006007086989559",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-static-S43",
-        "beatId": "x-2129248360901030299",
-        "beatDate": "5 Dec"
+        "beatId": "x-2131452998324834692",
+        "beatDate": "11 Dec"
       },
       {
         "id": "pill-S42-static-f15-r1",
@@ -5745,7 +5628,7 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 2 · 5 Dec",
+        "label": "Round 1 · 5 Dec",
         "text": "Ship 43 fired all six engines in a full-length static fire.",
         "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
         "links": 1,
