@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T12:20:39.544Z",
+  "updated": "2026-12-11T13:35:38.321Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -3877,7 +3877,74 @@
       "flight_history": [],
       "first_seen": "2026-12-08T14:33:47.000Z",
       "first_src": "https://x.com/VickiCocks15/status/2130309870746247409",
-      "events": []
+      "events": [
+        {
+          "id": "fv-eb90457797",
+          "key": "B26|build|-|11 Dec",
+          "vehicle": "B26",
+          "type": "build",
+          "milestone": false,
+          "at": "2026-12-11T13:21:13.000Z",
+          "date": "11 Dec",
+          "text": "Booster 26 A4 section has moved into MB-1.",
+          "url": "https://x.com/VickiCocks15/status/2131378775950553183",
+          "src": "@VickiCocks15",
+          "tier": 2,
+          "post_id": "2131378775950553183",
+          "flight": null,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2131378654328352768/img/HJeOxwzQnvrUWXuh.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131378654328352768/vid/avc1/1280x720/853lB291FikK4Wct.mp4?tag=14",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/VickiCocks15/status/2131378775950553183",
+            "author": {
+              "username": "VickiCocks15"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131378654328352768/img/HJeOxwzQnvrUWXuh.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131378654328352768/vid/avc1/1280x720/853lB291FikK4Wct.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "image_src": "https://x.com/VickiCocks15/status/2131378775950553183",
+          "sources": [
+            {
+              "post_id": "2131378775950553183",
+              "url": "https://x.com/VickiCocks15/status/2131378775950553183",
+              "src": "@VickiCocks15",
+              "at": "2026-12-11T13:21:13.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131378654328352768/img/HJeOxwzQnvrUWXuh.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131378654328352768/vid/avc1/1280x720/853lB291FikK4Wct.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/VickiCocks15/status/2131378775950553183",
+              "author": "VickiCocks15",
+              "at": "2026-12-11T13:21:13.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131378654328352768/img/HJeOxwzQnvrUWXuh.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131378654328352768/vid/avc1/1280x720/853lB291FikK4Wct.mp4?tag=14",
+                  "w": 1280,
+                  "h": 720
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        }
+      ]
     }
   },
   "pads": {
