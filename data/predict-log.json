@@ -60,6 +60,15 @@
           "url": "https://x.com/RGVaerialphotos/status/2130858454449545586"
         }
       ]
+    },
+    {
+      "type": "outcome",
+      "id": "B23|static_fire|2026-12-10",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "outcome": "hit",
+      "outcome_at": "2026-12-11T12:14:54.000Z",
+      "lag_h": 22.4
     }
   ]
 }
