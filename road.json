@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T04:50:46.726Z",
+  "updatedAt": "2026-12-11T05:05:25.919Z",
   "categories": [
     {
       "id": "cryo",
@@ -719,6 +719,106 @@
       "latest": "Deluge test performed at Pad 2 ahead…",
       "history": [
         {
+          "id": "x-2131247306196557938",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T04:38:49.000Z",
+          "text": "Pad 2 trench deluge system activated after explosion.",
+          "x_text": "Pad 2 trench deluge system activated after explosion.",
+          "push_text": "Pad 2 deluge system activated.",
+          "card_text": "Pad 2 trench deluge system was activated.",
+          "log_text": "Pad 2 trench deluge system was activated.",
+          "status_line": "Pad 2 deluge test completed.",
+          "url": "https://x.com/efraser77/status/2131247306196557938",
+          "src": "@efraser77",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "Pad 2",
+          "x_post": {
+            "post_id": "2131247306196557938",
+            "url": "https://x.com/efraser77/status/2131247306196557938",
+            "created_at": "2026-12-11T04:38:49.000Z",
+            "text": "A long day of waiting has finally paid off! The Pad 2 trench deluge system was activated a few minutes ago. Hopfully this clears the way for a static fire on Friday. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+            "author": {
+              "name": "Erik Fraser",
+              "username": "efraser77",
+              "avatar": "https://pbs.twimg.com/profile_images/1480766056163516418/kpdQxuPR_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14",
+                "w": 1920,
+                "h": 1080
+              }
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+              "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
+              "description": "Starship is SpaceX's fully reusable launch system which is being de...",
+              "image": "https://pbs.twimg.com/news_img/2129816574445957120/AApWOPk8?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2131247306196557938"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/efraser77/status/2131247306196557938",
+            "post_id": "2131247306196557938",
+            "author": "efraser77",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "🏗️ Pad activity: Complete",
+            "url": "https://x.com/efraser77/status/2131247306196557938",
+            "at": "2026-12-11T04:38:49.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@efraser77",
+          "refiled_from": "pad",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+              "author": "TrackingTheSB"
+            }
+          ]
+        },
+        {
           "id": "x-2131245620631679265",
           "date": "11 Dec",
           "log_date": "11 Dec",
@@ -789,6 +889,12 @@
           "review_source": "@CSI_Starbase",
           "refiled_from": "pad",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
+            },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
               "type": "video",
@@ -920,6 +1026,12 @@
           },
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
+            },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
               "type": "video",
@@ -1086,6 +1198,12 @@
           "review_source": "@VickiCocks15",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
+            },
+            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
               "type": "video",
               "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
@@ -1111,12 +1229,6 @@
             },
             {
               "image": "https://pbs.twimg.com/media/HZE7mTKasAAa2zl.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
-              "author": "TrackingTheSB"
-            },
-            {
-              "image": "https://pbs.twimg.com/media/HZGB5fQXIAALGp5.jpg",
               "type": "photo",
               "post_url": "https://x.com/TrackingTheSB/status/2130549786864648648",
               "author": "TrackingTheSB"
@@ -2507,81 +2619,8 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "complete",
-      "latest": "Complete",
+      "latest": "Booster 23 released by chopsticks with gridfin test at pad.",
       "history": [
-        {
-          "id": "x-2131247306196557938",
-          "date": "11 Dec",
-          "log_date": "11 Dec",
-          "at": "2026-12-11T04:38:49.000Z",
-          "text": "Pad 2 trench deluge system activated after explosion.",
-          "x_text": "Pad 2 trench deluge system activated after explosion.",
-          "push_text": "Pad 2 deluge system activated.",
-          "card_text": "Pad 2 trench deluge system was activated.",
-          "log_text": "Pad 2 trench deluge system was activated.",
-          "status_line": "Pad 2 deluge test completed.",
-          "url": "https://x.com/efraser77/status/2131247306196557938",
-          "src": "@efraser77",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "pad",
-          "hardware": "Pad 2",
-          "x_post": {
-            "post_id": "2131247306196557938",
-            "url": "https://x.com/efraser77/status/2131247306196557938",
-            "created_at": "2026-12-11T04:38:49.000Z",
-            "text": "A long day of waiting has finally paid off! The Pad 2 trench deluge system was activated a few minutes ago. Hopfully this clears the way for a static fire on Friday. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
-            "author": {
-              "name": "Erik Fraser",
-              "username": "efraser77",
-              "avatar": "https://pbs.twimg.com/profile_images/1480766056163516418/kpdQxuPR_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14",
-                "w": 1920,
-                "h": 1080
-              }
-            ],
-            "link": {
-              "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
-              "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
-              "description": "Starship is SpaceX's fully reusable launch system which is being de...",
-              "image": "https://pbs.twimg.com/news_img/2129816574445957120/AApWOPk8?format=jpg&name=orig"
-            }
-          },
-          "x_posts": [
-            "2131247306196557938"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/efraser77/status/2131247306196557938",
-            "post_id": "2131247306196557938",
-            "author": "efraser77",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "pad_work|16|PAD2",
-            "type": "pad_work",
-            "flight": 16,
-            "hardware": "PAD2",
-            "phase": "completed"
-          },
-          "complete": true,
-          "push": {
-            "title": "🏗️ Pad activity: Complete",
-            "url": "https://x.com/efraser77/status/2131247306196557938",
-            "at": "2026-12-11T04:38:49.000Z"
-          },
-          "frameChecked": true,
-          "review_source": "@efraser77"
-        },
         {
           "id": "x-2130756469276524867",
           "date": "9 Dec",
@@ -3116,7 +3155,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad 2 deluge test completed."
+      "log_latest": "Booster 23 pad activity ongoing."
     },
     {
       "id": "faa",
@@ -5623,29 +5662,6 @@
         "beatDate": ""
       },
       {
-        "id": "pill-PAD-pad-f16-r1",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 16,
-        "label": "5–11 Dec",
-        "text": "Pad 2 deluge system part-testing completed.",
-        "url": "https://x.com/LabPadre/status/2129021485515690174",
-        "links": 1,
-        "at": "2026-12-05",
-        "endAt": "2026-12-11",
-        "sources": [
-          {
-            "url": "https://x.com/LabPadre/status/2129021485515690174"
-          }
-        ],
-        "sourceId": "x-2129021485515690174",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2129021485515690174",
-        "beatDate": "5 Dec"
-      },
-      {
         "id": "pill-B23-pad-f16-r1",
         "box": "pad",
         "vehicle": "Booster 23",
@@ -5667,6 +5683,29 @@
         "cardId": "rtf-pad-B23",
         "beatId": "x-2130756469276524867",
         "beatDate": "9 Dec"
+      },
+      {
+        "id": "pill-PAD-pad-f16-r1",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 16,
+        "label": "5–9 Dec",
+        "text": "Pad 2 deluge system part-testing completed.",
+        "url": "https://x.com/LabPadre/status/2129021485515690174",
+        "links": 1,
+        "at": "2026-12-05",
+        "endAt": "2026-12-09",
+        "sources": [
+          {
+            "url": "https://x.com/LabPadre/status/2129021485515690174"
+          }
+        ],
+        "sourceId": "x-2129021485515690174",
+        "sourceDate": "5 Dec",
+        "cardId": "rtf-pad-pad",
+        "beatId": "x-2129021485515690174",
+        "beatDate": "5 Dec"
       },
       {
         "id": "pill-S42-pad-f15-r1",
