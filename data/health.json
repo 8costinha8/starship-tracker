@@ -99,16 +99,9 @@
     ]
   },
   "card_health": {
-    "open": 1,
-    "items": [
-      {
-        "card": "F16 rtf-static-S43",
-        "issue": "a completed test is not marked Complete",
-        "evidence_url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-        "first_seen": "2026-12-11T18:51:59.792Z"
-      }
-    ],
-    "at": "2026-12-11T18:51:59.792Z"
+    "open": 0,
+    "items": [],
+    "at": "2026-12-11T19:05:44.728Z"
   },
   "needs_review": {
     "size": 15,

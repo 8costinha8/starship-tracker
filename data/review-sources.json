@@ -3924,7 +3924,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T18:52:00.376Z",
       "flight": 16
+    },
+    {
+      "id": "2131462100140925288",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2131462100140925288",
+      "published_utc": "2026-12-11T18:52:19.000Z",
+      "text": "The BTR has been moved away from the launch site, as @SpaceX gets ready for a static fire today. The quoted post below indicate the fire will happen between 3 and 4 p.m. this afternoon. @NASASpaceflight will be live with commentary when we get closer. 🎥: https://t.co/U5mmqMAp4x https://t.co/F0CVcPwlmQ",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T19:05:45.653Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T18:52:00.376Z"
+  "updated_at": "2026-12-11T19:05:45.653Z"
 }
