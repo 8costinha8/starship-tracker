@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T13:35:38.321Z",
+  "updated": "2026-12-11T18:50:33.459Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -997,6 +997,61 @@
             }
           ],
           "display": "card"
+        },
+        {
+          "id": "fv-5e10c422aa",
+          "key": "B23|move|from the launch site|11 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-11T18:48:21.000Z",
+          "date": "11 Dec",
+          "text": "Booster 23 left the launch site.",
+          "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2131461098629198094",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2131461098629198094",
+              "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-11T18:48:21.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131461050792898561/vid/avc1/1176x660/K-oKuIqUU3CeMSZn.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight",
+              "at": "2026-12-11T18:48:21.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131461050792898561/vid/avc1/1176x660/K-oKuIqUU3CeMSZn.mp4",
+                  "w": 1176,
+                  "h": 660
+                }
+              ]
+            }
+          ],
+          "display": "notify_only",
+          "photo_gate": {
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+            "ok": false,
+            "reasons": [
+              "webcam / livestream frame (nasaspaceflight video)"
+            ],
+            "checked": "2026-12-11"
+          },
+          "image_checked": true
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
