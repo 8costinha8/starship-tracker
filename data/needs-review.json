@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "date": "2026-12-11T17:36:20.482Z",
+      "type": "photo_candidate",
+      "card_id": "x-2130769004234985531",
+      "image_url": "https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg",
+      "post_url": "https://x.com/colleenadastra/status/2131421690538422715",
+      "reason": "media watch: better picture of \"Booster 23 mounted on OLM at Pad 2.\" (score 151 vs 74)",
+      "confidence": 0.9,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 151,
+        "quality": 5
+      },
+      "source": "media-watch",
+      "author": "colleenadastra",
+      "item": "x-2130769004234985531",
+      "values": [
+        "https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg"
+      ],
+      "sources": [
+        "https://x.com/colleenadastra/status/2131421690538422715"
+      ],
+      "msg": "photo_candidate x-2130769004234985531: https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg"
+    },
+    {
       "date": "2026-12-10T06:05:31.867Z",
       "type": "render-mismatch",
       "item": "https://x.com/VickiCocks15/status/2130756469276524867",
