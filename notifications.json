@@ -4268,6 +4268,19 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Pad 2 deluge test was performed.\" vs push \"Deluge test runs at Pad 2.\"",
       "gate": "second trusted source agrees"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxihfy74-e06de7",
+      "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+      "at": "2026-12-11T04:25:16.000Z",
+      "sent_at": "2026-12-11T05:05:28.910Z",
+      "where": "feed",
+      "verdict": "silent: minor pad_work — a push went out 0.5h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "B23|pad_work|11 Dec",
+      "guard": "G6 (warn): minor update at 05:xx UK (held for the app)"
     }
   ]
 }
