@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T06:20:35.299Z",
+  "updatedAt": "2026-12-11T09:20:52.646Z",
   "categories": [
     {
       "id": "cryo",
@@ -1298,7 +1298,8 @@
             "2130658129322897805",
             "2130728944986951830",
             "2131159952542810358",
-            "2131188561873678801"
+            "2131188561873678801",
+            "2131315380283191715"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -2619,8 +2620,76 @@
       "name": "Pad activity",
       "color": "#A88BFF",
       "status": "complete",
-      "latest": "Booster 23 released by chopsticks with gridfin test at pad.",
+      "latest": "Deluge test completed at Pad 2.",
       "history": [
+        {
+          "id": "x-2131315165417062601",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T09:08:28.000Z",
+          "text": "Deluge test completed at Pad 2.",
+          "x_text": "Deluge test completed at Pad 2.",
+          "push_text": "Deluge test completed at Pad 2.",
+          "card_text": "Deluge test completed at Pad 2.",
+          "log_text": "Deluge test completed at Pad 2.",
+          "status_line": "Pad 2 deluge system operational.",
+          "url": "https://x.com/VickiCocks15/status/2131315165417062601",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 2",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131315165417062601",
+            "url": "https://x.com/VickiCocks15/status/2131315165417062601",
+            "created_at": "2026-12-11T09:08:28.000Z",
+            "text": "It happened! Deluge test at Pad-2. Great job done there by the deluge team, to get this back up and running in such short order! @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131314780602261504/img/69xGVXaniBJQQaVF.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131314780602261504/vid/avc1/1280x720/8jldWD9Jl8GJwJad.mp4?tag=14",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "x_posts": [
+            "2131315165417062601"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2131315165417062601",
+            "post_id": "2131315165417062601",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131314780602261504/img/69xGVXaniBJQQaVF.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131314780602261504/vid/avc1/1280x720/8jldWD9Jl8GJwJad.mp4?tag=14"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "🏗️ Pad activity · Flight 16",
+            "url": "https://x.com/VickiCocks15/status/2131315165417062601",
+            "at": "2026-12-11T09:08:28.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@VickiCocks15"
+        },
         {
           "id": "x-2130756469276524867",
           "date": "9 Dec",
@@ -3155,7 +3224,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Booster 23 pad activity ongoing."
+      "log_latest": "Pad 2 deluge system operational."
     },
     {
       "id": "faa",
@@ -5666,6 +5735,29 @@
         "beatDate": ""
       },
       {
+        "id": "pill-PAD-pad-f16-r1",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 16,
+        "label": "5–11 Dec",
+        "text": "Deluge test completed at Pad 2.",
+        "url": "https://x.com/VickiCocks15/status/2131315165417062601",
+        "links": 1,
+        "at": "2026-12-05",
+        "endAt": "2026-12-11",
+        "sources": [
+          {
+            "url": "https://x.com/VickiCocks15/status/2131315165417062601"
+          }
+        ],
+        "sourceId": "x-2131315165417062601",
+        "sourceDate": "11 Dec",
+        "cardId": "rtf-pad-pad",
+        "beatId": "x-2131315165417062601",
+        "beatDate": "11 Dec"
+      },
+      {
         "id": "pill-B23-pad-f16-r1",
         "box": "pad",
         "vehicle": "Booster 23",
@@ -5687,29 +5779,6 @@
         "cardId": "rtf-pad-B23",
         "beatId": "x-2130756469276524867",
         "beatDate": "9 Dec"
-      },
-      {
-        "id": "pill-PAD-pad-f16-r1",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 16,
-        "label": "5–9 Dec",
-        "text": "Pad 2 deluge system part-testing completed.",
-        "url": "https://x.com/LabPadre/status/2129021485515690174",
-        "links": 1,
-        "at": "2026-12-05",
-        "endAt": "2026-12-09",
-        "sources": [
-          {
-            "url": "https://x.com/LabPadre/status/2129021485515690174"
-          }
-        ],
-        "sourceId": "x-2129021485515690174",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2129021485515690174",
-        "beatDate": "5 Dec"
       },
       {
         "id": "pill-S42-pad-f15-r1",

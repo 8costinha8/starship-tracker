@@ -3825,7 +3825,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T04:50:46.559Z",
       "flight": 16
+    },
+    {
+      "id": "2131315380283191715",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131315380283191715",
+      "published_utc": "2026-12-11T09:09:19.000Z",
+      "text": "We've also had a DSS test this morning ahead of possible static fire testing with Booster 23 later today. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T09:20:52.478Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T04:50:46.559Z"
+  "updated_at": "2026-12-11T09:20:52.478Z"
 }
