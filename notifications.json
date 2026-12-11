@@ -4371,6 +4371,17 @@
       "verdict": "silent: minor other — a push went out 3.3h ago (quiet window 6h)",
       "gate": "second trusted source agrees",
       "key": "B23|other|11 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 completed a static fire test.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjhxneo-fa1791",
+      "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
+      "at": "2026-12-11T21:26:48.000Z",
+      "sent_at": "2026-12-11T21:36:03.996Z",
+      "where": "feed",
+      "verdict": "silent: stale — stale: already pushed 9 Dec (B23 static_fire)",
+      "stale": true
     }
   ]
 }
