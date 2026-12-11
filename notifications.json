@@ -4246,6 +4246,28 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🏗️ Pad activity: Complete",
+      "body": "Pad 2 deluge system activated.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131247306196557938",
+      "url": "https://x.com/efraser77/status/2131247306196557938",
+      "at": "2026-12-11T04:38:49.000Z",
+      "sent_at": "2026-12-11T04:50:50.511Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Pad 2 trench deluge system was activated.\" vs push \"Pad 2 deluge system activated.\"",
+      "gate": "second trusted source agrees"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Deluge test runs at Pad 2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131244353633104242",
+      "url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+      "at": "2026-12-11T04:27:05.000Z",
+      "sent_at": "2026-12-11T04:50:50.618Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Pad 2 deluge test was performed.\" vs push \"Deluge test runs at Pad 2.\"",
+      "gate": "second trusted source agrees"
     }
   ]
 }
