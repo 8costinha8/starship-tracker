@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T04:50:42.383Z",
+  "updated": "2026-12-11T12:20:39.544Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -935,6 +935,68 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-21dfdf097b",
+          "key": "B23|static_fire",
+          "vehicle": "B23",
+          "type": "static_fire",
+          "milestone": true,
+          "at": "2026-12-11T12:14:54.000Z",
+          "date": "11 Dec",
+          "text": "Booster 23 completed a static fire.",
+          "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+          "src": "@Flight2Starship",
+          "tier": 2,
+          "post_id": "2131362083425984689",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZQehFNXwAAACnh.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+            "author": {
+              "username": "Flight2Starship"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZQehFNXwAAACnh.jpg?name=orig",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "image_src": "https://x.com/Flight2Starship/status/2131362083425984689",
+          "sources": [
+            {
+              "post_id": "2131362083425984689",
+              "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+              "src": "@Flight2Starship",
+              "at": "2026-12-11T12:14:54.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZQehFNXwAAACnh.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Flight2Starship/status/2131362083425984689",
+              "author": "Flight2Starship",
+              "at": "2026-12-11T12:14:54.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZQehFNXwAAACnh.jpg?name=orig",
+                  "w": 1920,
+                  "h": 1080
+                }
+              ]
+            }
+          ],
+          "display": "card"
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
@@ -3957,6 +4019,11 @@
       "at": "2026-12-08T13:23:49.902Z",
       "event": "fv-c4f250ff46",
       "why": "backfill (seeded, never pushed)"
+    },
+    "B23|static_fire": {
+      "at": "2026-12-11T12:20:39.544Z",
+      "event": "fv-21dfdf097b",
+      "why": "tracked-flight vehicle: the Road pipeline pushes it"
     }
   },
   "coverage": {
