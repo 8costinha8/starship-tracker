@@ -3792,7 +3792,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T00:50:55.714Z",
       "flight": 16
+    },
+    {
+      "id": "2131244353633104242",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+      "published_utc": "2026-12-11T04:27:05.000Z",
+      "text": "Deluge test at Pad 2! Hopefully things looked good for SpaceX ahead of the possible static fire attempt tomorrow.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T04:35:50.236Z",
+      "flight": 16
+    },
+    {
+      "id": "2131243899498705207",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+      "published_utc": "2026-12-11T04:25:16.000Z",
+      "text": "Starship Flight 16: The Pad 2 Deluge System is back in action, which sets the stage for the Static Fire test of Booster 23 as early as Friday. https://t.co/HSumkyMfYU",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T04:35:50.236Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T00:50:55.714Z"
+  "updated_at": "2026-12-11T04:35:50.236Z"
 }

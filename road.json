@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T00:50:55.827Z",
+  "updatedAt": "2026-12-11T04:35:50.397Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,133 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Booster 23 lifted to launch mount for…",
+      "latest": "Deluge test performed at Pad 2 ahead…",
       "history": [
+        {
+          "id": "x-2131244353633104242",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T04:27:05.000Z",
+          "text": "Deluge test performed at Pad 2 ahead of static fire.",
+          "x_text": "Deluge test performed at Pad 2 ahead of static fire.",
+          "push_text": "Deluge test runs at Pad 2.",
+          "card_text": "Pad 2 deluge test was performed.",
+          "log_text": "Pad 2 deluge test was performed.",
+          "status_line": "Pad 2 deluge test done.",
+          "url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+          "src": "@RGVaerialphotos",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "Pad 2",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131244353633104242",
+            "url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+            "created_at": "2026-12-11T04:27:05.000Z",
+            "text": "Deluge test at Pad 2! Hopefully things looked good for SpaceX ahead of the possible static fire attempt tomorrow.",
+            "author": {
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131244156630786048/vid/avc1/3840x2160/-ekPm6hgom4hAVmb.mp4",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "x_posts": [
+            "2131244353633104242",
+            "2131243899498705207"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+            "post_id": "2131244353633104242",
+            "author": "RGVaerialphotos",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131244156630786048/vid/avc1/3840x2160/-ekPm6hgom4hAVmb.mp4"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "complete": true,
+          "updates": [
+            {
+              "date": "11 Dec",
+              "log_date": "11 Dec",
+              "at": "2026-12-11T04:25:16.000Z",
+              "text": "Pad 2 deluge system back in action for B23 static fire.",
+              "log_text": "Pad 2 deluge system was returned to action.",
+              "card_text": "Pad 2 deluge system was returned to action.",
+              "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+              "src": "@NASASpaceflight",
+              "tier": 1,
+              "phase": "completed",
+              "same_event": true,
+              "recap": true,
+              "display": "history_only",
+              "x_post": {
+                "post_id": "2131243899498705207",
+                "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+                "created_at": "2026-12-11T04:25:16.000Z",
+                "text": "Starship Flight 16: The Pad 2 Deluge System is back in action, which sets the stage for the Static Fire test of Booster 23 as early as Friday. https://t.co/HSumkyMfYU",
+                "author": {
+                  "name": "NSF - NASASpaceflight.com",
+                  "username": "NASASpaceflight",
+                  "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
+                },
+                "media": [
+                  {
+                    "type": "video",
+                    "poster": "https://pbs.twimg.com/amplify_video_thumb/2131243775728971776/img/CNFNGHgdrwyI6ioI.jpg",
+                    "video_url": "https://video.twimg.com/amplify_video/2131243775728971776/vid/avc1/1184x664/2_7CKflk7q9oe109.mp4",
+                    "w": 1184,
+                    "h": 664
+                  }
+                ],
+                "link": {
+                  "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+                  "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
+                  "description": "Starship is SpaceX's fully reusable launch system which is being de...",
+                  "image": "https://pbs.twimg.com/news_img/2129816574445957120/AApWOPk8?format=jpg&name=orig"
+                }
+              }
+            }
+          ],
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+            "at": "2026-12-11T04:27:05.000Z"
+          },
+          "review_source": "@RGVaerialphotos",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+              "author": "TrackingTheSB"
+            }
+          ]
+        },
         {
           "id": "x-2126775393306968158",
           "date": "10 Dec",
@@ -863,6 +988,12 @@
           },
           "review_source": "@VickiCocks15",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            },
             {
               "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
               "type": "photo",
@@ -2265,7 +2396,7 @@
           "review_source": "@RGVaerialphotos"
         }
       ],
-      "log_latest": "Booster 23 on mount for static fire."
+      "log_latest": "Pad 2 deluge test done."
     },
     {
       "id": "pad",
@@ -2275,6 +2406,76 @@
       "status": "progress",
       "latest": "Booster 23 released by chopsticks with gridfin test at pad.",
       "history": [
+        {
+          "id": "x-2131245620631679265",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T04:32:07.000Z",
+          "text": "Deluge system at Pad 2 repaired in five days.",
+          "x_text": "Deluge system at Pad 2 repaired in five days.",
+          "push_text": "Deluge system fixed at Pad 2.",
+          "card_text": "Pad 2 deluge system was repaired.",
+          "log_text": "Pad 2 deluge system was repaired.",
+          "status_line": "Pad 2 deluge system repaired.",
+          "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+          "src": "@CSI_Starbase",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 2",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131245620631679265",
+            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "created_at": "2026-12-11T04:32:07.000Z",
+            "text": "Wow. The Stage Zero team is really on another level. I honestly didn't think they would have the deluge system fixed in 5 days! The previous repairs took more than 3 times longer to complete. Hopefully this means we will see a full static fire tomorrow 🎥: @LabPadre",
+            "author": {
+              "name": "Zack Golden",
+              "username": "CSI_Starbase",
+              "avatar": "https://pbs.twimg.com/profile_images/1597348837588353031/2JTg9lFE_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "x_posts": [
+            "2131245620631679265"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "post_id": "2131245620631679265",
+            "author": "CSI_Starbase",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "🏗️ Pad activity",
+            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "at": "2026-12-11T04:32:07.000Z",
+            "body": "Likely pad activity.",
+            "unconfirmed": true
+          },
+          "frameChecked": true,
+          "review_source": "@CSI_Starbase"
+        },
         {
           "id": "x-2130756469276524867",
           "date": "9 Dec",
@@ -3516,6 +3717,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxihfy74-e06de7",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.",
+      "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+      "at": "2026-12-11T04:25:16.000Z",
+      "date": "11 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxhogtq8-1a0391",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3713,7 +3924,9 @@
       "box": "static",
       "event_at": "2026-12-05T00:30:22.000Z",
       "event_card": "x-2129248360901030299",
-      "src": "@NASASpaceflight"
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxalk1j4-9ca71f",
@@ -3976,20 +4189,6 @@
       "at": "2026-11-20T21:40:57.000Z",
       "date": "20 Nov",
       "src": "@efraser77"
-    },
-    {
-      "id": "news-mwpe749c-226041",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "SpaceX may fly Flight 16 with Booster 23 and Ship 43.",
-      "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-      "at": "2026-11-20T19:49:06.000Z",
-      "date": "20 Nov",
-      "flight": 16,
-      "data_fix": "22 Nov reliability-b1 data fix: was filed in Static fires, so both the Ship 43 and Booster 23 static-fire cards showed this shared line; it is a crew/vehicle plan, not a static fire",
-      "refiled_pin": "22 Nov reliability-b1: Starship news (Flight 16 vehicle plan), not a static fire; keeps purpose.js from re-filing it into Static fires",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4151,6 +4350,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwpe749c-226041",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX may fly Flight 16 with Booster 23 and Ship 43.",
+      "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
+      "at": "2026-11-20T19:49:06.000Z",
+      "date": "20 Nov",
+      "flight": 16,
+      "data_fix": "22 Nov reliability-b1 data fix: was filed in Static fires, so both the Ship 43 and Booster 23 static-fire cards showed this shared line; it is a crew/vehicle plan, not a static fire",
+      "refiled_pin": "22 Nov reliability-b1: Starship news (Flight 16 vehicle plan), not a static fire; keeps purpose.js from re-filing it into Static fires",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwp16sow-322d70",
       "kind": "news",
@@ -5303,6 +5516,29 @@
         "beatDate": ""
       },
       {
+        "id": "pill-PAD-pad-f16-r1",
+        "box": "pad",
+        "vehicle": "Pad 2",
+        "vehicleId": "PAD",
+        "flight": 16,
+        "label": "5–11 Dec",
+        "text": "Pad 2 deluge system part-testing completed.",
+        "url": "https://x.com/LabPadre/status/2129021485515690174",
+        "links": 1,
+        "at": "2026-12-05",
+        "endAt": "2026-12-11",
+        "sources": [
+          {
+            "url": "https://x.com/LabPadre/status/2129021485515690174"
+          }
+        ],
+        "sourceId": "x-2129021485515690174",
+        "sourceDate": "5 Dec",
+        "cardId": "rtf-pad-pad",
+        "beatId": "x-2129021485515690174",
+        "beatDate": "5 Dec"
+      },
+      {
         "id": "pill-B23-pad-f16-r1",
         "box": "pad",
         "vehicle": "Booster 23",
@@ -5324,29 +5560,6 @@
         "cardId": "rtf-pad-B23",
         "beatId": "x-2130756469276524867",
         "beatDate": "9 Dec"
-      },
-      {
-        "id": "pill-PAD-pad-f16-r1",
-        "box": "pad",
-        "vehicle": "Pad 2",
-        "vehicleId": "PAD",
-        "flight": 16,
-        "label": "5–9 Dec",
-        "text": "Pad 2 deluge system part-testing completed.",
-        "url": "https://x.com/LabPadre/status/2129021485515690174",
-        "links": 1,
-        "at": "2026-12-05",
-        "endAt": "2026-12-09",
-        "sources": [
-          {
-            "url": "https://x.com/LabPadre/status/2129021485515690174"
-          }
-        ],
-        "sourceId": "x-2129021485515690174",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-pad-pad",
-        "beatId": "x-2129021485515690174",
-        "beatDate": "5 Dec"
       },
       {
         "id": "pill-S42-pad-f15-r1",
