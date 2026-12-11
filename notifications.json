@@ -4306,6 +4306,24 @@
       "gate": "hold passed (1 run)",
       "key": "starship|pad_work|11 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "Road closure at LBJ ahead of static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131448362360881473",
+      "url": "https://x.com/VickiCocks15/status/2131448362360881473",
+      "at": "2026-12-11T17:57:44.000Z",
+      "sent_at": "2026-12-11T18:05:45.235Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|11 Dec",
+      "delivery": {
+        "tokens": 6,
+        "success": 6,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
