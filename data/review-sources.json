@@ -3935,7 +3935,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T19:05:45.653Z",
       "flight": 16
+    },
+    {
+      "id": "2131465522352975906",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131465522352975906",
+      "published_utc": "2026-12-11T19:05:55.000Z",
+      "text": "More notices point to Flight 16 being NET (No Earlier Than) December 20. SpaceX will want to get the Booster static fire out of the way before firming up the target date.",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T19:21:02.271Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T19:05:45.653Z"
+  "updated_at": "2026-12-11T19:21:02.271Z"
 }
