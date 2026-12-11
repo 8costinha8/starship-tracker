@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T03:05:42.167Z",
+  "updated": "2026-12-11T04:50:42.383Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -908,6 +908,33 @@
             }
           ],
           "display": "card"
+        },
+        {
+          "id": "fv-8d939ae63a",
+          "key": "B23|move|Pad 2|11 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-11T04:25:16.000Z",
+          "date": "11 Dec",
+          "text": "Booster 23 is at Pad 2.",
+          "place": "Pad 2",
+          "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2131243899498705207",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2131243899498705207",
+              "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-11T04:25:16.000Z"
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
