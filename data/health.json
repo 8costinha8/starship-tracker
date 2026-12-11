@@ -99,16 +99,9 @@
     ]
   },
   "card_health": {
-    "open": 1,
-    "items": [
-      {
-        "card": "F16 rtf-static-B23",
-        "issue": "lag: a newer post from @Flight2Starship, 11 Dec 12:14 UK, is not on the card",
-        "evidence_url": "https://x.com/Flight2Starship/status/2131362083425984689",
-        "first_seen": "2026-12-11T12:35:27.092Z"
-      }
-    ],
-    "at": "2026-12-11T12:35:27.092Z"
+    "open": 0,
+    "items": [],
+    "at": "2026-12-11T18:05:39.452Z"
   },
   "needs_review": {
     "size": 15,
