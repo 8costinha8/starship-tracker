@@ -4293,6 +4293,19 @@
       "verdict": "silent: duplicate starship|pad_work|11 Dec",
       "gate": "second trusted source agrees",
       "key": "starship|pad_work|11 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "NOTAM was set to start on December 20th after last night's deluge test.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxiy7whc-128b0b",
+      "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+      "at": "2026-12-11T12:14:54.000Z",
+      "sent_at": "2026-12-11T12:50:44.431Z",
+      "where": "feed",
+      "verdict": "silent: duplicate starship|pad_work|11 Dec",
+      "gate": "hold passed (1 run)",
+      "key": "starship|pad_work|11 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
     }
   ]
 }
