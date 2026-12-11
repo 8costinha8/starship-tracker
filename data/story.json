@@ -667,6 +667,25 @@
      "beats": [
       "splashdown"
      ]
+    },
+    "2131502048994812045": {
+     "id": "2131502048994812045",
+     "url": "https://x.com/CSI_Starbase/status/2131502048994812045",
+     "author": "CSI_Starbase",
+     "at": "2026-12-11T21:31:04.000Z",
+     "text": "Booster 23 has successfully completed a full duration static fire test! Congrats to the pad team for recovering so quickly! 🎥: @LabPadre",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2131501737886498816/img/jvzikoDuw6x497Ul.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2131501737886498816/vid/avc1/1920x1080/DZ7b3CHGt77SXAr9.mp4",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "aftermath"
+     ]
     }
    }
   },
