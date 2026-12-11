@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T04:35:50.397Z",
+  "updatedAt": "2026-12-11T04:50:46.726Z",
   "categories": [
     {
       "id": "cryo",
@@ -719,6 +719,97 @@
       "latest": "Deluge test performed at Pad 2 ahead…",
       "history": [
         {
+          "id": "x-2131245620631679265",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T04:32:07.000Z",
+          "text": "Deluge system at Pad 2 repaired in five days.",
+          "x_text": "Deluge system at Pad 2 repaired in five days.",
+          "push_text": "Deluge system fixed at Pad 2.",
+          "card_text": "Pad 2 deluge system was repaired.",
+          "log_text": "Pad 2 deluge system was repaired.",
+          "status_line": "Pad 2 deluge system repaired.",
+          "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+          "src": "@CSI_Starbase",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "Pad 2",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131245620631679265",
+            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "created_at": "2026-12-11T04:32:07.000Z",
+            "text": "Wow. The Stage Zero team is really on another level. I honestly didn't think they would have the deluge system fixed in 5 days! The previous repairs took more than 3 times longer to complete. Hopefully this means we will see a full static fire tomorrow 🎥: @LabPadre",
+            "author": {
+              "name": "Zack Golden",
+              "username": "CSI_Starbase",
+              "avatar": "https://pbs.twimg.com/profile_images/1597348837588353031/2JTg9lFE_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "x_posts": [
+            "2131245620631679265"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "post_id": "2131245620631679265",
+            "author": "CSI_Starbase",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|PAD2",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "PAD2",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "🏗️ Pad activity",
+            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+            "at": "2026-12-11T04:32:07.000Z",
+            "body": "Likely pad activity.",
+            "unconfirmed": true
+          },
+          "frameChecked": true,
+          "review_source": "@CSI_Starbase",
+          "refiled_from": "pad",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
+              "author": "TrackingTheSB"
+            }
+          ]
+        },
+        {
           "id": "x-2131244353633104242",
           "date": "11 Dec",
           "log_date": "11 Dec",
@@ -829,6 +920,12 @@
           },
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
               "type": "video",
@@ -988,6 +1085,12 @@
           },
           "review_source": "@VickiCocks15",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
               "type": "video",
@@ -2403,59 +2506,64 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "progress",
-      "latest": "Booster 23 released by chopsticks with gridfin test at pad.",
+      "status": "complete",
+      "latest": "Complete",
       "history": [
         {
-          "id": "x-2131245620631679265",
+          "id": "x-2131247306196557938",
           "date": "11 Dec",
           "log_date": "11 Dec",
-          "at": "2026-12-11T04:32:07.000Z",
-          "text": "Deluge system at Pad 2 repaired in five days.",
-          "x_text": "Deluge system at Pad 2 repaired in five days.",
-          "push_text": "Deluge system fixed at Pad 2.",
-          "card_text": "Pad 2 deluge system was repaired.",
-          "log_text": "Pad 2 deluge system was repaired.",
-          "status_line": "Pad 2 deluge system repaired.",
-          "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
-          "src": "@CSI_Starbase",
-          "trust": "unconfirmed",
+          "at": "2026-12-11T04:38:49.000Z",
+          "text": "Pad 2 trench deluge system activated after explosion.",
+          "x_text": "Pad 2 trench deluge system activated after explosion.",
+          "push_text": "Pad 2 deluge system activated.",
+          "card_text": "Pad 2 trench deluge system was activated.",
+          "log_text": "Pad 2 trench deluge system was activated.",
+          "status_line": "Pad 2 deluge test completed.",
+          "url": "https://x.com/efraser77/status/2131247306196557938",
+          "src": "@efraser77",
+          "trust": "trusted",
           "x_first": true,
           "stage": "pad",
           "hardware": "Pad 2",
-          "flight": 16,
           "x_post": {
-            "post_id": "2131245620631679265",
-            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
-            "created_at": "2026-12-11T04:32:07.000Z",
-            "text": "Wow. The Stage Zero team is really on another level. I honestly didn't think they would have the deluge system fixed in 5 days! The previous repairs took more than 3 times longer to complete. Hopefully this means we will see a full static fire tomorrow 🎥: @LabPadre",
+            "post_id": "2131247306196557938",
+            "url": "https://x.com/efraser77/status/2131247306196557938",
+            "created_at": "2026-12-11T04:38:49.000Z",
+            "text": "A long day of waiting has finally paid off! The Pad 2 trench deluge system was activated a few minutes ago. Hopfully this clears the way for a static fire on Friday. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
             "author": {
-              "name": "Zack Golden",
-              "username": "CSI_Starbase",
-              "avatar": "https://pbs.twimg.com/profile_images/1597348837588353031/2JTg9lFE_normal.jpg"
+              "name": "Erik Fraser",
+              "username": "efraser77",
+              "avatar": "https://pbs.twimg.com/profile_images/1480766056163516418/kpdQxuPR_normal.jpg"
             },
             "media": [
               {
                 "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14",
                 "w": 1920,
                 "h": 1080
               }
-            ]
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+              "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
+              "description": "Starship is SpaceX's fully reusable launch system which is being de...",
+              "image": "https://pbs.twimg.com/news_img/2129816574445957120/AApWOPk8?format=jpg&name=orig"
+            }
           },
           "x_posts": [
-            "2131245620631679265"
+            "2131247306196557938"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
-            "post_id": "2131245620631679265",
-            "author": "CSI_Starbase",
+            "post_url": "https://x.com/efraser77/status/2131247306196557938",
+            "post_id": "2131247306196557938",
+            "author": "efraser77",
             "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2131244820551335936/vid/avc1/1920x1080/wM-e9ZPqCo3AmVDg.mp4"
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131247092085760000/vid/avc1/1280x720/3Ko3SVHd3nLzoEnm.mp4?tag=14"
           },
           "tier": 2,
           "milestone": {
@@ -2467,14 +2575,12 @@
           },
           "complete": true,
           "push": {
-            "title": "🏗️ Pad activity",
-            "url": "https://x.com/CSI_Starbase/status/2131245620631679265",
-            "at": "2026-12-11T04:32:07.000Z",
-            "body": "Likely pad activity.",
-            "unconfirmed": true
+            "title": "🏗️ Pad activity: Complete",
+            "url": "https://x.com/efraser77/status/2131247306196557938",
+            "at": "2026-12-11T04:38:49.000Z"
           },
           "frameChecked": true,
-          "review_source": "@CSI_Starbase"
+          "review_source": "@efraser77"
         },
         {
           "id": "x-2130756469276524867",
@@ -3010,7 +3116,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Booster 23 pad activity ongoing."
+      "log_latest": "Pad 2 deluge test completed."
     },
     {
       "id": "faa",
@@ -3724,7 +3830,8 @@
       "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
       "at": "2026-12-11T04:25:16.000Z",
       "date": "11 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxhogtq8-1a0391",
