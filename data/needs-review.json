@@ -1,6 +1,45 @@
 {
   "items": [
     {
+      "date": "2026-12-11T18:51:59.748Z",
+      "type": "photo_candidate",
+      "card_id": "x-2131452998324834692",
+      "image_url": "https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg",
+      "post_url": "https://x.com/colleenadastra/status/2131421690538422715",
+      "reason": "media watch: better picture of \"Road closed for Booster 23 static fire.\" (score 200 vs 23)",
+      "confidence": 0.85,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 200,
+        "quality": 5
+      },
+      "source": "media-watch",
+      "author": "colleenadastra",
+      "item": "x-2131452998324834692",
+      "values": [
+        "https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg"
+      ],
+      "sources": [
+        "https://x.com/colleenadastra/status/2131421690538422715"
+      ],
+      "msg": "photo_candidate x-2131452998324834692: https://pbs.twimg.com/media/HZRUkRSWkAMj89-.jpg"
+    },
+    {
+      "date": "2026-12-11T18:50:33.500Z",
+      "type": "photo_pick",
+      "card_id": "fv-5e10c422aa",
+      "vehicle": "B23",
+      "text": "Booster 23 left the launch site.",
+      "removed_image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+      "reason": "fleet image check: B23 move picture removed (webcam / livestream frame (nasaspaceflight video)); pick a photo",
+      "options": [],
+      "item": "fv-5e10c422aa",
+      "values": [],
+      "sources": [],
+      "msg": "photo_pick fv-5e10c422aa: picture removed (https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg); 0 option(s)"
+    },
+    {
       "date": "2026-12-11T17:36:20.482Z",
       "type": "photo_candidate",
       "card_id": "x-2130769004234985531",

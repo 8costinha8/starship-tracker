@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T18:21:26.708Z",
+  "updatedAt": "2026-12-11T18:52:00.479Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,73 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Road closed for Booster 23 static…",
+      "latest": "Booster transport stand moving ahead…",
       "history": [
+        {
+          "id": "x-2131461098629198094",
+          "date": "11 Dec",
+          "log_date": "11 Dec",
+          "at": "2026-12-11T18:48:21.000Z",
+          "text": "Booster transport stand moving ahead of Booster 23 static fire test.",
+          "x_text": "Booster transport stand moving ahead of Booster 23 static fire test.",
+          "push_text": "Booster 23 static fire prep: transport stand moving.",
+          "card_text": "Booster 23 static fire preparations started with transport stand moving.",
+          "log_text": "Booster 23 static fire preparations started with transport stand moving.",
+          "status_line": "Booster 23 static fire preparations in progress.",
+          "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+          "src": "@NASASpaceflight",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131461098629198094",
+            "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+            "created_at": "2026-12-11T18:48:21.000Z",
+            "text": "Booster Transport Stand moving from the launch site ahead of Booster 23's Static Fire test. https://t.co/HSumkyMNOs",
+            "author": {
+              "name": "NSF - NASASpaceflight.com",
+              "username": "NASASpaceflight",
+              "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131461050792898561/vid/avc1/1176x660/K-oKuIqUU3CeMSZn.mp4",
+                "w": 1176,
+                "h": 660
+              }
+            ],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=mhJRzQsLZGg",
+              "title": "Starbase Live: 24/7 Starship & Super Heavy Development From SpaceX's Boca Chica Facility",
+              "description": "Starship is SpaceX's fully reusable launch system which is being de...",
+              "image": "https://pbs.twimg.com/news_img/2129816574445957120/AApWOPk8?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2131461098629198094"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+            "post_id": "2131461098629198094",
+            "author": "NASASpaceflight",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131461050792898561/vid/avc1/1176x660/K-oKuIqUU3CeMSZn.mp4"
+          },
+          "tier": 1,
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+            "at": "2026-12-11T18:48:21.000Z"
+          },
+          "review_source": "NASASpaceFlight.com"
+        },
         {
           "id": "x-2131452998324834692",
           "date": "11 Dec",
@@ -783,6 +848,12 @@
           "frameChecked": true,
           "review_source": "@Flight2Starship",
           "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
+            },
             {
               "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
               "type": "photo",
@@ -942,6 +1013,12 @@
           "refiled_from": "pad",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
               "type": "photo",
               "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
@@ -970,12 +1047,6 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
               "author": "RGVaerialphotos"
-            },
-            {
-              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
-              "author": "TrackingTheSB"
             }
           ]
         },
@@ -1051,6 +1122,12 @@
           "refiled_from": "pad",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
               "type": "photo",
               "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
@@ -1079,12 +1156,6 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
               "author": "RGVaerialphotos"
-            },
-            {
-              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
-              "author": "TrackingTheSB"
             }
           ]
         },
@@ -1200,6 +1271,12 @@
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
               "type": "photo",
               "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
@@ -1228,12 +1305,6 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
               "author": "RGVaerialphotos"
-            },
-            {
-              "image": "https://pbs.twimg.com/media/HZIKuyqWsAAnGuZ.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/TrackingTheSB/status/2130777430373830692",
-              "author": "TrackingTheSB"
             }
           ]
         },
@@ -1915,196 +1986,9 @@
             "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
             "at": "2026-12-07T03:59:33.000Z"
           }
-        },
-        {
-          "id": "x-2129248360901030299",
-          "date": "5 Dec",
-          "log_date": "5 Dec",
-          "at": "2026-12-05T16:15:43.000Z",
-          "time_known": true,
-          "text": "Ship 43 fired all six engines in a full-length static fire.",
-          "log_text": "Ship 43 fired all six engines in a full-length static fire.",
-          "x_text": "Ship 43 fired all six engines in a full-length static fire.",
-          "status_line": "Ship 43 static fire done.",
-          "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-          "src": "@NASASpaceflight",
-          "best_source": {
-            "url": "https://x.com/SpaceX/status/2129625872361525345",
-            "src": "@SpaceX"
-          },
-          "trust": "trusted",
-          "stage": "static",
-          "hardware": "S43",
-          "flight": 16,
-          "milestone": {
-            "key": "static_fire|16|S43",
-            "type": "static_fire",
-            "flight": 16,
-            "hardware": "S43",
-            "phase": "completed",
-            "firing": "multi"
-          },
-          "complete": true,
-          "first_report": "https://x.com/NASASpaceflight/status/2129248360901030299",
-          "split_from": "x-2129006007086989559",
-          "lead_rule": "newest-milestone",
-          "no_push": true,
-          "updates": [
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T16:15:43.000Z",
-              "text": "SpaceX conducted a six-engine static fire of Ship 43.",
-              "card_text": "SpaceX conducted a six-engine static fire of Ship 43.",
-              "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-              "src": "@NASASpaceflight",
-              "same_event": true,
-              "own_post": true
-            },
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T16:15:50.000Z",
-              "text": "SpaceX conducts Six Engine Static Fire of Ship 43",
-              "card_text": "SpaceX conducts Six Engine Static Fire of Ship 43.",
-              "url": "https://x.com/NASASpaceflight/status/2129248390932275695",
-              "src": "@NASASpaceflight",
-              "tier": 2,
-              "same_event": true
-            },
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T18:15:58.000Z",
-              "text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡",
-              "card_text": "Ship 43 conducts six engine static fire test at SpaceX Massey's. ➡.",
-              "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
-              "src": "@NASASpaceflight",
-              "tier": 2,
-              "same_event": true
-            },
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T18:33:44.000Z",
-              "text": "Ship 43 completed a full duration static fire at the Massey outpost.",
-              "card_text": "Ship 43 completed a full duration static fire at the Massey outpost.",
-              "url": "https://x.com/LabPadre/status/2129283095127851485",
-              "src": "@LabPadre",
-              "same_event": true
-            },
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T19:52:52.000Z",
-              "text": "Ship 43 has completed a six-engine static fire at Massey's!",
-              "card_text": "Ship 43 completed a six-engine static fire at Massey's!",
-              "url": "https://x.com/RGVaerialphotos/status/2129303008249106546",
-              "src": "@RGVaerialphotos",
-              "tier": 2,
-              "same_event": true
-            },
-            {
-              "date": "5 Dec",
-              "at": "2026-12-05T21:39:33.000Z",
-              "text": "Ship 43 has completed its 6 engine static fire test and has since been detanked!!",
-              "card_text": "Ship 43 completed its 6 engine static fire test and has since been detanked!!",
-              "url": "https://x.com/Blobifie/status/2129329857956110835",
-              "src": "@Blobifie",
-              "tier": 2,
-              "same_event": true
-            },
-            {
-              "date": "6 Dec",
-              "at": "2026-12-06T17:15:49.000Z",
-              "text": "Full duration six-engine static fire with Starship 43",
-              "card_text": "Full duration six-engine static fire with Starship 43.",
-              "url": "https://x.com/SpaceX/status/2129625872361525345",
-              "src": "@SpaceX",
-              "tier": 2,
-              "same_event": true
-            },
-            {
-              "date": "7 Dec",
-              "log_date": "7 Dec",
-              "at": "2026-12-07T00:36:49.000Z",
-              "text": "SpaceX completed pre-flight testing of Ship 43 ahead of Flight 16.",
-              "log_text": "Ship 43 completed pre-flight testing.",
-              "card_text": "Ship 43 completed pre-flight testing.",
-              "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
-              "src": "@NASASpaceflight",
-              "tier": 1,
-              "phase": "completed",
-              "same_event": true,
-              "recap": true,
-              "display": "history_only",
-              "x_post": {
-                "post_id": "2129736856732393968",
-                "url": "https://x.com/NASASpaceflight/status/2129736856732393968",
-                "created_at": "2026-12-07T00:36:49.000Z",
-                "text": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight 16 from Starbase, while preparations begin to ship Booster 24 to KSC for its first launch from 39A. ➡️https://t.co/YOBSLHallA",
-                "author": {
-                  "name": "NSF - NASASpaceflight.com",
-                  "username": "NASASpaceflight",
-                  "avatar": "https://pbs.twimg.com/profile_images/1637919260298158080/kRT8BkYf_normal.jpg"
-                },
-                "media": [
-                  {
-                    "type": "video",
-                    "poster": "https://pbs.twimg.com/amplify_video_thumb/2129735966231257088/img/w-y4hA-cZ-bTDgIB.jpg",
-                    "video_url": "https://video.twimg.com/amplify_video/2129735966231257088/vid/avc1/1920x1080/LYosozVnfdjOOghG.mp4",
-                    "w": 1920,
-                    "h": 1080
-                  }
-                ],
-                "link": {
-                  "url": "https://www.youtube.com/watch?v=90X_6UHmEdM&feature=youtu.be",
-                  "title": "Starship Flight 16 Static Fires (and HORIZONTAL Booster?!) - Starbase Summary",
-                  "description": "SpaceX has completed pre-flight testing of Ship 43 ahead of Flight ...",
-                  "image": "https://pbs.twimg.com/news_img/2129736860893093889/Qo0uw4gE?format=jpg&name=orig"
-                }
-              }
-            }
-          ],
-          "x_posts": [
-            "2129248360901030299",
-            "2129248390932275695",
-            "2129278621407981867",
-            "2129283095127851485",
-            "2129303008249106546",
-            "2129329857956110835",
-            "2129625872361525345",
-            "2129736856732393968"
-          ],
-          "media_override": {
-            "post_url": "https://x.com/SpaceX/status/2129625872361525345",
-            "post_id": "2129625872361525345",
-            "author": "SpaceX",
-            "type": "photo",
-            "image": "images/s43-static-six-engine-spacex.jpg",
-            "keep_image": true,
-            "note": "Manual (Bernardo, 6 Dec 17:44 UK, card answer 'Use photo 1'): Ship 43's six-engine full-duration static fire, frame from SpaceX's own video. Credit: SpaceX. Card: Static fires · Ship 43. Never auto-swap."
-          },
-          "imageChecked2": true,
-          "review_source": "NASASpaceFlight.com",
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
-              "author": "RGVaerialphotos"
-            }
-          ],
-          "cascade": {
-            "first_at": "2026-12-05T16:15:43.000Z",
-            "sources": [
-              {
-                "post_id": "2129248360901030299",
-                "author": "NASASpaceflight",
-                "tier": 2,
-                "at": "2026-12-05T16:15:43.000Z"
-              }
-            ]
-          },
-          "card_text": "Ship 43 fired all six engines in a full-length static fire."
         }
       ],
-      "log_latest": "Booster 23 static fire in progress."
+      "log_latest": "Booster 23 static fire preparations in progress."
     },
     {
       "id": "pad",
@@ -5561,21 +5445,21 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 1 · 9–11 Dec",
-        "text": "Road closed for Booster 23 static fire.",
-        "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+        "label": "From 9 Dec",
+        "text": "Booster transport stand moving ahead of Booster 23 static fire test.",
+        "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
         "links": 1,
         "at": "2026-12-09",
         "endAt": "2026-12-11",
         "sources": [
           {
-            "url": "https://x.com/Flight2Starship/status/2131452998324834692"
+            "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
           }
         ],
-        "sourceId": "x-2131452998324834692",
+        "sourceId": "x-2131461098629198094",
         "sourceDate": "11 Dec",
         "cardId": "rtf-static-B23",
-        "beatId": "x-2131452998324834692",
+        "beatId": "x-2131461098629198094",
         "beatDate": "11 Dec"
       },
       {
@@ -5621,30 +5505,6 @@
         "cardId": "rtf-static-B22",
         "beatId": "rtf-static-B22",
         "beatDate": ""
-      },
-      {
-        "id": "pill-S43-static-f16-lead-x-2129248360901030299",
-        "box": "static",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "label": "Round 1 · 5 Dec",
-        "text": "Ship 43 fired all six engines in a full-length static fire.",
-        "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-        "links": 1,
-        "at": "2026-12-05T16:15:43.000Z",
-        "endAt": "2026-12-05T16:15:43.000Z",
-        "sources": [
-          {
-            "url": "https://x.com/NASASpaceflight/status/2129248360901030299"
-          }
-        ],
-        "sourceId": "x-2129248360901030299",
-        "sourceDate": "5 Dec",
-        "cardId": "rtf-static-S43",
-        "beatId": "x-2129248360901030299",
-        "beatDate": "5 Dec",
-        "lead_rule": "newest-milestone"
       }
     ],
     "beats": [

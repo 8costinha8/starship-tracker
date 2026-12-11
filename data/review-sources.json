@@ -3913,7 +3913,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T18:21:26.585Z",
       "flight": 16
+    },
+    {
+      "id": "2131461098629198094",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+      "published_utc": "2026-12-11T18:48:21.000Z",
+      "text": "Booster Transport Stand moving from the launch site ahead of Booster 23's Static Fire test. https://t.co/HSumkyMNOs",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T18:52:00.376Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T18:21:26.585Z"
+  "updated_at": "2026-12-11T18:52:00.376Z"
 }
