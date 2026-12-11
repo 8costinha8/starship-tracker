@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "11 Dec",
-  "updatedAt": "2026-12-11T21:06:23.784Z",
+  "updatedAt": "2026-12-11T21:20:48.759Z",
   "categories": [
     {
       "id": "cryo",
@@ -790,50 +790,51 @@
           "id": "x-2131452998324834692",
           "date": "11 Dec",
           "log_date": "11 Dec",
-          "at": "2026-12-11T18:16:09.000Z",
-          "text": "Road closed for Booster 23 static fire.",
-          "x_text": "Road closed for Booster 23 static fire.",
-          "push_text": "Road closed for B23 static fire.",
-          "card_text": "Booster 23 static fire road closure at launch site.",
-          "log_text": "Booster 23 static fire road closure at launch site.",
-          "status_line": "Booster 23 static fire in progress.",
-          "url": "https://x.com/Flight2Starship/status/2131452998324834692",
-          "src": "@Flight2Starship",
+          "at": "2026-12-11T21:16:41.000Z",
+          "text": "Booster 23 static fire expected soon.",
+          "x_text": "Booster 23 static fire expected soon.",
+          "log_text": "Booster 23 static fire expected soon.",
+          "status_line": "Booster 23 static fire open.",
+          "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+          "src": "@RGVaerialphotos",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
           "flight": 16,
           "x_post": {
-            "post_id": "2131452998324834692",
-            "url": "https://x.com/Flight2Starship/status/2131452998324834692",
-            "created_at": "2026-12-11T18:16:09.000Z",
-            "text": "The road has been closed for today’s Booster 23 static fire!!! 📸NSF https://t.co/sBr9XXMe72",
+            "post_id": "2131498429587268023",
+            "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+            "created_at": "2026-12-11T21:16:41.000Z",
+            "text": "Booster 23 static fire happening soon",
             "author": {
-              "name": "Ship 25",
-              "username": "Flight2Starship",
-              "avatar": "https://pbs.twimg.com/profile_images/2056010843922345984/OdcJJwHy_normal.jpg"
+              "name": "RGV Aerial Photography",
+              "username": "RGVaerialphotos",
+              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
             },
             "media": [
               {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
-                "w": 617,
-                "h": 361
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131498386092142592/vid/avc1/2286x1290/wAJjEALPPU54RV_M.mp4",
+                "w": 2286,
+                "h": 1290
               }
             ]
           },
           "x_posts": [
-            "2131452998324834692"
+            "2131452998324834692",
+            "2131498429587268023"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
-            "post_id": "2131452998324834692",
-            "author": "Flight2Starship",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg"
+            "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+            "post_id": "2131498429587268023",
+            "author": "RGVaerialphotos",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131498386092142592/vid/avc1/2286x1290/wAJjEALPPU54RV_M.mp4"
           },
           "tier": 2,
           "milestone": {
@@ -848,7 +849,6 @@
             "url": "https://x.com/Flight2Starship/status/2131452998324834692",
             "at": "2026-12-11T18:16:09.000Z"
           },
-          "frameChecked": true,
           "review_source": "@Flight2Starship",
           "photo_alternatives": [
             {
@@ -858,16 +858,16 @@
               "author": "NASASpaceflight"
             },
             {
-              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
-              "author": "Flight2Starship"
-            },
-            {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
               "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
               "author": "VickiCocks15"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
             },
             {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
@@ -881,7 +881,24 @@
               "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
               "author": "RGVaerialphotos"
             }
-          ]
+          ],
+          "updates": [
+            {
+              "date": "11 Dec",
+              "log_date": "11 Dec",
+              "at": "2026-12-11T18:16:09.000Z",
+              "text": "Road closed for Booster 23 static fire.",
+              "push_text": "Road closed for B23 static fire.",
+              "card_text": "Booster 23 static fire road closure at launch site.",
+              "log_text": "Booster 23 static fire road closure at launch site.",
+              "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "src": "@Flight2Starship",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "Booster 23 static fire happening soon.",
+          "card_text": "Booster 23 static fire expected soon."
         },
         {
           "id": "x-2131448362360881473",
@@ -1022,10 +1039,10 @@
               "author": "NASASpaceflight"
             },
             {
-              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
-              "author": "Flight2Starship"
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1131,10 +1148,10 @@
               "author": "NASASpaceflight"
             },
             {
-              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
-              "author": "Flight2Starship"
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1280,10 +1297,10 @@
               "author": "NASASpaceflight"
             },
             {
-              "image": "https://pbs.twimg.com/media/HZRxNEeW0AAOInK.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/Flight2Starship/status/2131452998324834692",
-              "author": "Flight2Starship"
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1991,7 +2008,7 @@
           }
         }
       ],
-      "log_latest": "Booster 23 static fire preparations in progress."
+      "log_latest": "Booster 23 static fire open."
     },
     {
       "id": "pad",
@@ -3317,7 +3334,8 @@
       "url": "https://x.com/NASASpaceflight/status/2131493097678999605",
       "at": "2026-12-11T20:55:30.000Z",
       "date": "11 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxjdu5zs-e6bbba",

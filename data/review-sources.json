@@ -4023,7 +4023,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T21:06:23.691Z",
       "flight": 16
+    },
+    {
+      "id": "2131498429587268023",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+      "published_utc": "2026-12-11T21:16:41.000Z",
+      "text": "Booster 23 static fire happening soon",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T21:20:48.653Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T21:06:23.691Z"
+  "updated_at": "2026-12-11T21:20:48.653Z"
 }
