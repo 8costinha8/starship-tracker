@@ -4133,7 +4133,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T22:20:46.122Z",
       "flight": 16
+    },
+    {
+      "id": "2131531499845390641",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131531499845390641",
+      "published_utc": "2026-12-11T23:28:06.000Z",
+      "text": "✅ LIFTED EARLY · Boca Chica Beach closure Was: Dec 11, 6:00 AM → 10:00 PM CT Removed from the city's list 4h 31 before the scheduled end. Can mean the planned test or launch attempt has moved. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-11T23:36:03.885Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T22:20:46.122Z"
+  "updated_at": "2026-12-11T23:36:03.885Z"
 }
