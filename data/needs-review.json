@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "date": "2026-12-12T03:50:30.012Z",
+      "type": "photo_candidate",
+      "card_id": "x-2131452998324834692",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+      "post_url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+      "reason": "media watch: better picture of \"Booster 23 static fire expected soon.\" (score 180 vs 114)",
+      "confidence": 0.85,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 180,
+        "quality": 4
+      },
+      "source": "media-watch",
+      "author": "SpaceflightNow",
+      "item": "x-2131452998324834692",
+      "values": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg"
+      ],
+      "sources": [
+        "https://x.com/SpaceflightNow/status/2131536973881856224"
+      ],
+      "msg": "photo_candidate x-2131452998324834692: https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg"
+    },
+    {
       "date": "2026-12-11T18:51:59.748Z",
       "type": "photo_candidate",
       "card_id": "x-2131452998324834692",
