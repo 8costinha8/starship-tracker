@@ -4727,7 +4727,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T22:20:49.014Z",
       "flight": 16
+    },
+    {
+      "id": "2131879022179275011",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+      "published_utc": "2026-12-12T22:29:01.000Z",
+      "text": "Booster 23 was moved back to Megabay 1 today.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:35:52.534Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T22:20:49.014Z"
+  "updated_at": "2026-12-12T22:35:52.534Z"
 }
