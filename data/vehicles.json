@@ -4347,10 +4347,10 @@
     }
   },
   "coverage": {
-    "at": "2026-12-12T14:35:37.572Z",
+    "at": "2026-12-12T20:50:32.656Z",
     "ok": true,
     "calls": 1,
-    "read": 32,
+    "read": 50,
     "gaps": [],
     "query_len": 402
   },
@@ -4431,6 +4431,13 @@
       "vehicle": "B24",
       "at": "2026-12-12T18:16:22.000Z",
       "text": "Signet Lightning towing You'll Thank Me Later, with B24 onboard, have passed through Port Canaveral on their way to the turn basin for offload."
+    },
+    {
+      "post_id": "2131850659834061305",
+      "url": "https://x.com/SpaceflightNow/status/2131850659834061305",
+      "vehicle": "B24",
+      "at": "2026-12-12T20:36:19.000Z",
+      "text": "SpaceX's barge, 'You'll Thank Me Later', is making its final approach to the turn basin at the Kennedy Space Center. Onboard is the Super Heavy booster, B24. Wa"
     }
   ]
 }
