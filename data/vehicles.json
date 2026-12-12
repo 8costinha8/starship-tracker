@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T18:20:46.816Z",
+  "updated": "2026-12-12T22:35:38.922Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1184,6 +1184,73 @@
             "checked": "2026-12-12"
           },
           "image_checked": true
+        },
+        {
+          "id": "fv-51c096cff6",
+          "key": "B23|move|Mega Bay 1|12 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-12T22:29:01.000Z",
+          "date": "12 Dec",
+          "text": "Booster 23 headed to Mega Bay 1.",
+          "place": "Mega Bay 1",
+          "url": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2131879022179275011",
+          "flight": 16,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2131878624446013440/img/5vGF6GfHRdm4lnc_.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131878624446013440/vid/avc1/3840x2160/JkRv4rFMLC9796Rp.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131878624446013440/img/5vGF6GfHRdm4lnc_.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131878624446013440/vid/avc1/3840x2160/JkRv4rFMLC9796Rp.mp4",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+          "sources": [
+            {
+              "post_id": "2131879022179275011",
+              "url": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-12T22:29:01.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131878624446013440/img/5vGF6GfHRdm4lnc_.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131878624446013440/vid/avc1/3840x2160/JkRv4rFMLC9796Rp.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2131879022179275011",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-12T22:29:01.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131878624446013440/img/5vGF6GfHRdm4lnc_.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131878624446013440/vid/avc1/3840x2160/JkRv4rFMLC9796Rp.mp4",
+                  "w": 3840,
+                  "h": 2160
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-08T13:18:54.000Z"
