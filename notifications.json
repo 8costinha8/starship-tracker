@@ -4489,6 +4489,17 @@
       "where": "road",
       "verdict": "blocked: no visible entry ({\"where\":\"road\",\"box\":\"cryo\",\"id\":\"x-2131772595439624568\",\"unconfirmed\":true})",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires: Completed",
+      "body": "Booster 23 off mount after static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131452998324834692",
+      "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+      "at": "2026-12-12T16:05:30.000Z",
+      "sent_at": "2026-12-12T16:50:54.369Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 was removed from the launch mount after static fire.\" vs push \"Booster 23 off mount after static fire.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
