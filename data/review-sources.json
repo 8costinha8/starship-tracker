@@ -4562,7 +4562,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T16:20:53.981Z",
       "flight": 16
+    },
+    {
+      "id": "2131793732210938364",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131793732210938364",
+      "published_utc": "2026-12-12T16:50:07.000Z",
+      "text": "✅ LIFTED EARLY · Starbase road delay Pad to Production Was: Dec 12, 8:30 AM → 12:30 PM CT Removed from the city's list 1h 39 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T16:50:51.408Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T16:20:53.981Z"
+  "updated_at": "2026-12-12T16:50:51.408Z"
 }
