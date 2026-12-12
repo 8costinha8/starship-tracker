@@ -1447,6 +1447,11 @@
       "same": false,
       "at": "2026-12-12T17:35:40.464Z"
     },
+    "2131585145987600419|raptor-implied-B23": {
+      "h": "a2509f1a2bf1e36e",
+      "same": true,
+      "at": "2026-12-12T21:50:55.229Z"
+    },
     "2131595444408955106|raptor-implied-B23": {
       "h": "5dd33b9bc1ccc032",
       "same": true,
