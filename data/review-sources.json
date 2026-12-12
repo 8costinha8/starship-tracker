@@ -4606,7 +4606,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T17:37:58.650Z",
       "flight": 16
+    },
+    {
+      "id": "2131815440863084558",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131815440863084558",
+      "published_utc": "2026-12-12T18:16:22.000Z",
+      "text": "Signet Lightning towing You'll Thank Me Later, with B24 onboard, have passed through Port Canaveral on their way to the turn basin for offload.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T18:21:18.550Z",
+      "flight": 16
+    },
+    {
+      "id": "2131814636056088787",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131814636056088787",
+      "published_utc": "2026-12-12T18:13:11.000Z",
+      "text": "Booster 23 has returned to Production following yesterday's static fire testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T18:21:18.550Z",
+      "flight": 16
+    },
+    {
+      "id": "2131813640466530347",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131813640466530347",
+      "published_utc": "2026-12-12T18:09:13.000Z",
+      "text": "As expected, Booster 23 was rolled back to the production site and is now waiting outside of MB1. Follow Our Journey: https://t.co/UqJI1NPL4M 📸NSF | Starbase Live | https://t.co/PX4wBcoGos #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T18:21:18.550Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T17:37:58.650Z"
+  "updated_at": "2026-12-12T18:21:18.550Z"
 }
