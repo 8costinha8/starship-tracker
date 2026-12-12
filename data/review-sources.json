@@ -4287,7 +4287,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T05:51:04.554Z",
       "flight": 16
+    },
+    {
+      "id": "2131633673036312966",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131633673036312966",
+      "published_utc": "2026-12-12T06:14:06.000Z",
+      "text": "❌ CANCELLED · Starbase road delay Production to Masseys Was: Dec 12, 11:59 PM → Dec 13, 4:00 AM CT Removed from the city's list before the window started. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T06:21:01.891Z",
+      "flight": 16
+    },
+    {
+      "id": "2131632670027231334",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131632670027231334",
+      "published_utc": "2026-12-12T06:10:07.000Z",
+      "text": "🚧 NEW · Starbase road delay Masseys to Production 🕒 Dec 11, 11:59 PM → Dec 12, 4:00 AM CT 🌐 Dec 12, 05:59 → 10:00 UTC ⏳ In progress, ends in 3h 49 Likely vehicle transport to/from the Massey's test site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T06:21:01.891Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T05:51:04.554Z"
+  "updated_at": "2026-12-12T06:21:01.891Z"
 }
