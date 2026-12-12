@@ -4683,7 +4683,40 @@
       "tier": "trusted",
       "retrieved_at": "2026-12-12T21:35:46.474Z",
       "flight": 16
+    },
+    {
+      "id": "2131871910623641919",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131871910623641919",
+      "published_utc": "2026-12-12T22:00:46.000Z",
+      "text": "You'll Thank Me Later is arriving to the Kennedy Space Center turn basin with Booster 24 onboard. Over the next little while it'll undergo some docking maneuvers prior to offloading and transporting B24. Follow Our Journey: https://t.co/7M81jpsR3W 📸NSF | Space Coast Live | https://t.co/9hTguM0riy #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:05:59.456Z",
+      "flight": 16
+    },
+    {
+      "id": "2131871671204122987",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131871671204122987",
+      "published_utc": "2026-12-12T21:59:49.000Z",
+      "text": "Welcome to KSC, Booster 24! https://t.co/KIWHAHG1Pc",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:05:59.456Z",
+      "flight": 16
+    },
+    {
+      "id": "2131869962583130283",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131869962583130283",
+      "published_utc": "2026-12-12T21:53:01.000Z",
+      "text": "Signet Lightning just arrived the cape with You'll Thank Me Later and Booster 24.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:05:59.456Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T21:35:46.474Z"
+  "updated_at": "2026-12-12T22:05:59.456Z"
 }
