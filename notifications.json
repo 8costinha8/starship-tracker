@@ -4452,6 +4452,32 @@
       "gate": "not an X tracker post",
       "key": "B24|other|11 Dec",
       "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A Starbase road delay from pad to production was announced.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjrhdmw-4a06cd",
+      "url": "https://x.com/StarbaseInfos/status/2131568240732045632",
+      "at": "2026-12-12T01:54:05.000Z",
+      "sent_at": "2026-12-12T02:06:05.905Z",
+      "where": "feed",
+      "verdict": "silent: minor pad_work — a push went out 4.2h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|pad_work|12 Dec",
+      "guard": "G6 (warn): minor update at 02:xx UK (held for the app)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A Starbase road delay was cancelled before the window started.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjrmitk-ceb03f",
+      "url": "https://x.com/StarbaseInfos/status/2131569244001144888",
+      "at": "2026-12-12T01:58:05.000Z",
+      "sent_at": "2026-12-12T02:06:05.995Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 4.2h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|12 Dec",
+      "guard": "G6 (warn): minor update at 02:xx UK (held for the app)"
     }
   ]
 }
