@@ -686,6 +686,25 @@
      "beats": [
       "aftermath"
      ]
+    },
+    "2131814636056088787": {
+     "id": "2131814636056088787",
+     "url": "https://x.com/LabPadre/status/2131814636056088787",
+     "author": "LabPadre",
+     "at": "2026-12-12T18:13:11.000Z",
+     "text": "Booster 23 has returned to Production following yesterday's static fire testing.",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2131814356581015552/img/hhTHqQaVH00ZPC_R.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2131814356581015552/vid/avc1/1280x720/nEjUvDPP4OE1LRCu.mp4",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "beats": [
+      "aftermath"
+     ]
     }
    }
   },
