@@ -4279,10 +4279,10 @@
     }
   },
   "coverage": {
-    "at": "2026-12-12T02:05:45.609Z",
+    "at": "2026-12-12T08:20:30.895Z",
     "ok": true,
     "calls": 1,
-    "read": 50,
+    "read": 33,
     "gaps": [],
     "query_len": 402
   },
@@ -4314,6 +4314,13 @@
       "vehicle": "S42",
       "at": "2026-12-12T07:46:08.000Z",
       "text": "Ship 42 has been lifted onto a transport stand and has been moved into the 2nd aisle of the gigabay, joining ship 40 as the 2nd flown ship to enter the gigabay!"
+    },
+    {
+      "post_id": "2131665262894006621",
+      "url": "https://x.com/LabPadre/status/2131665262894006621",
+      "vehicle": "S42",
+      "at": "2026-12-12T08:19:37.000Z",
+      "text": "Ship 42 has been moved into Gigabay - Sentinel Cam"
     }
   ]
 }
