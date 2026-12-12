@@ -4441,7 +4441,51 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T15:06:16.595Z",
       "flight": 16
+    },
+    {
+      "id": "2131774200822276134",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131774200822276134",
+      "published_utc": "2026-12-12T15:32:30.000Z",
+      "text": "SpaceX Roberts Road Gigabay in the distance, which is where Booster 24 will be worked on before 39A testing. https://t.co/5ARSFn523H",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T15:36:06.116Z",
+      "flight": 16
+    },
+    {
+      "id": "2131773224509964620",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131773224509964620",
+      "published_utc": "2026-12-12T15:28:37.000Z",
+      "text": "Welcome to Florida, Booster 24. Starship East Coast Operations milestone. You'll Thank Me Later. Jerry Pike (@JerryPikePhoto) drone views. LIVE: https://t.co/5ARSFn523H",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T15:36:06.116Z",
+      "flight": 16
+    },
+    {
+      "id": "2131772595439624568",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131772595439624568",
+      "published_utc": "2026-12-12T15:26:07.000Z",
+      "text": "Starship Flight 16: Booster 23 is set to return to the Production Site after its Static Fire test. Starship Flight 17: Booster 24 arriving at Port Canaveral. LIVE: https://t.co/5ARSFn4ue9",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T15:36:06.116Z",
+      "flight": 16
+    },
+    {
+      "id": "2131771580371874026",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131771580371874026",
+      "published_utc": "2026-12-12T15:22:05.000Z",
+      "text": "✅ LIFTED EARLY · Starbase road delay Pad to Production Was: Dec 12, 8:30 AM → 12:30 PM CT Removed from the city's list 3h 07 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T15:36:06.116Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T15:06:16.595Z"
+  "updated_at": "2026-12-12T15:36:06.116Z"
 }
