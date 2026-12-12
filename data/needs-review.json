@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-12T16:05:40.639Z",
+      "type": "photo_pick",
+      "card_id": "fv-3e3de84efd",
+      "vehicle": "B23",
+      "text": "Booster 23 headed to the production site.",
+      "removed_image": "https://pbs.twimg.com/amplify_video_thumb/2131780265219330048/img/vjJnO9vr9PD8LXvN.jpg",
+      "reason": "fleet image check: B23 move picture removed (webcam / livestream frame (nasaspaceflight video)); pick a photo",
+      "options": [],
+      "item": "fv-3e3de84efd",
+      "values": [],
+      "sources": [],
+      "msg": "photo_pick fv-3e3de84efd: picture removed (https://pbs.twimg.com/amplify_video_thumb/2131780265219330048/img/vjJnO9vr9PD8LXvN.jpg); 0 option(s)"
+    },
+    {
       "date": "2026-12-12T06:51:18.844Z",
       "type": "photo_candidate",
       "card_id": "x-2131452998324834692",

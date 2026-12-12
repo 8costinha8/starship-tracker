@@ -105,7 +105,7 @@
     ]
   },
   "card_health": {
-    "open": 8,
+    "open": 9,
     "items": [
       {
         "card": "F16 rtf-static-B23",
@@ -154,9 +154,15 @@
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/NASASpaceflight/status/2131772595439624568",
         "first_seen": "2026-12-12T15:50:58.456Z"
+      },
+      {
+        "card": "B24 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/NASASpaceflight/status/2131778006335295859",
+        "first_seen": "2026-12-12T16:06:45.199Z"
       }
     ],
-    "at": "2026-12-12T15:50:58.456Z"
+    "at": "2026-12-12T16:06:45.199Z"
   },
   "needs_review": {
     "size": 22,
