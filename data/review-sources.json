@@ -4155,7 +4155,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-11T23:50:54.605Z",
       "flight": 16
+    },
+    {
+      "id": "2131540057177653700",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131540057177653700",
+      "published_utc": "2026-12-12T00:02:06.000Z",
+      "text": "❌ CANCELLED · Boca Chica Beach closure Was: Dec 12, 6:00 AM → 6:00 PM CT Removed from the city's list before the window started. Can mean the planned test or launch attempt has moved. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T00:05:58.215Z",
+      "flight": 16
+    },
+    {
+      "id": "2131538823175926123",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131538823175926123",
+      "published_utc": "2026-12-11T23:57:12.000Z",
+      "text": "Booster 23's static fire, seen from our remote camera.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T00:05:58.215Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-11T23:50:54.605Z"
+  "updated_at": "2026-12-12T00:05:58.215Z"
 }
