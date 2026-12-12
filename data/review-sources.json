@@ -4573,7 +4573,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T16:50:51.408Z",
       "flight": 16
+    },
+    {
+      "id": "2131795445181718818",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131795445181718818",
+      "published_utc": "2026-12-12T16:56:55.000Z",
+      "text": "Good confirmation of a nominal Static Fire from SpaceX.",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T17:06:04.437Z",
+      "flight": 16
+    },
+    {
+      "id": "2131794819584491979",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2131794819584491979",
+      "published_utc": "2026-12-12T16:54:26.000Z",
+      "text": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T17:06:04.437Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T16:50:51.408Z"
+  "updated_at": "2026-12-12T17:06:04.437Z"
 }
