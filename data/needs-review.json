@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "date": "2026-12-12T17:24:55.927Z",
+      "type": "photo_candidate",
+      "card_id": "raptor-implied-B23",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg",
+      "post_url": "https://x.com/SpaceflightNow/status/2131536973881856224",
+      "reason": "media watch: better picture of \"Booster 23 has all 33 Raptors installed, confirmed by its static fire.\" (score 447 vs none)",
+      "confidence": 0.9,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 447,
+        "quality": 4
+      },
+      "source": "media-watch",
+      "author": "SpaceflightNow",
+      "item": "raptor-implied-B23",
+      "values": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg"
+      ],
+      "sources": [
+        "https://x.com/SpaceflightNow/status/2131536973881856224"
+      ],
+      "msg": "photo_candidate raptor-implied-B23: https://pbs.twimg.com/amplify_video_thumb/2131534962583064577/img/4wx4OZa_MmO3pCVR.jpg"
+    },
+    {
+      "date": "2026-12-12T17:24:55.927Z",
+      "type": "photo_candidate",
+      "card_id": "raptor-implied-B23",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2131794209266892800/img/MD8ZDUS4P9rnMNMU.jpg",
+      "post_url": "https://x.com/SpaceX/status/2131794819584491979",
+      "reason": "media watch: better picture of \"Booster 23 has all 33 Raptors installed, confirmed by its static fire.\" (score 4324 vs none)",
+      "confidence": 0.9,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 4324,
+        "quality": 5
+      },
+      "source": "media-watch",
+      "author": "SpaceX",
+      "item": "raptor-implied-B23",
+      "values": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131794209266892800/img/MD8ZDUS4P9rnMNMU.jpg"
+      ],
+      "sources": [
+        "https://x.com/SpaceX/status/2131794819584491979"
+      ],
+      "msg": "photo_candidate raptor-implied-B23: https://pbs.twimg.com/amplify_video_thumb/2131794209266892800/img/MD8ZDUS4P9rnMNMU.jpg"
+    },
+    {
       "date": "2026-12-12T16:05:40.639Z",
       "type": "photo_pick",
       "card_id": "fv-3e3de84efd",

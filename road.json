@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T17:06:04.527Z",
+  "updatedAt": "2026-12-12T17:24:57.086Z",
   "categories": [
     {
       "id": "cryo",
@@ -6336,9 +6336,14 @@
           "kind": "road_delay",
           "weight": 0.3,
           "url": "https://x.com/StarbaseInfos/status/2131660348612587786"
+        },
+        {
+          "kind": "official_post",
+          "weight": 0.4,
+          "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-12T17:06:03.762Z"
+      "shown_at": "2026-12-12T17:24:55.942Z"
     }
   ],
   "confirmed_rolls": {
