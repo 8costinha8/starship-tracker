@@ -4199,7 +4199,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T00:36:05.083Z",
       "flight": 16
+    },
+    {
+      "id": "2131569924086857862",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131569924086857862",
+      "published_utc": "2026-12-12T02:00:47.000Z",
+      "text": "A ship has appeared in the ring yard. With it being night time, and with the Gigabay door being shut from any facing cameras, it's hard to say which ship. Likely either 42 or 43. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T02:06:02.076Z",
+      "flight": 16
+    },
+    {
+      "id": "2131569244001144888",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131569244001144888",
+      "published_utc": "2026-12-12T01:58:05.000Z",
+      "text": "❌ CANCELLED · Starbase road delay Production to Masseys Was: Dec 12, 11:59 PM → Dec 13, 4:00 AM CT Removed from the city's list before the window started. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T02:06:02.076Z",
+      "flight": 16
+    },
+    {
+      "id": "2131568240732045632",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2131568240732045632",
+      "published_utc": "2026-12-12T01:54:05.000Z",
+      "text": "🚧 NEW · Starbase road delay Pad to Production 🕒 Dec 12, 8:30 AM → 12:30 PM CT 🌐 Dec 12, 14:30 → 18:30 UTC ⏳ Starts in 12h Likely vehicle transport between the build site and the launch site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T02:06:02.076Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T00:36:05.083Z"
+  "updated_at": "2026-12-12T02:06:02.076Z"
 }
