@@ -4672,7 +4672,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T20:50:56.370Z",
       "flight": 16
+    },
+    {
+      "id": "2131865506328285642",
+      "kind": "x_post",
+      "handle_or_outlet": "NSF",
+      "url": "https://x.com/NASASpaceflight/status/2131865506328285642",
+      "published_utc": "2026-12-12T21:35:19.000Z",
+      "text": "Starship Flight 17: Booster 24 arriving into the KSC Turn Basin, up the Banana River. https://t.co/KIWHAHGzEK https://t.co/xCyH56nGRK",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-12T21:35:46.474Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T20:50:56.370Z"
+  "updated_at": "2026-12-12T21:35:46.474Z"
 }
