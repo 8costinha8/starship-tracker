@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T16:06:46.078Z",
+  "updatedAt": "2026-12-12T16:20:54.075Z",
   "categories": [
     {
       "id": "cryo",
@@ -577,17 +577,17 @@
       "history": [
         {
           "id": "raptor-implied-B23",
-          "date": "9 Dec",
-          "at": "2026-12-09T11:33:40.000Z",
+          "date": "12 Dec",
+          "at": "2026-12-12T16:05:30.000Z",
           "time_known": true,
-          "text": "Booster 23 has all 33 Raptors installed.",
-          "x_text": "Booster 23 has all 33 Raptors installed.",
-          "card_text": "Booster 23 has all 33 Raptors installed.",
-          "log_text": "Booster 23 has all 33 Raptors installed.",
-          "src": "@Flight2Starship",
-          "source": "@Flight2Starship",
-          "review_source": "@Flight2Starship",
-          "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+          "text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+          "x_text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+          "card_text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+          "log_text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+          "src": "@VickiCocks15",
+          "source": "@VickiCocks15",
+          "review_source": "@VickiCocks15",
+          "url": "https://x.com/VickiCocks15/status/2131782505586216966",
           "trust": "trusted",
           "no_push": true,
           "tier": 2,
@@ -595,7 +595,7 @@
           "stage": "raptor",
           "flight": 16,
           "complete": true,
-          "implied_by": "static_prep",
+          "implied_by": "static_fire",
           "media_override": {
             "image": "images/booster-raptor-default.jpg",
             "author": "StarshipGazer",
@@ -769,7 +769,8 @@
             "2131493097678999605",
             "2131731766180483481",
             "2131771580371874026",
-            "2131780328406614098"
+            "2131780328406614098",
+            "2131782678244667451"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -791,43 +792,44 @@
         },
         {
           "id": "x-2131452998324834692",
-          "date": "11 Dec",
-          "log_date": "11 Dec",
-          "at": "2026-12-11T21:16:41.000Z",
-          "text": "Booster 23 static fire expected soon.",
-          "x_text": "Booster 23 static fire expected soon.",
-          "log_text": "Booster 23 static fire expected soon.",
-          "status_line": "Booster 23 static fire open.",
-          "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
-          "src": "@RGVaerialphotos",
+          "date": "12 Dec",
+          "log_date": "12 Dec",
+          "at": "2026-12-12T16:05:30.000Z",
+          "text": "Booster 23 removed from launch mount after static fire.",
+          "x_text": "Booster 23 removed from launch mount after static fire.",
+          "log_text": "Booster 23 was removed from the launch mount after static fire.",
+          "status_line": "Booster 23 static fire done.",
+          "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+          "src": "@VickiCocks15",
           "trust": "trusted",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
           "flight": 16,
           "x_post": {
-            "post_id": "2131498429587268023",
-            "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
-            "created_at": "2026-12-11T21:16:41.000Z",
-            "text": "Booster 23 static fire happening soon",
+            "post_id": "2131782505586216966",
+            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+            "created_at": "2026-12-12T16:05:30.000Z",
+            "text": "Booster 23 has been removed from the launch mount and is ready to return to MB-1 for launch readiness upgrades. A rather spectacular morning for it too... @LabPadre",
             "author": {
-              "name": "RGV Aerial Photography",
-              "username": "RGVaerialphotos",
-              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
             },
             "media": [
               {
                 "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2131498386092142592/vid/avc1/2286x1290/wAJjEALPPU54RV_M.mp4",
-                "w": 2286,
-                "h": 1290
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131781675986104321/vid/avc1/1280x720/XfheZwHlUND9p_ZJ.mp4?tag=14",
+                "w": 1280,
+                "h": 720
               }
             ]
           },
           "x_posts": [
             "2131452998324834692",
-            "2131498429587268023"
+            "2131498429587268023",
+            "2131782505586216966"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -845,12 +847,12 @@
             "type": "static_fire",
             "flight": 16,
             "hardware": "B23",
-            "phase": "progress"
+            "phase": "completed"
           },
           "push": {
-            "title": "💥 Static fires · Flight 16",
-            "url": "https://x.com/Flight2Starship/status/2131452998324834692",
-            "at": "2026-12-11T18:16:09.000Z"
+            "title": "💥 Static fires: Completed",
+            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+            "at": "2026-12-12T16:05:30.000Z"
           },
           "review_source": "@Flight2Starship",
           "photo_alternatives": [
@@ -859,6 +861,12 @@
               "type": "video",
               "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
               "author": "NASASpaceflight"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -889,6 +897,19 @@
             {
               "date": "11 Dec",
               "log_date": "11 Dec",
+              "at": "2026-12-11T21:16:41.000Z",
+              "text": "Booster 23 static fire expected soon.",
+              "push_text": "Booster 23 static fire happening soon.",
+              "card_text": "Booster 23 static fire expected soon.",
+              "log_text": "Booster 23 static fire expected soon.",
+              "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "src": "@RGVaerialphotos",
+              "phase": "progress",
+              "tier": 2
+            },
+            {
+              "date": "11 Dec",
+              "log_date": "11 Dec",
               "at": "2026-12-11T18:16:09.000Z",
               "text": "Road closed for Booster 23 static fire.",
               "push_text": "Road closed for B23 static fire.",
@@ -900,8 +921,11 @@
               "tier": 2
             }
           ],
-          "push_text": "Booster 23 static fire happening soon.",
-          "card_text": "Booster 23 static fire expected soon."
+          "push_text": "Booster 23 off mount after static fire.",
+          "card_text": "Booster 23 was removed from the launch mount after static fire.",
+          "complete": true,
+          "completed_at": "2026-12-12T16:05:30.000Z",
+          "completed_src": "https://x.com/VickiCocks15/status/2131782505586216966"
         },
         {
           "id": "x-2131448362360881473",
@@ -1048,6 +1072,12 @@
               "author": "RGVaerialphotos"
             },
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
               "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
@@ -1064,12 +1094,6 @@
               "type": "video",
               "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
               "author": "CSI_Starbase"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
-              "author": "RGVaerialphotos"
             }
           ]
         },
@@ -1157,6 +1181,12 @@
               "author": "RGVaerialphotos"
             },
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
               "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
@@ -1173,12 +1203,6 @@
               "type": "video",
               "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
               "author": "CSI_Starbase"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
-              "author": "RGVaerialphotos"
             }
           ]
         },
@@ -1306,6 +1330,12 @@
               "author": "RGVaerialphotos"
             },
             {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
+            },
+            {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
               "type": "photo",
               "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
@@ -1322,12 +1352,6 @@
               "type": "video",
               "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
               "author": "CSI_Starbase"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
-              "author": "RGVaerialphotos"
             }
           ]
         },
@@ -2011,7 +2035,7 @@
           }
         }
       ],
-      "log_latest": "Booster 23 static fire open."
+      "log_latest": "Booster 23 static fire done."
     },
     {
       "id": "pad",
@@ -5457,10 +5481,10 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "9 Dec",
-        "text": "Booster 23 has all 33 Raptors installed.",
-        "url": "https://x.com/Flight2Starship/status/2130626932022681750",
-        "at": "2026-12-09T11:33:40.000Z",
+        "label": "12 Dec",
+        "text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+        "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+        "at": "2026-12-12T16:05:30.000Z",
         "sources": [
           {
             "handle": "NASASpaceFlight",
@@ -5496,7 +5520,7 @@
         "implied": true,
         "cardId": "rtf-raptor-B23",
         "beatId": "beat-implied-B23",
-        "beatDate": "9 Dec"
+        "beatDate": "12 Dec"
       },
       {
         "id": "pill-S43-raptor-f16-r1",
@@ -5617,22 +5641,22 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 9 Dec",
-        "text": "Booster transport stand moving ahead of Booster 23 static fire test.",
-        "url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+        "label": "Round 1 · 9–12 Dec",
+        "text": "Booster 23 removed from launch mount after static fire.",
+        "url": "https://x.com/VickiCocks15/status/2131782505586216966",
         "links": 1,
         "at": "2026-12-09",
-        "endAt": "2026-12-11",
+        "endAt": "2026-12-12",
         "sources": [
           {
-            "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
+            "url": "https://x.com/VickiCocks15/status/2131782505586216966"
           }
         ],
-        "sourceId": "x-2131461098629198094",
-        "sourceDate": "11 Dec",
+        "sourceId": "x-2131452998324834692",
+        "sourceDate": "12 Dec",
         "cardId": "rtf-static-B23",
-        "beatId": "x-2131461098629198094",
-        "beatDate": "11 Dec"
+        "beatId": "x-2131452998324834692",
+        "beatDate": "12 Dec"
       },
       {
         "id": "pill-S42-static-f15-r1",
@@ -5709,12 +5733,12 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "date": "9 Dec",
-        "at": "2026-12-09T11:33:40.000Z",
+        "date": "12 Dec",
+        "at": "2026-12-12T16:05:30.000Z",
         "time_known": true,
-        "text": "Booster 23 has all 33 Raptors installed.",
-        "url": "https://x.com/Flight2Starship/status/2130626932022681750",
-        "source": "@Flight2Starship",
+        "text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+        "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+        "source": "@VickiCocks15",
         "kindEvent": "engines_implied",
         "complete": true,
         "media_override": {
@@ -6249,6 +6273,17 @@
           "https://x.com/LabPadre/status/2129006007086989559",
           "https://x.com/NASASpaceflight/status/2129248390932275695",
           "https://x.com/NASASpaceflight/status/2129736856732393968"
+        ]
+      }
+    },
+    "B23": {
+      "static_fire": {
+        "count": 1,
+        "dates": [
+          "2026-12-12T16:05:30.000Z"
+        ],
+        "src": [
+          "https://x.com/VickiCocks15/status/2131782505586216966"
         ]
       }
     }

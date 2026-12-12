@@ -4540,7 +4540,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T16:06:45.964Z",
       "flight": 16
+    },
+    {
+      "id": "2131782678244667451",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131782678244667451",
+      "published_utc": "2026-12-12T16:06:11.000Z",
+      "text": "While Booster 24 is cruising through Port Canaveral in Florida, Booster 23 is heading back to the production site at Starbase, Texas, following its static fire test at Pad 2 yesterday. Watch live: https://t.co/tm2wZQn8Lb 📹: @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T16:20:53.981Z",
+      "flight": 16
+    },
+    {
+      "id": "2131782505586216966",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+      "published_utc": "2026-12-12T16:05:30.000Z",
+      "text": "Booster 23 has been removed from the launch mount and is ready to return to MB-1 for launch readiness upgrades. A rather spectacular morning for it too... @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T16:20:53.981Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T16:06:45.964Z"
+  "updated_at": "2026-12-12T16:20:53.981Z"
 }
