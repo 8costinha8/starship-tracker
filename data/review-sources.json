@@ -4650,7 +4650,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T20:35:40.961Z",
       "flight": 16
+    },
+    {
+      "id": "2131851779440599227",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131851779440599227",
+      "published_utc": "2026-12-12T20:40:46.000Z",
+      "text": "The First Starship Super Heavy Booster Docking at KSC",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T20:50:56.370Z",
+      "flight": 16
+    },
+    {
+      "id": "2131850659834061305",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131850659834061305",
+      "published_utc": "2026-12-12T20:36:19.000Z",
+      "text": "SpaceX's barge, 'You'll Thank Me Later', is making its final approach to the turn basin at the Kennedy Space Center. Onboard is the Super Heavy booster, B24. Watch live: https://t.co/pFIovxuspc",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T20:50:56.370Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T20:35:40.961Z"
+  "updated_at": "2026-12-12T20:50:56.370Z"
 }
