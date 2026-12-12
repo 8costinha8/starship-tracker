@@ -105,8 +105,14 @@
     ]
   },
   "card_health": {
-    "open": 8,
+    "open": 9,
     "items": [
+      {
+        "card": "F16 rtf-static-B23",
+        "issue": "lag: a newer post from @VickiCocks15, 11 Dec 22:02 UK, is not on the card",
+        "evidence_url": "https://x.com/VickiCocks15/status/2131509885070172597",
+        "first_seen": "2026-12-12T17:37:57.969Z"
+      },
       {
         "card": "S42 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
@@ -156,7 +162,7 @@
         "first_seen": "2026-12-12T16:06:45.199Z"
       }
     ],
-    "at": "2026-12-12T16:20:53.291Z"
+    "at": "2026-12-12T17:37:57.969Z"
   },
   "needs_review": {
     "size": 22,

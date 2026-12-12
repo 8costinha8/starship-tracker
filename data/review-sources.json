@@ -4595,7 +4595,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T17:06:04.437Z",
       "flight": 16
+    },
+    {
+      "id": "2131805022061318163",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131805022061318163",
+      "published_utc": "2026-12-12T17:34:58.000Z",
+      "text": "Booster 23 is back at Production. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T17:37:58.650Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T17:06:04.437Z"
+  "updated_at": "2026-12-12T17:37:58.650Z"
 }

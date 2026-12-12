@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T17:24:57.086Z",
+  "updatedAt": "2026-12-12T17:37:58.736Z",
   "categories": [
     {
       "id": "cryo",
@@ -801,7 +801,7 @@
           "status_line": "Booster 23 static fire done.",
           "url": "https://x.com/VickiCocks15/status/2131782505586216966",
           "src": "@VickiCocks15",
-          "trust": "trusted",
+          "trust": "unconfirmed",
           "x_first": true,
           "stage": "static",
           "hardware": "B23",
@@ -829,7 +829,8 @@
           "x_posts": [
             "2131452998324834692",
             "2131498429587268023",
-            "2131782505586216966"
+            "2131782505586216966",
+            "2131805022061318163"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -894,6 +895,19 @@
             }
           ],
           "updates": [
+            {
+              "date": "12 Dec",
+              "log_date": "12 Dec",
+              "at": "2026-12-12T17:34:58.000Z",
+              "text": "Booster 23 returned to the production site.",
+              "push_text": "Booster 23 back at Production site.",
+              "card_text": "Booster 23 returned to the production site.",
+              "log_text": "Booster 23 returned to the production site.",
+              "url": "https://x.com/VickiCocks15/status/2131805022061318163",
+              "src": "@VickiCocks15",
+              "tier": 2,
+              "reported": "completed"
+            },
             {
               "date": "11 Dec",
               "log_date": "11 Dec",
@@ -6343,7 +6357,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-12T17:24:55.942Z"
+      "shown_at": "2026-12-12T17:37:57.959Z"
     }
   ],
   "confirmed_rolls": {
