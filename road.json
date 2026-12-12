@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T23:05:41.509Z",
+  "updatedAt": "2026-12-12T23:20:40.122Z",
   "categories": [
     {
       "id": "cryo",
@@ -716,8 +716,226 @@
       "color": "#FF9A3D",
       "doneText": "Complete",
       "status": "progress",
-      "latest": "Booster transport stand moving ahead…",
+      "latest": "Launch mount service structure lifted…",
       "history": [
+        {
+          "id": "x-2131889192523219213",
+          "date": "12 Dec",
+          "log_date": "12 Dec",
+          "at": "2026-12-12T23:09:26.000Z",
+          "text": "Launch mount service structure lifted after B23 removal.",
+          "x_text": "Launch mount service structure lifted after B23 removal.",
+          "push_text": "LMSS lifted back to LM-2 after B23 removal.",
+          "card_text": "Booster 23 removal from launch mount completed.",
+          "log_text": "Booster 23 removal from launch mount completed.",
+          "status_line": "Booster 23 pad work ongoing.",
+          "url": "https://x.com/VickiCocks15/status/2131889192523219213",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131889192523219213",
+            "url": "https://x.com/VickiCocks15/status/2131889192523219213",
+            "created_at": "2026-12-12T23:09:26.000Z",
+            "text": "The Launch Mount Service Structure has been lifted back up to LM-2 following Booster 23's removal. @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131889046469107712/img/9PETsHN5FNM1Oyn3.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131889046469107712/vid/avc1/1280x720/udx1kvYGrk4Ah7vq.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2131889192523219213"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2131889192523219213",
+            "post_id": "2131889192523219213",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131889046469107712/img/9PETsHN5FNM1Oyn3.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131889046469107712/vid/avc1/1280x720/udx1kvYGrk4Ah7vq.mp4?tag=14"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "pad_work|16|B23",
+            "type": "pad_work",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "💥 Static fires · Flight 16",
+            "url": "https://x.com/VickiCocks15/status/2131889192523219213",
+            "at": "2026-12-12T23:09:26.000Z"
+          },
+          "review_source": "@VickiCocks15"
+        },
+        {
+          "id": "x-2131452998324834692",
+          "date": "12 Dec",
+          "log_date": "12 Dec",
+          "at": "2026-12-12T16:05:30.000Z",
+          "text": "Booster 23 removed from launch mount after static fire.",
+          "x_text": "Booster 23 removed from launch mount after static fire.",
+          "log_text": "Booster 23 was removed from the launch mount after static fire.",
+          "status_line": "Booster 23 static fire done.",
+          "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+          "src": "@VickiCocks15",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2131782505586216966",
+            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+            "created_at": "2026-12-12T16:05:30.000Z",
+            "text": "Booster 23 has been removed from the launch mount and is ready to return to MB-1 for launch readiness upgrades. A rather spectacular morning for it too... @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2131781675986104321/vid/avc1/1280x720/XfheZwHlUND9p_ZJ.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2131452998324834692",
+            "2131498429587268023",
+            "2131782505586216966",
+            "2131805022061318163"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+            "post_id": "2131498429587268023",
+            "author": "RGVaerialphotos",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2131498386092142592/vid/avc1/2286x1290/wAJjEALPPU54RV_M.mp4"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "static_fire|16|B23",
+            "type": "static_fire",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "completed"
+          },
+          "push": {
+            "title": "💥 Static fires: Completed",
+            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+            "at": "2026-12-12T16:05:30.000Z"
+          },
+          "review_source": "@Flight2Starship",
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
+            },
+            {
+              "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
+              "author": "VickiCocks15"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
+              "type": "video",
+              "post_url": "https://x.com/efraser77/status/2131247306196557938",
+              "author": "efraser77"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
+              "type": "video",
+              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
+              "author": "CSI_Starbase"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
+              "type": "video",
+              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
+              "author": "RGVaerialphotos"
+            }
+          ],
+          "updates": [
+            {
+              "date": "12 Dec",
+              "log_date": "12 Dec",
+              "at": "2026-12-12T17:34:58.000Z",
+              "text": "Booster 23 returned to the production site.",
+              "push_text": "Booster 23 back at Production site.",
+              "card_text": "Booster 23 returned to the production site.",
+              "log_text": "Booster 23 returned to the production site.",
+              "url": "https://x.com/VickiCocks15/status/2131805022061318163",
+              "src": "@VickiCocks15",
+              "tier": 2,
+              "reported": "completed"
+            },
+            {
+              "date": "11 Dec",
+              "log_date": "11 Dec",
+              "at": "2026-12-11T21:16:41.000Z",
+              "text": "Booster 23 static fire expected soon.",
+              "push_text": "Booster 23 static fire happening soon.",
+              "card_text": "Booster 23 static fire expected soon.",
+              "log_text": "Booster 23 static fire expected soon.",
+              "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
+              "src": "@RGVaerialphotos",
+              "phase": "progress",
+              "tier": 2
+            },
+            {
+              "date": "11 Dec",
+              "log_date": "11 Dec",
+              "at": "2026-12-11T18:16:09.000Z",
+              "text": "Road closed for Booster 23 static fire.",
+              "push_text": "Road closed for B23 static fire.",
+              "card_text": "Booster 23 static fire road closure at launch site.",
+              "log_text": "Booster 23 static fire road closure at launch site.",
+              "url": "https://x.com/Flight2Starship/status/2131452998324834692",
+              "src": "@Flight2Starship",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "Booster 23 off mount after static fire.",
+          "card_text": "Booster 23 was removed from the launch mount after static fire.",
+          "complete": true,
+          "completed_at": "2026-12-12T16:05:30.000Z",
+          "completed_src": "https://x.com/VickiCocks15/status/2131782505586216966"
+        },
         {
           "id": "x-2131461098629198094",
           "date": "11 Dec",
@@ -791,157 +1009,6 @@
             "at": "2026-12-11T18:48:21.000Z"
           },
           "review_source": "NASASpaceFlight.com"
-        },
-        {
-          "id": "x-2131452998324834692",
-          "date": "12 Dec",
-          "log_date": "12 Dec",
-          "at": "2026-12-12T16:05:30.000Z",
-          "text": "Booster 23 removed from launch mount after static fire.",
-          "x_text": "Booster 23 removed from launch mount after static fire.",
-          "log_text": "Booster 23 was removed from the launch mount after static fire.",
-          "status_line": "Booster 23 static fire done.",
-          "url": "https://x.com/VickiCocks15/status/2131782505586216966",
-          "src": "@VickiCocks15",
-          "trust": "unconfirmed",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "B23",
-          "flight": 16,
-          "x_post": {
-            "post_id": "2131782505586216966",
-            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
-            "created_at": "2026-12-12T16:05:30.000Z",
-            "text": "Booster 23 has been removed from the launch mount and is ready to return to MB-1 for launch readiness upgrades. A rather spectacular morning for it too... @LabPadre",
-            "author": {
-              "name": "VixXi",
-              "username": "VickiCocks15",
-              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2131781675986104321/vid/avc1/1280x720/XfheZwHlUND9p_ZJ.mp4?tag=14",
-                "w": 1280,
-                "h": 720
-              }
-            ]
-          },
-          "x_posts": [
-            "2131452998324834692",
-            "2131498429587268023",
-            "2131782505586216966",
-            "2131805022061318163"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
-            "post_id": "2131498429587268023",
-            "author": "RGVaerialphotos",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2131498386092142592/vid/avc1/2286x1290/wAJjEALPPU54RV_M.mp4"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "static_fire|16|B23",
-            "type": "static_fire",
-            "flight": 16,
-            "hardware": "B23",
-            "phase": "completed"
-          },
-          "push": {
-            "title": "💥 Static fires: Completed",
-            "url": "https://x.com/VickiCocks15/status/2131782505586216966",
-            "at": "2026-12-12T16:05:30.000Z"
-          },
-          "review_source": "@Flight2Starship",
-          "photo_alternatives": [
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
-              "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
-              "author": "NASASpaceflight"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131781675986104321/img/KMXGAEetLdhETrzk.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
-              "author": "RGVaerialphotos"
-            },
-            {
-              "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
-              "type": "photo",
-              "post_url": "https://x.com/VickiCocks15/status/2131448362360881473",
-              "author": "VickiCocks15"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg",
-              "type": "video",
-              "post_url": "https://x.com/efraser77/status/2131247306196557938",
-              "author": "efraser77"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg",
-              "type": "video",
-              "post_url": "https://x.com/CSI_Starbase/status/2131245620631679265",
-              "author": "CSI_Starbase"
-            },
-            {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg",
-              "type": "video",
-              "post_url": "https://x.com/RGVaerialphotos/status/2131244353633104242",
-              "author": "RGVaerialphotos"
-            }
-          ],
-          "updates": [
-            {
-              "date": "12 Dec",
-              "log_date": "12 Dec",
-              "at": "2026-12-12T17:34:58.000Z",
-              "text": "Booster 23 returned to the production site.",
-              "push_text": "Booster 23 back at Production site.",
-              "card_text": "Booster 23 returned to the production site.",
-              "log_text": "Booster 23 returned to the production site.",
-              "url": "https://x.com/VickiCocks15/status/2131805022061318163",
-              "src": "@VickiCocks15",
-              "tier": 2,
-              "reported": "completed"
-            },
-            {
-              "date": "11 Dec",
-              "log_date": "11 Dec",
-              "at": "2026-12-11T21:16:41.000Z",
-              "text": "Booster 23 static fire expected soon.",
-              "push_text": "Booster 23 static fire happening soon.",
-              "card_text": "Booster 23 static fire expected soon.",
-              "log_text": "Booster 23 static fire expected soon.",
-              "url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
-              "src": "@RGVaerialphotos",
-              "phase": "progress",
-              "tier": 2
-            },
-            {
-              "date": "11 Dec",
-              "log_date": "11 Dec",
-              "at": "2026-12-11T18:16:09.000Z",
-              "text": "Road closed for Booster 23 static fire.",
-              "push_text": "Road closed for B23 static fire.",
-              "card_text": "Booster 23 static fire road closure at launch site.",
-              "log_text": "Booster 23 static fire road closure at launch site.",
-              "url": "https://x.com/Flight2Starship/status/2131452998324834692",
-              "src": "@Flight2Starship",
-              "phase": "progress",
-              "tier": 2
-            }
-          ],
-          "push_text": "Booster 23 off mount after static fire.",
-          "card_text": "Booster 23 was removed from the launch mount after static fire.",
-          "complete": true,
-          "completed_at": "2026-12-12T16:05:30.000Z",
-          "completed_src": "https://x.com/VickiCocks15/status/2131782505586216966"
         },
         {
           "id": "x-2131448362360881473",
@@ -1076,12 +1143,6 @@
           "refiled_from": "pad",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
-              "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
-              "author": "NASASpaceflight"
-            },
-            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
@@ -1092,6 +1153,12 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
               "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1185,12 +1252,6 @@
           "refiled_from": "pad",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
-              "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
-              "author": "NASASpaceflight"
-            },
-            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
@@ -1201,6 +1262,12 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
               "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1334,12 +1401,6 @@
           "review_source": "@RGVaerialphotos",
           "photo_alternatives": [
             {
-              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
-              "type": "video",
-              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
-              "author": "NASASpaceflight"
-            },
-            {
               "image": "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg",
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
@@ -1350,6 +1411,12 @@
               "type": "video",
               "post_url": "https://x.com/RGVaerialphotos/status/2131498429587268023",
               "author": "RGVaerialphotos"
+            },
+            {
+              "image": "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg",
+              "type": "video",
+              "post_url": "https://x.com/NASASpaceflight/status/2131461098629198094",
+              "author": "NASASpaceflight"
             },
             {
               "image": "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg",
@@ -1965,93 +2032,9 @@
           },
           "frameChecked": true,
           "review_source": "@StarbaseInfos"
-        },
-        {
-          "id": "x-2129744439312875608",
-          "date": "7 Dec",
-          "log_date": "7 Dec",
-          "at": "2026-12-07T01:06:57.000Z",
-          "text": "Ship 43 heads back to production site.",
-          "x_text": "Ship 43 heads back to production site.",
-          "push_text": "Ship 43 heads back to production site.",
-          "card_text": "Ship 43 headed back to production site.",
-          "log_text": "Ship 43 heads back to production site.",
-          "status_line": "Ship 43 rolled back to the production site.",
-          "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
-          "src": "@RGVaerialphotos",
-          "trust": "trusted",
-          "x_first": true,
-          "stage": "static",
-          "hardware": "S43",
-          "x_post": {
-            "post_id": "2129824987158868380",
-            "url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
-            "created_at": "2026-12-07T06:27:01.000Z",
-            "text": "Ship 43 has returned to the production site after completing its pre-flight static fire testing campaign.",
-            "author": {
-              "name": "RGV Aerial Photography",
-              "username": "RGVaerialphotos",
-              "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2129824764789403648/vid/avc1/3840x2160/GvFW16MasikRtb6x.mp4",
-                "w": 3840,
-                "h": 2160
-              }
-            ]
-          },
-          "x_posts": [
-            "2129744439312875608",
-            "2129787876011311410",
-            "2129793164043313442",
-            "2129824987158868380",
-            "2129826224109437184"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/RGVaerialphotos/status/2129824987158868380",
-            "post_id": "2129824987158868380",
-            "author": "RGVaerialphotos",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2129824764789403648/img/VrDKUzq9O_N8bxlV.jpg",
-            "video_url": "https://video.twimg.com/amplify_video/2129824764789403648/vid/avc1/3840x2160/GvFW16MasikRtb6x.mp4"
-          },
-          "tier": 3,
-          "reported": "progress",
-          "push": {
-            "title": "💥 Static fires · Flight 16",
-            "url": "https://x.com/RGVaerialphotos/status/2129744439312875608",
-            "at": "2026-12-07T01:06:57.000Z"
-          },
-          "review_source": "@RGVaerialphotos",
-          "edited_from": "Ship 43 expected to roll back to production site.",
-          "edited": true,
-          "display": "notify_only",
-          "updates": [
-            {
-              "date": "7 Dec",
-              "at": "2026-12-07T03:59:33.000Z",
-              "text": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
-              "card_text": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
-              "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
-              "src": "@TrackingTheSB",
-              "phase": "progress",
-              "same_event": true,
-              "display": "history_only",
-              "rollback_confirmed": true
-            }
-          ],
-          "rollback_confirmed": {
-            "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
-            "at": "2026-12-07T03:59:33.000Z"
-          }
         }
       ],
-      "log_latest": "Booster 23 static fire done."
+      "log_latest": "Booster 23 pad work ongoing."
     },
     {
       "id": "pad",
@@ -6359,7 +6342,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-12T23:05:40.459Z"
+      "shown_at": "2026-12-12T23:20:39.270Z"
     }
   ],
   "confirmed_rolls": {

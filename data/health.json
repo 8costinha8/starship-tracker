@@ -108,12 +108,6 @@
     "open": 15,
     "items": [
       {
-        "card": "F16 rtf-static-B23",
-        "issue": "lag: a newer post from @VickiCocks15, 11 Dec 22:02 UK, is not on the card",
-        "evidence_url": "https://x.com/VickiCocks15/status/2131509885070172597",
-        "first_seen": "2026-12-12T17:37:57.969Z"
-      },
-      {
         "card": "S42 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/RGVaerialphotos/status/2131652598965162177",
@@ -196,9 +190,15 @@
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/TrackingTheSB/status/2131871910623641919",
         "first_seen": "2026-12-12T22:20:48.425Z"
+      },
+      {
+        "card": "B24 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/VickiCocks15/status/2131884695654985934",
+        "first_seen": "2026-12-12T23:20:39.278Z"
       }
     ],
-    "at": "2026-12-12T22:20:48.425Z"
+    "at": "2026-12-12T23:20:39.278Z"
   },
   "needs_review": {
     "size": 22,

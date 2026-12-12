@@ -4760,7 +4760,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T23:05:41.311Z",
       "flight": 16
+    },
+    {
+      "id": "2131891252182581624",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2131891252182581624",
+      "published_utc": "2026-12-12T23:17:37.000Z",
+      "text": "Booster 24 has arrived st the KSC turn basin and has been docked!! https://t.co/Hho7fdCm5i",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T23:20:40.010Z",
+      "flight": 16
+    },
+    {
+      "id": "2131889192523219213",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131889192523219213",
+      "published_utc": "2026-12-12T23:09:26.000Z",
+      "text": "The Launch Mount Service Structure has been lifted back up to LM-2 following Booster 23's removal. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T23:20:40.010Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T23:05:41.311Z"
+  "updated_at": "2026-12-12T23:20:40.010Z"
 }
