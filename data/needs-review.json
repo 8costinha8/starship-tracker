@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "date": "2026-12-12T06:51:18.844Z",
+      "type": "photo_candidate",
+      "card_id": "x-2131452998324834692",
+      "image_url": "https://pbs.twimg.com/media/HZTywcrWYAEh6pa.jpg",
+      "post_url": "https://x.com/colleenadastra/status/2131595444408955106",
+      "reason": "media watch: better picture of \"Booster 23 static fire expected soon.\" (score 205 vs 120)",
+      "confidence": 0.95,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 205,
+        "quality": 5
+      },
+      "source": "media-watch",
+      "author": "colleenadastra",
+      "item": "x-2131452998324834692",
+      "values": [
+        "https://pbs.twimg.com/media/HZTywcrWYAEh6pa.jpg"
+      ],
+      "sources": [
+        "https://x.com/colleenadastra/status/2131595444408955106"
+      ],
+      "msg": "photo_candidate x-2131452998324834692: https://pbs.twimg.com/media/HZTywcrWYAEh6pa.jpg"
+    },
+    {
       "date": "2026-12-12T06:05:47.979Z",
       "type": "render-tense",
       "item": "Flight Log pad Launch pad 11 Dec",
