@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T00:05:58.364Z",
+  "updatedAt": "2026-12-12T00:20:49.063Z",
   "categories": [
     {
       "id": "cryo",
@@ -3327,6 +3327,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxjnzddc-58140e",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from production to Masseys was announced.",
+      "url": "https://x.com/StarbaseInfos/status/2131543579914850380",
+      "at": "2026-12-12T00:16:06.000Z",
+      "date": "12 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxjnhd80-f12b1a",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3334,7 +3344,8 @@
       "url": "https://x.com/StarbaseInfos/status/2131540057177653700",
       "at": "2026-12-12T00:02:06.000Z",
       "date": "12 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxjiha74-4c758d",
@@ -3458,7 +3469,9 @@
       "date": "9 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@Flight2Starship"
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxfpxhu0-f1245b",
@@ -3804,16 +3817,6 @@
       "at": "2026-11-24T06:40:04.000Z",
       "date": "24 Nov",
       "src": "@efraser77"
-    },
-    {
-      "id": "news-mwubk320-3f6ab2",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 44 followed Booster 24 in the first double roll.",
-      "url": "https://x.com/RGVaerialphotos/status/2125115713677594697",
-      "at": "2026-11-24T06:34:03.000Z",
-      "date": "24 Nov",
-      "src": "@RGVaerialphotos"
     }
   ],
   "hardware_flights": {
@@ -3977,6 +3980,16 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwubk320-3f6ab2",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 44 followed Booster 24 in the first double roll.",
+      "url": "https://x.com/RGVaerialphotos/status/2125115713677594697",
+      "at": "2026-11-24T06:34:03.000Z",
+      "date": "24 Nov",
+      "src": "@RGVaerialphotos"
+    },
     {
       "id": "news-mwua0560-202fa6",
       "kind": "news",
