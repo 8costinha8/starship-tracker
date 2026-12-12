@@ -4408,7 +4408,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T12:50:54.408Z",
       "flight": 16
+    },
+    {
+      "id": "2131758207693693278",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2131758207693693278",
+      "published_utc": "2026-12-12T14:28:57.000Z",
+      "text": "Way in the distance, but Starship Booster 24 is arriving into Florida on You'll Thank Me Later. Three dedicated streams of coverage to come, from Port Canaveral to the KSC Turn Basin. https://t.co/2y8guyWyeQ",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T14:35:57.167Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T12:50:54.408Z"
+  "updated_at": "2026-12-12T14:35:57.167Z"
 }
