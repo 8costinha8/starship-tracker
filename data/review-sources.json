@@ -4188,7 +4188,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T00:20:48.972Z",
       "flight": 16
+    },
+    {
+      "id": "2131545044947452084",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2131545044947452084",
+      "published_utc": "2026-12-12T00:21:55.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Friday, December 11th 2026 23:59 → 12th 04:00 CST — Masseys to Production Saturday, December 12th 2026 23:59 → 13th 04:00 CST — Production to Masseys https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T00:36:05.083Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T00:20:48.972Z"
+  "updated_at": "2026-12-12T00:36:05.083Z"
 }

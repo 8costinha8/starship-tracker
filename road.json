@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T00:20:49.063Z",
+  "updatedAt": "2026-12-12T00:36:05.241Z",
   "categories": [
     {
       "id": "cryo",
@@ -3327,6 +3327,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxjo6uns-bce69b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Road delays on Texas State Highway 4 were announced.",
+      "url": "https://x.com/LabPadre/status/2131545044947452084",
+      "at": "2026-12-12T00:21:55.000Z",
+      "date": "12 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxjnzddc-58140e",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3334,7 +3344,8 @@
       "url": "https://x.com/StarbaseInfos/status/2131543579914850380",
       "at": "2026-12-12T00:16:06.000Z",
       "date": "12 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "cryo"
     },
     {
       "id": "news-mxjnhd80-f12b1a",
@@ -3457,7 +3468,9 @@
       "date": "9 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@Flight2Starship"
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxg1v674-c02bee",
@@ -3807,16 +3820,6 @@
       "at": "2026-11-24T13:36:59.000Z",
       "date": "24 Nov",
       "src": "@Blobifie"
-    },
-    {
-      "id": "news-mwubrtls-a0fff6",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 and Ship 44 headed back to Production from Massey's tonight.",
-      "url": "https://x.com/efraser77/status/2125117229482279118",
-      "at": "2026-11-24T06:40:04.000Z",
-      "date": "24 Nov",
-      "src": "@efraser77"
     }
   ],
   "hardware_flights": {
@@ -3980,6 +3983,16 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mwubrtls-a0fff6",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 and Ship 44 headed back to Production from Massey's tonight.",
+      "url": "https://x.com/efraser77/status/2125117229482279118",
+      "at": "2026-11-24T06:40:04.000Z",
+      "date": "24 Nov",
+      "src": "@efraser77"
+    },
     {
       "id": "news-mwubk320-3f6ab2",
       "kind": "news",
