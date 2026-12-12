@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T16:20:39.411Z",
+  "updated": "2026-12-12T18:20:46.816Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1146,6 +1146,12 @@
               "url": "https://x.com/SpaceflightNow/status/2131782678244667451",
               "src": "@SpaceflightNow",
               "at": "2026-12-12T16:06:11.000Z"
+            },
+            {
+              "post_id": "2131813640466530347",
+              "url": "https://x.com/TrackingTheSB/status/2131813640466530347",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-12T18:09:13.000Z"
             }
           ],
           "candidates": [
@@ -4411,6 +4417,20 @@
       "vehicle": "B24",
       "at": "2026-12-12T15:47:37.000Z",
       "text": "Booster 24 arriving into Port Canaveral and meeting the Falcon drone ships. https://t.co/5ARSFn523H"
+    },
+    {
+      "post_id": "2131814636056088787",
+      "url": "https://x.com/LabPadre/status/2131814636056088787",
+      "vehicle": "B23",
+      "at": "2026-12-12T18:13:11.000Z",
+      "text": "Booster 23 has returned to Production following yesterday's static fire testing."
+    },
+    {
+      "post_id": "2131815440863084558",
+      "url": "https://x.com/LabPadre/status/2131815440863084558",
+      "vehicle": "B24",
+      "at": "2026-12-12T18:16:22.000Z",
+      "text": "Signet Lightning towing You'll Thank Me Later, with B24 onboard, have passed through Port Canaveral on their way to the turn basin for offload."
     }
   ]
 }
