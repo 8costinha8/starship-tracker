@@ -4716,7 +4716,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T22:05:59.456Z",
       "flight": 16
+    },
+    {
+      "id": "2131876020844159376",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131876020844159376",
+      "published_utc": "2026-12-12T22:17:06.000Z",
+      "text": "For the first time, You'll Thank Me Later, with Booster 24 onboard, has arrived and is docked at the Kennedy Space Center. Florida now officially having its first V3 Booster. The barge will now adjust tanks and level itself with the loading platform. Follow Our Journey: https://t.co/7M81jpsjeo 📸NSF | Space Coast Live | https://t.co/9hTguLZTt0 #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:20:49.014Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T22:05:59.456Z"
+  "updated_at": "2026-12-12T22:20:49.014Z"
 }
