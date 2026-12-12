@@ -4500,6 +4500,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 was removed from the launch mount after static fire.\" vs push \"Booster 23 off mount after static fire.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "💥 Static fires · Flight 16",
+      "body": "LMSS lifted back to LM-2 after B23 removal.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131889192523219213",
+      "url": "https://x.com/VickiCocks15/status/2131889192523219213",
+      "at": "2026-12-12T23:09:26.000Z",
+      "sent_at": "2026-12-12T23:50:37.565Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 removal from launch mount completed.\" vs push \"LMSS lifted back to LM-2 after B23 removal.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
