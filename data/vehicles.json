@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T16:05:40.591Z",
+  "updated": "2026-12-12T16:20:39.411Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1140,6 +1140,12 @@
               "url": "https://x.com/NASASpaceflight/status/2131780328406614098",
               "src": "@NASASpaceflight",
               "at": "2026-12-12T15:56:51.000Z"
+            },
+            {
+              "post_id": "2131782678244667451",
+              "url": "https://x.com/SpaceflightNow/status/2131782678244667451",
+              "src": "@SpaceflightNow",
+              "at": "2026-12-12T16:06:11.000Z"
             }
           ],
           "candidates": [
