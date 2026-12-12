@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T23:50:35.319Z",
+  "updated": "2026-12-12T16:05:40.591Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1114,6 +1114,62 @@
               "webcam / livestream frame (nasaspaceflight video)"
             ],
             "checked": "2026-12-11"
+          },
+          "image_checked": true
+        },
+        {
+          "id": "fv-3e3de84efd",
+          "key": "B23|move|the production site|12 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-12T15:56:51.000Z",
+          "date": "12 Dec",
+          "text": "Booster 23 headed to the production site.",
+          "place": "the production site",
+          "url": "https://x.com/NASASpaceflight/status/2131780328406614098",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2131780328406614098",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2131780328406614098",
+              "url": "https://x.com/NASASpaceflight/status/2131780328406614098",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-12T15:56:51.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2131780265219330048/img/vjJnO9vr9PD8LXvN.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2131780265219330048/vid/avc1/1184x664/MhyFKe98Oh4k_UI3.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/NASASpaceflight/status/2131780328406614098",
+              "author": "NASASpaceflight",
+              "at": "2026-12-12T15:56:51.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131780265219330048/img/vjJnO9vr9PD8LXvN.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2131780265219330048/vid/avc1/1184x664/MhyFKe98Oh4k_UI3.mp4",
+                  "w": 1184,
+                  "h": 664
+                }
+              ]
+            }
+          ],
+          "display": "notify_only",
+          "photo_gate": {
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2131780265219330048/img/vjJnO9vr9PD8LXvN.jpg",
+            "ok": false,
+            "reasons": [
+              "webcam / livestream frame (nasaspaceflight video)"
+            ],
+            "checked": "2026-12-12"
           },
           "image_checked": true
         }
