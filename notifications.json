@@ -4439,6 +4439,19 @@
       "gate": "second trusted source agrees",
       "key": "starship|other|12 Dec",
       "guard": "G6 (warn): minor update at 00:xx UK (held for the app)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 was delivered to the KSC turn basin.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjn9lwg-8d852a",
+      "url": "https://www.youtube.com/watch?v=MKdsEyM6diY",
+      "at": "2026-12-11T23:56:04.000Z",
+      "sent_at": "2026-12-12T01:51:44.223Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 4.0h ago (quiet window 6h)",
+      "gate": "not an X tracker post",
+      "key": "B24|other|11 Dec",
+      "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
     }
   ]
 }
