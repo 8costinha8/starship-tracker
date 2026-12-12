@@ -4320,7 +4320,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T07:35:57.949Z",
       "flight": 16
+    },
+    {
+      "id": "2131656836923432979",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2131656836923432979",
+      "published_utc": "2026-12-12T07:46:08.000Z",
+      "text": "Ship 42 has been lifted onto a transport stand and has been moved into the 2nd aisle of the gigabay, joining ship 40 as the 2nd flown ship to enter the gigabay!! (Video credit: @RGVaerialphotos) https://t.co/d7LVsJBLv2",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T07:51:03.514Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T07:35:57.949Z"
+  "updated_at": "2026-12-12T07:51:03.514Z"
 }
