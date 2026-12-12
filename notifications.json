@@ -4478,6 +4478,17 @@
       "gate": "second trusted source agrees",
       "key": "starship|other|12 Dec",
       "guard": "G6 (warn): minor update at 02:xx UK (held for the app)"
+    },
+    {
+      "title": "❄️ Cryo tests",
+      "body": "Booster 23 is likely heading back after static fire.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131772595439624568",
+      "url": "https://x.com/NASASpaceflight/status/2131772595439624568",
+      "at": "2026-12-12T15:26:07.000Z",
+      "sent_at": "2026-12-12T16:06:49.216Z",
+      "where": "road",
+      "verdict": "blocked: no visible entry ({\"where\":\"road\",\"box\":\"cryo\",\"id\":\"x-2131772595439624568\",\"unconfirmed\":true})",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
