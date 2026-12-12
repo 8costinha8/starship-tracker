@@ -4364,7 +4364,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T08:20:39.536Z",
       "flight": 16
+    },
+    {
+      "id": "2131696538468725142",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2131696538468725142",
+      "published_utc": "2026-12-12T10:23:54.000Z",
+      "text": "The Ship we now believe to be 42 has been moved from the Ring Yard into Gigabay. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T10:35:34.294Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T08:20:39.536Z"
+  "updated_at": "2026-12-12T10:35:34.294Z"
 }
