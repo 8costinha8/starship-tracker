@@ -4397,7 +4397,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T12:06:04.134Z",
       "flight": 16
+    },
+    {
+      "id": "2131731766180483481",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2131731766180483481",
+      "published_utc": "2026-12-12T12:43:53.000Z",
+      "text": "Booster 23 has been lifted to catch height at Pad 2. It is going to rollback to Megabay 1 for final checkouts ahead of launch. 📸Avidspace https://t.co/ghZGWEc1ru",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T12:50:54.408Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T12:06:04.134Z"
+  "updated_at": "2026-12-12T12:50:54.408Z"
 }
