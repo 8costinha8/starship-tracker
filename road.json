@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "12 Dec",
-  "updatedAt": "2026-12-12T02:20:29.990Z",
+  "updatedAt": "2026-12-12T06:05:48.409Z",
   "categories": [
     {
       "id": "cryo",
@@ -3335,7 +3335,8 @@
       "at": "2026-12-12T01:58:05.000Z",
       "date": "12 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxjrhdmw-4a06cd",
@@ -3346,7 +3347,8 @@
       "at": "2026-12-12T01:54:05.000Z",
       "date": "12 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxjo6uns-bce69b",
@@ -3357,7 +3359,8 @@
       "at": "2026-12-12T00:21:55.000Z",
       "date": "12 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mxjnzddc-58140e",
@@ -3368,7 +3371,8 @@
       "at": "2026-12-12T00:16:06.000Z",
       "date": "12 Dec",
       "flight": 16,
-      "box": "cryo"
+      "box": "cryo",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxjnhd80-f12b1a",
@@ -3379,7 +3383,8 @@
       "at": "2026-12-12T00:02:06.000Z",
       "date": "12 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxjn9lwg-8d852a",
@@ -3399,7 +3404,8 @@
       "at": "2026-12-11T21:42:04.000Z",
       "date": "11 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@LabPadre"
     },
     {
       "id": "news-mxjhxneo-fa1791",
@@ -3410,7 +3416,8 @@
       "at": "2026-12-11T21:26:48.000Z",
       "date": "11 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxjgtec0-794d25",
@@ -3421,7 +3428,8 @@
       "at": "2026-12-11T20:55:30.000Z",
       "date": "11 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxjdu5zs-e6bbba",
@@ -3432,7 +3440,8 @@
       "at": "2026-12-11T19:32:07.000Z",
       "date": "11 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxiy7whc-128b0b",
@@ -3442,7 +3451,8 @@
       "url": "https://x.com/Flight2Starship/status/2131362083425984689",
       "at": "2026-12-11T12:14:54.000Z",
       "date": "10 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@Flight2Starship"
     },
     {
       "id": "news-mxihfy74-e06de7",
@@ -3916,24 +3926,37 @@
     "https://pbs.twimg.com/amplify_video_thumb/2130756281984077825/img/dfw_N6TusY2yQCK2.jpg": "images/cache/amplify_video_thumb_2130756281984077825_img_dfw_N6TusY2yQCK2.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2131247092085760000/img/Yig1u7XU5mzEpHag.jpg": "images/cache/amplify_video_thumb_2131247092085760000_img_Yig1u7XU5mzEpHag.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2131244820551335936/img/7XWOxPsTr-RLTkpt.jpg": "images/cache/amplify_video_thumb_2131244820551335936_img_7XWOxPsTr-RLTkpt.jpg",
-    "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg": "images/cache/amplify_video_thumb_2131244156630786048_img_YllG3Ukjgs_oidNw.jpg"
+    "https://pbs.twimg.com/amplify_video_thumb/2131244156630786048/img/YllG3Ukjgs_oidNw.jpg": "images/cache/amplify_video_thumb_2131244156630786048_img_YllG3Ukjgs_oidNw.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2131461050792898561/img/0RKtRw_fnm2OeMbe.jpg": "images/cache/amplify_video_thumb_2131461050792898561_img_0RKtRw_fnm2OeMbe.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2131498386092142592/img/FelRGvYBf_FqNegG.jpg": "images/cache/amplify_video_thumb_2131498386092142592_img_FelRGvYBf_FqNegG.jpg",
+    "https://pbs.twimg.com/media/HZRsC2vXkAAoLcA.jpg": "images/cache/media_HZRsC2vXkAAoLcA.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2131314780602261504/img/69xGVXaniBJQQaVF.jpg": "images/cache/amplify_video_thumb_2131314780602261504_img_69xGVXaniBJQQaVF.jpg"
   },
   "self_check": {
-    "at": "2026-12-11T06:05:29.941Z",
-    "fixes": 10,
-    "flags": 11,
+    "at": "2026-12-12T06:05:46.947Z",
+    "fixes": 17,
+    "flags": 21,
     "counts": {
-      "event-time": 3,
-      "missing-row": 2,
-      "source-badge": 2,
-      "image-cache": 3
+      "missing-row": 3,
+      "source-badge": 10,
+      "image-cache": 4
     },
-    "judge_calls": 1,
+    "judge_calls": 0,
     "flagged": [
-      "[event-time] x-2129248360901030299 card \"Ship 43 fired all six engines in a full-length static fire.\" 2026-12-05T16:15:43.000Z vs feed news-mx9ns0iw-bcd8fa \"Ship 43 completed a single engine static fire.\" 2026-12-05T00:12:41.000Z: not provably the same event; both kept (tiers 1/2)",
+      "[missing-row] feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "[missing-row] feed news-mxar3z28-a81ee1 \"Ship 43 completed a full duration static fire at the Massey outpost.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "[missing-row] feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "[missing-row] feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "[missing-row] feed news-mx8mgnew-13174a \"Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Fuelling started ahead of Ship 43's potential static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Booster 23: \"Booster transport stand moving ahead of Booster 23 static fire.\" has no verb (fragment)",
+      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
@@ -3944,7 +3967,7 @@
     ],
     "render": {
       "status": "failed",
-      "failures": 8
+      "failures": 14
     }
   },
   "mission_updates": {

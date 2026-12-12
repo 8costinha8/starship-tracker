@@ -25,11 +25,17 @@
   },
   "committed_at": "2026-12-12T05:20:27.074Z",
   "render_check": {
-    "at": "2026-12-11T06:05:29.941Z",
+    "at": "2026-12-12T06:05:46.947Z",
     "status": "failed",
-    "failures": 8,
+    "failures": 14,
     "items": [
+      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Fuelling started ahead of Ship 43's potential static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Booster 23: \"Booster transport stand moving ahead of Booster 23 static fire.\" has no verb (fragment)",
+      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
@@ -111,13 +117,13 @@
     "at": "2026-12-11T22:20:45.382Z"
   },
   "needs_review": {
-    "size": 15,
+    "size": 22,
     "cap": 10,
     "over": true,
     "top": [
-      "render-mismatch (3)",
-      "render-shorthand (3)",
-      "event-time (3)"
+      "photo_candidate (5)",
+      "render-tense (3)",
+      "render-mismatch (3)"
     ]
   }
 }
