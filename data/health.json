@@ -105,7 +105,7 @@
     ]
   },
   "card_health": {
-    "open": 3,
+    "open": 4,
     "items": [
       {
         "card": "F16 rtf-static-B23",
@@ -124,9 +124,15 @@
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/Blobifie/status/2131656836923432979",
         "first_seen": "2026-12-12T08:05:59.360Z"
+      },
+      {
+        "card": "S42 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/LabPadre/status/2131665262894006621",
+        "first_seen": "2026-12-12T08:35:33.647Z"
       }
     ],
-    "at": "2026-12-12T08:05:59.360Z"
+    "at": "2026-12-12T08:35:33.647Z"
   },
   "needs_review": {
     "size": 22,
