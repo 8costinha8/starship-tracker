@@ -4413,6 +4413,19 @@
       "gate": "second trusted source agrees",
       "key": "starship|other|12 Dec",
       "guard": "G6 (warn): minor update at 00:xx UK (held for the app)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from production to Masseys was announced.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxjnzddc-58140e",
+      "url": "https://x.com/StarbaseInfos/status/2131543579914850380",
+      "at": "2026-12-12T00:16:06.000Z",
+      "sent_at": "2026-12-12T00:20:52.335Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 2.5h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|12 Dec",
+      "guard": "G6 (warn): minor update at 00:xx UK (held for the app)"
     }
   ]
 }
