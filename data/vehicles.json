@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T22:35:38.922Z",
+  "updated": "2026-12-12T22:50:39.495Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4032,6 +4032,33 @@
                   "h": 3840
                 }
               ]
+            }
+          ],
+          "display": "history_only"
+        },
+        {
+          "id": "fv-604925dca7",
+          "key": "B24|barge_loaded|-|12 Dec",
+          "vehicle": "B24",
+          "type": "barge_loaded",
+          "milestone": false,
+          "at": "2026-12-12T22:39:37.000Z",
+          "date": "12 Dec",
+          "text": "Booster 24 was loaded onto the barge You'll Thank Me Later at the Port of Brownsville.",
+          "barge": "You'll Thank Me Later",
+          "url": "https://x.com/SpaceflightNow/status/2131881689844761060",
+          "src": "@SpaceflightNow",
+          "tier": 1,
+          "post_id": "2131881689844761060",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2131881689844761060",
+              "url": "https://x.com/SpaceflightNow/status/2131881689844761060",
+              "src": "@SpaceflightNow",
+              "at": "2026-12-12T22:39:37.000Z"
             }
           ],
           "display": "history_only"
