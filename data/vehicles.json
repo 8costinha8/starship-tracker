@@ -4279,10 +4279,10 @@
     }
   },
   "coverage": {
-    "at": "2026-12-12T08:20:30.895Z",
+    "at": "2026-12-12T14:35:37.572Z",
     "ok": true,
     "calls": 1,
-    "read": 33,
+    "read": 32,
     "gaps": [],
     "query_len": 402
   },
@@ -4314,6 +4314,13 @@
       "vehicle": "S42",
       "at": "2026-12-12T08:19:37.000Z",
       "text": "Ship 42 has been moved into Gigabay - Sentinel Cam"
+    },
+    {
+      "post_id": "2131758207693693278",
+      "url": "https://x.com/NASASpaceflight/status/2131758207693693278",
+      "vehicle": "B24",
+      "at": "2026-12-12T14:28:57.000Z",
+      "text": "Way in the distance, but Starship Booster 24 is arriving into Florida on You'll Thank Me Later. Three dedicated streams of coverage to come, from Port Canaveral"
     }
   ]
 }
