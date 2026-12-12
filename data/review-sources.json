@@ -4232,7 +4232,40 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T02:06:02.076Z",
       "flight": 16
+    },
+    {
+      "id": "2131585145987600419",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131585145987600419",
+      "published_utc": "2026-12-12T03:01:16.000Z",
+      "text": "Following Booster 23's static fire, a road delay was posted for tomorrow morning. Additionally, a road delay was posted from Production to Masseys. Follow Our Journey: https://t.co/UqJI1NPL4M #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T03:05:54.476Z",
+      "flight": 16
+    },
+    {
+      "id": "2131584867444138442",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131584867444138442",
+      "published_utc": "2026-12-12T03:00:09.000Z",
+      "text": "Following Booster 23's static fire, a road delay was posted for tomorrow morning. Additionally, a road delay was posted from Production to Masseys on Sunday. Follow Our Journey: https://t.co/UqJI1NQiUk #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T03:05:54.476Z",
+      "flight": 16
+    },
+    {
+      "id": "2131584665454555333",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2131584665454555333",
+      "published_utc": "2026-12-12T02:59:21.000Z",
+      "text": "Following Booster 23's static fire, a road delay was posted for tomorrow morning. Additionally, a road delay was posted from Production to Masseys on Sunday. Follow Our Journey: https://t.co/UqJI1NPL4M #Tracking ⁠#Starship #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T03:05:54.476Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T02:06:02.076Z"
+  "updated_at": "2026-12-12T03:05:54.476Z"
 }
