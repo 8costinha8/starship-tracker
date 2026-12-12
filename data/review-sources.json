@@ -4738,7 +4738,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T22:35:52.534Z",
       "flight": 16
+    },
+    {
+      "id": "2131881689844761060",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131881689844761060",
+      "published_utc": "2026-12-12T22:39:37.000Z",
+      "text": "The door is open enough on SpaceX's barge, 'You'll Thank Me Later', that we're able to glimpse part of the Super Heavy booster inside. Watch live: https://t.co/pFIovxv0eK",
+      "tier": "2",
+      "retrieved_at": "2026-12-12T22:50:58.734Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T22:35:52.534Z"
+  "updated_at": "2026-12-12T22:50:58.734Z"
 }
