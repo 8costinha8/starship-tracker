@@ -4826,7 +4826,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-13T02:20:44.823Z",
       "flight": 16
+    },
+    {
+      "id": "2131982624193466549",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2131982624193466549",
+      "published_utc": "2026-12-13T05:20:42.000Z",
+      "text": "Flyover attempt Sunday morning if all goes well.",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T05:36:02.366Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-13T02:20:44.823Z"
+  "updated_at": "2026-12-13T05:36:02.366Z"
 }
