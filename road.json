@@ -3434,6 +3434,16 @@
       "date": "12 Dec"
     },
     {
+      "id": "news-mxma4zls-537cf5",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled out to LC-39A.",
+      "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+      "at": "2026-12-13T20:11:52.000Z",
+      "date": "13 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxm8p53c-74dbf6",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3903,20 +3913,6 @@
       "src": "@LabPadre",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mx8mgnew-13174a",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.",
-      "url": "https://x.com/Blobifie/status/2128743124046676437",
-      "at": "2026-12-04T06:48:05.000Z",
-      "date": "4 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@Blobifie",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4095,6 +4091,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx8mgnew-13174a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.",
+      "url": "https://x.com/Blobifie/status/2128743124046676437",
+      "at": "2026-12-04T06:48:05.000Z",
+      "date": "4 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@Blobifie",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mx8hnj5s-960b56",
       "kind": "news",
