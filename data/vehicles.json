@@ -4520,12 +4520,12 @@
     }
   },
   "coverage": {
-    "at": "2026-12-13T09:20:28.823Z",
+    "at": "2026-12-13T15:20:31.421Z",
     "ok": true,
     "calls": 1,
     "read": 50,
     "gaps": [],
-    "query_len": 402
+    "query_len": 422
   },
   "unmapped": [
     {
