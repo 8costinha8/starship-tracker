@@ -4554,6 +4554,19 @@
       "gate": "hold passed (1 run)",
       "key": "B24|other|13 Dec",
       "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled to Robert's Road Gigabay.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxlxibjs-0442b8",
+      "url": "https://x.com/NASASpaceflight/status/2132117920121528815",
+      "at": "2026-12-13T14:18:19.000Z",
+      "sent_at": "2026-12-13T14:20:53.412Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 4.3h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "B24|other|13 Dec",
+      "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
     }
   ]
 }
