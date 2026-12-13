@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132076669686960327",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132076669686960327",
+      "published_utc": "2026-12-13T11:34:24.000Z",
+      "text": "Good morning from @NASAKennedy. Today, @SpaceX will offload Booster 24 from its barge, You'll Thank Me Later, following preparations last night and this morning. Watch as the first Super Heavy booster sent to Florida heads to the Gigabay. Watch live: https://t.co/BFB3YNUR6K 📸: @stevenyoungsfn",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T11:35:53.721Z",
+      "flight": 16
+    },
+    {
       "id": "2132055343597244436",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4810,22 +4821,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095034490406183205",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2095034490406183205",
-      "published_utc": "2026-09-02T06:22:01.000Z",
-      "published_uk": "2026-09-02T07:22:01+01:00",
-      "text": "Ship 42 has entered Highway 4 and is heading to Massey's\n\nSeen from our robotic camera https://t.co/yR3G73gj4E",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T11:20:36.902Z"
+  "updated_at": "2026-12-13T11:35:53.721Z"
 }
