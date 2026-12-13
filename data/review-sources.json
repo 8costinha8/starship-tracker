@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132119430020653120",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132119430020653120",
+      "published_utc": "2026-12-13T14:24:19.000Z",
+      "text": "Booster 24 is making its way along the 39A Press Site and towards the Saturn Causeway, passing in front of the Vehicle Assembly Building. Inside is NASA Space Launch System rocket, which is set to roll out to its pad no earlier than Dec. 28. Watch live: https://t.co/Dd5dDsHTjq",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T14:35:47.234Z",
+      "flight": 16
+    },
+    {
       "id": "2132117920121528815",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4762,22 +4773,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096473975186665982",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RC_horseman",
-      "url": "https://x.com/RC_horseman/status/2096473975186665982",
-      "published_utc": "2026-09-06T05:42:00.000Z",
-      "published_uk": "2026-09-06T06:42:00+01:00",
-      "text": "Ship 42 is leaving Massey’s after Cryo testing and heading back to MegaBay 2 at the Production site. It’s next step should be getting engines for Flight 15. In the meantime Preparations for Flight 14 can be followed at @NASASpaceflight  Starbase Live. \n\nhttps://t.co/5no1Z00lFH https://t.co/Pn8igRcuFw",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T14:20:49.463Z"
+  "updated_at": "2026-12-13T14:35:47.234Z"
 }

@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T14:20:49.620Z",
+  "updatedAt": "2026-12-13T14:35:47.321Z",
   "categories": [
     {
       "id": "cryo",
@@ -5273,13 +5273,6 @@
             "band": 2
           },
           {
-            "handle": "RC_horseman",
-            "outlet": "RC_horseman",
-            "url": "https://x.com/RC_horseman/status/2096473975186665982",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "_Testflight_",
             "outlet": "_Testflight_",
             "url": "https://x.com/_Testflight_/status/2096542625264459778",
@@ -6312,7 +6305,7 @@
           "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
         }
       ],
-      "shown_at": "2026-12-13T14:20:48.396Z"
+      "shown_at": "2026-12-13T14:35:46.553Z"
     }
   ],
   "confirmed_rolls": {
