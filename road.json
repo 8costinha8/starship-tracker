@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T12:06:12.007Z",
+  "updatedAt": "2026-12-13T12:20:27.691Z",
   "categories": [
     {
       "id": "cryo",
@@ -6371,14 +6371,9 @@
           "kind": "ringwall_or_mb_exit",
           "weight": 0.3,
           "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
-        },
-        {
-          "kind": "tfr",
-          "weight": 0.1,
-          "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         }
       ],
-      "shown_at": "2026-12-13T12:06:11.394Z"
+      "shown_at": "2026-12-13T12:20:26.980Z"
     }
   ],
   "confirmed_rolls": {
