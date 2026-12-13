@@ -4804,7 +4804,18 @@
       "tier": "2",
       "retrieved_at": "2026-12-13T00:21:07.669Z",
       "flight": 16
+    },
+    {
+      "id": "2131929979244154898",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2131929979244154898",
+      "published_utc": "2026-12-13T01:51:31.000Z",
+      "text": "Booster 23 completed a full duration 33 engine static fire and has since been returned to MB1 https://t.co/8eeDE1StKf",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T02:06:00.993Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-13T00:21:07.669Z"
+  "updated_at": "2026-12-13T02:06:00.993Z"
 }
