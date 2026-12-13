@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132117920121528815",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132117920121528815",
+      "published_utc": "2026-12-13T14:18:19.000Z",
+      "text": "Starship Flight 17: Booster 24 is rolling to SpaceX's Robert's Road Gigabay: ➡️https://t.co/yfdqlozV1P",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T14:20:49.463Z",
+      "flight": 16
+    },
+    {
       "id": "2132109578255147286",
       "kind": "x_post",
       "handle_or_outlet": "Blobifie",
@@ -4766,22 +4777,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "spacebytes-2026-09-06-starbase-infrastructure-advances-toward-flight-14",
-      "vehicle": "S42",
-      "kind": "article",
-      "handle_or_outlet": "SpaceBytes",
-      "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
-      "published_utc": "2026-09-06",
-      "published_uk": "2026-09-06",
-      "text": "Title: Starbase Infrastructure Advances Toward Flight 14\nSubtitle: Ship 42 completes cryo-proof testing at Massey's while Gigabay steel erection concludes and Pad 1 launch mount installation begins.\nAuthor: Jordan Vale\nDate: September 6, 2026\nOutlet: SpaceBytes\nURL: https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/\n\nAt Massey's, Ship 42 completed two cryo-proof tests on September 3 and is expected to return to Mega Bay 2 for engine installation, with a static fire projected within six weeks. Concurrently, structural article S43.1 is undergoing testing in the supercrusher, having completed two cryo-proof tests involving actuators on the methane and liquid oxygen header tanks; catch-point and flap-hinge tests are scheduled next.\n",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T14:05:38.071Z"
+  "updated_at": "2026-12-13T14:20:49.463Z"
 }

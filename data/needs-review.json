@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-13T14:20:30.028Z",
+      "type": "photo_pick",
+      "card_id": "fv-40180fd261",
+      "vehicle": "B24",
+      "text": "Booster 24 headed to the Gigabay.",
+      "removed_image": "https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg",
+      "reason": "fleet image check: B24 move picture removed (webcam / livestream frame (nasaspaceflight video)); pick a photo",
+      "options": [],
+      "item": "fv-40180fd261",
+      "values": [],
+      "sources": [],
+      "msg": "photo_pick fv-40180fd261: picture removed (https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg); 0 option(s)"
+    },
+    {
       "date": "2026-12-13T06:06:17.442Z",
       "type": "render-tense",
       "item": "Flight Log pad Launch pad 13 Dec",
