@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T19:35:53.121Z",
+  "updatedAt": "2026-12-13T19:50:45.768Z",
   "categories": [
     {
       "id": "cryo",
@@ -5238,13 +5238,6 @@
             "band": 2
           },
           {
-            "handle": "_Testflight_",
-            "outlet": "_Testflight_",
-            "url": "https://x.com/_Testflight_/status/2096542625264459778",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "ENNEPS",
             "outlet": "ENNEPS",
             "url": "https://x.com/ENNEPS/status/2096563123616415788",
@@ -6261,7 +6254,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T19:35:52.047Z"
+      "shown_at": "2026-12-13T19:50:44.753Z"
     }
   ],
   "confirmed_rolls": {

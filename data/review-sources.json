@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132201318991454239",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2132201318991454239",
+      "published_utc": "2026-12-13T19:49:43.000Z",
+      "text": "I love this shot inside the Gigabay allowing us to see the progress with outfitting the work stations https://t.co/704bCuoAUl",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T19:50:45.644Z",
+      "flight": 16
+    },
+    {
       "id": "2132196745656356975",
       "kind": "x_post",
       "handle_or_outlet": "SpaceX",
@@ -4738,22 +4749,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096542625264459778",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2096542625264459778",
-      "published_utc": "2026-09-06T10:14:48.000Z",
-      "published_uk": "2026-09-06T11:14:48+01:00",
-      "text": "Ship 42 has returned to the production site following its two separate cryo proofs 😁😁😁 https://t.co/wQRb29Wbh7 https://t.co/Bei4M8Me6W",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T19:35:53.001Z"
+  "updated_at": "2026-12-13T19:50:45.644Z"
 }
