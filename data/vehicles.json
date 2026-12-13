@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T10:20:35.051Z",
+  "updated": "2026-12-13T14:20:29.963Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4092,9 +4092,44 @@
               "url": "https://x.com/NASASpaceflight/status/2132055343597244436",
               "src": "@NASASpaceflight",
               "at": "2026-12-13T10:09:40.000Z"
+            },
+            {
+              "post_id": "2132117920121528815",
+              "url": "https://x.com/NASASpaceflight/status/2132117920121528815",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-13T14:18:19.000Z"
             }
           ],
-          "display": "notify_only"
+          "display": "notify_only",
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2132117876970557440/vid/avc1/1160x660/-m1UQzowyOxkTu4t.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/NASASpaceflight/status/2132117920121528815",
+              "author": "NASASpaceflight",
+              "at": "2026-12-13T14:18:19.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2132117876970557440/vid/avc1/1160x660/-m1UQzowyOxkTu4t.mp4",
+                  "w": 1160,
+                  "h": 660
+                }
+              ]
+            }
+          ],
+          "photo_gate": {
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg",
+            "ok": false,
+            "reasons": [
+              "webcam / livestream frame (nasaspaceflight video)"
+            ],
+            "checked": "2026-12-13"
+          },
+          "image_checked": true
         }
       ],
       "state_at": "2026-11-23T07:22:00.000Z",
