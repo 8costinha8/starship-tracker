@@ -1,11 +1,11 @@
 {
   "scripts": {
     "check-flights": {
-      "at": "2026-12-13T12:15:19.369Z",
+      "at": "2026-12-13T12:20:21.488Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-13T12:15:19.369Z"
+      "last_ok": "2026-12-13T12:20:21.488Z"
     },
     "check-road": {
       "at": "2026-12-13T12:15:22.259Z",
@@ -15,7 +15,7 @@
       "last_ok": "2026-12-13T12:15:22.259Z"
     }
   },
-  "updated": "2026-12-13T12:15:22.259Z",
+  "updated": "2026-12-13T12:20:21.488Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-12-06T17:15:29.317Z",
     "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)"
   },
-  "committed_at": "2026-12-13T12:15:22.259Z",
+  "committed_at": "2026-12-13T12:20:21.488Z",
   "render_check": {
     "at": "2026-12-13T06:06:16.546Z",
     "status": "failed",
@@ -47,11 +47,11 @@
   },
   "sources": {
     "ll2": {
-      "at": "2026-12-13T12:05:40.362Z",
-      "status": "failed",
-      "error": "Launch Library error-cache (last good data kept, no push this run)",
-      "consecutive_failures": 1,
-      "last_ok": "2026-12-13T09:20:25.469Z"
+      "at": "2026-12-13T12:20:21.488Z",
+      "status": "ok",
+      "error": null,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-13T12:20:21.488Z"
     }
   },
   "missed_runs_24h": 0,
