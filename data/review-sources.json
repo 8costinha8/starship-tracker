@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "rss:https://spaceflightnow.com/?p=75169",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+      "published_utc": "2026-12-13T12:59:40.000Z",
+      "text": "The more than 200-foot-tall booster traveled without its 33 Raptor engines.",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-13T13:05:56.441Z",
+      "flight": 16
+    },
+    {
+      "id": "2132096953840443508",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132096953840443508",
+      "published_utc": "2026-12-13T12:55:00.000Z",
+      "text": "Booster 24 being offloaded You'll Thank Me Later. LIVE: https://t.co/yfdqloAsRn",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:05:56.441Z",
+      "flight": 16
+    },
+    {
       "id": "2132095388731441341",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4783,37 +4805,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095620292823462214",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2095620292823462214",
-      "published_utc": "2026-09-03T21:09:47.000Z",
-      "published_uk": "2026-09-03T22:09:47+01:00",
-      "text": "Ship 42's 1st cryo test is underway! https://t.co/AWF8R7j4ej",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2095612708133441688",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2095612708133441688",
-      "published_utc": "2026-09-03T20:39:38.000Z",
-      "published_uk": "2026-09-03T21:39:38+01:00",
-      "text": "Propellant load of Ship 42 is underway as it conducts its first cryogenic proof test!!\n\n📸NSF https://t.co/NR7hnK8LnM https://t.co/1WxALkyjTX",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T12:51:02.029Z"
+  "updated_at": "2026-12-13T13:05:56.441Z"
 }

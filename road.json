@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T12:51:02.126Z",
+  "updatedAt": "2026-12-13T13:05:56.557Z",
   "categories": [
     {
       "id": "cryo",
@@ -5276,13 +5276,6 @@
         "endAt": "2026-09-06",
         "sources": [
           {
-            "handle": "LabPadre",
-            "outlet": "LabPadre",
-            "url": "https://x.com/LabPadre/status/2095620292823462214",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "SpaceBytes",
             "outlet": "SpaceBytes",
             "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
@@ -5302,13 +5295,6 @@
             "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
             "tier": 2,
             "band": 2
-          },
-          {
-            "handle": "Flight2Starship",
-            "outlet": "Flight2Starship",
-            "url": "https://x.com/Flight2Starship/status/2095612708133441688",
-            "tier": 2,
-            "band": 3
           },
           {
             "handle": "Blobifie",
@@ -6373,7 +6359,7 @@
           "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
         }
       ],
-      "shown_at": "2026-12-13T12:51:01.354Z"
+      "shown_at": "2026-12-13T13:05:55.665Z"
     }
   ],
   "confirmed_rolls": {
