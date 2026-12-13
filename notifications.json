@@ -4586,6 +4586,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled out to LC-39A.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxma4zls-537cf5",
+      "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+      "at": "2026-12-13T20:11:52.000Z",
+      "sent_at": "2026-12-13T20:21:07.611Z",
+      "where": "feed",
+      "verdict": "silent: stale — stale: already pushed 6 Dec (B24 rollout)",
+      "stale": true
     }
   ]
 }
