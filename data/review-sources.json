@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132169156162437437",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132169156162437437",
+      "published_utc": "2026-12-13T17:41:55.000Z",
+      "text": "Starbase Weekly is live in 20 minutes",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T17:50:49.061Z",
+      "flight": 16
+    },
+    {
       "id": "2132158634339504477",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4750,22 +4761,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096500875896271353",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2096500875896271353",
-      "published_utc": "2026-09-06T07:28:54.000Z",
-      "published_uk": "2026-09-06T08:28:54+01:00",
-      "text": "Ship 42 has moved back to the production site after completing cryo proofing at Massey's. https://t.co/4G4kFIFVZN",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T17:35:37.377Z"
+  "updated_at": "2026-12-13T17:50:49.061Z"
 }
