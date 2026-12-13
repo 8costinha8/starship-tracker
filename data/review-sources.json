@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132182051918877025",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132182051918877025",
+      "published_utc": "2026-12-13T18:33:09.000Z",
+      "text": "Ship 45's fwd and aft flaps deployed (in that order) before a round of flap testing. Possible ambient proof testing on the cards, but as always...not much to see with that. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T18:35:36.445Z",
+      "flight": 16
+    },
+    {
       "id": "2132169156162437437",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4746,22 +4757,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096501401845178706",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RaptorRoostTX",
-      "url": "https://x.com/RaptorRoostTX/status/2096501401845178706",
-      "published_utc": "2026-09-06T07:30:59.000Z",
-      "published_uk": "2026-09-06T08:30:59+01:00",
-      "text": "S42 appears done with Cryo testing....isn't amazing we are less that two weeks from launch 14, and launch 15's ship is already proofed and headed to get engines installed!!! https://t.co/UD7BPjwRvE",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T18:20:33.200Z"
+  "updated_at": "2026-12-13T18:35:36.445Z"
 }
