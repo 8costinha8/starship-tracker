@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T10:05:24.812Z",
+  "updatedAt": "2026-12-13T10:20:43.822Z",
   "categories": [
     {
       "id": "cryo",
@@ -5185,13 +5185,6 @@
             "band": 1
           },
           {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2095033610147664017",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "RGVaerialphotos",
             "outlet": "RGVaerialphotos",
             "url": "https://x.com/RGVaerialphotos/status/2095034490406183205",
@@ -6371,7 +6364,7 @@
           "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         }
       ],
-      "shown_at": "2026-12-13T10:05:24.204Z"
+      "shown_at": "2026-12-13T10:20:42.688Z"
     }
   ],
   "confirmed_rolls": {

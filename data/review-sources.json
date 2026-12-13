@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132055343597244436",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132055343597244436",
+      "published_utc": "2026-12-13T10:09:40.000Z",
+      "text": "SpaceX Unloads Booster 24 for roll to Gigabay",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T10:20:43.661Z",
+      "flight": 16
+    },
+    {
+      "id": "2132055323179368731",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132055323179368731",
+      "published_utc": "2026-12-13T10:09:35.000Z",
+      "text": "SpaceX Unloads Booster 24 for roll to Gigabay",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T10:20:43.661Z",
+      "flight": 16
+    },
+    {
       "id": "2132043340514492778",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4803,37 +4825,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095033610147664017",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2095033610147664017",
-      "published_utc": "2026-09-02T06:18:31.000Z",
-      "published_uk": "2026-09-02T07:18:31+01:00",
-      "text": "Ship 42 has entered Highway 4 and is heading to Massey's ahead of cryogenic testing\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv\nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/ba2pAWqxgM",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2095024998553702433",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2095024998553702433",
-      "published_utc": "2026-09-02T05:44:17.000Z",
-      "published_uk": "2026-09-02T06:44:17+01:00",
-      "text": "Ship 42 has left Megabay 2\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/rFMmMuruQy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T10:05:24.733Z"
+  "updated_at": "2026-12-13T10:20:43.661Z"
 }
