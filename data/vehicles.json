@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T14:20:29.963Z",
+  "updated": "2026-12-13T20:20:38.133Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -2610,7 +2610,7 @@
       "id": "B24",
       "type": "booster",
       "name": "Booster 24",
-      "state": "cryo",
+      "state": "rollout",
       "flight": 17,
       "flight_history": [
         {
@@ -4130,9 +4130,37 @@
             "checked": "2026-12-13"
           },
           "image_checked": true
+        },
+        {
+          "id": "fv-b5e96544dd",
+          "key": "B24|rollout",
+          "vehicle": "B24",
+          "type": "rollout",
+          "milestone": true,
+          "at": "2026-12-13T20:11:52.000Z",
+          "date": "13 Dec",
+          "text": "Booster 24 rolled out to LC-39A.",
+          "place": "LC-39A",
+          "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2132206893313724745",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2132206893313724745",
+              "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-13T20:11:52.000Z"
+            }
+          ],
+          "source_text": "Now hidden away in the Gigabay, but we'll see Booster 24 again soon, when it rolls to 39A for tanking tests!",
+          "display": "card"
         }
       ],
-      "state_at": "2026-11-23T07:22:00.000Z",
+      "state_at": "2026-12-13T20:11:52.000Z",
       "state_corrected_from": {
         "state": "rollout",
         "state_at": "2026-12-04T04:33:28.000Z"
@@ -4370,7 +4398,71 @@
       "flight_history": [],
       "first_seen": "2026-12-13T09:21:58.000Z",
       "first_src": "https://x.com/VickiCocks15/status/2132043340514492778",
-      "events": []
+      "events": [
+        {
+          "id": "fv-657214e37a",
+          "key": "S45|move|Massey's|13 Dec",
+          "vehicle": "S45",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-13T20:16:29.000Z",
+          "date": "13 Dec",
+          "text": "Ship 45 is at Massey's.",
+          "place": "Massey's",
+          "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2132208054221553696",
+          "flight": null,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZcf4hKbEAAgv0q.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZcf4hKbEAAgv0q.jpg?name=orig",
+                "w": 3840,
+                "h": 2160
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+          "sources": [
+            {
+              "post_id": "2132208054221553696",
+              "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-13T20:16:29.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZcf4hKbEAAgv0q.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-13T20:16:29.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZcf4hKbEAAgv0q.jpg?name=orig",
+                  "w": 3840,
+                  "h": 2160
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        }
+      ]
     }
   },
   "pads": {
