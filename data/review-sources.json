@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132240867981246652",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132240867981246652",
+      "published_utc": "2026-12-13T22:26:52.000Z",
+      "text": "Aha! @RGVaerialphotos caught Ship 47's FX4 section moving into MB-2! Still a new camera to me and doesn't always come immediately to mind, but I'm sure it soon will... it's right here, if you haven't yet found it... https://t.co/vwFx60OA6R",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T22:36:24.821Z",
+      "flight": 16
+    },
+    {
       "id": "2132226076155986017",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4710,22 +4721,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108403654881652997",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2108403654881652997",
-      "published_utc": "2026-10-09T03:46:18.000Z",
-      "published_uk": "2026-10-09T04:46:18+01:00",
-      "text": "Ship 42 has once again been lifted onto the ship cryo stand ahead of MORE testing following FLT-14's Rvac failure 😔 https://t.co/IhhKp63eFP https://t.co/tP83axeCxW",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T22:20:50.543Z"
+  "updated_at": "2026-12-13T22:36:24.821Z"
 }
