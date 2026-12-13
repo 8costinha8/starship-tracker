@@ -8,6 +8,39 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132105206066254032",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132105206066254032",
+      "published_utc": "2026-12-13T13:27:48.000Z",
+      "text": "Booster 24 has now fully cleared the barge, You'll Thank Me Later. Teams have been walking along the length of the Super Heavy booster to begin preparations for moving out to the Gigabay, more than four miles down the road. Watch live: https://t.co/ryWr9uImoR 📸: @SpaceCoastChron",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:35:59.090Z",
+      "flight": 16
+    },
+    {
+      "id": "2132104724153585961",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132104724153585961",
+      "published_utc": "2026-12-13T13:25:53.000Z",
+      "text": "Preparations for Starship Flights 16 and 17 on two coasts. Overview by Ryan Weber (@rweb11742)",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:35:59.090Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116542",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+      "published_utc": "2026-12-13T13:23:52.000Z",
+      "text": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… com . SpaceX is pushing for Flight 16 to launch before the end of the year, with Ship 43 and Booster 23 having completed engine testing ahead of a current no-earlier-than date of Dec. As Flight 16 preparations continue, Booster 24 has arrived at Kennedy Space Center (KSC) ahead of its eventual launch from LC-39A. Flight 16 On Dec. 4 and 5, Ship 43 completed its single-engine and six-engine static fires at Massey’s. Once the Starlink loader is hooked up to the bridge crane, Ship 43 will roll back into Mega Bay 2 and be loaded with what is likely to be 26 Starlink V3 satellites. Ship 43 Six Engine Static Fire After payload loading is complete, Ship 43 will roll out to Pad 2 to be stacked on Booster 23 once the booster returns to the launch mount. Booster 23 was delayed in completing its static fire test after SpaceX damaged the ridge cap deluge pressurization system on Dec. 10, clearing the way for Booster 23’s static fire. Booster 23 completed its static fire on the afternoon of Dec. Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 pic.twitter.com/RpwynDwH40 — SpaceX (@SpaceX) De",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-13T13:35:59.090Z",
+      "flight": 16
+    },
+    {
       "id": "2132101809132949546",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4756,52 +4789,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095870035466342790",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2095870035466342790",
-      "published_utc": "2026-09-04T13:42:10.000Z",
-      "published_uk": "2026-09-04T14:42:10+01:00",
-      "text": "Ship 42 has completed two separate cryogenic proof tests!\n\nIf SpaceX decide to follow the pattern of previous vehicles, it should now return to the launch site for static fire preparations! https://t.co/lVZo1aC7LK https://t.co/WvcFCFnCl4",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2095798869431066772",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2095798869431066772",
-      "published_utc": "2026-09-04T08:59:23.000Z",
-      "published_uk": "2026-09-04T09:59:23+01:00",
-      "text": "Ship 42 has completed 2 back-to-back cryo tests at the masseys outpost! https://t.co/6DH2g80gmd https://t.co/ZaEMFb5BCR",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2095649346272309341",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2095649346272309341",
-      "published_utc": "2026-09-03T23:05:14.000Z",
-      "published_uk": "2026-09-04T00:05:14+01:00",
-      "text": "Aerial view of  Ship 42 https://t.co/K0QAW4zozQ",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T13:20:56.116Z"
+  "updated_at": "2026-12-13T13:35:59.090Z"
 }
