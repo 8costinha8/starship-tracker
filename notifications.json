@@ -4610,6 +4610,24 @@
       "gate": "hold passed (1 run)",
       "key": "S45|cryo_progress|13 Dec",
       "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "📅 Flight 16",
+      "body": "Flight 16 now NET 20 Dec, moved from 16 Dec",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=launch_date-mxmc2n3q-7f0901",
+      "url": "",
+      "at": "2026-12-13T21:06:01.718Z",
+      "sent_at": "2026-12-13T21:06:05.939Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "not an X tracker post",
+      "key": "flight|launch_date@20 Dec|13 Dec",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
