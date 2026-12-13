@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132095388731441341",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132095388731441341",
+      "published_utc": "2026-12-13T12:48:47.000Z",
+      "text": "Booster 24 is making its way out of the SpaceX barge, You'll Thank Me Later. This is the first Super Heavy booster to arrive in Florida as part of the Starship program. Watch live:",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T12:51:02.029Z",
+      "flight": 16
+    },
+    {
       "id": "2132083140239724796",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4802,22 +4813,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095600217215091050",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2095600217215091050",
-      "published_utc": "2026-09-03T19:50:00.000Z",
-      "published_uk": "2026-09-03T20:50:00+01:00",
-      "text": "The Masseys Tank Farm is spooling up for Ship 42’s first cryogenic proof test!!\n\n📸NSF https://t.co/VgoofapV6o https://t.co/TapMPtaX50",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T12:35:29.120Z"
+  "updated_at": "2026-12-13T12:51:02.029Z"
 }
