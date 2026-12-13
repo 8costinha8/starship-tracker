@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T20:50:47.326Z",
+  "updated": "2026-12-13T21:35:34.207Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4473,7 +4473,75 @@
       "flight_history": [],
       "first_seen": "2026-12-13T20:44:42.000Z",
       "first_src": "https://x.com/VickiCocks15/status/2132215157979775220",
-      "events": []
+      "events": [
+        {
+          "id": "fv-d9e7833c0c",
+          "key": "S47|build|Mega Bay 2|13 Dec",
+          "vehicle": "S47",
+          "type": "build",
+          "milestone": false,
+          "at": "2026-12-13T21:28:06.000Z",
+          "date": "13 Dec",
+          "text": "Ship 47's Nosecone/Payload section along with its forward dome section were moved into Megabay 2.",
+          "place": "Mega Bay 2",
+          "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2132226076155986017",
+          "flight": null,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2132225936091492352/img/75f1x2xxxmBwPkbO.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2132225936091492352/vid/avc1/1338x752/z-5y1Uu_DFjb88k_.mp4",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2132225936091492352/img/75f1x2xxxmBwPkbO.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2132225936091492352/vid/avc1/1338x752/z-5y1Uu_DFjb88k_.mp4",
+                "w": 1338,
+                "h": 752
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+          "sources": [
+            {
+              "post_id": "2132226076155986017",
+              "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-13T21:28:06.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2132225936091492352/img/75f1x2xxxmBwPkbO.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2132225936091492352/vid/avc1/1338x752/z-5y1Uu_DFjb88k_.mp4",
+              "score": 2,
+              "post_url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-13T21:28:06.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132225936091492352/img/75f1x2xxxmBwPkbO.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2132225936091492352/vid/avc1/1338x752/z-5y1Uu_DFjb88k_.mp4",
+                  "w": 1338,
+                  "h": 752
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        }
+      ]
     }
   },
   "pads": {
@@ -4623,12 +4691,36 @@
     }
   },
   "coverage": {
-    "at": "2026-12-13T15:20:31.421Z",
+    "at": "2026-12-13T21:35:34.270Z",
     "ok": true,
     "calls": 1,
     "read": 50,
-    "gaps": [],
-    "query_len": 422
+    "gaps": [
+      {
+        "post_id": "2132219263335166180",
+        "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
+        "at": "2026-12-13T21:01:01.000Z",
+        "author": "TrackingTheSB",
+        "vehicles": [
+          "S46",
+          "S47",
+          "B26",
+          "B23",
+          "S43",
+          "S45",
+          "B24"
+        ],
+        "events": [
+          "move",
+          "build",
+          "ringwall",
+          "rollout"
+        ],
+        "text": "Starbase This Week (2026-12-13) | Written by The first flight vehicle has arrived at the Cape! Booster 23 lights up its engines, and Ship 45 rolls out for cryo testing. All that and more this week for",
+        "healed": true
+      }
+    ],
+    "query_len": 442
   },
   "unmapped": [
     {
