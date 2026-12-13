@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132109578255147286",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2132109578255147286",
+      "published_utc": "2026-12-13T13:45:10.000Z",
+      "text": "Booster 24 is being offloaded from the barge https://t.co/zCRZvcsL5Z",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:50:59.713Z",
+      "flight": 16
+    },
+    {
+      "id": "2132108586021237179",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132108586021237179",
+      "published_utc": "2026-12-13T13:41:14.000Z",
+      "text": "Great context on the size of Booster 24 as @dwisecinema takes a handheld cam on a walk around! https://t.co/b3HXtho3hi",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:50:59.713Z",
+      "flight": 16
+    },
+    {
       "id": "2132105206066254032",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4759,37 +4781,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095965608500203748",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "colleenadastra",
-      "url": "https://x.com/colleenadastra/status/2095965608500203748",
-      "published_utc": "2026-09-04T20:01:56.000Z",
-      "published_uk": "2026-09-04T21:01:56+01:00",
-      "text": "Masseys looks very different from the air!\n\nShip 42 undergoing cryogenic testing yesterday during our flyover.❄️\n\n📸 - @NASASpaceflight \n🎥 - https://t.co/tPjkWXg4a4 https://t.co/JbJbYvgqyz",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2095913555379782038",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2095913555379782038",
-      "published_utc": "2026-09-04T16:35:06.000Z",
-      "published_uk": "2026-09-04T17:35:06+01:00",
-      "text": "Yesterday at Starbase, Starship Ship 42 began its pre flight testing, with cryo testing that went through the night and into a new morning, with at least two tanking tests spotted.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/VRjnl4x3R6",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T13:35:59.090Z"
+  "updated_at": "2026-12-13T13:50:59.713Z"
 }
