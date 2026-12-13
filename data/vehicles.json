@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T20:20:38.133Z",
+  "updated": "2026-12-13T20:50:47.326Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4463,6 +4463,17 @@
           "display": "notify_only"
         }
       ]
+    },
+    "S47": {
+      "id": "S47",
+      "type": "ship",
+      "name": "Ship 47",
+      "state": "build",
+      "flight": null,
+      "flight_history": [],
+      "first_seen": "2026-12-13T20:44:42.000Z",
+      "first_src": "https://x.com/VickiCocks15/status/2132215157979775220",
+      "events": []
     }
   },
   "pads": {
