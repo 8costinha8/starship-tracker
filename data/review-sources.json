@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132219263335166180",
+      "kind": "x_post",
+      "handle_or_outlet": "TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
+      "published_utc": "2026-12-13T21:01:01.000Z",
+      "text": "Starbase This Week (2026-12-13) | Written by @TheCosmicNebu1a The first flight vehicle has arrived at the Cape! Booster 23 lights up its engines, and Ship 45 rolls out for cryo testing. All that and more this week for Starbase This Week. Production Site Over that the Production Site and starting out the week, SpaceX are forging ahead with vehicle production now that Gigabay has space, and vehicles are heading to the cape. S46’s AX:4 rolled from Starfactory to Megabay 2 on Tuesday completing the stack, with only its AFT Flaps and Raceways left in terms of milestones. Some of S47’s sections have also been spotted this week, with its FX:4 section rolling from SFC to MB2 on Sunday morning, and its PL:4 and Nosecone section rolling out afterwards the same day. Booster wasn’t left out of the action either, with B26’s A3:4 section rolling on Tuesday, with its A4:4 joining the stacking operations later in the week on Friday. On Wednesday, B23 was lifted in MB1 and placed on the Booster Transport Stand ahead of its roll to the Launch Site for Static Fire Testing. B23 then rolled later the same night. Massey’s Overnight on Saturday into Sunday, S43 returned from Massey’s to MB2 after its successful Static Fire campaign. Later in the week, on Sunday, S45 was rolled out to Massey’s for its Cryogenic Proof Testing campaign. Launch Site After B23 arrived at the Pad for its Static Fire test campaign, the Deluge at Pad 2 was activated on Thursday for the first time since its slew of failures in the wake of Flight 15. As a refresher, one of the deluge system’s gas generators broke during the Launch of Flight 15, and further damage was caused when the deluge fired for B22’s simulated return. Teams then worked to fix the damage after S42’s catch, and they performed more testing on December 5th. This was not without issue either, as more substantial damage was caused during this testing and the deluge was completely out of action. This deluge test not only blew the lid off of another gas generator, but actually split the large feed pipe going to the pair of gas generators. Since no deluge tests were observed between December 5th and December 10th, it is assumed that the damage was indeed substantial. On Friday, the tank farm woke up and began pre-conditioning, and Cameron County Deputies closed the road ahead of potential testing. B23 loaded with Liquid Oxygen and Liquid Methane, and performed a 33 Engine, 15 second Static Fire test. All indications looked good, and SpaceX later posted on X that the Static Fire was successful. B23 was then lifted off the OLM and rolled back to MB1 on Saturday. On Sunday, teams reinstalled the OLM Work Platform back onto Pad 2. Booster 24 After being rolled to Gigabay, broken over into the horizontal configuration, and parked on the South Apron last week, B24 made its journey to the Port of Brownsville on Sunday to meet up with its ride to the Cape. On Monday, it was then loaded onto You’ll Thank Me Later (YTML), SpaceX’s custom transport barge. YTML then departed the Port later the same day, destined for Cape Canaveral. After 5 days traversing the Gulf, YTML was spotted off the coast of Florida, and the following day it arrived at the KSC turn basin. Welcome to the Cape, Booster 24! SpaceX Cape Update On Monday, SpaceX published a new article on their website titled Starship Operations Come to Florida. In this article, SpaceX goes into detail about their procedure for horizontal vehicle transport from Starbase to KSC, with vehicles being transported entirely in the horizontal configuration from Starbase to the Gigabay at Roberts Road, where teams will break the vehicles back to vertical. Once they are vertical again, they will remain that way just like at Starbase. Booster 24 will be used as a pseudo pathfinder for the systems at LC-39A, where the tank farm will be tested with engineless Booster 24 on the OLM by performing a WDR with both LOX and CH4. Booster 24 will then receive engines at the Roberts Road Gigabay and will go on to perform a static fire test campaign to validate the LC-39A deluge system. A full WDR is also expected to be performed once a full stack is present and ready. Ships destined for flight out of LC-39A will undergo their standard pre-flight testing campaign entirely at Starbase in Texas, before also being sent to the Cape on YTML. The first expected Florida Ship is targeting January for transport. By our timeline estimations, this could be either Ship 44 or Ship 45. The Florida Starship team has also spent considerable time at Starbase alongside the Starbase Texas team to familiarize themselves with the processes, ready for the first KSC launch. SpaceX has also confirmed that a second YTML-style barge is currently in construction. Flight 16 Early in the week, Flight 16 appeared on the latest CADENA slides, with a NET Date of December 16th, with notices appearing shortly after for the same date. However, this date would not last long, as both the CADENA slides and updated notices would start being published with a new NET Date of December 20th. Do you think that SpaceX can launch one more time in 2026? When do you think we will see the first Ship head to the Cape? Let us know in the comments. For real-time updates, join us in the Discord: https://t.co/hgUICqZizc To explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral: Starbase: https://t.co/Yuwq34mpYi Cape Canaveral: https://t.co/DW4ww1cR5I #SpaceX #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T21:06:02.621Z",
+      "flight": 16
+    },
+    {
+      "id": "2132216657577656424",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132216657577656424",
+      "published_utc": "2026-12-13T20:50:40.000Z",
+      "text": "Some nice views inside Gigabay Florida here! Exciting times at the Cape!",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T21:06:02.621Z",
+      "flight": 16
+    },
+    {
       "id": "2132216195453685873",
       "kind": "x_post",
       "handle_or_outlet": "LabPadre",
@@ -4707,33 +4729,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "url:https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/",
-      "published_utc": "2026-09-30T15:17:07Z",
-      "text": "SpaceX made significant strides in the Starship program during Flight 14. Booster 21, despite losing… com.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "spacebytes-2026-09-10-flight-15-pairing-undergo-testing-at-masseys",
-      "vehicle": "S42",
-      "kind": "article",
-      "handle_or_outlet": "SpaceBytes",
-      "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
-      "published_utc": "2026-09-10",
-      "published_uk": "2026-09-10",
-      "text": "Title: SpaceX Moves Flight 15 Hardware to Massey’s for Cryogenic Testing\nSubtitle: Booster 22 and Ship 42 are undergoing structural tests at Starbase, potentially enabling a dual catch attempt if Flight 14 succeeds.\nAuthor: Mira Solis\nDate: September 10, 2026\nOutlet: SpaceBytes\nURL: https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/\n\nSpaceX has moved the vehicle pair designated for Starship Flight 15 to the Massey’s Outpost test site for cryogenic proof testing. Super Heavy Booster 22 was rolled out of Mega Bay 1, followed by Starship Ship 42, which is undergoing its second round of testing at the facility.\n\nBooster 22 and Ship 42 are currently at Massey’s to verify structural integrity under thermal and pressure loads. For the ship, teams are loading liquid oxygen into the LOX tanks and liquid nitrogen into the methane tanks, monitoring temperatures, pressures, and strain gauges over several hours. Booster 22’s cryogenic series precedes Raptor engine installation in Mega Bay 1 and a static fire at Pad 2. Ship 42, which previously completed two cryo campaigns, requires engine installation in Mega Bay 2 and its own static fire to proceed.\n",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T20:51:22.808Z"
+  "updated_at": "2026-12-13T21:06:02.621Z"
 }

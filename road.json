@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T20:51:22.972Z",
+  "updatedAt": "2026-12-13T21:06:02.757Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "launch_date-mxmc2n3q-7f0901",
+      "kind": "launch_date",
+      "title": "📅 Flight 16",
+      "body": "Flight 16 now NET 20 Dec, moved from 16 Dec",
+      "at": "2026-12-13T21:06:01.718Z",
+      "date": "13 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxmaaxc8-297597",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3898,20 +3907,6 @@
       "flight": 15,
       "later_flight": true,
       "src": "@NASASpaceflight"
-    },
-    {
-      "id": "news-mx8y3ugo-c441c4",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
-      "url": "https://x.com/LabPadre/status/2128825157313876233",
-      "at": "2026-12-04T12:14:03.000Z",
-      "date": "4 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4090,6 +4085,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx8y3ugo-c441c4",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 moved from Mega Bay 1 to Massey for static fire tests.",
+      "url": "https://x.com/LabPadre/status/2128825157313876233",
+      "at": "2026-12-04T12:14:03.000Z",
+      "date": "4 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mx8mgnew-13174a",
       "kind": "news",
@@ -5138,13 +5147,6 @@
             "band": 1
           },
           {
-            "handle": "SpaceBytes",
-            "outlet": "SpaceBytes",
-            "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
             "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
@@ -6115,17 +6117,17 @@
   "predicted_candidates": [
     {
       "flight": 16,
+      "source": "X @TrackingTheSB",
+      "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
+      "date": "2026-12-20",
+      "seen_at": "2026-12-13T21:01:01.000Z"
+    },
+    {
+      "flight": 16,
       "source": "X @StarshipGazer",
       "url": "https://x.com/StarshipGazer/status/2131513138533015928",
       "date": "2026-12-20",
       "seen_at": "2026-12-11T22:15:08.000Z"
-    },
-    {
-      "flight": 16,
-      "source": "X @TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2129682293681995859",
-      "date": "2026-12-16",
-      "seen_at": "2026-12-06T21:00:01.000Z"
     },
     {
       "flight": 16,
@@ -6165,24 +6167,24 @@
   },
   "predicted": {
     "flight": 16,
-    "net": "2026-12-16",
+    "net": "2026-12-20",
     "mode": "auto",
-    "basis": "X @TrackingTheSB · NSF",
+    "basis": "X @TrackingTheSB · X @StarshipGazer",
     "sources": [
       {
         "name": "X @TrackingTheSB",
-        "url": "https://x.com/TrackingTheSB/status/2129682293681995859",
-        "note": "names 2026-12-16",
-        "seen_at": "2026-12-06T21:00:01.000Z"
+        "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
+        "note": "names 2026-12-20",
+        "seen_at": "2026-12-13T21:01:01.000Z"
       },
       {
-        "name": "NSF",
-        "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-        "note": "names 2026-12-16",
-        "seen_at": "2026-12-04T21:08:03.000Z"
+        "name": "X @StarshipGazer",
+        "url": "https://x.com/StarshipGazer/status/2131513138533015928",
+        "note": "names 2026-12-20",
+        "seen_at": "2026-12-11T22:15:08.000Z"
       }
     ],
-    "updatedAt": "2026-12-06T21:01:01.293Z"
+    "updatedAt": "2026-12-13T21:06:01.716Z"
   },
   "predictions": [
     {
@@ -6203,7 +6205,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T20:51:21.845Z"
+      "shown_at": "2026-12-13T21:06:01.721Z"
     }
   ],
   "confirmed_rolls": {
