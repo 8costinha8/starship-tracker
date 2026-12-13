@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T19:20:37.204Z",
+  "updatedAt": "2026-12-13T19:35:53.121Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxm8p53c-74dbf6",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Super Heavy arrived at Kennedy Space Center.",
+      "url": "https://x.com/SpaceX/status/2132196745656356975",
+      "at": "2026-12-13T19:31:33.000Z",
+      "date": "13 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxlxibjs-0442b8",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3602,7 +3612,9 @@
       "at": "2026-12-10T14:54:08.000Z",
       "date": "10 Dec",
       "flight": 16,
-      "src": "@Flight2Starship"
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxg69wpc-2afec8",
@@ -3908,19 +3920,6 @@
       "flight": 12,
       "later_flight": true,
       "src": "@Blobifie"
-    },
-    {
-      "id": "news-mx8drcv4-7db8a3",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "SpaceX ran dual pre-launch flows for Flights 16 and 17.",
-      "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
-      "at": "2026-12-04T02:44:28.000Z",
-      "date": "4 Dec",
-      "flight": 16,
-      "src": "@NASASpaceflight",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4099,6 +4098,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx8drcv4-7db8a3",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX ran dual pre-launch flows for Flights 16 and 17.",
+      "url": "https://x.com/NASASpaceflight/status/2128681817087824295",
+      "at": "2026-12-04T02:44:28.000Z",
+      "date": "4 Dec",
+      "flight": 16,
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mx8ctcbs-da74d5",
       "kind": "news",
@@ -6249,7 +6261,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T19:20:36.470Z"
+      "shown_at": "2026-12-13T19:35:52.047Z"
     }
   ],
   "confirmed_rolls": {

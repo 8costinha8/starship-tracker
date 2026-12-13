@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132196745656356975",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2132196745656356975",
+      "published_utc": "2026-12-13T19:31:33.000Z",
+      "text": "Super Heavy has arrived at NASA’s Kennedy Space Center, bringing us one step closer to launching Starship from Florida",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T19:35:53.001Z",
+      "flight": 16
+    },
+    {
       "id": "2132182051918877025",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4742,22 +4753,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096516983407947830",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2096516983407947830",
-      "published_utc": "2026-09-06T08:32:54.000Z",
-      "published_uk": "2026-09-06T09:32:54+01:00",
-      "text": "Ship 42 has returned to MB2 where it will now receive its engines! https://t.co/okpE50ofcm https://t.co/5rhqEqMVEy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T19:20:37.118Z"
+  "updated_at": "2026-12-13T19:35:53.001Z"
 }
