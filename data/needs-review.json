@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "date": "2026-12-13T06:06:17.442Z",
+      "type": "render-tense",
+      "item": "Flight Log pad Launch pad 13 Dec",
+      "values": [
+        "Mobile service platform lifted into Pad 2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-13T06:06:17.442Z",
+      "type": "render-tense",
+      "item": "Road card Pad activity · Launch pad › 13 Dec · 02:11",
+      "values": [
+        "Mobile service platform lifted into Pad 2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-13T06:06:17.442Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-13T05:21:06.587Z",
       "type": "photo_candidate",
       "card_id": "raptor-implied-B23",
@@ -212,16 +246,6 @@
       "reason": "full past-tense sentences on cards and feed",
       "kept": null,
       "msg": "Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)"
-    },
-    {
-      "date": "2026-12-12T06:05:47.979Z",
-      "type": "missing-row",
-      "item": null,
-      "values": [],
-      "sources": [],
-      "reason": "feed news-mx8mgnew-13174a \"Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "kept": null,
-      "msg": "feed news-mx8mgnew-13174a \"Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h"
     },
     {
       "date": "2026-12-12T03:50:30.012Z",
