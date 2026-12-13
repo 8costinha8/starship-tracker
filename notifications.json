@@ -4511,6 +4511,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 removal from launch mount completed.\" vs push \"LMSS lifted back to LM-2 after B23 removal.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🏗️ Pad activity · Flight 16",
+      "body": "MSP lifted into Pad 2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2131934971472515204",
+      "url": "https://x.com/RGVaerialphotos/status/2131934971472515204",
+      "at": "2026-12-13T02:11:21.000Z",
+      "sent_at": "2026-12-13T02:50:31.716Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Mobile service platform lifted into Pad 2.\" vs push \"MSP lifted into Pad 2.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
