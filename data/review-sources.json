@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132083140239724796",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132083140239724796",
+      "published_utc": "2026-12-13T12:00:07.000Z",
+      "text": "📋 Starbase today · Sun, Dec 13 🏖️ Beach: no closure listed 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16, date not firm yet #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T12:06:11.932Z",
+      "flight": 16
+    },
+    {
       "id": "2132076669686960327",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4806,22 +4817,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095037524880036063",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "StarshipGazer",
-      "url": "https://x.com/StarshipGazer/status/2095037524880036063",
-      "published_utc": "2026-09-02T06:34:04.000Z",
-      "published_uk": "2026-09-02T07:34:04+01:00",
-      "text": "Starship 42 rolling out to Starbase TX Massey's test site for initial cryo proof testing with decals.\n\n9/2/26 https://t.co/31F5stFTQD",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T11:50:42.044Z"
+  "updated_at": "2026-12-13T12:06:11.932Z"
 }

@@ -2889,6 +2889,43 @@
           "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         }
       ]
+    },
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-13",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-13T12:06:11.394Z",
+      "confidence": 1,
+      "signals": [
+        {
+          "kind": "road_delay",
+          "weight": 0.3,
+          "url": "https://x.com/StarbaseInfos/status/2132034819257233661"
+        },
+        {
+          "kind": "official_post",
+          "weight": 0.4,
+          "url": "https://x.com/SpaceX/status/2131794819584491979"
+        },
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/StarshipGazer/status/2131513138533015928"
+        },
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
+        },
+        {
+          "kind": "tfr",
+          "weight": 0.1,
+          "url": "https://x.com/Flight2Starship/status/2131362083425984689"
+        }
+      ]
     }
   ]
 }
