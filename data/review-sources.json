@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132216195453685873",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2132216195453685873",
+      "published_utc": "2026-12-13T20:48:50.000Z",
+      "text": "Starship SuperHeavy is landed in Florida...the first Starship launch vehicle ever to arrive.",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T20:51:22.808Z",
+      "flight": 16
+    },
+    {
+      "id": "2132215157979775220",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132215157979775220",
+      "published_utc": "2026-12-13T20:44:42.000Z",
+      "text": "Starfactory door opened a wee while ago and....Well hello Ship 47! FORTY SEVEN! Already! Wow! @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T20:51:22.808Z",
+      "flight": 16
+    },
+    {
       "id": "2132208054221553696",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4711,37 +4733,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "nsf-2026-09-09-flight-15-pairing-masseys",
-      "vehicle": "S42",
-      "kind": "article",
-      "handle_or_outlet": "NASASpaceFlight.com",
-      "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-      "published_utc": "2026-09-09",
-      "published_uk": "2026-09-09",
-      "text": "Title: Flight 15 pairing undergo testing at Massey’s\nAuthor: Eleanor Day and Chris Bergin\nDate: September 9, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/\n\nSpaceX has rolled Super Heavy Booster 22 out of Mega Bay 1 to Massey’s for cryogenic proof testing. Ship 42 has since joined it there on its second trip to the test site. The pair is slated to fly on Flight 15, which could come about a month after the upcoming Flight 14 if that mission goes well.\n\nShip 42 completed two cryogenic campaigns at Massey’s on the ship cryo stand a few days before B22 rolled. However, it was rolled back out to the test site for what is likely another round of cryo testing.\n\nThese tests confirm structural integrity and put the vehicle under the thermal and pressure loads it sees before and during flight. Teams typically load liquid oxygen into the LOX tanks at full or partial fill and use liquid nitrogen in the methane tanks. The ship then holds for several hours while temperatures, pressures, COPVs, and strain gauges are monitored.\n\nOnce Ship 42 has completed this phase of testing, engine installation is the next major step toward launch.\n",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2096689956517454041",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
-      "published_utc": "2026-09-06T20:00:14.000Z",
-      "published_uk": "2026-09-06T21:00:14+01:00",
-      "text": "Starbase This Week (2026-09-06) | Written by @Bastiaan_2\nWith SpaceX getting closer to Flight 14, vehicles for future flights are inching behind as well. A Final Tiered Environmental Assessment has been released for possible landing sites for the ship. That and more in Starbase this Week.\n\nProduction Site\n\nStarting this week off at the Production Site, Booster 23’s liquid oxygen tank received its transfer tube in Megabay 1. This will transfer the liquid methane to the engines and also houses the liquid methane landing tank as well.\n\nOver at Megabay 2, the possible B23 companion Ship 43 has grown this week as well. It received two AFT sections, meaning that only the transfer tubes and the last AFT section remain. So come back next week to find out if SpaceX managed to complete the stacking process for S43.\n\nMassey’s\n\nSpeaking of ships that completed its stacking process. S42 went out for cryo testing this week. It is hard to tell how many tests S42 completed, but going off previous cryo tests it is likely that S42 completed 2 tests.\n\nAfter it completed its cryo test(s), SpaceX rolled S42 back to the Production Site on Saturday. After its cryo test campaign, SpaceX is now in the process of giving S42 its engines, after which S42 will go back to Massey’s for its static fire testing campaign before it is ready for flight 15.\n\nStaying at Massey’s for a bit longer, the testing nosecone S43.1 underwent testing as well. However, it did not get all frosty like we normally see with other test articles. S43.1 is testing the transfer tubes from the header tanks located inside at the top of the nosecone.\n\nHydraulic actuators push and pull through the holes inside of the nosecone, testing if they are able to handle flight loads. But you might be asking yourself, ships have performed multiple test flights already, doesn’t SpaceX already have enough data?\n\nAnd that is a fair question, but with testing the transfer tubes like this, SpaceX can push a lot further without having to worry if the ship will be lost during these experiments.\n\nFinal Tiered Environmental Assessment\n\nThe FAA has released a Final Tiered Environmental Assessment this week for potential ship landing sites. As the name suggests, this is only the environmental side of the equation. Nonetheless we can already learn a lot for this assessment alone. We can see that SpaceX wants to have multiple options for landing during flight. This can come in handy if things come up during flight.\n\nThe possible landing sites are located in the middle and in the south eastern Pacific Ocean. SpaceX does also have the Indian Ocean as an option where S40 made its landing and is still on track for arrival on October 8th.\n\nLaunch Site\n\nFinishing off over at the Launch Site, the weather tower that was sitting on tower 1 was removed this week. With SpaceX installing protective roofs with the new towers and retro fitting them on the old towers. This meant that the weather tower had to go before the roof could be lifted on the tower.\n\nWhen do you think tower 1 will get its roof? And where do you think S41 will land during flight 14? Let us know in the comment down below. With that, this was your Starbase this week.\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZQoK\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mXNQ\n\nCape Canaveral: https://t.co/DW4ww1doVg\n\n#SpaceX #Starbase #Starship",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T20:35:27.630Z"
+  "updated_at": "2026-12-13T20:51:22.808Z"
 }

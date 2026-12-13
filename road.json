@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T20:35:27.740Z",
+  "updatedAt": "2026-12-13T20:51:22.972Z",
   "categories": [
     {
       "id": "cryo",
@@ -5126,30 +5126,16 @@
         "flight": 15,
         "label": "Round 1 · 9 Oct",
         "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
+        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
         "at": "2026-10-09",
         "endAt": "2026-10-09",
         "sources": [
           {
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
             "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
             "tier": 1,
             "band": 1
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
-            "tier": 2,
-            "band": 2
           },
           {
             "handle": "SpaceBytes",
@@ -6058,6 +6044,28 @@
         }
       },
       {
+        "id": "beat-2108501125251100884",
+        "box": "cryo",
+        "vehicle": "Ship 42",
+        "vehicleId": "S42",
+        "flight": 15,
+        "date": "9 Oct",
+        "at": "2026-10-09T10:13:36.000Z",
+        "time_known": true,
+        "text": "Ship 42 is at Mega Bay 2.",
+        "url": "https://x.com/_Testflight_/status/2108501125251100884",
+        "source": "@_Testflight_",
+        "kindEvent": "return",
+        "media_override": {
+          "image": "images/ship-raptor-default.jpg",
+          "author": "SpaceX",
+          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
+          "crop": "center",
+          "default_photo": true,
+          "fallback": true
+        }
+      },
+      {
         "id": "beat-2108423459105820712",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -6093,28 +6101,6 @@
         "source": "@TrackingTheSB",
         "kindEvent": "cryo_complete",
         "complete": true,
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
-        "id": "beat-2108981268310536588",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09",
-        "time_known": false,
-        "text": "Ship 42 left Massey's.",
-        "url": "https://x.com/ENNEPS/status/2108981268310536588",
-        "source": "@ENNEPS",
-        "kindEvent": "no_visible",
         "media_override": {
           "image": "images/ship-raptor-default.jpg",
           "author": "SpaceX",
@@ -6217,7 +6203,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T20:35:26.893Z"
+      "shown_at": "2026-12-13T20:51:21.845Z"
     }
   ],
   "confirmed_rolls": {
