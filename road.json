@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T20:21:01.139Z",
+  "updatedAt": "2026-12-13T20:35:27.740Z",
   "categories": [
     {
       "id": "cryo",
@@ -3440,8 +3440,7 @@
       "body": "Booster 24 rolled out to LC-39A.",
       "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
       "at": "2026-12-13T20:11:52.000Z",
-      "date": "13 Dec",
-      "flight": 16
+      "date": "13 Dec"
     },
     {
       "id": "news-mxm8p53c-74dbf6",
@@ -6218,7 +6217,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T20:21:00.372Z"
+      "shown_at": "2026-12-13T20:35:26.893Z"
     }
   ],
   "confirmed_rolls": {
