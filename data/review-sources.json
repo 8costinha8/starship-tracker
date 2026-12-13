@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132125416408117622",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132125416408117622",
+      "published_utc": "2026-12-13T14:48:06.000Z",
+      "text": "Booster 24 is about to make the turn onto the Kennedy Parkway to head south towards the Gigabay. Watch live: https://t.co/Dd5dDsHTjq",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T14:50:35.901Z",
+      "flight": 16
+    },
+    {
       "id": "2132119430020653120",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4758,22 +4769,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096477113947926728",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2096477113947926728",
-      "published_utc": "2026-09-06T05:54:29.000Z",
-      "published_uk": "2026-09-06T06:54:29+01:00",
-      "text": "Ship 42 is heading back to the Prodcution Site after a few days of cryogenic thrust ram testing at Massey's\n\nTrack Starbase Here: https://t.co/H4dbT3BRuz \nJoin Our Discord Here: https://t.co/hgUICqZQoK\n\n📸@NASASpaceflight  | Starbase Live | https://t.co/CAVBNbNjq1\n\n#Tracking #Starship #Starbase #SpaceX",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T14:35:47.234Z"
+  "updated_at": "2026-12-13T14:50:35.901Z"
 }
