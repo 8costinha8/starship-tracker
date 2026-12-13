@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T09:35:32.995Z",
+  "updated": "2026-12-13T10:20:35.051Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4062,6 +4062,39 @@
             }
           ],
           "display": "history_only"
+        },
+        {
+          "id": "fv-40180fd261",
+          "key": "B24|move|the Gigabay|13 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-13T10:09:35.000Z",
+          "date": "13 Dec",
+          "text": "Booster 24 headed to the Gigabay.",
+          "place": "the Gigabay",
+          "url": "https://x.com/NASASpaceflight/status/2132055323179368731",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2132055323179368731",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2132055323179368731",
+              "url": "https://x.com/NASASpaceflight/status/2132055323179368731",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-13T10:09:35.000Z"
+            },
+            {
+              "post_id": "2132055343597244436",
+              "url": "https://x.com/NASASpaceflight/status/2132055343597244436",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-13T10:09:40.000Z"
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-11-23T07:22:00.000Z",
