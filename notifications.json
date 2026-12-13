@@ -4567,6 +4567,25 @@
       "gate": "second trusted source agrees",
       "key": "B24|other|13 Dec",
       "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Super Heavy arrived at Kennedy Space Center.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxm8p53c-74dbf6",
+      "url": "https://x.com/SpaceX/status/2132196745656356975",
+      "at": "2026-12-13T19:31:33.000Z",
+      "sent_at": "2026-12-13T19:35:56.610Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "official source",
+      "key": "booster|other|13 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
