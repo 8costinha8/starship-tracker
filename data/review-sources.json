@@ -4782,7 +4782,29 @@
       "tier": "2",
       "retrieved_at": "2026-12-12T23:20:40.010Z",
       "flight": 16
+    },
+    {
+      "id": "2131906276082802724",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131906276082802724",
+      "published_utc": "2026-12-13T00:17:19.000Z",
+      "text": "Florida received its first Super Heavy booster from SpaceX on Saturday. This will support the first Starship launch from the @NASAKennedy, which is planned for early 2027. Teams put in preparations to roll it out to the Gigabay on Sunday. 📹: @ABernNYC / @SpaceCoastChron",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T00:21:07.669Z",
+      "flight": 16
+    },
+    {
+      "id": "2131906102425968720",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2131906102425968720",
+      "published_utc": "2026-12-13T00:16:38.000Z",
+      "text": "Florida received its first Super Heavy booster from SpaceX on Saturday. This will support the first Starship launch from the @NASAKennedy, which is planned for early 2027. Teams put in preparations to roll it out to the Gigabay on Sunday.",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T00:21:07.669Z",
+      "flight": 16
     }
   ],
-  "updated_at": "2026-12-12T23:20:40.010Z"
+  "updated_at": "2026-12-13T00:21:07.669Z"
 }
