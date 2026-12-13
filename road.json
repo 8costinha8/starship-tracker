@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T08:20:27.989Z",
+  "updatedAt": "2026-12-13T08:36:20.495Z",
   "categories": [
     {
       "id": "cryo",
@@ -4789,13 +4789,6 @@
             "band": 1
           },
           {
-            "handle": "NSF",
-            "outlet": "NSF",
-            "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-            "tier": 1,
-            "band": 1
-          },
-          {
             "handle": "RGVaerialphotos",
             "outlet": "RGVaerialphotos",
             "url": "https://x.com/RGVaerialphotos/status/2113136772989456877",
@@ -5073,46 +5066,11 @@
         "vehicleId": "S42",
         "flight": 15,
         "label": "Round 2 · 9 Oct",
-        "text": "Ship 42 completed two cryo proof tests at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
+        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
+        "url": "https://x.com/Blobifie/status/2108857024977268944",
         "at": "2026-10-09",
         "endAt": "2026-10-09",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2096477113947926728",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "RGVaerialphotos",
-            "outlet": "RGVaerialphotos",
-            "url": "https://x.com/RGVaerialphotos/status/2096500263377097185",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "LabPadre",
-            "outlet": "LabPadre",
-            "url": "https://x.com/LabPadre/status/2096500875896271353",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "SpaceBytes",
-            "outlet": "SpaceBytes",
-            "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
-            "tier": 2,
-            "band": 2
-          },
           {
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
@@ -5121,77 +5079,9 @@
             "band": 2
           },
           {
-            "handle": "RC_horseman",
-            "outlet": "RC_horseman",
-            "url": "https://x.com/RC_horseman/status/2096473975186665982",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "_Testflight_",
-            "outlet": "_Testflight_",
-            "url": "https://x.com/_Testflight_/status/2096542625264459778",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2096563123616415788",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "SpaceBytes",
-            "outlet": "SpaceBytes",
-            "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "VickiCocks15",
-            "outlet": "VickiCocks15",
-            "url": "https://x.com/VickiCocks15/status/2096652578394099727",
-            "tier": 2,
-            "band": 3
-          }
-        ],
-        "milestoneKind": "cryo_complete",
-        "links": 1,
-        "cardId": "rtf-cryo-S42",
-        "beatId": "beat-2108857024977268944",
-        "beatDate": "9 Oct"
-      },
-      {
-        "id": "pill-S42-cryo-r3",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "label": "Round 3 · 9 Oct",
-        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://x.com/Blobifie/status/2108857024977268944",
-        "at": "2026-10-09",
-        "endAt": "2026-10-09",
-        "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-            "tier": 1,
-            "band": 1
-          },
-          {
             "handle": "LabPadre",
             "outlet": "LabPadre",
             "url": "https://x.com/LabPadre/status/2108486994401825101",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
             "tier": 2,
             "band": 2
           },
@@ -5267,10 +5157,17 @@
         "flight": 15,
         "label": "Round 1 · 2–6 Sep",
         "text": "Ship 42 completed two cryo proof tests at Massey's.",
-        "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
+        "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
         "at": "2026-09-02",
         "endAt": "2026-09-06",
         "sources": [
+          {
+            "handle": "NASASpaceFlight",
+            "outlet": "NASASpaceFlight.com",
+            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
+            "tier": 1,
+            "band": 1
+          },
           {
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
@@ -5300,6 +5197,27 @@
             "band": 2
           },
           {
+            "handle": "TrackingTheSB",
+            "outlet": "TrackingTheSB",
+            "url": "https://x.com/TrackingTheSB/status/2096477113947926728",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "RGVaerialphotos",
+            "outlet": "RGVaerialphotos",
+            "url": "https://x.com/RGVaerialphotos/status/2096500263377097185",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "LabPadre",
+            "outlet": "LabPadre",
+            "url": "https://x.com/LabPadre/status/2096500875896271353",
+            "tier": 2,
+            "band": 2
+          },
+          {
             "handle": "SpaceBytes",
             "outlet": "SpaceBytes",
             "url": "https://spacebytes.net/article/2026-09-06-starbase-infrastructure-advances-toward-flight-14/",
@@ -5310,6 +5228,13 @@
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
             "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "SpaceBytes",
+            "outlet": "SpaceBytes",
+            "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
             "tier": 2,
             "band": 2
           },
@@ -5356,9 +5281,37 @@
             "band": 3
           },
           {
+            "handle": "RC_horseman",
+            "outlet": "RC_horseman",
+            "url": "https://x.com/RC_horseman/status/2096473975186665982",
+            "tier": 2,
+            "band": 3
+          },
+          {
             "handle": "RaptorRoostTX",
             "outlet": "RaptorRoostTX",
             "url": "https://x.com/RaptorRoostTX/status/2096501401845178706",
+            "tier": 2,
+            "band": 3
+          },
+          {
+            "handle": "_Testflight_",
+            "outlet": "_Testflight_",
+            "url": "https://x.com/_Testflight_/status/2096542625264459778",
+            "tier": 2,
+            "band": 3
+          },
+          {
+            "handle": "ENNEPS",
+            "outlet": "ENNEPS",
+            "url": "https://x.com/ENNEPS/status/2096563123616415788",
+            "tier": 2,
+            "band": 3
+          },
+          {
+            "handle": "VickiCocks15",
+            "outlet": "VickiCocks15",
+            "url": "https://x.com/VickiCocks15/status/2096652578394099727",
             "tier": 2,
             "band": 3
           }
@@ -5366,8 +5319,8 @@
         "milestoneKind": "cryo_complete",
         "links": 1,
         "cardId": "rtf-cryo-S42",
-        "beatId": "beat-2096501401845178706",
-        "beatDate": "6 Sep"
+        "beatId": "beat-spacebytes-2026-09-06-starbase-infrastructure-advances-toward-flight-14",
+        "beatDate": "3 Sep"
       },
       {
         "id": "pill-FAA-faa-f15-r2",
@@ -6184,6 +6137,20 @@
         }
       },
       {
+        "id": "beat-2108501125251100884",
+        "box": "cryo",
+        "vehicle": "Ship 42",
+        "vehicleId": "S42",
+        "flight": 15,
+        "date": "9 Oct",
+        "at": "2026-10-09T10:13:36.000Z",
+        "time_known": true,
+        "text": "Ship 42 is at Mega Bay 2.",
+        "url": "https://x.com/_Testflight_/status/2108501125251100884",
+        "source": "@_Testflight_",
+        "kindEvent": "return"
+      },
+      {
         "id": "beat-2108423459105820712",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -6196,20 +6163,6 @@
         "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
         "source": "@TrackingTheSB",
         "kindEvent": "pre_move"
-      },
-      {
-        "id": "beat-2109375927587406234",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09",
-        "time_known": false,
-        "text": "Ship 42 is at Mega Bay 2.",
-        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-        "source": "@TrackingTheSB",
-        "kindEvent": "return"
       },
       {
         "id": "beat-2108857024977268944",
@@ -6235,7 +6188,7 @@
         "date": "6 Sep",
         "at": "2026-09-06T07:30:59.000Z",
         "time_known": true,
-        "text": "Ship 42 completed two cryo proof tests at Massey's.",
+        "text": "Ship 42 completed cryo testing at Massey's.",
         "url": "https://x.com/RaptorRoostTX/status/2096501401845178706",
         "source": "@RaptorRoostTX",
         "kindEvent": "cryo_complete",
@@ -6416,7 +6369,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-13T08:20:26.848Z"
+      "shown_at": "2026-12-13T08:36:19.561Z"
     }
   ],
   "confirmed_rolls": {
