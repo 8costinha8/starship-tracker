@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T08:36:20.495Z",
+  "updatedAt": "2026-12-13T08:50:44.964Z",
   "categories": [
     {
       "id": "cryo",
@@ -6344,14 +6344,19 @@
       "confidence": 1,
       "signals": [
         {
+          "kind": "road_delay",
+          "weight": 0.3,
+          "url": "https://x.com/StarbaseInfos/status/2132030788166152304"
+        },
+        {
+          "kind": "official_post",
+          "weight": 0.4,
+          "url": "https://x.com/SpaceX/status/2131794819584491979"
+        },
+        {
           "kind": "spotter_ahead_of",
           "weight": 0.2,
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
-        },
-        {
-          "kind": "tfr",
-          "weight": 0.1,
-          "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         },
         {
           "kind": "ringwall_or_mb_exit",
@@ -6359,17 +6364,12 @@
           "url": "https://x.com/NASASpaceflight/status/2131461098629198094"
         },
         {
-          "kind": "road_delay",
-          "weight": 0.3,
-          "url": "https://x.com/StarbaseInfos/status/2131660348612587786"
-        },
-        {
-          "kind": "official_post",
-          "weight": 0.4,
-          "url": "https://x.com/SpaceX/status/2131794819584491979"
+          "kind": "tfr",
+          "weight": 0.1,
+          "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         }
       ],
-      "shown_at": "2026-12-13T08:36:19.561Z"
+      "shown_at": "2026-12-13T08:50:44.001Z"
     }
   ],
   "confirmed_rolls": {

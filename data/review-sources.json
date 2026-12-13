@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132034819257233661",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132034819257233661",
+      "published_utc": "2026-12-13T08:48:06.000Z",
+      "text": "🚧 NEW · Starbase road delay Production to Masseys 🕒 Dec 12, 11:59 PM → Dec 13, 4:00 AM CT 🌐 Dec 13, 05:59 → 10:00 UTC ⏳ In progress, ends in 1h 11 Likely vehicle transport to/from the Massey's test site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T08:50:44.853Z",
+      "flight": 16
+    },
+    {
       "id": "2132030788166152304",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4826,18 +4837,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "faa:July 13, 2026:3fef9139cef8",
-      "kind": "article",
-      "handle_or_outlet": "FAA",
-      "url": "https://www.faa.gov/newsroom/statements/general-statements",
-      "published_utc": "2026-07-13T00:00:00.000Z",
-      "text": "FAA Closes SpaceX Starship Flight 12 Mishap Investigation, Flight 13 Can Proceed The FAA-required investigation of the SpaceX Starship Flight 12 launch mishap is closed. There are no reports of public injury or damage to public property. The FAA oversaw and accepted the findings and corrective actions of the SpaceX-led investigation. The final mishap report cites two most probable root causes for the loss of the Super Heavy booster as heat effects on propulsion system components during the ascent and erroneous engine alarm system settings. SpaceX identified four corrective actions, including vehicle hardware and software configuration updates to prevent a reoccurrence of the event. SpaceX can proceed with Starship Flight 13 launch operations provided all safety and other licensing requirements are met.",
-      "tier": "official",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-13T08:36:20.374Z"
+  "updated_at": "2026-12-13T08:50:44.853Z"
 }
