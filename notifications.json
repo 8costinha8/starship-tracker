@@ -4628,6 +4628,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 47 nosecone and forward dome sections were moved into Megabay 2 today.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxmcv0xc-224ee6",
+      "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+      "at": "2026-12-13T21:28:06.000Z",
+      "sent_at": "2026-12-13T22:05:33.751Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"Ship 47 nosecone and forward dome sections were moved into Mega Bay 2 today.\" vs push \"Ship 47 nosecone and forward dome sections were moved into Megabay 2 today.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
