@@ -981,6 +981,25 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2132117920121528815": {
+     "id": "2132117920121528815",
+     "url": "https://x.com/NASASpaceflight/status/2132117920121528815",
+     "author": "NASASpaceflight",
+     "at": "2026-12-13T14:18:19.000Z",
+     "text": "Starship Flight 17: Booster 24 is rolling to SpaceX's Robert's Road Gigabay: ➡️https://t.co/yfdqlozV1P",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2132117876970557440/img/J8w8x5qmH9XrKKRu.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2132117876970557440/vid/avc1/1160x660/-m1UQzowyOxkTu4t.mp4",
+       "w": 1160,
+       "h": 660
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
