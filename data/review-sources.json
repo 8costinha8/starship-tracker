@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132101809132949546",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132101809132949546",
+      "published_utc": "2026-12-13T13:14:18.000Z",
+      "text": "SpaceX's Super Heavy booster, B24, is slowly being brought off the transport barge, You'll Thank Me Later. Here's a timelapse of part of the early movement this morning. Watch live: https://t.co/51ksnW5aFk 📹: @SpaceCoastChron / @ABernNYC",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T13:20:56.116Z",
+      "flight": 16
+    },
+    {
       "id": "rss:https://spaceflightnow.com/?p=75169",
       "kind": "article",
       "handle_or_outlet": "Spaceflight Now",
@@ -4790,22 +4801,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095645375294013489",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "CeaserG33",
-      "url": "https://x.com/CeaserG33/status/2095645375294013489",
-      "published_utc": "2026-09-03T22:49:27.000Z",
-      "published_uk": "2026-09-03T23:49:27+01:00",
-      "text": "Flew over Starbase this afternoon. Pad 2 looking clean and ready for Flight 14, Pad 1 coming together. Gigabay almost ready, Ship 42 on cryo at Massey’s. \nThe pace down here is absolutely insane\n@NASASpaceflight https://t.co/ofyso2X3rn",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T13:05:56.441Z"
+  "updated_at": "2026-12-13T13:20:56.116Z"
 }
