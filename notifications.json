@@ -4597,6 +4597,19 @@
       "where": "feed",
       "verdict": "silent: stale — stale: already pushed 6 Dec (B24 rollout)",
       "stale": true
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 45 arrived at Massey's last night for cryogenic proof testing.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxmaaxc8-297597",
+      "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+      "at": "2026-12-13T20:16:29.000Z",
+      "sent_at": "2026-12-13T20:51:26.521Z",
+      "where": "feed",
+      "verdict": "silent: minor cryo_progress — a push went out 1.3h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "S45|cryo_progress|13 Dec",
+      "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
     }
   ]
 }
