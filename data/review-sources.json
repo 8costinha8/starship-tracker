@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132158634339504477",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132158634339504477",
+      "published_utc": "2026-12-13T17:00:06.000Z",
+      "text": "📊 Starbase week · Dec 6 → Dec 13 🏖️ Beach closures: 2 posted, 2 cancelled 🚧 Road delays: 6 posted, 4 cancelled 🚀 Next: Starship Flight 16, date not firm yet #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T17:05:43.552Z",
+      "flight": 16
+    },
+    {
       "id": "2132125416408117622",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4754,22 +4765,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096500263377097185",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2096500263377097185",
-      "published_utc": "2026-09-06T07:26:28.000Z",
-      "published_uk": "2026-09-06T08:26:28+01:00",
-      "text": "Ship 42 returning from Massey's, as seen by our cameara https://t.co/yWh0UpdK3J",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T16:50:28.771Z"
+  "updated_at": "2026-12-13T17:05:43.552Z"
 }
