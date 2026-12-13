@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T20:05:49.374Z",
+  "updatedAt": "2026-12-13T20:21:01.139Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxmaaxc8-297597",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 45 arrived at Massey's last night for cryogenic proof testing.",
+      "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+      "at": "2026-12-13T20:16:29.000Z",
+      "date": "12 Dec"
+    },
+    {
       "id": "news-mxm8p53c-74dbf6",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3908,18 +3917,6 @@
       "src": "@Blobifie",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mx8hnj5s-960b56",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 left Mega Bay 1 ahead of its first trip to the launch site.",
-      "url": "https://x.com/Blobifie/status/2128709247856984292",
-      "at": "2026-12-04T04:33:28.000Z",
-      "date": "4 Dec",
-      "flight": 12,
-      "later_flight": true,
-      "src": "@Blobifie"
     }
   ],
   "hardware_flights": {
@@ -4098,6 +4095,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx8hnj5s-960b56",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 left Mega Bay 1 ahead of its first trip to the launch site.",
+      "url": "https://x.com/Blobifie/status/2128709247856984292",
+      "at": "2026-12-04T04:33:28.000Z",
+      "date": "4 Dec",
+      "flight": 12,
+      "later_flight": true,
+      "src": "@Blobifie"
+    },
     {
       "id": "news-mx8drcv4-7db8a3",
       "kind": "news",
@@ -5101,17 +5110,52 @@
         "beatDate": "15 Oct"
       },
       {
-        "id": "pill-S42-cryo-r2",
+        "id": "pill-S42-cryo-r1",
         "box": "cryo",
         "vehicle": "Ship 42",
         "vehicleId": "S42",
         "flight": 15,
-        "label": "Round 2 · 9 Oct",
+        "label": "Round 1 · 9 Oct",
         "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
+        "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
         "at": "2026-10-09",
         "endAt": "2026-10-09",
         "sources": [
+          {
+            "handle": "NASASpaceFlight",
+            "outlet": "NASASpaceFlight.com",
+            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
+            "tier": 1,
+            "band": 1
+          },
+          {
+            "handle": "NASASpaceFlight",
+            "outlet": "NASASpaceFlight.com",
+            "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
+            "tier": 1,
+            "band": 1
+          },
+          {
+            "handle": "TrackingTheSB",
+            "outlet": "TrackingTheSB",
+            "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "SpaceBytes",
+            "outlet": "SpaceBytes",
+            "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "TrackingTheSB",
+            "outlet": "TrackingTheSB",
+            "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
+            "tier": 2,
+            "band": 2
+          },
           {
             "handle": "LabPadre",
             "outlet": "LabPadre",
@@ -5189,74 +5233,6 @@
         "cardId": "rtf-cryo-B22",
         "beatId": "rtf-cryo-B22",
         "beatDate": ""
-      },
-      {
-        "id": "pill-S42-cryo-r1",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "label": "Round 1 · 9 Oct–6 Sep",
-        "text": "Ship 42 completed cryo testing at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-        "at": "2026-10-09",
-        "endAt": "2026-09-06",
-        "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/09/flight-15-pairing-masseys/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "SpaceBytes",
-            "outlet": "SpaceBytes",
-            "url": "https://spacebytes.net/article/2026-09-10-flight-15-pairing-undergo-testing-at-masseys/",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2096563123616415788",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "VickiCocks15",
-            "outlet": "VickiCocks15",
-            "url": "https://x.com/VickiCocks15/status/2096652578394099727",
-            "tier": 2,
-            "band": 3
-          }
-        ],
-        "milestoneKind": "cryo_complete",
-        "links": 1,
-        "cardId": "rtf-cryo-S42",
-        "beatId": "beat-2109375927587406234",
-        "beatDate": "9 Oct"
       },
       {
         "id": "pill-FAA-faa-f15-r2",
@@ -6073,28 +6049,6 @@
         }
       },
       {
-        "id": "beat-2108501125251100884",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09T10:13:36.000Z",
-        "time_known": true,
-        "text": "Ship 42 is at Mega Bay 2.",
-        "url": "https://x.com/_Testflight_/status/2108501125251100884",
-        "source": "@_Testflight_",
-        "kindEvent": "return",
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
         "id": "beat-2108423459105820712",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -6140,17 +6094,17 @@
         }
       },
       {
-        "id": "beat-2096689956517454041",
+        "id": "beat-2108981268310536588",
         "box": "cryo",
         "vehicle": "Ship 42",
         "vehicleId": "S42",
         "flight": 15,
-        "date": "6 Sep",
-        "at": "2026-09-06T20:00:14.000Z",
-        "time_known": true,
+        "date": "9 Oct",
+        "at": "2026-10-09",
+        "time_known": false,
         "text": "Ship 42 left Massey's.",
-        "url": "https://x.com/TrackingTheSB/status/2096689956517454041",
-        "source": "@TrackingTheSB",
+        "url": "https://x.com/ENNEPS/status/2108981268310536588",
+        "source": "@ENNEPS",
         "kindEvent": "no_visible",
         "media_override": {
           "image": "images/ship-raptor-default.jpg",
@@ -6254,7 +6208,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T20:05:48.229Z"
+      "shown_at": "2026-12-13T20:21:00.372Z"
     }
   ],
   "confirmed_rolls": {
@@ -6279,6 +6233,14 @@
           }
         ]
       }
+    },
+    "B24": {
+      "id": "fv-b5e96544dd",
+      "at": "2026-12-13T20:11:52.000Z",
+      "date": "13 Dec",
+      "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+      "src": "@NASASpaceflight",
+      "text": "Booster 24 rolled out to Pad 39A for its static fire."
     }
   }
 }

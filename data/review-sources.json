@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132208054221553696",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
+      "published_utc": "2026-12-13T20:16:29.000Z",
+      "text": "Ship 45 arrived at Massey's last night for cryogenic proof testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T20:21:01.050Z",
+      "flight": 16
+    },
+    {
+      "id": "2132206893313724745",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
+      "published_utc": "2026-12-13T20:11:52.000Z",
+      "text": "Now hidden away in the Gigabay, but we'll see Booster 24 again soon, when it rolls to 39A for tanking tests!",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T20:21:01.050Z",
+      "flight": 16
+    },
+    {
       "id": "2132201318991454239",
       "kind": "x_post",
       "handle_or_outlet": "CSI_Starbase",
@@ -4719,37 +4741,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2096652578394099727",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "VickiCocks15",
-      "url": "https://x.com/VickiCocks15/status/2096652578394099727",
-      "published_utc": "2026-09-06T17:31:43.000Z",
-      "published_uk": "2026-09-06T18:31:43+01:00",
-      "text": "Having delivered Ship 42 back to MB-2 from Massey's, the thrust sim stand has now returned to Sanchez.\n@LabPadre https://t.co/uKY0Qi3XAQ",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2096563123616415788",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2096563123616415788",
-      "published_utc": "2026-09-06T11:36:15.000Z",
-      "published_uk": "2026-09-06T12:36:15+01:00",
-      "text": "Starship Ship 42 (flight 15) is back home in Mega Bay 2 after rolling back from Massey's overnight, following its cryo testing campaign. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/8H5EDUbBlo",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T20:05:49.212Z"
+  "updated_at": "2026-12-13T20:21:01.050Z"
 }
