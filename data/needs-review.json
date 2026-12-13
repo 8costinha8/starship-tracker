@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "date": "2026-12-13T05:21:06.587Z",
+      "type": "photo_candidate",
+      "card_id": "raptor-implied-B23",
+      "image_url": "https://pbs.twimg.com/media/HZYi_DZa8AA2gJ9.jpg",
+      "post_url": "https://x.com/Blobifie/status/2131929979244154898",
+      "reason": "media watch: better picture of \"Booster 23 has all 33 Raptors installed, confirmed by its static fire.\" (score 44 vs none)",
+      "confidence": 0.95,
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "score": 44,
+        "quality": 5
+      },
+      "source": "media-watch",
+      "author": "Blobifie",
+      "item": "raptor-implied-B23",
+      "values": [
+        "https://pbs.twimg.com/media/HZYi_DZa8AA2gJ9.jpg"
+      ],
+      "sources": [
+        "https://x.com/Blobifie/status/2131929979244154898"
+      ],
+      "msg": "photo_candidate raptor-implied-B23: https://pbs.twimg.com/media/HZYi_DZa8AA2gJ9.jpg"
+    },
+    {
       "date": "2026-12-12T17:37:50.578Z",
       "type": "photo_candidate",
       "card_id": "raptor-implied-B23",
