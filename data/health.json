@@ -57,11 +57,35 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-13T15:20:31.421Z",
+    "at": "2026-12-13T21:35:34.270Z",
     "ok": true,
     "error": null,
-    "gaps": 0,
-    "items": []
+    "gaps": 1,
+    "items": [
+      {
+        "post_id": "2132219263335166180",
+        "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
+        "at": "2026-12-13T21:01:01.000Z",
+        "author": "TrackingTheSB",
+        "vehicles": [
+          "S46",
+          "S47",
+          "B26",
+          "B23",
+          "S43",
+          "S45",
+          "B24"
+        ],
+        "events": [
+          "move",
+          "build",
+          "ringwall",
+          "rollout"
+        ],
+        "text": "Starbase This Week (2026-12-13) | Written by The first flight vehicle has arrived at the Cape! Booster 23 lights up its engines, and Ship 45 rolls out for cryo testing. All that and more this week for",
+        "healed": true
+      }
+    ]
   },
   "bernardo_errors": {
     "open": 0,
@@ -105,19 +129,13 @@
     ]
   },
   "card_health": {
-    "open": 11,
+    "open": 10,
     "items": [
       {
         "card": "F16 rtf-static-B23",
         "issue": "lag: a newer post from @Blobifie, 13 Dec 01:51 UK, is not on the card",
         "evidence_url": "https://x.com/Blobifie/status/2131929979244154898",
         "first_seen": "2026-12-13T02:20:44.046Z"
-      },
-      {
-        "card": "B24 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/NASASpaceflight/status/2131865506328285642",
-        "first_seen": "2026-12-12T22:05:58.770Z"
       },
       {
         "card": "B24 (unmapped post)",
@@ -174,7 +192,7 @@
         "first_seen": "2026-12-13T14:50:35.381Z"
       }
     ],
-    "at": "2026-12-13T20:51:21.858Z"
+    "at": "2026-12-13T21:36:13.309Z"
   },
   "needs_review": {
     "size": 32,

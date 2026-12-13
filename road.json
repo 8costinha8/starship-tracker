@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T21:21:27.118Z",
+  "updatedAt": "2026-12-13T21:36:14.452Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxmcv0xc-224ee6",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 47 nosecone and forward dome sections were moved into Mega Bay 2 today.",
+      "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+      "at": "2026-12-13T21:28:06.000Z",
+      "date": "13 Dec"
+    },
+    {
       "id": "launch_date-mxmc2n3q-7f0901",
       "kind": "launch_date",
       "title": "📅 Flight 16",
@@ -3895,18 +3904,6 @@
       "src": "@LabPadre",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mx9h9okg-fdb386",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 was set for static fire as Booster 24 prepped for KSC.",
-      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
-      "at": "2026-12-04T21:10:28.000Z",
-      "date": "4 Dec",
-      "flight": 15,
-      "later_flight": true,
-      "src": "@NASASpaceflight"
     }
   ],
   "hardware_flights": {
@@ -4085,6 +4082,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx9h9okg-fdb386",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 was set for static fire as Booster 24 prepped for KSC.",
+      "url": "https://x.com/NASASpaceflight/status/2128960149943615834",
+      "at": "2026-12-04T21:10:28.000Z",
+      "date": "4 Dec",
+      "flight": 15,
+      "later_flight": true,
+      "src": "@NASASpaceflight"
+    },
     {
       "id": "news-mx8y3ugo-c441c4",
       "kind": "news",
@@ -5139,13 +5148,6 @@
         "at": "2026-10-09",
         "endAt": "2026-10-09",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
-            "tier": 1,
-            "band": 1
-          },
           {
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
@@ -6205,7 +6207,7 @@
           "url": "https://x.com/StarshipGazer/status/2131513138533015928"
         }
       ],
-      "shown_at": "2026-12-13T21:21:26.244Z"
+      "shown_at": "2026-12-13T21:36:13.296Z"
     }
   ],
   "confirmed_rolls": {

@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132226076155986017",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
+      "published_utc": "2026-12-13T21:28:06.000Z",
+      "text": "Ship 47's Nosecone/Payload section along with its forward dome section were moved into Megabay 2 today.",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T21:36:14.308Z",
+      "flight": 16
+    },
+    {
       "id": "2132219263335166180",
       "kind": "x_post",
       "handle_or_outlet": "TrackingTheSB",
@@ -4714,22 +4725,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "nsf-2026-10-09-ship-40-returns-ship-42-more-testing",
-      "vehicle": "S42",
-      "kind": "article",
-      "handle_or_outlet": "NASASpaceFlight.com",
-      "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/",
-      "published_utc": "2026-10-09",
-      "published_uk": "2026-10-09",
-      "text": "Title: Ship 40 Returns Home as Ship 42 gets more Cryo Proof Testing\nAuthor: Ryan Weber\nDate: October 9, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/\n\nShip 42 for Flight 15 has headed back out to Massey’s for more cryo-proof testing as SpaceX speeds up overall vehicle production. And after 75 days at sea, Ship 40 from Flight 13 has returned home to Texas and is slated to return to the production site.\n\nFlight 15\n\nStarship Flight 15, or what could be Starlink Group 31-2, is currently set to use Ship 42 and Booster 22. Recently, SpaceX removed all six engines from Ship 42 and has since rolled it back out to Massey’s for a third time on the ship cryo-proof stand. It is unclear exactly why SpaceX is doing this, but one possibility stands out.\n\nThat one possibility is an internal change, possibly to the engine plumbing and other internal components, to address issues the engineers may have seen during Flights 12 and 14 that are causing the Raptor Vacuum engine outs. Whatever the changes are, they require thrust ram testing rather than just a cryo-proof test before a static fire. Once this testing is complete, Ship 42 will roll back to Mega Bay 2 and, hopefully, install its engines for static fire.\n",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T21:21:26.998Z"
+  "updated_at": "2026-12-13T21:36:14.308Z"
 }
