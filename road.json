@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "13 Dec",
-  "updatedAt": "2026-12-13T09:20:47.849Z",
+  "updatedAt": "2026-12-13T09:35:46.117Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxlmx7n4-99f773",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "What should be Ship 45 was loaded onto the thrust sim stand and moved to Massey's.",
+      "url": "https://x.com/VickiCocks15/status/2132043340514492778",
+      "at": "2026-12-13T09:21:58.000Z",
+      "date": "13 Dec"
+    },
+    {
       "id": "news-mxjrmitk-ceb03f",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3916,19 +3925,6 @@
       "at": "2026-12-02T00:12:19.000Z",
       "date": "2 Dec",
       "src": "@RGVaerialphotos"
-    },
-    {
-      "id": "news-mx2rsiv4-408d2b",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "You'll Thank Me Later barge headed into Brownsville from Florida.",
-      "url": "https://x.com/efraser77/status/2127258988366745606",
-      "at": "2026-11-30T04:30:40.000Z",
-      "date": "30 Nov",
-      "flight": 16,
-      "src": "@efraser77",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4107,6 +4103,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx2rsiv4-408d2b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "You'll Thank Me Later barge headed into Brownsville from Florida.",
+      "url": "https://x.com/efraser77/status/2127258988366745606",
+      "at": "2026-11-30T04:30:40.000Z",
+      "date": "30 Nov",
+      "flight": 16,
+      "src": "@efraser77",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mwx0z800-ab6139",
       "kind": "news",
@@ -5246,13 +5255,6 @@
             "band": 2
           },
           {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2095018518119129552",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Flight2Starship",
             "outlet": "Flight2Starship",
             "url": "https://x.com/Flight2Starship/status/2095612708133441688",
@@ -6369,7 +6371,7 @@
           "url": "https://x.com/Flight2Starship/status/2131362083425984689"
         }
       ],
-      "shown_at": "2026-12-13T09:20:46.779Z"
+      "shown_at": "2026-12-13T09:35:45.106Z"
     }
   ],
   "confirmed_rolls": {

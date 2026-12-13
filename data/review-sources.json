@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132043340514492778",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132043340514492778",
+      "published_utc": "2026-12-13T09:21:58.000Z",
+      "text": "What should be Ship 45 has been loaded onto the Ship thrust sim stand and has headed off to Massey's. Unfortunately, the fog descended and I have no footage of the journey. We'll have to hope for a clearer daylight view... @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-13T09:35:45.987Z",
+      "flight": 16
+    },
+    {
       "id": "2132034819257233661",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4822,22 +4833,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2095018518119129552",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2095018518119129552",
-      "published_utc": "2026-09-02T05:18:32.000Z",
-      "published_uk": "2026-09-02T06:18:32+01:00",
-      "text": "Ship 42 has been lifted onto the thrust simulator stand! https://t.co/DdA0N4Pvkj https://t.co/iykjVOMydX",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-13T09:20:47.715Z"
+  "updated_at": "2026-12-13T09:35:45.987Z"
 }
