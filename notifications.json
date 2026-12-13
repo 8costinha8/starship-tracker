@@ -4522,6 +4522,25 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Mobile service platform lifted into Pad 2.\" vs push \"MSP lifted into Pad 2.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "What should be Ship 45 was loaded onto the thrust sim stand and moved to Massey's.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxlmx7n4-99f773",
+      "url": "https://x.com/VickiCocks15/status/2132043340514492778",
+      "at": "2026-12-13T09:21:58.000Z",
+      "sent_at": "2026-12-13T10:05:27.624Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "S45|transport|13 Dec",
+      "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
