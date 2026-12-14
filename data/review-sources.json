@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132472493109588240",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2132472493109588240",
+      "published_utc": "2026-12-14T13:47:16.000Z",
+      "text": "Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s. We removed and safely disposed of approximately 817 tons of debris and sent more than 13,900 tires and about 8 tons of scrap metal to Texas recyclers. Depending on how they’re sorted, the tires can become rubber mulch for playgrounds and landscaping, crumb rubber for industrial products and synthetic turf, or fuel for cement kilns. The scrap metal will be shredded for reuse in metal processing. There have been some questions about developing this site, but here is what we have already delivered: decades of dumped waste are gone, materials are headed for reuse, and the land will support new investment in South Texas. This is what responsible growth looks like.",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T13:50:54.014Z",
+      "flight": 16
+    },
+    {
       "id": "2132445519121195070",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4682,22 +4693,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108525777037750476",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2108525777037750476",
-      "published_utc": "2026-10-09T11:51:34.000Z",
-      "published_uk": "2026-10-09T12:51:34+01:00",
-      "text": "Starship Ship 42 is back at Massey's, having rolled from the Starbase Production Site overnight, this visit should include somecyro testing, as part of the pre-flight testing ahead of the next launch. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/ZyNIZWh3ae",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T13:35:28.073Z"
+  "updated_at": "2026-12-14T13:50:54.014Z"
 }
