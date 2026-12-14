@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T15:21:08.244Z",
+  "updatedAt": "2026-12-14T15:35:44.815Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mxmurnps-14c1cd",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was rolled to Pad 39A ahead of Flight 17.",
+      "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
+      "at": "2026-12-14T05:49:22.000Z",
+      "date": "14 Dec",
+      "flight": 17,
+      "later_flight": true
+    },
+    {
       "id": "news-mxmcv0xc-224ee6",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3897,20 +3908,6 @@
       "src": "@Blobifie",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mx9ns0iw-bcd8fa",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 completed a single engine static fire.",
-      "url": "https://x.com/LabPadre/status/2129006007086989559",
-      "at": "2026-12-05T00:12:41.000Z",
-      "date": "5 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4087,6 +4084,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mx9ns0iw-bcd8fa",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a single engine static fire.",
+      "url": "https://x.com/LabPadre/status/2129006007086989559",
+      "at": "2026-12-05T00:12:41.000Z",
+      "date": "5 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mx9h9okg-fdb386",
       "kind": "news",
@@ -6133,7 +6144,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T15:21:07.130Z"
+      "shown_at": "2026-12-14T15:35:43.767Z"
     }
   ],
   "confirmed_rolls": {
