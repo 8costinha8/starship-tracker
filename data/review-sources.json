@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132356919864275351",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132356919864275351",
+      "published_utc": "2026-12-14T06:08:01.000Z",
+      "text": "Some breezy weather down at Starbase tonight but we had a successful flyover today. Some pics will be posted here soon. Patreon and Youtube members get to attend the Show and Tell stream covering todays images tomorow at 4 PM CST.",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T06:21:17.227Z",
+      "flight": 16
+    },
+    {
       "id": "2132323123320258820",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4690,22 +4701,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108486994401825101",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2108486994401825101",
-      "published_utc": "2026-10-09T09:17:27.000Z",
-      "published_uk": "2026-10-09T10:17:27+01:00",
-      "text": "Ship 42 has been transported back to the cryo test stand at the Massey outpost for more testing. https://t.co/aWG6GyYo2d",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T06:05:42.399Z"
+  "updated_at": "2026-12-14T06:21:17.227Z"
 }
