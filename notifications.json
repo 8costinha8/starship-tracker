@@ -4691,6 +4691,36 @@
       "verdict": "silent: duplicate F16|other|14 Dec",
       "gate": "second trusted source agrees",
       "key": "F16|other|14 Dec"
+    },
+    {
+      "title": "✅ Launch time confirmed",
+      "body": "20 Dec 21:00",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=flight-mxno9z5z-e332a0",
+      "url": "",
+      "at": "2026-12-14T19:35:25.511Z",
+      "sent_at": "2026-12-14T19:35:56.880Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "not an X tracker post",
+      "key": "flight|launch_date@20 Dec 21:00|14 Dec",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Starship Flight 16 launch was signalled for December 20.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxnnsv14-75e54b",
+      "url": "https://x.com/StarbaseInfos/status/2132556759503900723",
+      "at": "2026-12-14T19:22:07.000Z",
+      "sent_at": "2026-12-14T19:35:57.534Z",
+      "where": "feed",
+      "verdict": "silent: duplicate F16|other|14 Dec",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|14 Dec"
     }
   ]
 }
