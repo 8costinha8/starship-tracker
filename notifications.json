@@ -4667,6 +4667,30 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "⚠️ Flight update",
+      "body": "Now: Estimated date only",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=flight-mxnnqq8i-bdb62a",
+      "url": "",
+      "at": "2026-12-14T19:20:27.474Z",
+      "sent_at": "2026-12-14T19:20:52.183Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 0.2h ago (quiet window 6h)",
+      "gate": "not an X tracker post",
+      "key": "starship|other|14 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX targeted Sunday for Flight 16.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxnn9wxk-7f1747",
+      "url": "https://x.com/efraser77/status/2132553055078138131",
+      "at": "2026-12-14T19:07:23.000Z",
+      "sent_at": "2026-12-14T19:20:52.367Z",
+      "where": "feed",
+      "verdict": "silent: duplicate F16|other|14 Dec",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|14 Dec"
     }
   ]
 }
