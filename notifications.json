@@ -4649,6 +4649,24 @@
       "sent_at": "2026-12-14T15:35:48.772Z",
       "where": "feed",
       "verdict": "silent: source post older than 6h (9.8h)"
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Flight 16 overview with double catch attempt; FAA approval needed for launch before new year (NSF reports, 14 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/NASASpaceflight/status/2132551774242529734",
+      "at": "2026-12-14T19:02:18.000Z",
+      "sent_at": "2026-12-14T19:06:11.608Z",
+      "where": "mission",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|14 Dec",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
