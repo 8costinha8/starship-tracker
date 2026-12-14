@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T19:06:08.318Z",
+  "updatedAt": "2026-12-14T19:20:48.805Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,25 @@
   },
   "feed_items": [
     {
+      "id": "flight-mxnnqq8i-bdb62a",
+      "kind": "flight",
+      "title": "⚠️ Flight update",
+      "body": "Now: Estimated date only",
+      "at": "2026-12-14T19:20:27.474Z",
+      "date": "14 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxnn9wxk-7f1747",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX targeted Sunday for Flight 16.",
+      "url": "https://x.com/efraser77/status/2132553055078138131",
+      "at": "2026-12-14T19:07:23.000Z",
+      "date": "14 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxmurnps-14c1cd",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3655,7 +3674,9 @@
       "date": "11 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@NASASpaceflight"
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxhogtq8-1a0391",
@@ -3881,33 +3902,6 @@
       "src": "@NASASpaceflight",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxalk1j4-9ca71f",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Super Heavy booster was positioned horizontally in the Starbase Gigabay.",
-      "url": "https://x.com/SpaceX/status/2129243969599254697",
-      "at": "2026-12-05T15:58:16.000Z",
-      "date": "5 Dec",
-      "flight": 16,
-      "src": "@SpaceX",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mx9nw0tc-c763d5",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Propellant loading started ahead of Ship 43's potential static fire test.",
-      "url": "https://x.com/Blobifie/status/2129006790058897763",
-      "at": "2026-12-05T00:15:48.000Z",
-      "date": "5 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@Blobifie",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4092,6 +4086,33 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxalk1j4-9ca71f",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Super Heavy booster was positioned horizontally in the Starbase Gigabay.",
+      "url": "https://x.com/SpaceX/status/2129243969599254697",
+      "at": "2026-12-05T15:58:16.000Z",
+      "date": "5 Dec",
+      "flight": 16,
+      "src": "@SpaceX",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mx9nw0tc-c763d5",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Propellant loading started ahead of Ship 43's potential static fire test.",
+      "url": "https://x.com/Blobifie/status/2129006790058897763",
+      "at": "2026-12-05T00:15:48.000Z",
+      "date": "5 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@Blobifie",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mx9ns0iw-bcd8fa",
       "kind": "news",
@@ -6112,27 +6133,6 @@
       }
     }
   },
-  "predicted": {
-    "flight": 16,
-    "net": "2026-12-20",
-    "mode": "auto",
-    "basis": "X @TrackingTheSB · X @StarshipGazer",
-    "sources": [
-      {
-        "name": "X @TrackingTheSB",
-        "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
-        "note": "names 2026-12-20",
-        "seen_at": "2026-12-13T21:01:01.000Z"
-      },
-      {
-        "name": "X @StarshipGazer",
-        "url": "https://x.com/StarshipGazer/status/2131513138533015928",
-        "note": "names 2026-12-20",
-        "seen_at": "2026-12-11T22:15:08.000Z"
-      }
-    ],
-    "updatedAt": "2026-12-13T21:06:01.716Z"
-  },
   "predictions": [
     {
       "vehicle": "B23",
@@ -6147,7 +6147,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T19:06:07.533Z"
+      "shown_at": "2026-12-14T19:20:47.900Z"
     }
   ],
   "confirmed_rolls": {

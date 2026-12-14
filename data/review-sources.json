@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132553055078138131",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2132553055078138131",
+      "published_utc": "2026-12-14T19:07:23.000Z",
+      "text": "Here we go! SpaceX is targeting Sunday for Flight 16.",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T19:20:48.692Z",
+      "flight": 16
+    },
+    {
       "id": "2132551060375933140",
       "kind": "x_post",
       "handle_or_outlet": "SpaceX",
@@ -4670,22 +4681,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108800413646680525",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2108800413646680525",
-      "published_utc": "2026-10-10T06:02:52.000Z",
-      "published_uk": "2026-10-10T07:02:52+01:00",
-      "text": "Ship 42 has conducted another cryogenic proof test at Massey's! https://t.co/C5Pd7eFFFn https://t.co/Yah6ATAcBo",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T19:06:08.223Z"
+  "updated_at": "2026-12-14T19:20:48.692Z"
 }
