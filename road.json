@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T00:20:54.231Z",
+  "updatedAt": "2026-12-14T00:35:29.002Z",
   "categories": [
     {
       "id": "cryo",
@@ -6188,7 +6188,23 @@
     ],
     "updatedAt": "2026-12-13T21:06:01.716Z"
   },
-  "predictions": [],
+  "predictions": [
+    {
+      "vehicle": "B23",
+      "card": "rtf-static-B23",
+      "step": "static_fire",
+      "text": "Static fire likely in the coming days.",
+      "confidence": 0.8,
+      "signals": [
+        {
+          "kind": "official_post",
+          "weight": 0.4,
+          "url": "https://x.com/SpaceX/status/2131794819584491979"
+        }
+      ],
+      "shown_at": "2026-12-14T00:35:27.906Z"
+    }
+  ],
   "confirmed_rolls": {
     "B23": {
       "id": "fv-b781c15a6e",
