@@ -129,17 +129,11 @@
     ]
   },
   "card_health": {
-    "open": 6,
+    "open": 5,
     "items": [
       {
         "card": "F16 rtf-static-B23",
         "issue": "lag: a newer post from @Blobifie, 13 Dec 01:51 UK, is not on the card",
-        "evidence_url": "https://x.com/Blobifie/status/2131929979244154898",
-        "first_seen": "2026-12-13T02:20:44.046Z"
-      },
-      {
-        "card": "B23 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/Blobifie/status/2131929979244154898",
         "first_seen": "2026-12-13T02:20:44.046Z"
       },
@@ -168,7 +162,7 @@
         "first_seen": "2026-12-13T14:50:35.381Z"
       }
     ],
-    "at": "2026-12-13T23:20:33.499Z"
+    "at": "2026-12-14T02:06:02.676Z"
   },
   "needs_review": {
     "size": 32,
