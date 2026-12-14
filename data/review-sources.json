@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132491048710557711",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132491048710557711",
+      "published_utc": "2026-12-14T15:01:00.000Z",
+      "text": "SpaceX has achieved a double milestone by shipping Booster 24 to KSC ahead of testing for the first LC-39A Starship launch, while Flight 16's Booster 23 has completed its static fire test. ➡️https://t.co/wZJq9Gac92",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T15:06:02.768Z",
+      "flight": 16
+    },
+    {
       "id": "2132472493109588240",
       "kind": "x_post",
       "handle_or_outlet": "SpaceX",
@@ -4678,22 +4689,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108567802387030278",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "NASASpaceflight",
-      "url": "https://x.com/NASASpaceflight/status/2108567802387030278",
-      "published_utc": "2026-10-09T14:38:34.000Z",
-      "published_uk": "2026-10-09T15:38:34+01:00",
-      "text": "The latest with Starship, as Ship 40 returns home and Ship 42 heads out for more testing.\n\nBy Ryan Weber (@rweb11742)\n\nhttps://t.co/rIJ5cThJ5j",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T14:50:37.106Z"
+  "updated_at": "2026-12-14T15:06:02.768Z"
 }

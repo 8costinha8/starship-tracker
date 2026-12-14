@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "date": "2026-12-14T15:05:40.325Z",
+      "type": "photo_pick",
+      "card_id": "fv-c5a7b75842",
+      "vehicle": "B24",
+      "text": "Booster 24 is shipping to Florida on the barge You'll Thank Me Later.",
+      "removed_image": "https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg",
+      "reason": "fleet image check: B24 shipping picture removed (webcam / livestream frame (nasaspaceflight video)); pick a photo",
+      "options": [],
+      "item": "fv-c5a7b75842",
+      "values": [],
+      "sources": [],
+      "msg": "photo_pick fv-c5a7b75842: picture removed (https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg); 0 option(s)"
+    },
+    {
       "date": "2026-12-14T06:05:42.188Z",
       "type": "missing-row",
       "item": null,
