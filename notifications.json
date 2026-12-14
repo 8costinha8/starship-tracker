@@ -4721,6 +4721,18 @@
       "verdict": "silent: duplicate F16|other|14 Dec",
       "gate": "second trusted source agrees",
       "key": "F16|other|14 Dec"
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Multiple NOTAMs posted for Flight 16 launch and re-entry (LabPadre, 14 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/LabPadre/status/2132585270344048961",
+      "at": "2026-12-14T21:15:24.000Z",
+      "sent_at": "2026-12-14T21:20:58.189Z",
+      "where": "mission",
+      "verdict": "silent: duplicate F16|other|14 Dec",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|14 Dec"
     }
   ]
 }
