@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132284519365681311",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132284519365681311",
+      "published_utc": "2026-12-14T01:20:20.000Z",
+      "text": "Following the delivery of its Super Heavy booster to Florida, SpaceX is set to cap off the weekend with a Falcon 9 launch from California. The USSF-321 mission is scheduled to launch at 6:10 pm PT (9:10 pm ET / 0210 UTC). Read more:",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T01:20:59.854Z",
+      "flight": 16
+    },
+    {
       "id": "2132265538122297585",
       "kind": "x_post",
       "handle_or_outlet": "@elonmusk",
@@ -4702,22 +4713,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108423459105820712",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
-      "published_utc": "2026-10-09T05:04:59.000Z",
-      "published_uk": "2026-10-09T06:04:59+01:00",
-      "text": "Ship 42 (yes, 42) is headed to Massey's\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/i3uK06xve4",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T01:05:50.776Z"
+  "updated_at": "2026-12-14T01:20:59.854Z"
 }

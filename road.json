@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T01:05:50.917Z",
+  "updatedAt": "2026-12-14T01:20:59.967Z",
   "categories": [
     {
       "id": "cryo",
@@ -5149,13 +5149,6 @@
         "endAt": "2026-10-09",
         "sources": [
           {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "LabPadre",
             "outlet": "LabPadre",
             "url": "https://x.com/LabPadre/status/2108486994401825101",
@@ -6070,28 +6063,6 @@
         }
       },
       {
-        "id": "beat-2108423459105820712",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09T05:04:59.000Z",
-        "time_known": true,
-        "text": "Ship 42 rolled out to Massey's.",
-        "url": "https://x.com/TrackingTheSB/status/2108423459105820712",
-        "source": "@TrackingTheSB",
-        "kindEvent": "pre_move",
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
         "id": "beat-2109375927587406234",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -6202,7 +6173,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T01:05:49.838Z"
+      "shown_at": "2026-12-14T01:20:59.022Z"
     }
   ],
   "confirmed_rolls": {
