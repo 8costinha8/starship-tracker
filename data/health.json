@@ -25,7 +25,7 @@
   },
   "committed_at": "2026-12-14T05:50:25.621Z",
   "render_check": {
-    "at": "2026-12-13T06:06:16.546Z",
+    "at": "2026-12-14T06:05:41.559Z",
     "status": "failed",
     "failures": 14,
     "items": [
@@ -141,13 +141,13 @@
     "at": "2026-12-14T02:06:02.676Z"
   },
   "needs_review": {
-    "size": 32,
+    "size": 33,
     "cap": 10,
     "over": true,
     "top": [
       "photo_candidate (12)",
       "render-tense (5)",
-      "render-mismatch (3)"
+      "photo_pick (3)"
     ]
   }
 }

@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "date": "2026-12-14T06:05:42.188Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-13T14:20:30.028Z",
       "type": "photo_pick",
       "card_id": "fv-40180fd261",
@@ -37,16 +47,6 @@
       "reason": "full past-tense sentences on cards and feed",
       "kept": null,
       "msg": "Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)"
-    },
-    {
-      "date": "2026-12-13T06:06:17.442Z",
-      "type": "missing-row",
-      "item": null,
-      "values": [],
-      "sources": [],
-      "reason": "feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "kept": null,
-      "msg": "feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h"
     },
     {
       "date": "2026-12-13T05:21:06.587Z",

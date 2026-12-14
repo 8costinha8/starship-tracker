@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T05:50:58.056Z",
+  "updatedAt": "2026-12-14T06:05:42.501Z",
   "categories": [
     {
       "id": "cryo",
@@ -3431,7 +3431,8 @@
       "body": "Ship 47 nosecone and forward dome sections were moved into Mega Bay 2 today.",
       "url": "https://x.com/RGVaerialphotos/status/2132226076155986017",
       "at": "2026-12-13T21:28:06.000Z",
-      "date": "13 Dec"
+      "date": "13 Dec",
+      "src": "@RGVaerialphotos"
     },
     {
       "id": "launch_date-mxmc2n3q-7f0901",
@@ -3449,7 +3450,8 @@
       "body": "Ship 45 arrived at Massey's last night for cryogenic proof testing.",
       "url": "https://x.com/RGVaerialphotos/status/2132208054221553696",
       "at": "2026-12-13T20:16:29.000Z",
-      "date": "12 Dec"
+      "date": "12 Dec",
+      "src": "@RGVaerialphotos"
     },
     {
       "id": "news-mxma4zls-537cf5",
@@ -3458,7 +3460,8 @@
       "body": "Booster 24 rolled out to LC-39A.",
       "url": "https://x.com/NASASpaceflight/status/2132206893313724745",
       "at": "2026-12-13T20:11:52.000Z",
-      "date": "13 Dec"
+      "date": "13 Dec",
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxm8p53c-74dbf6",
@@ -3468,7 +3471,8 @@
       "url": "https://x.com/SpaceX/status/2132196745656356975",
       "at": "2026-12-13T19:31:33.000Z",
       "date": "13 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@SpaceX"
     },
     {
       "id": "news-mxlxibjs-0442b8",
@@ -3479,7 +3483,8 @@
       "at": "2026-12-13T14:18:19.000Z",
       "date": "13 Dec",
       "flight": 17,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxlrnitc-6b7b7b",
@@ -3488,7 +3493,8 @@
       "body": "Booster 24 was offloaded from its barge at Kennedy Space Center last night.",
       "url": "https://x.com/SpaceflightNow/status/2132076669686960327",
       "at": "2026-12-13T11:34:24.000Z",
-      "date": "12 Dec"
+      "date": "12 Dec",
+      "src": "@SpaceflightNow"
     },
     {
       "id": "news-mxlmx7n4-99f773",
@@ -3497,7 +3503,8 @@
       "body": "What should be Ship 45 was loaded onto the thrust sim stand and moved to Massey's.",
       "url": "https://x.com/VickiCocks15/status/2132043340514492778",
       "at": "2026-12-13T09:21:58.000Z",
-      "date": "13 Dec"
+      "date": "13 Dec",
+      "src": "@VickiCocks15"
     },
     {
       "id": "news-mxjrmitk-ceb03f",
@@ -4008,12 +4015,11 @@
     "https://pbs.twimg.com/amplify_video_thumb/2131934813116567552/img/WIbJUcA1RasFE_kU.jpg": "images/cache/amplify_video_thumb_2131934813116567552_img_WIbJUcA1RasFE_kU.jpg"
   },
   "self_check": {
-    "at": "2026-12-13T06:06:16.546Z",
-    "fixes": 4,
-    "flags": 22,
+    "at": "2026-12-14T06:05:41.559Z",
+    "fixes": 7,
+    "flags": 21,
     "counts": {
-      "missing-row": 2,
-      "image-cache": 2
+      "source-badge": 7
     },
     "judge_calls": 0,
     "flagged": [
@@ -4024,7 +4030,6 @@
       "[missing-row] feed news-mxar3z28-a81ee1 \"Ship 43 completed a full duration static fire at the Massey outpost.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mx8mgnew-13174a \"Ship 43 left Mega Bay 2 and moved towards Massey's ahead of its static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
       "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Fuelling started ahead of Ship 43's potential static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
@@ -6159,7 +6164,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T05:50:56.975Z"
+      "shown_at": "2026-12-14T06:05:40.995Z"
     }
   ],
   "confirmed_rolls": {
