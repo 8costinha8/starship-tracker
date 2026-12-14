@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T21:35:34.207Z",
+  "updated": "2026-12-14T15:05:40.264Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4158,6 +4158,62 @@
           ],
           "source_text": "Now hidden away in the Gigabay, but we'll see Booster 24 again soon, when it rolls to 39A for tanking tests!",
           "display": "card"
+        },
+        {
+          "id": "fv-c5a7b75842",
+          "key": "B24|shipping|-|14 Dec",
+          "vehicle": "B24",
+          "type": "shipping",
+          "milestone": false,
+          "at": "2026-12-14T15:01:00.000Z",
+          "date": "14 Dec",
+          "text": "Booster 24 is shipping to Florida on the barge You'll Thank Me Later.",
+          "barge": "You'll Thank Me Later",
+          "url": "https://x.com/NASASpaceflight/status/2132491048710557711",
+          "src": "@NASASpaceflight",
+          "tier": 1,
+          "post_id": "2132491048710557711",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2132491048710557711",
+              "url": "https://x.com/NASASpaceflight/status/2132491048710557711",
+              "src": "@NASASpaceflight",
+              "at": "2026-12-14T15:01:00.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2132340254501642240/vid/avc1/1920x1080/jdsA84TBVs9xTppm.mp4",
+              "score": 2.3,
+              "post_url": "https://x.com/NASASpaceflight/status/2132491048710557711",
+              "author": "NASASpaceflight",
+              "at": "2026-12-14T15:01:00.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2132340254501642240/vid/avc1/1920x1080/jdsA84TBVs9xTppm.mp4",
+                  "w": 1920,
+                  "h": 1080
+                }
+              ]
+            }
+          ],
+          "display": "history_only",
+          "photo_gate": {
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg",
+            "ok": false,
+            "reasons": [
+              "webcam / livestream frame (nasaspaceflight video)"
+            ],
+            "checked": "2026-12-14"
+          },
+          "image_checked": true
         }
       ],
       "state_at": "2026-12-13T20:11:52.000Z",
