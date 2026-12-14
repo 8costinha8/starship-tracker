@@ -4733,6 +4733,18 @@
       "verdict": "silent: duplicate F16|other|14 Dec",
       "gate": "second trusted source agrees",
       "key": "F16|other|14 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Starship Flight 16 was scheduled to launch on December 20.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxnt4l1c-47b9a8",
+      "url": "https://x.com/StarshipGazer/status/2132594278836916477",
+      "at": "2026-12-14T21:51:12.000Z",
+      "sent_at": "2026-12-14T22:06:55.987Z",
+      "where": "feed",
+      "verdict": "silent: duplicate F16|other|14 Dec",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|14 Dec"
     }
   ]
 }
