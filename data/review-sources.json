@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132613232447914133",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132613232447914133",
+      "published_utc": "2026-12-14T23:06:31.000Z",
+      "text": "A busy week of launches, potentially with a Starship flight on Sunday. By Joe Kangas (@KangasSpaceroo).",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T23:20:42.418Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:https://www.nasaspaceflight.com/?p=116555",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+      "published_utc": "2026-12-14T22:58:33.000Z",
+      "text": "Starship | Flight 16 / Starlink Group 31-3 Just over a month after its previous flight, Starship is set to launch again no earlier than Sunday, Dec. Flight 16 will attempt to catch a booster for the first time since Flight 8, which would also be the first catch of a V3 booster. Flying on Flight 16 will be Ship 43 and Booster 23, both on their first flights. Flight 16 is expected to deliver 24 Starlink v3 satellites to LEO. Like Flight 14, three will have imaging capabilities for imaging Ship 43’s heat shield. Flight 16 will be the 16th full-stack launch of Starship, and the fifth of the vehicle’s V3 configuration. 14, highlighted by five internet satellite launches for three different providers. From China, two batches of SatNet satellites will launch from the Wenchang Space Launch Site. Chang Zheng 12 | SatNet LEO Group 31 The first launch of the week saw a Chang Zheng 12 (CZ-12) rocket launch from the Wenchang Space Launch Site in China. CZ-12 delivered another batch of SatNet satellites to low-Earth orbit (LEO). SatNet is a Chinese equivalent to SpaceX’s Starlink, which aims to have a constellation of 13,000 satellites in LEO. The first stage, named Super Heavy, features 33 Rapt",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-14T23:20:42.418Z",
+      "flight": 16
+    },
+    {
       "id": "2132594278836916477",
       "kind": "x_post",
       "handle_or_outlet": "StarshipGazer",
@@ -4639,37 +4661,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108981268310536588",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2108981268310536588",
-      "published_utc": "2026-10-10T18:01:31.000Z",
-      "published_uk": "2026-10-10T19:01:31+01:00",
-      "text": "Ship 42's visit to Massey's was a short one, returning home overnight to Mega Bay 2 just 30 hours after leaving, undergoing at least one cryo test, as preflight testing continues to prepare for Starship Flight 15, as soon as next month.\n@NASASpaceflight | https://t.co/1bbXAEnpYO https://t.co/nIOoVWH6K6",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
-    },
-    {
-      "id": "2108936701850816807",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2108936701850816807",
-      "published_utc": "2026-10-10T15:04:26.000Z",
-      "published_uk": "2026-10-10T16:04:26+01:00",
-      "text": "Ship 42 has returned to the production site where it will hopefully receive its engines (again) ahead of its static fire campaign!!! https://t.co/6rspyq8q2t https://t.co/H0Yx8KhcfA",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T23:05:34.146Z"
+  "updated_at": "2026-12-14T23:20:42.418Z"
 }

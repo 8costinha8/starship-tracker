@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T23:05:34.231Z",
+  "updatedAt": "2026-12-14T23:20:42.595Z",
   "categories": [
     {
       "id": "cryo",
@@ -5231,39 +5231,6 @@
         "beatDate": "15 Oct"
       },
       {
-        "id": "pill-S42-cryo-r1",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "label": "Round 1 · 10 Oct",
-        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-        "at": "2026-10-10",
-        "endAt": "2026-10-10",
-        "sources": [
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2108981268310536588",
-            "tier": 2,
-            "band": 3
-          }
-        ],
-        "milestoneKind": "cryo_complete",
-        "links": 1,
-        "cardId": "rtf-cryo-S42",
-        "beatId": "beat-2109375927587406234",
-        "beatDate": "10 Oct"
-      },
-      {
         "id": "pill-B22-cryo-f15-r1",
         "box": "cryo",
         "vehicle": "Booster 22",
@@ -5283,6 +5250,32 @@
         "sourceDate": "10 Sep",
         "cardId": "rtf-cryo-B22",
         "beatId": "rtf-cryo-B22",
+        "beatDate": ""
+      },
+      {
+        "id": "pill-S42-cryo-r1",
+        "box": "cryo",
+        "vehicle": "Ship 42",
+        "vehicleId": "S42",
+        "flight": 15,
+        "label": "Round 1 · ",
+        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
+        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
+        "at": "",
+        "endAt": "",
+        "sources": [
+          {
+            "handle": "TrackingTheSB",
+            "outlet": "TrackingTheSB",
+            "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
+            "tier": 2,
+            "band": 2
+          }
+        ],
+        "milestoneKind": "cryo_complete",
+        "links": 1,
+        "cardId": "rtf-cryo-S42",
+        "beatId": "rtf-cryo-S42",
         "beatDate": ""
       },
       {
@@ -6098,29 +6091,6 @@
             }
           ]
         }
-      },
-      {
-        "id": "beat-2109375927587406234",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "10 Oct",
-        "at": "2026-10-10",
-        "time_known": false,
-        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-        "source": "@TrackingTheSB",
-        "kindEvent": "cryo_complete",
-        "complete": true,
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
       }
     ]
   },
@@ -6189,7 +6159,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T23:05:33.476Z"
+      "shown_at": "2026-12-14T23:20:41.750Z"
     }
   ],
   "confirmed_rolls": {
