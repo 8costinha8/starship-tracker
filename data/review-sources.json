@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132594278836916477",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2132594278836916477",
+      "published_utc": "2026-12-14T21:51:12.000Z",
+      "text": "Starship Flight 16 is officially scheduled to launch as soon as 3:00 pm central time on Sunday December 20th. There will be catch attempts of both Booster 23 and Ship 43 and the orbital deployment of 24 Starlink V3 satellites.",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T22:06:52.161Z",
+      "flight": 16
+    },
+    {
       "id": "url:https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
       "kind": "article",
       "handle_or_outlet": "Arstechnica",
@@ -4658,22 +4669,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108900674947915789",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2108900674947915789",
-      "published_utc": "2026-10-10T12:41:17.000Z",
-      "published_uk": "2026-10-10T13:41:17+01:00",
-      "text": "Ship 42 has returned to the production site once again to HOPEFULLY have its engines REINSTALLED https://t.co/0BizPafNfP https://t.co/ythcV7dSC3",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T21:50:32.581Z"
+  "updated_at": "2026-12-14T22:06:52.161Z"
 }
