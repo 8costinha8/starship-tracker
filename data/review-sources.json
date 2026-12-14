@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132556759503900723",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132556759503900723",
+      "published_utc": "2026-12-14T19:22:07.000Z",
+      "text": "🚀 Starship Flight 16 · launch signals NET Dec 20, 21:00 UTC (3:00 PM CT) · T-6d 1h ⬜ Beach closure: not posted yet ⬜ Airspace TFR: not posted yet ⬜ Marine hazard area: not posted yet 0/3 official signals in Follow for updates. #Starship #Starbase",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T19:35:53.217Z",
+      "flight": 16
+    },
+    {
       "id": "2132553055078138131",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4666,22 +4677,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108811626443137106",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2108811626443137106",
-      "published_utc": "2026-10-10T06:47:26.000Z",
-      "published_uk": "2026-10-10T07:47:26+01:00",
-      "text": "Ship 42 has moved away from the Massey's flame trench\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/odxzUB8IPV",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T19:20:48.692Z"
+  "updated_at": "2026-12-14T19:35:53.217Z"
 }

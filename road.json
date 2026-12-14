@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T19:20:48.805Z",
+  "updatedAt": "2026-12-14T19:35:53.329Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,25 @@
   },
   "feed_items": [
     {
+      "id": "flight-mxno9z5z-e332a0",
+      "kind": "flight",
+      "title": "✅ Launch time confirmed",
+      "body": "20 Dec 21:00",
+      "at": "2026-12-14T19:35:25.511Z",
+      "date": "14 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxnnsv14-75e54b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starship Flight 16 launch was signalled for December 20.",
+      "url": "https://x.com/StarbaseInfos/status/2132556759503900723",
+      "at": "2026-12-14T19:22:07.000Z",
+      "date": "14 Dec",
+      "flight": 16
+    },
+    {
       "id": "flight-mxnnqq8i-bdb62a",
       "kind": "flight",
       "title": "⚠️ Flight update",
@@ -3662,7 +3681,9 @@
       "at": "2026-12-11T12:14:54.000Z",
       "date": "10 Dec",
       "flight": 16,
-      "src": "@Flight2Starship"
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxihfy74-e06de7",
@@ -3870,38 +3891,6 @@
       "at": "2026-12-06T21:01:01.294Z",
       "date": "6 Dec",
       "flight": 16
-    },
-    {
-      "id": "news-mxar3z28-a81ee1",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 completed a full duration static fire at the Massey outpost.",
-      "url": "https://x.com/LabPadre/status/2129283095127851485",
-      "at": "2026-12-05T18:33:44.000Z",
-      "date": "5 Dec",
-      "flight": 16,
-      "box": "static",
-      "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxam6heg-22b0b9",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "SpaceX conducted a six-engine static fire of Ship 43.",
-      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
-      "at": "2026-12-05T16:15:43.000Z",
-      "date": "5 Dec",
-      "flight": 16,
-      "box": "static",
-      "event_at": "2026-12-05T00:30:22.000Z",
-      "event_card": "x-2129248360901030299",
-      "src": "@NASASpaceflight",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4086,6 +4075,38 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxar3z28-a81ee1",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 completed a full duration static fire at the Massey outpost.",
+      "url": "https://x.com/LabPadre/status/2129283095127851485",
+      "at": "2026-12-05T18:33:44.000Z",
+      "date": "5 Dec",
+      "flight": 16,
+      "box": "static",
+      "event_at": "2026-12-05T00:30:22.000Z",
+      "event_card": "x-2129248360901030299",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxam6heg-22b0b9",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a six-engine static fire of Ship 43.",
+      "url": "https://x.com/NASASpaceflight/status/2129248360901030299",
+      "at": "2026-12-05T16:15:43.000Z",
+      "date": "5 Dec",
+      "flight": 16,
+      "box": "static",
+      "event_at": "2026-12-05T00:30:22.000Z",
+      "event_card": "x-2129248360901030299",
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxalk1j4-9ca71f",
       "kind": "news",
@@ -6147,7 +6168,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T19:20:47.900Z"
+      "shown_at": "2026-12-14T19:35:52.457Z"
     }
   ],
   "confirmed_rolls": {
