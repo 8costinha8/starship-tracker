@@ -785,6 +785,25 @@
      "beats": [
       "aftermath"
      ]
+    },
+    "2132551060375933140": {
+     "id": "2132551060375933140",
+     "url": "https://x.com/SpaceX/status/2132551060375933140",
+     "author": "SpaceX",
+     "at": "2026-12-14T18:59:28.000Z",
+     "text": "One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://t.co/nMgQ5gsI4K",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2132545648889114624/img/oI-1sQFGQHklCQeW.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/3840x2160/7jq7suPouL-0y2w5.mp4",
+       "w": 3840,
+       "h": 2160
+      }
+     ],
+     "beats": [
+      "ship_catch"
+     ]
     }
    }
   },
