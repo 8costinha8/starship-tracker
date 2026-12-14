@@ -57,35 +57,11 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-13T21:35:34.270Z",
+    "at": "2026-12-14T03:50:44.305Z",
     "ok": true,
     "error": null,
-    "gaps": 1,
-    "items": [
-      {
-        "post_id": "2132219263335166180",
-        "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
-        "at": "2026-12-13T21:01:01.000Z",
-        "author": "TrackingTheSB",
-        "vehicles": [
-          "S46",
-          "S47",
-          "B26",
-          "B23",
-          "S43",
-          "S45",
-          "B24"
-        ],
-        "events": [
-          "move",
-          "build",
-          "ringwall",
-          "rollout"
-        ],
-        "text": "Starbase This Week (2026-12-13) | Written by The first flight vehicle has arrived at the Cape! Booster 23 lights up its engines, and Ship 45 rolls out for cryo testing. All that and more this week for",
-        "healed": true
-      }
-    ]
+    "gaps": 0,
+    "items": []
   },
   "bernardo_errors": {
     "open": 0,
