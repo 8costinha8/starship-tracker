@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T03:05:58.366Z",
+  "updatedAt": "2026-12-14T03:20:36.013Z",
   "categories": [
     {
       "id": "cryo",
@@ -5165,13 +5165,6 @@
           {
             "handle": "Blobifie",
             "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2108423783761805408",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2108482979928604906",
             "tier": 2,
             "band": 3
@@ -6173,7 +6166,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T03:05:57.500Z"
+      "shown_at": "2026-12-14T03:20:35.168Z"
     }
   ],
   "confirmed_rolls": {

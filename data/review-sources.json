@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "rss:https://spaceflightnow.com/?p=75175",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+      "published_utc": "2026-12-14T03:15:41.000Z",
+      "text": "9 the company could be “on track for the potential of a late-January launch should their next launch out of Texas go well.” That next launch, would use Booster 23, which completed a full-duration static fire test at Starbase on Saturday, according to SpaceX. The booster made the trip without its 33 Raptor engines, which burn liquid methane and liquid oxygen. Its Raptor engines — full-flow staged combustion engines — produce about 18 million pounds of thrust at liftoff. Stacked with its upper stage, Starship stands about 407 feet tall. SpaceX’s revenue has surged on its Starlink satellite internet service and an artificial intelligence business it absorbed with its purchase of xAI earlier this year. The FAA has completed its review for up to 44 a year from the already completed pad at LC-39A, while its review of up to 76 from Space Launch Complex 37 at neighboring Cape Canaveral Space Force Station, where a second pad is under construction, is still underway. Area residents and officials have raised concerns about sonic booms, beach closures and impacts to wildlife near the Merritt Island National Wildlife Refuge, both in public statements and in public comments to the FAA’s environ",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-14T03:20:35.910Z",
+      "flight": 16
+    },
+    {
       "id": "2132284519365681311",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4698,22 +4709,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108423783761805408",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2108423783761805408",
-      "published_utc": "2026-10-09T05:06:17.000Z",
-      "published_uk": "2026-10-09T06:06:17+01:00",
-      "text": "Ship 42 is now making its way back to masseys for the third time https://t.co/GfrU0Vb1Ga https://t.co/b3ZrOR7Yp7",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T03:05:58.259Z"
+  "updated_at": "2026-12-14T03:20:35.910Z"
 }
