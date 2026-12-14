@@ -4745,6 +4745,24 @@
       "verdict": "silent: duplicate F16|other|14 Dec",
       "gate": "second trusted source agrees",
       "key": "F16|other|14 Dec"
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Next flight will aim to catch both booster and ship (Elon Musk, 14 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/elonmusk/status/2132602904376680898",
+      "at": "2026-12-14T22:25:28.000Z",
+      "sent_at": "2026-12-14T22:35:53.999Z",
+      "where": "mission",
+      "verdict": "sent",
+      "gate": "official source",
+      "key": "B23|other|14 Dec",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
