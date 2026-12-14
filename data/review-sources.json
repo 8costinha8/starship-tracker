@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132445519121195070",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132445519121195070",
+      "published_utc": "2026-12-14T12:00:05.000Z",
+      "text": "📋 Starbase today · Mon, Dec 14 🏖️ Beach: no closure listed 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16, date not firm yet #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T12:06:07.039Z",
+      "flight": 16
+    },
+    {
       "id": "2132356919864275351",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4686,22 +4697,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108501125251100884",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2108501125251100884",
-      "published_utc": "2026-10-09T10:13:36.000Z",
-      "published_uk": "2026-10-09T11:13:36+01:00",
-      "text": "Ship 42 has returned to Massey's for more testing ahead of Flight 15!!! https://t.co/qZD5bw7raU https://t.co/PjX1PtyhW0",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T11:50:56.109Z"
+  "updated_at": "2026-12-14T12:06:07.039Z"
 }

@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T11:50:56.177Z",
+  "updatedAt": "2026-12-14T12:06:07.114Z",
   "categories": [
     {
       "id": "cryo",
@@ -5161,13 +5161,6 @@
             "band": 2
           },
           {
-            "handle": "_Testflight_",
-            "outlet": "_Testflight_",
-            "url": "https://x.com/_Testflight_/status/2108501125251100884",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Blobifie",
             "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2108857024977268944",
@@ -6025,28 +6018,6 @@
         }
       },
       {
-        "id": "beat-2108501125251100884",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09T10:13:36.000Z",
-        "time_known": true,
-        "text": "Ship 42 is at Mega Bay 2.",
-        "url": "https://x.com/_Testflight_/status/2108501125251100884",
-        "source": "@_Testflight_",
-        "kindEvent": "return",
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
         "id": "beat-2109375927587406234",
         "box": "cryo",
         "vehicle": "Ship 42",
@@ -6157,7 +6128,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T11:50:55.576Z"
+      "shown_at": "2026-12-14T12:06:06.440Z"
     }
   ],
   "confirmed_rolls": {
