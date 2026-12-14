@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T21:05:35.295Z",
+  "updatedAt": "2026-12-14T21:20:54.324Z",
   "categories": [
     {
       "id": "cryo",
@@ -4047,6 +4047,14 @@
         "src": "@NASASpaceflight",
         "url": "https://x.com/NASASpaceflight/status/2132551774242529734",
         "post_id": "2132551774242529734"
+      },
+      {
+        "topic": "other",
+        "line": "Multiple NOTAMs posted for Flight 16 launch and re-entry (LabPadre, 14 Dec).",
+        "at": "2026-12-14T21:15:24.000Z",
+        "src": "@LabPadre",
+        "url": "https://x.com/LabPadre/status/2132585270344048961",
+        "post_id": "2132585270344048961"
       }
     ]
   },
@@ -6168,7 +6176,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T21:05:34.454Z"
+      "shown_at": "2026-12-14T21:20:53.461Z"
     }
   ],
   "confirmed_rolls": {
