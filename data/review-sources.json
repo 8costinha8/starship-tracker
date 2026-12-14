@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132551060375933140",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2132551060375933140",
+      "published_utc": "2026-12-14T18:59:28.000Z",
+      "text": "One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://t.co/nMgQ5gsI4K",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T19:06:08.223Z",
+      "flight": 16
+    },
+    {
       "id": "2132491048710557711",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4674,22 +4685,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108656416366202950",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2108656416366202950",
-      "published_utc": "2026-10-09T20:30:41.000Z",
-      "published_uk": "2026-10-09T21:30:41+01:00",
-      "text": "Ship 42 has frost on both of its tanks\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/kJsI28MDvT",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T18:50:48.989Z"
+  "updated_at": "2026-12-14T19:06:08.223Z"
 }

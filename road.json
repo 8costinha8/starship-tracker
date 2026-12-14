@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T18:50:49.062Z",
+  "updatedAt": "2026-12-14T19:06:08.318Z",
   "categories": [
     {
       "id": "cryo",
@@ -4056,6 +4056,14 @@
         "src": "@NASASpaceflight",
         "url": "https://x.com/NASASpaceflight/status/2123867439083728964",
         "post_id": "2123867439083728964"
+      },
+      {
+        "topic": "licence",
+        "line": "Flight 16 overview with double catch attempt; FAA approval needed for launch before new year (NSF reports, 14 Dec).",
+        "at": "2026-12-14T19:02:18.000Z",
+        "src": "@NASASpaceflight",
+        "url": "https://x.com/NASASpaceflight/status/2132551774242529734",
+        "post_id": "2132551774242529734"
       }
     ]
   },
@@ -6139,7 +6147,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T18:50:48.259Z"
+      "shown_at": "2026-12-14T19:06:07.533Z"
     }
   ],
   "confirmed_rolls": {
