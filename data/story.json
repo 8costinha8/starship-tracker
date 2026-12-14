@@ -804,6 +804,42 @@
      "beats": [
       "ship_catch"
      ]
+    },
+    "2132585270344048961": {
+     "id": "2132585270344048961",
+     "url": "https://x.com/LabPadre/status/2132585270344048961",
+     "author": "LabPadre",
+     "at": "2026-12-14T21:15:24.000Z",
+     "text": "Multiple NOTAMS related to Flight 16 launch and re-entry have been posted.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZh3AJHWYAAKi8g.jpg",
+       "w": 1024,
+       "h": 576
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZh3AJLXkAANH9x.jpg",
+       "w": 1024,
+       "h": 576
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZh3AI_XYAAck0y.jpg",
+       "w": 1024,
+       "h": 576
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZh3AI6XYAAm5tQ.jpg",
+       "w": 1024,
+       "h": 576
+      }
+     ],
+     "beats": [
+      "reentry"
+     ]
     }
    }
   },
