@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T03:50:51.892Z",
+  "updatedAt": "2026-12-14T04:06:21.475Z",
   "categories": [
     {
       "id": "cryo",
@@ -5163,13 +5163,6 @@
             "band": 2
           },
           {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2108482979928604906",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "_Testflight_",
             "outlet": "_Testflight_",
             "url": "https://x.com/_Testflight_/status/2108501125251100884",
@@ -6166,7 +6159,7 @@
           "url": "https://x.com/SpaceX/status/2131794819584491979"
         }
       ],
-      "shown_at": "2026-12-14T03:50:51.049Z"
+      "shown_at": "2026-12-14T04:06:20.366Z"
     }
   ],
   "confirmed_rolls": {

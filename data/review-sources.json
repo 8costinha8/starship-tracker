@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132323123320258820",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2132323123320258820",
+      "published_utc": "2026-12-14T03:53:43.000Z",
+      "text": "SpaceX's Super Heavy booster for its Starship program was unloaded at @NASAKennedy today and rolled over into the Gigabay. Booster 24 will support the first launch of the Starship program to take place from Florida. Timelapse 📹: @ABernNYC",
+      "tier": "2",
+      "retrieved_at": "2026-12-14T04:06:21.339Z",
+      "flight": 16
+    },
+    {
       "id": "rss:https://spaceflightnow.com/?p=75175",
       "kind": "article",
       "handle_or_outlet": "Spaceflight Now",
@@ -4694,22 +4705,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108482979928604906",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2108482979928604906",
-      "published_utc": "2026-10-09T09:01:30.000Z",
-      "published_uk": "2026-10-09T10:01:30+01:00",
-      "text": "Ship 42 has returned to masseys for its 3rd time to perform MORE cryo testing after larping at the launch site and having all its engines removed \n\n(it sucks and will achieve nothing of note) https://t.co/hKgLoBtiYY https://t.co/eYIrsgSpeq",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T03:50:51.783Z"
+  "updated_at": "2026-12-14T04:06:21.339Z"
 }
