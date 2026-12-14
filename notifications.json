@@ -4639,6 +4639,16 @@
       "where": "feed",
       "verdict": "blocked: visible body differs: \"Ship 47 nosecone and forward dome sections were moved into Mega Bay 2 today.\" vs push \"Ship 47 nosecone and forward dome sections were moved into Megabay 2 today.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 was rolled to Pad 39A ahead of Flight 17.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxmurnps-14c1cd",
+      "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
+      "at": "2026-12-14T05:49:22.000Z",
+      "sent_at": "2026-12-14T15:35:48.772Z",
+      "where": "feed",
+      "verdict": "silent: source post older than 6h (9.8h)"
     }
   ]
 }
