@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T22:20:35.766Z",
+  "updatedAt": "2026-12-14T22:35:50.334Z",
   "categories": [
     {
       "id": "cryo",
@@ -4058,6 +4058,14 @@
         "src": "@LabPadre",
         "url": "https://x.com/LabPadre/status/2132585270344048961",
         "post_id": "2132585270344048961"
+      },
+      {
+        "topic": "catch",
+        "line": "Next flight will aim to catch both booster and ship (Elon Musk, 14 Dec).",
+        "at": "2026-12-14T22:25:28.000Z",
+        "src": "@elonmusk",
+        "url": "https://x.com/elonmusk/status/2132602904376680898",
+        "post_id": "2132602904376680898"
       }
     ]
   },
@@ -6181,7 +6189,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T22:20:34.702Z"
+      "shown_at": "2026-12-14T22:35:49.252Z"
     }
   ],
   "confirmed_rolls": {
