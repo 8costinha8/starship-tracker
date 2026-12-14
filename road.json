@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "14 Dec",
-  "updatedAt": "2026-12-14T21:35:27.750Z",
+  "updatedAt": "2026-12-14T21:50:32.713Z",
   "categories": [
     {
       "id": "cryo",
@@ -5216,11 +5216,11 @@
         "vehicle": "Ship 42",
         "vehicleId": "S42",
         "flight": 15,
-        "label": "Round 1 · 9 Oct",
+        "label": "Round 1 · 10 Oct",
         "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
         "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-        "at": "2026-10-09",
-        "endAt": "2026-10-09",
+        "at": "2026-10-10",
+        "endAt": "2026-10-10",
         "sources": [
           {
             "handle": "TrackingTheSB",
@@ -5228,13 +5228,6 @@
             "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
             "tier": 2,
             "band": 2
-          },
-          {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2108857024977268944",
-            "tier": 2,
-            "band": 3
           },
           {
             "handle": "ENNEPS",
@@ -5248,7 +5241,7 @@
         "links": 1,
         "cardId": "rtf-cryo-S42",
         "beatId": "beat-2109375927587406234",
-        "beatDate": "9 Oct"
+        "beatDate": "10 Oct"
       },
       {
         "id": "pill-B22-cryo-f15-r1",
@@ -6092,8 +6085,8 @@
         "vehicle": "Ship 42",
         "vehicleId": "S42",
         "flight": 15,
-        "date": "9 Oct",
-        "at": "2026-10-09",
+        "date": "10 Oct",
+        "at": "2026-10-10",
         "time_known": false,
         "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
         "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
@@ -6176,7 +6169,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-14T21:35:27.157Z"
+      "shown_at": "2026-12-14T21:50:31.628Z"
     }
   ],
   "confirmed_rolls": {

@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "url:https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "kind": "article",
+      "handle_or_outlet": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "published_utc": "2026-12-14T21:28:02Z",
+      "text": "\"The booster is meant to land with tiny residuals.\"",
+      "tier": "unconfirmed",
+      "retrieved_at": "2026-12-14T21:50:32.581Z",
+      "flight": 16
+    },
+    {
       "id": "2132556759503900723",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4662,22 +4673,7 @@
       "fixtures": [
         6
       ]
-    },
-    {
-      "id": "2108857024977268944",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2108857024977268944",
-      "published_utc": "2026-10-10T09:47:50.000Z",
-      "published_uk": "2026-10-10T10:47:50+01:00",
-      "text": "Ship 42 completed its 3rd cryo test yesterday and is now making its way back to the production site! https://t.co/Yt7dEusACA https://t.co/qWokBDgCtO",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-14T21:35:27.682Z"
+  "updated_at": "2026-12-14T21:50:32.581Z"
 }
