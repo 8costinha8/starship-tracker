@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132812749780459991",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceNews_Inc",
+      "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
+      "published_utc": "2026-12-15T12:19:19.000Z",
+      "text": "SpaceX outlines plans for next Starship flight https://t.co/j4IRjhIwfK",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T12:20:50.156Z",
+      "flight": 16
+    },
+    {
       "id": "2132807911222992900",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4626,22 +4637,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2110845332728807523",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2110845332728807523",
-      "published_utc": "2026-10-15T21:28:39.000Z",
-      "published_uk": "2026-10-15T22:28:39+01:00",
-      "text": "Booster 23 is conducting its first cryogenic proof test!!!\n\n📸NSF https://t.co/xbIgztPjyW https://t.co/TPi4kvdzOE",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T12:06:18.162Z"
+  "updated_at": "2026-12-15T12:20:50.156Z"
 }

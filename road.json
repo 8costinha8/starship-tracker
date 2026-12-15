@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T12:06:18.237Z",
+  "updatedAt": "2026-12-15T12:20:50.270Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxoo4zmg-298992",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX outlined plans for the next Starship flight.",
+      "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
+      "at": "2026-12-15T12:19:19.000Z",
+      "date": "15 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxo11lu8-bc4c64",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3681,7 +3691,9 @@
       "date": "11 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@NASASpaceflight"
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjdu5zs-e6bbba",
@@ -3881,20 +3893,6 @@
       "at": "2026-12-07T06:32:33.000Z",
       "date": "7 Dec",
       "src": "@TrackingTheSB"
-    },
-    {
-      "id": "news-mxcqrgy0-f2142b",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
-      "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
-      "at": "2026-12-07T03:59:33.000Z",
-      "date": "7 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@TrackingTheSB",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4062,6 +4060,14 @@
         "src": "@elonmusk",
         "url": "https://x.com/elonmusk/status/2132602904376680898",
         "post_id": "2132602904376680898"
+      },
+      {
+        "topic": "catch",
+        "line": "SpaceX plans minor changes to recover both stages on next flight (SpaceX, 15 Dec).",
+        "at": "2026-12-15T12:19:19.000Z",
+        "src": "@SpaceNews_Inc",
+        "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
+        "post_id": "2132812749780459991"
       }
     ]
   },
@@ -4090,6 +4096,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxcqrgy0-f2142b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.",
+      "url": "https://x.com/TrackingTheSB/status/2129787876011311410",
+      "at": "2026-12-07T03:59:33.000Z",
+      "date": "7 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxcertlc-215a5a",
       "kind": "news",
@@ -5169,13 +5189,6 @@
             "band": 3
           },
           {
-            "handle": "Flight2Starship",
-            "outlet": "Flight2Starship",
-            "url": "https://x.com/Flight2Starship/status/2110845332728807523",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Blobifie",
             "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2111042672509252049",
@@ -6141,7 +6154,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T12:06:17.482Z"
+      "shown_at": "2026-12-15T12:20:49.205Z"
     }
   ],
   "confirmed_rolls": {
