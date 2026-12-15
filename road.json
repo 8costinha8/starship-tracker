@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T13:35:28.526Z",
+  "updatedAt": "2026-12-15T13:50:39.973Z",
   "categories": [
     {
       "id": "cryo",
@@ -4038,14 +4038,6 @@
         "post_id": "2123867439083728964"
       },
       {
-        "topic": "licence",
-        "line": "Flight 16 overview with double catch attempt; FAA approval needed for launch before new year (NSF reports, 14 Dec).",
-        "at": "2026-12-14T19:02:18.000Z",
-        "src": "@NASASpaceflight",
-        "url": "https://x.com/NASASpaceflight/status/2132551774242529734",
-        "post_id": "2132551774242529734"
-      },
-      {
         "topic": "other",
         "line": "Multiple NOTAMs posted for Flight 16 launch and re-entry (LabPadre, 14 Dec).",
         "at": "2026-12-14T21:15:24.000Z",
@@ -4068,6 +4060,14 @@
         "src": "@SpaceNews_Inc",
         "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
         "post_id": "2132812749780459991"
+      },
+      {
+        "topic": "catch",
+        "line": "More NOTAMs and NOTMARs published for Flight 16 launch and catch attempt (LabPadre, 15 Dec).",
+        "at": "2026-12-15T13:40:36.000Z",
+        "src": "@LabPadre",
+        "url": "https://x.com/LabPadre/status/2132833201995280829",
+        "post_id": "2132833201995280829"
       }
     ]
   },
@@ -6154,7 +6154,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T13:35:27.433Z"
+      "shown_at": "2026-12-15T13:50:38.889Z"
     }
   ],
   "confirmed_rolls": {
