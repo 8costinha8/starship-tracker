@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132958894133833790",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132958894133833790",
+      "published_utc": "2026-12-15T22:00:03.000Z",
+      "text": "Pad 1 versus Pad 2 as of Sunday. When do you think we will see Pad 1's next launch?",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T22:05:36.793Z",
+      "flight": 16
+    },
+    {
       "id": "2132928682079694869",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4597,22 +4608,7 @@
       "fixtures": [
         3
       ]
-    },
-    {
-      "id": "2111681468724601021",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-      "published_utc": "2026-10-18T04:51:09.000Z",
-      "published_uk": "2026-10-18T05:51:09+01:00",
-      "text": "Booster 23 has entered HWY 4 and is headed back to the production site\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/3GB1sGevYc",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        3
-      ]
     }
   ],
-  "updated_at": "2026-12-15T21:50:26.823Z"
+  "updated_at": "2026-12-15T22:05:36.793Z"
 }
