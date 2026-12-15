@@ -4828,6 +4828,19 @@
       "verdict": "silent: minor other — a push went out 2.0h ago (quiet window 6h)",
       "gate": "hold passed (1 run)",
       "key": "F16|other|15 Dec"
+    },
+    {
+      "title": "✅ Launch time confirmed",
+      "body": "20 Dec 21:00",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=flight-mxp2nlzg-e332a0",
+      "url": "",
+      "at": "2026-12-15T19:05:42.412Z",
+      "sent_at": "2026-12-15T19:05:52.404Z",
+      "where": "feed",
+      "verdict": "silent: launch date 20 Dec 21:00 already pushed — not a new event",
+      "gate": "not an X tracker post",
+      "key": "flight|launch_date@20 Dec 21:00|15 Dec",
+      "guard": "G1 (warn): identical push already sent 23.5h ago"
     }
   ]
 }
