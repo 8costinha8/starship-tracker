@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132807911222992900",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2132807911222992900",
+      "published_utc": "2026-12-15T12:00:06.000Z",
+      "text": "📋 Starbase today · Tue, Dec 15 🏖️ Beach: no closure listed 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16 NET Dec 20, 21:00 UTC (3:00 PM CT), T-5d 8h #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T12:06:18.162Z",
+      "flight": 16
+    },
+    {
+      "id": "2132807898728399170",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132807898728399170",
+      "published_utc": "2026-12-15T12:00:03.000Z",
+      "text": "A look into Pad 2's flame trench after Booster 23's static fire on Friday.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T12:06:18.162Z",
+      "flight": 16
+    },
+    {
       "id": "2132762607492936172",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4619,37 +4641,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2110844779269689598",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "colleenadastra",
-      "url": "https://x.com/colleenadastra/status/2110844779269689598",
-      "published_utc": "2026-10-15T21:26:27.000Z",
-      "published_uk": "2026-10-15T22:26:27+01:00",
-      "text": "Super frosty Super Heavy!\n\nBooster 23 is currently undergoing cryogenic testing at Masseys today. @NASASpaceflight | https://t.co/tPjkWXgBZC https://t.co/VtWjpL1KSB",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
-    },
-    {
-      "id": "2110838763832430884",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2110838763832430884",
-      "published_utc": "2026-10-15T21:02:33.000Z",
-      "published_uk": "2026-10-15T22:02:33+01:00",
-      "text": "Booster 23 is currently undergoing its first cryo test! https://t.co/PVX0iMNkRT https://t.co/iCK2NpaFbk",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T11:50:28.278Z"
+  "updated_at": "2026-12-15T12:06:18.162Z"
 }

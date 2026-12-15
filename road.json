@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T11:50:28.408Z",
+  "updatedAt": "2026-12-15T12:06:18.237Z",
   "categories": [
     {
       "id": "cryo",
@@ -5169,20 +5169,6 @@
             "band": 3
           },
           {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2110838763832430884",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "colleenadastra",
-            "outlet": "colleenadastra",
-            "url": "https://x.com/colleenadastra/status/2110844779269689598",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Flight2Starship",
             "outlet": "Flight2Starship",
             "url": "https://x.com/Flight2Starship/status/2110845332728807523",
@@ -6155,7 +6141,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T11:50:27.360Z"
+      "shown_at": "2026-12-15T12:06:17.482Z"
     }
   ],
   "confirmed_rolls": {
