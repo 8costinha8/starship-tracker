@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132907746559164575",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+      "published_utc": "2026-12-15T18:36:48.000Z",
+      "text": "Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License. Launch is NET December 20.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T18:51:04.782Z",
+      "flight": 16
+    },
+    {
       "id": "2132898487859634227",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4614,22 +4625,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2111060820662571440",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2111060820662571440",
-      "published_utc": "2026-10-16T11:44:55.000Z",
-      "published_uk": "2026-10-16T12:44:55+01:00",
-      "text": "It may be hot in South Texas but Starship Booster 23 was nice as frosty over at Massey's, as it underwent an extended cryo test over the course of 12 hours yesterday, as part of its pre-launch testing campaign.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/81CohSc5ZW",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T18:35:32.529Z"
+  "updated_at": "2026-12-15T18:51:04.782Z"
 }
