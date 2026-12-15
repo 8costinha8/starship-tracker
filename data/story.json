@@ -858,6 +858,24 @@
      "beats": [
       "reentry"
      ]
+    },
+    "2132966352113844699": {
+     "id": "2132966352113844699",
+     "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+     "author": "Flight2Starship",
+     "at": "2026-12-15T22:29:41.000Z",
+     "text": "A Booster Transport Stand has been moved to the ringyard in preparation for Booster 23 rollout!! 📸Avidspace https://t.co/oxNKHJQeAW",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg",
+       "w": 1172,
+       "h": 1040
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
