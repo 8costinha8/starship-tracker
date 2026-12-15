@@ -4782,6 +4782,40 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "SpaceX plans minor changes to recover both stages on next flight (SpaceX, 15 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
+      "at": "2026-12-15T12:19:19.000Z",
+      "sent_at": "2026-12-15T12:20:54.106Z",
+      "where": "mission",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|15 Dec",
+      "delivery": {
+        "tokens": 8,
+        "success": 7,
+        "failure": 1,
+        "removed": 1,
+        "failed_codes": {
+          "messaging/registration-token-not-registered": 1
+        }
+      }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX outlined plans for the next Starship flight.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxoo4zmg-298992",
+      "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
+      "at": "2026-12-15T12:19:19.000Z",
+      "sent_at": "2026-12-15T12:20:55.281Z",
+      "where": "feed",
+      "verdict": "silent: duplicate starship|other|15 Dec",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|15 Dec",
+      "guard": "G1 (warn): source post 2132812749780459991 already pushed 0.0h ago"
     }
   ]
 }
