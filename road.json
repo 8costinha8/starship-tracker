@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T05:50:42.909Z",
+  "updatedAt": "2026-12-15T06:07:09.344Z",
   "categories": [
     {
       "id": "cryo",
@@ -3431,7 +3431,8 @@
       "body": "Ship 45 completed a first cryo test at Massey's today.",
       "url": "https://x.com/VickiCocks15/status/2132650056482443513",
       "at": "2026-12-15T01:32:50.000Z",
-      "date": "15 Dec"
+      "date": "15 Dec",
+      "src": "@VickiCocks15"
     },
     {
       "id": "news-mxnt4l1c-47b9a8",
@@ -3441,7 +3442,8 @@
       "url": "https://x.com/StarshipGazer/status/2132594278836916477",
       "at": "2026-12-14T21:51:12.000Z",
       "date": "14 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@StarshipGazer"
     },
     {
       "id": "flight-mxno9z5z-e332a0",
@@ -3460,7 +3462,8 @@
       "url": "https://x.com/StarbaseInfos/status/2132556759503900723",
       "at": "2026-12-14T19:22:07.000Z",
       "date": "14 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@StarbaseInfos"
     },
     {
       "id": "flight-mxnnqq8i-bdb62a",
@@ -3479,7 +3482,8 @@
       "url": "https://x.com/efraser77/status/2132553055078138131",
       "at": "2026-12-14T19:07:23.000Z",
       "date": "14 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@efraser77"
     },
     {
       "id": "news-mxmurnps-14c1cd",
@@ -3995,11 +3999,11 @@
     "https://pbs.twimg.com/amplify_video_thumb/2131934813116567552/img/WIbJUcA1RasFE_kU.jpg": "images/cache/amplify_video_thumb_2131934813116567552_img_WIbJUcA1RasFE_kU.jpg"
   },
   "self_check": {
-    "at": "2026-12-14T06:05:41.559Z",
-    "fixes": 7,
-    "flags": 21,
+    "at": "2026-12-15T06:07:08.199Z",
+    "fixes": 4,
+    "flags": 16,
     "counts": {
-      "source-badge": 7
+      "source-badge": 4
     },
     "judge_calls": 0,
     "flagged": [
@@ -4007,10 +4011,6 @@
       "[missing-row] feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxcqrgy0-f2142b \"Ship 43 rolled back to the Production Site after its static fire campaign at Massey's.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mxar3z28-a81ee1 \"Ship 43 completed a full duration static fire at the Massey outpost.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mx9nw0tc-c763d5 \"Propellant loading started ahead of Ship 43's potential static fire test.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Fuelling started ahead of Ship 43's potential static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
@@ -4018,7 +4018,6 @@
       "[render-tense] Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
@@ -4027,7 +4026,7 @@
     ],
     "render": {
       "status": "failed",
-      "failures": 14
+      "failures": 12
     }
   },
   "mission_updates": {
@@ -5128,13 +5127,6 @@
             "band": 1
           },
           {
-            "handle": "LabPadre",
-            "outlet": "LabPadre",
-            "url": "https://x.com/LabPadre/status/2109774440041259378",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "StarshipGazer",
             "outlet": "StarshipGazer",
             "url": "https://x.com/StarshipGazer/status/2109929503925625050",
@@ -6055,17 +6047,17 @@
         }
       },
       {
-        "id": "beat-2109774440041259378",
+        "id": "beat-2109745968048668966",
         "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
         "date": "12 Oct",
-        "at": "2026-10-12T22:33:18.000Z",
+        "at": "2026-10-12T20:40:10.000Z",
         "time_known": true,
         "text": "Booster 23 lifted onto the cryo stand at Mega Bay 1.",
-        "url": "https://x.com/LabPadre/status/2109774440041259378",
-        "source": "@LabPadre",
+        "url": "https://x.com/Blobifie/status/2109745968048668966",
+        "source": "@Blobifie",
         "kindEvent": "stand_lift",
         "media_override": {
           "post_url": "https://x.com/Blobifie/status/2109745968048668966",
@@ -6073,8 +6065,7 @@
           "author": "Blobifie",
           "type": "photo",
           "image": "https://pbs.twimg.com/media/HUdSuq2a8AAAfgu.jpg",
-          "crop": "top",
-          "fallback": true
+          "crop": "top"
         },
         "x_post": {
           "post_id": "2109745968048668966",
@@ -6164,7 +6155,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T05:50:42.087Z"
+      "shown_at": "2026-12-15T06:07:07.452Z"
     }
   ],
   "confirmed_rolls": {

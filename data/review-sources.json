@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132718582429892880",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132718582429892880",
+      "published_utc": "2026-12-15T06:05:08.000Z",
+      "text": "On Sunday, we saw Ship 47's nosecone inside Megabay 2 while its PEZ dispenser and forward dome section waited outside.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T06:07:09.220Z",
+      "flight": 16
+    },
+    {
       "id": "2132650351924768781",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4638,22 +4649,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "2109774440041259378",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2109774440041259378",
-      "published_utc": "2026-10-12T22:33:18.000Z",
-      "published_uk": "2026-10-12T23:33:18+01:00",
-      "text": "Booster 23 has been placed onto the thrust sim stand prior to moving to the Massey outpost tonight. https://t.co/nmzTHauhtN",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
     }
   ],
-  "updated_at": "2026-12-15T05:50:42.813Z"
+  "updated_at": "2026-12-15T06:07:09.220Z"
 }

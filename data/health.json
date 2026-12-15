@@ -25,11 +25,10 @@
   },
   "committed_at": "2026-12-15T05:50:28.333Z",
   "render_check": {
-    "at": "2026-12-14T06:05:41.559Z",
+    "at": "2026-12-15T06:07:08.199Z",
     "status": "failed",
-    "failures": 14,
+    "failures": 12,
     "items": [
-      "[render-tense] Road card Static fires · Ship 43 › 5 Dec · 00:15: \"Fuelling started ahead of Ship 43's potential static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
@@ -37,7 +36,6 @@
       "[render-tense] Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Feed news-mx9nw0tc-c763d5: \"Propellant loading started ahead of Ship 43's potential static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
@@ -123,7 +121,7 @@
     "top": [
       "photo_candidate (12)",
       "render-tense (5)",
-      "photo_pick (3)"
+      "photo_pick (4)"
     ]
   }
 }

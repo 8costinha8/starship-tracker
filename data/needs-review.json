@@ -15,16 +15,6 @@
       "msg": "photo_pick fv-c5a7b75842: picture removed (https://pbs.twimg.com/amplify_video_thumb/2132340254501642240/img/XrcdViiOFVOG5uUJ.jpg); 0 option(s)"
     },
     {
-      "date": "2026-12-14T06:05:42.188Z",
-      "type": "missing-row",
-      "item": null,
-      "values": [],
-      "sources": [],
-      "reason": "feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h",
-      "kept": null,
-      "msg": "feed news-mxam6heg-22b0b9 \"SpaceX conducted a six-engine static fire of Ship 43.\" (S43) is on no card and no same-vehicle card follows within 12 h"
-    },
-    {
       "date": "2026-12-13T14:20:30.028Z",
       "type": "photo_pick",
       "card_id": "fv-40180fd261",
