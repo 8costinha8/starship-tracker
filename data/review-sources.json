@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132919735884947672",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2132919735884947672",
+      "published_utc": "2026-12-15T19:24:27.000Z",
+      "text": "T-122 hours to the 16th flight of Starship Super Heavy!! The launch license for Starship Flight 16 has been released. https://t.co/KdYGnVnXa8",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T19:35:47.897Z",
+      "flight": 16
+    },
+    {
       "id": "2132907746559164575",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4610,22 +4621,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2111074773816217616",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2111074773816217616",
-      "published_utc": "2026-10-16T12:40:22.000Z",
-      "published_uk": "2026-10-16T13:40:22+01:00",
-      "text": "Booster 23 has completed its first Cryogenic proof test at the massey's outpost!!! https://t.co/soWc0jH075 https://t.co/NiQnA4DaEL",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T19:20:45.125Z"
+  "updated_at": "2026-12-15T19:35:47.897Z"
 }

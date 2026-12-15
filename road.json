@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T19:20:45.206Z",
+  "updatedAt": "2026-12-15T19:35:48.128Z",
   "categories": [
     {
       "id": "cryo",
@@ -4043,14 +4043,6 @@
       },
       {
         "topic": "catch",
-        "line": "Next flight will aim to catch both booster and ship (Elon Musk, 14 Dec).",
-        "at": "2026-12-14T22:25:28.000Z",
-        "src": "@elonmusk",
-        "url": "https://x.com/elonmusk/status/2132602904376680898",
-        "post_id": "2132602904376680898"
-      },
-      {
-        "topic": "catch",
         "line": "SpaceX plans minor changes to recover both stages on next flight (SpaceX, 15 Dec).",
         "at": "2026-12-15T12:19:19.000Z",
         "src": "@SpaceNews_Inc",
@@ -4072,6 +4064,14 @@
         "src": "@NASASpaceflight",
         "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
         "post_id": "2132907746559164575"
+      },
+      {
+        "topic": "licence",
+        "line": "The launch license for Starship Flight 16 has been released (Flight2Starship, 15 Dec).",
+        "at": "2026-12-15T19:24:27.000Z",
+        "src": "@Flight2Starship",
+        "url": "https://x.com/Flight2Starship/status/2132919735884947672",
+        "post_id": "2132919735884947672"
       }
     ]
   },
@@ -5213,13 +5213,6 @@
             "band": 3
           },
           {
-            "handle": "_Testflight_",
-            "outlet": "_Testflight_",
-            "url": "https://x.com/_Testflight_/status/2111074773816217616",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "RoughRidersShow",
             "outlet": "RoughRidersShow",
             "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
@@ -6164,7 +6157,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T19:20:44.412Z"
+      "shown_at": "2026-12-15T19:35:46.943Z"
     }
   ],
   "confirmed_rolls": {
