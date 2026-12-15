@@ -5955,6 +5955,23 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ]
+    },
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-15",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-15T01:50:54.151Z",
+      "confidence": 0.6,
+      "signals": [
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
+        }
+      ]
     }
   ]
 }
