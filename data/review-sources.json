@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132762607492936172",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132762607492936172",
+      "published_utc": "2026-12-15T09:00:05.000Z",
+      "text": "Ship 45 at the Massey's test site ahead of cryogenic proof testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T09:05:47.332Z",
+      "flight": 16
+    },
+    {
       "id": "2132718582429892880",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4638,18 +4649,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "url:https://spacepolicyonline.com/news/ship-40-back-at-starbase-after-surprise-reentry-survival/",
-      "kind": "article",
-      "handle_or_outlet": "SpacePolicyOnline",
-      "url": "https://spacepolicyonline.com/news/ship-40-back-at-starbase-after-surprise-reentry-survival/",
-      "published_utc": "2026-10-14T00:40:42Z",
-      "text": "The Starship second stage of SpaceX’s Integrated Flight Test-13 is back at Starbase, TX after surprisingly surviving splashdown in the Indian Ocean in July. To date, it is the only […]",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-15T08:50:35.337Z"
+  "updated_at": "2026-12-15T09:05:47.332Z"
 }
