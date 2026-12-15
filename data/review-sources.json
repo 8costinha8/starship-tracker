@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132853194732790195",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132853194732790195",
+      "published_utc": "2026-12-15T15:00:02.000Z",
+      "text": "Massey's as of Sunday.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T15:05:53.686Z",
+      "flight": 16
+    },
+    {
       "id": "2132812749780459991",
       "kind": "x_post",
       "handle_or_outlet": "SpaceNews_Inc",
@@ -4622,22 +4633,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2110889490336350574",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "StarshipGazer",
-      "url": "https://x.com/StarshipGazer/status/2110889490336350574",
-      "published_utc": "2026-10-16T00:24:07.000Z",
-      "published_uk": "2026-10-16T01:24:07+01:00",
-      "text": "Super heavy booster 23 during cryogenic proof testing at Starbase, TX Massey's test site today. \n\n10/15/26 https://t.co/1jxzsIqWsc",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T14:50:29.658Z"
+  "updated_at": "2026-12-15T15:05:53.686Z"
 }
