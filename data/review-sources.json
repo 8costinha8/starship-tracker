@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132898487859634227",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132898487859634227",
+      "published_utc": "2026-12-15T18:00:01.000Z",
+      "text": "The 444 site is growing fast. Join us for Starbase Xpanded where we cover our images of this site and more later today.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T18:05:58.040Z",
+      "flight": 16
+    },
+    {
       "id": "2132853194732790195",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4618,22 +4629,7 @@
       "fixtures": [
         1
       ]
-    },
-    {
-      "id": "2111042672509252049",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2111042672509252049",
-      "published_utc": "2026-10-16T10:32:49.000Z",
-      "published_uk": "2026-10-16T11:32:49+01:00",
-      "text": "Booster 23 has succesfully completed its 1st cryo test! https://t.co/MWHCsiy87k https://t.co/InnoUYTP4h",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ]
     }
   ],
-  "updated_at": "2026-12-15T17:50:42.180Z"
+  "updated_at": "2026-12-15T18:05:58.040Z"
 }

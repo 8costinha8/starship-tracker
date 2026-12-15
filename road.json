@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T17:50:42.301Z",
+  "updatedAt": "2026-12-15T18:05:58.158Z",
   "categories": [
     {
       "id": "cryo",
@@ -5189,13 +5189,6 @@
             "band": 3
           },
           {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2111042672509252049",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "ENNEPS",
             "outlet": "ENNEPS",
             "url": "https://x.com/ENNEPS/status/2111060820662571440",
@@ -6154,7 +6147,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T17:50:41.219Z"
+      "shown_at": "2026-12-15T18:05:57.082Z"
     }
   ],
   "confirmed_rolls": {
