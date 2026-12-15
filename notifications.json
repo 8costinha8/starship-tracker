@@ -4884,6 +4884,18 @@
       "gate": "hold passed (1 run)",
       "key": "B23|other|15 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Test tank S43.1 nosecone was cut in two.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxp4lfk0-b04c52",
+      "url": "https://x.com/RGVaerialphotos/status/2132928682079694869",
+      "at": "2026-12-15T20:00:00.000Z",
+      "sent_at": "2026-12-15T20:35:40.005Z",
+      "where": "feed",
+      "verdict": "silent: minor other — test article (feed only)",
+      "gate": "hold passed (1 run)",
+      "key": "TA:S43.1|other|15 Dec"
     }
   ]
 }
