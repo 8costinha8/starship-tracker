@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T15:05:40.264Z",
+  "updated": "2026-12-15T01:35:39.860Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4449,7 +4449,7 @@
       "id": "S45",
       "type": "ship",
       "name": "Ship 45",
-      "state": "build",
+      "state": "cryo",
       "flight": null,
       "flight_history": [],
       "first_seen": "2026-12-13T09:21:58.000Z",
@@ -4517,8 +4517,80 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-7802d15df4",
+          "key": "S45|cryo_start",
+          "vehicle": "S45",
+          "type": "cryo_start",
+          "milestone": true,
+          "at": "2026-12-15T01:32:50.000Z",
+          "date": "15 Dec",
+          "text": "Ship 45 began cryo testing at Massey's.",
+          "place": "Massey's",
+          "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+          "src": "@VickiCocks15",
+          "tier": 2,
+          "post_id": "2132650056482443513",
+          "flight": null,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2132649917910769664/img/WmZHEQb8OrSPCJNg.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2132649917910769664/vid/avc1/1280x720/9miH9Nam-VSzbkQ9.mp4?tag=14",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+            "author": {
+              "username": "VickiCocks15"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649917910769664/img/WmZHEQb8OrSPCJNg.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2132649917910769664/vid/avc1/1280x720/9miH9Nam-VSzbkQ9.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "image_src": "https://x.com/VickiCocks15/status/2132650056482443513",
+          "sources": [
+            {
+              "post_id": "2132650056482443513",
+              "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+              "src": "@VickiCocks15",
+              "at": "2026-12-15T01:32:50.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2132649917910769664/img/WmZHEQb8OrSPCJNg.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2132649917910769664/vid/avc1/1280x720/9miH9Nam-VSzbkQ9.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/VickiCocks15/status/2132650056482443513",
+              "author": "VickiCocks15",
+              "at": "2026-12-15T01:32:50.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132649917910769664/img/WmZHEQb8OrSPCJNg.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2132649917910769664/vid/avc1/1280x720/9miH9Nam-VSzbkQ9.mp4?tag=14",
+                  "w": 1280,
+                  "h": 720
+                }
+              ]
+            }
+          ],
+          "display": "card",
+          "push": {
+            "title": "❄️ Ship 45 · cryo test started",
+            "at": "2026-12-15T01:32:50.000Z"
+          }
         }
-      ]
+      ],
+      "state_at": "2026-12-15T01:32:50.000Z"
     },
     "S47": {
       "id": "S47",
@@ -4744,6 +4816,11 @@
       "at": "2026-12-11T12:20:39.544Z",
       "event": "fv-21dfdf097b",
       "why": "tracked-flight vehicle: the Road pipeline pushes it"
+    },
+    "S45|cryo_start": {
+      "at": "2026-12-15T01:35:39.860Z",
+      "event": "fv-7802d15df4",
+      "why": "push"
     }
   },
   "coverage": {
