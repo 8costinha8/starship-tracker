@@ -4763,6 +4763,25 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 45 completed a first cryo test at Massey's today.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxo11lu8-bc4c64",
+      "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+      "at": "2026-12-15T01:32:50.000Z",
+      "sent_at": "2026-12-15T01:50:57.912Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "S45|cryo_complete|15 Dec",
+      "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 8,
+        "success": 8,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
