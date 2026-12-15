@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132650351924768781",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132650351924768781",
+      "published_utc": "2026-12-15T01:34:01.000Z",
+      "text": "The Chopsticks have been doing catch tests high up on Tower-2 this evening. Hopefully they'll be put through 2 real catch events before Christmas! @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T01:35:51.070Z",
+      "flight": 16
+    },
+    {
+      "id": "2132650056482443513",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+      "published_utc": "2026-12-15T01:32:50.000Z",
+      "text": "Ship 45 has undergone a first Cryo test at Massey's today. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T01:35:51.070Z",
+      "flight": 16
+    },
+    {
       "id": "2132613232447914133",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4631,37 +4653,7 @@
       "fixtures": [
         4
       ]
-    },
-    {
-      "id": "2109745968048668966",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2109745968048668966",
-      "published_utc": "2026-10-12T20:40:10.000Z",
-      "published_uk": "2026-10-12T21:40:10+01:00",
-      "text": "Booster 23 has been lifted onto the cryo stand! https://t.co/wLPp9cu2Mg https://t.co/XCnlnxpN4v",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2109375927587406234",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-      "published_utc": "2026-10-11T20:09:46.000Z",
-      "published_uk": "2026-10-11T21:09:46+01:00",
-      "text": "Starbase This Week (2026-10-11) | Written by @TheCosmicNebu1a\nA moderately busy week at Starbase after the craziness of Flight 14. Ship 40 returns home, and work continues on Flight 15 vehicles. Welcome to this week’s Starbase this Week.\n\nProduction Site\n\nA heavy week of vehicle construction, starting out with something we missed from last week. That being Booster 24’s A5:4 section which rolled from SFC (Starfactory) to MB1 (Megabay 1) on Friday October 2nd. That was followed by B24’s A6:4 section on Wednesday. Given the mixup with the A5 and A6 sections (we thought A6 rolled when A5 actually did), Booster 24 is roughly on pace to match B23’s construction timeline.\n\nB24’s Methane Landing Tank and Lower portion of its transfer tube also rolled from SFC to MB1 on Wednesday. Ship 44’s A2:4 section rolled into MB2 on Monday as well. B24’s full transfer tube was then rolled into MB1 on Thursday.\n\nWork also steadily continued on Pad 1’s new OLM (Orbital Launch Mount), SQD (Ship Quick Disconnect) Arm and Flame Deflector in the Sanchez lot.\n\nLaunch Site\n\nA quiet week at the Launch Site, with work continuing on Pad 1, as well as inspections on Pad 2 after Flight 14.\n\nMassey’s\n\nHeading over to Massey’s, starting out with S39.1 rolling from the production site late on Sunday night. It is currently unclear why S39.1 has rolled back to Massey’s and if it had any changes made during its stay at the Production Site. It is quite likely that it had some modifications, potentially from data gathered from its own testing, or Flight 14, however this is speculation on our part.\n\nOn Tuesday whilst the Booster Landing Tank test article was undergoing a cryo test, it appeared to burst open near the base, spilling out liquid nitrogen. It is currently unclear if this failure was intentional stress testing, or a mechanical failure of the tank itself.\n\nAfter having all 6 of its engines removed following Flight 14, Ship 42 was placed onto the Ship Cryo Stand on Thursday, and departed the Production Site for Massey’s late Thursday night. It was then cryo tested yet again on Friday and rolled back to the Production Site on Friday night. We are currently unsure as to why S42 had its engines removed or was cryo’d again, but the speculation is that either Flight 14 gave teams a reason to remove/replace the engines, or SpaceX already had plans to replace them.\n\nLastly, the OG Can Crusher was moved back to Massey’s on Thursday.\n\nShip 40\n\nEarly on Tuesday morning, Forte loaded with S40 arrived at the Port of Brownsville after its almost two month long journey from Christmas Island! Forte was then docked and preparations for offloading began. SPMTs were placed underneath the support blocks on Forte’s deck and S40 was carefully maneuvered off on Saturday afternoon.\n\nTeams then began securing S40 ahead of its roll from the Port to the Production Site. S40 was surrounded by an entourage of vehicles as it began the final stretch of its journey home late Saturday night. It wheeled past Massey’s where it was once cryo tested and static fired, and a large crowd gathered to welcome it back to the very same place it once started life. S40 safely arrived at the Production Site in the small hours of Sunday morning. Welcome home S40!\n\nIt is unclear what SpaceX has in store for Ship 40 at this stage, many of us here at SST believe it should be proudly displayed alongside Booster 12, however knowing SpaceX, it is also quite likely that it is inspected and then disassembled.\n\nOther\n\nA new CADENA Flight Advisory was posted on Thursday, updating the NET Date of Flight 15 from Starbase Texas to November 8th 2026, and Flight 16 (or Starlink 30-1) from LC-39A to December 10th 2026.\n\nIn an interview on Saturday, Elon Musk provided some updates on Flight 14, specifically that the early RVac shutdown was due to a ‘software issue’. Elon characterized the issue as a ‘software glitch’ that on review, would not stop Ship from heading into orbit. He also noted that the ‘heat shield was robust’. Elon went on to say that Flight 15 should launch ‘hopefully in 4-6 weeks’ and that ‘a big milestone coming up… to catch the Ship… marking the first full recovery of an orbital class rocket’. This seems to indicate that SpaceX are going for both a Booster catch as well as a Ship catch for Flight 15. Lots of work is needed to meet that date, including re-installing all engines on Ship (and potentially booster) as well as another round of Launch License modifications to suit.\nYTML (You’ll Thank Me Later) also departed from the Port of Brownsville on Friday.\n\nWhat do you think SpaceX has planned for S40? Do you think that Flight 15 will hit the NET Date of November 8th? Certainly an exciting last few months of 2026 to look forward to! That’s all for this week’s Starbase this Week.\n\nFor real-time updates, join us in the Discord: https://t.co/hgUICqZQoK\n\nTo explore our maps yourself and track every movement, check out our Figma, now at both Starbase and Cape Canaveral:\n\nStarbase: https://t.co/Yuwq34mXNQ\nCape Canaveral: https://t.co/DW4ww1doVg\n\n#SpaceX #Starbase #Starship",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-15T01:20:35.090Z"
+  "updated_at": "2026-12-15T01:35:51.070Z"
 }

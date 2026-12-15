@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T01:20:35.157Z",
+  "updatedAt": "2026-12-15T01:35:51.199Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxo11lu8-bc4c64",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 45 completed a first cryo test at Massey's today.",
+      "url": "https://x.com/VickiCocks15/status/2132650056482443513",
+      "at": "2026-12-15T01:32:50.000Z",
+      "date": "15 Dec"
+    },
+    {
       "id": "news-mxnt4l1c-47b9a8",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3882,18 +3891,6 @@
       "src": "@TrackingTheSB",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxcertlc-215a5a",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 rolled out of Gigabay to start its journey to Florida.",
-      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
-      "at": "2026-12-06T22:23:54.000Z",
-      "date": "6 Dec",
-      "flight": 17,
-      "later_flight": true,
-      "src": "@NASASpaceflight"
     }
   ],
   "hardware_flights": {
@@ -4094,6 +4091,18 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxcertlc-215a5a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 rolled out of Gigabay to start its journey to Florida.",
+      "url": "https://x.com/NASASpaceflight/status/2129703403655737779",
+      "at": "2026-12-06T22:23:54.000Z",
+      "date": "6 Dec",
+      "flight": 17,
+      "later_flight": true,
+      "src": "@NASASpaceflight"
+    },
     {
       "id": "launch_date-mxcbt8mm-6d6098",
       "kind": "launch_date",
@@ -5231,6 +5240,28 @@
         "beatDate": "15 Oct"
       },
       {
+        "id": "pill-S42-cryo-f15-r1",
+        "box": "cryo",
+        "vehicle": "Ship 42",
+        "vehicleId": "S42",
+        "flight": 15,
+        "label": "Round 1 · 9 Oct",
+        "text": "Ship 42 completed further cryo tests.",
+        "url": "https://x.com/LabPadre/status/2108486994401825101",
+        "links": 1,
+        "at": "2026-10-09",
+        "endAt": "2026-10-09",
+        "sources": [
+          {
+            "url": "https://x.com/LabPadre/status/2108486994401825101"
+          }
+        ],
+        "sourceDate": "9 Oct",
+        "cardId": "rtf-cryo-S42",
+        "beatId": "rtf-cryo-S42",
+        "beatDate": ""
+      },
+      {
         "id": "pill-B22-cryo-f15-r1",
         "box": "cryo",
         "vehicle": "Booster 22",
@@ -5250,32 +5281,6 @@
         "sourceDate": "10 Sep",
         "cardId": "rtf-cryo-B22",
         "beatId": "rtf-cryo-B22",
-        "beatDate": ""
-      },
-      {
-        "id": "pill-S42-cryo-r1",
-        "box": "cryo",
-        "vehicle": "Ship 42",
-        "vehicleId": "S42",
-        "flight": 15,
-        "label": "Round 1 · ",
-        "text": "Ship 42 completed a third cryo proof test after its engines were removed.",
-        "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-        "at": "",
-        "endAt": "",
-        "sources": [
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2109375927587406234",
-            "tier": 2,
-            "band": 2
-          }
-        ],
-        "milestoneKind": "cryo_complete",
-        "links": 1,
-        "cardId": "rtf-cryo-S42",
-        "beatId": "rtf-cryo-S42",
         "beatDate": ""
       },
       {
@@ -6159,7 +6164,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T01:20:34.523Z"
+      "shown_at": "2026-12-15T01:35:50.111Z"
     }
   ],
   "confirmed_rolls": {
