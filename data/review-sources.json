@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132966352113844699",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+      "published_utc": "2026-12-15T22:29:41.000Z",
+      "text": "A Booster Transport Stand has been moved to the ringyard in preparation for Booster 23 rollout!! 📸Avidspace https://t.co/oxNKHJQeAW",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T22:35:37.683Z",
+      "flight": 16
+    },
+    {
       "id": "2132958894133833790",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4593,22 +4604,7 @@
       "fixtures": [
         3
       ]
-    },
-    {
-      "id": "2111682826219233549",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "RoughRidersShow",
-      "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
-      "published_utc": "2026-10-18T04:56:33.000Z",
-      "published_uk": "2026-10-18T05:56:33+01:00",
-      "text": "Here comes Booster 23 leaving Masseys after completing Cryogenic Proof testing! Watch live: @NASASpaceflight https://t.co/F7o0Q85NTv https://t.co/4q1n4M5k0g",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        3
-      ]
     }
   ],
-  "updated_at": "2026-12-15T22:20:40.109Z"
+  "updated_at": "2026-12-15T22:35:37.683Z"
 }

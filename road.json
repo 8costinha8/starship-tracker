@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T22:20:40.224Z",
+  "updatedAt": "2026-12-15T22:35:37.775Z",
   "categories": [
     {
       "id": "cryo",
@@ -2037,9 +2037,74 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "complete",
-      "latest": "Mobile service platform lifted into Pad 2.",
+      "status": "progress",
+      "latest": "Booster transport stand moved to ringyard for B23 rollout.",
       "history": [
+        {
+          "id": "x-2132966352113844699",
+          "date": "15 Dec",
+          "log_date": "15 Dec",
+          "at": "2026-12-15T22:29:41.000Z",
+          "text": "Booster transport stand moved to ringyard for B23 rollout.",
+          "x_text": "Booster transport stand moved to ringyard for B23 rollout.",
+          "push_text": "Booster transport stand moved for B23 rollout prep.",
+          "card_text": "Booster 23 transport stand moved to ringyard.",
+          "log_text": "Booster 23 transport stand moved to ringyard.",
+          "status_line": "B23 rollout prep underway.",
+          "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+          "src": "@Flight2Starship",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2132966352113844699",
+            "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+            "created_at": "2026-12-15T22:29:41.000Z",
+            "text": "A Booster Transport Stand has been moved to the ringyard in preparation for Booster 23 rollout!! 📸Avidspace https://t.co/oxNKHJQeAW",
+            "author": {
+              "name": "Ship 25",
+              "username": "Flight2Starship",
+              "avatar": "https://pbs.twimg.com/profile_images/2056010843922345984/OdcJJwHy_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg",
+                "w": 1172,
+                "h": 1040
+              }
+            ]
+          },
+          "x_posts": [
+            "2132966352113844699"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/Flight2Starship/status/2132966352113844699",
+            "post_id": "2132966352113844699",
+            "author": "Flight2Starship",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg"
+          },
+          "tier": 2,
+          "milestone": {
+            "key": "rollout|16|B23",
+            "type": "rollout",
+            "flight": 16,
+            "hardware": "B23",
+            "phase": "progress"
+          },
+          "push": {
+            "title": "🏗️ Pad activity: In progress",
+            "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+            "at": "2026-12-15T22:29:41.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@Flight2Starship"
+        },
         {
           "id": "x-2131934971472515204",
           "date": "13 Dec",
@@ -2713,7 +2778,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Pad work at Pad 2."
+      "log_latest": "B23 rollout prep underway."
     },
     {
       "id": "faa",
@@ -5215,13 +5280,6 @@
             "band": 3
           },
           {
-            "handle": "RoughRidersShow",
-            "outlet": "RoughRidersShow",
-            "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "ARealRocketMan",
             "outlet": "ARealRocketMan",
             "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
@@ -5300,6 +5358,29 @@
         "cardId": "rtf-faa-faa",
         "beatId": "rtf-faa-faa",
         "beatDate": ""
+      },
+      {
+        "id": "pill-B23-pad-f16-r2",
+        "box": "pad",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "label": "15 Dec",
+        "text": "Booster transport stand moved to ringyard for B23 rollout.",
+        "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+        "links": 1,
+        "at": "2026-12-15",
+        "endAt": "2026-12-15",
+        "sources": [
+          {
+            "url": "https://x.com/Flight2Starship/status/2132966352113844699"
+          }
+        ],
+        "sourceId": "x-2132966352113844699",
+        "sourceDate": "15 Dec",
+        "cardId": "rtf-pad-B23",
+        "beatId": "x-2132966352113844699",
+        "beatDate": "15 Dec"
       },
       {
         "id": "pill-PAD-pad-f16-r1",
@@ -6153,7 +6234,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T22:20:39.189Z"
+      "shown_at": "2026-12-15T22:35:36.972Z"
     }
   ],
   "confirmed_rolls": {
