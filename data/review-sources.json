@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132928682079694869",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132928682079694869",
+      "published_utc": "2026-12-15T20:00:00.000Z",
+      "text": "Ship 43.1, the Ship Nosecone and Payload bay test article has had its nosecone cut in two. The rest of it is still sitting in the can crusher.",
+      "tier": "2",
+      "retrieved_at": "2026-12-15T20:06:18.261Z",
+      "flight": 16
+    },
+    {
       "id": "2132923192842871122",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4601,23 +4612,7 @@
       "fixtures": [
         3
       ]
-    },
-    {
-      "id": "nsf-2026-10-18-spacex-flight-15-16-milestones",
-      "vehicle": "B23,S43",
-      "kind": "article",
-      "handle_or_outlet": "NASASpaceFlight.com",
-      "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-      "published_utc": "2026-10-18",
-      "published_uk": "2026-10-18",
-      "text": "Title: SpaceX working through Starship Flight 15 and 16 milestones\nAuthor: Chris Bergin and Arran Reid\nDate: October 18, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/\n\nFlight 16\n\nCurrent activity points to Booster 23 and Ship 43 as the likely vehicles for Flight 16. Both are well into preparations.\n\nShip 43 is currently inside Mega Bay 2 and was seen welcoming Ship 40 back to Starbase after its return from an ocean landing half a world away. The view showed Ship 40 entering the facility to be greeted by three Ships in total: Ships 42, 43, and 44.\n\nBooster 23 has already begun pre-launch testing with a trip to Massey’s for cryoproofing.\n\nThe testing concluded over the weekend with a Sunday morning trip back to Mega Bay 1 for engine installation.\n\n> It may be hot in South Texas but Starship Booster 23 was nice as frosty over at Massey's, as it underwent an extended cryo test over the course of 12 hours yesterday, as part of its pre-launch testing campaign.@NASASpaceflight | https://t.co/1bbXAEmS9g pic.twitter.com/81CohSc5ZW\n>\n> — Elisar Priel (@ENNEPS) October 16, 2026\n",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1,
-        3
-      ]
     }
   ],
-  "updated_at": "2026-12-15T19:51:06.739Z"
+  "updated_at": "2026-12-15T20:06:18.261Z"
 }

@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T19:51:06.835Z",
+  "updatedAt": "2026-12-15T20:06:18.348Z",
   "categories": [
     {
       "id": "cryo",
@@ -342,6 +342,47 @@
           }
         },
         {
+          "id": "review-2111857397866340626",
+          "date": "18 Oct",
+          "at": "2026-10-18T16:30:14.000Z",
+          "time_known": true,
+          "text": "Booster 23 left Massey's.",
+          "x_text": "Booster 23 left Massey's.",
+          "src": "@ARealRocketMan",
+          "source": "@ARealRocketMan",
+          "review_source": "@ARealRocketMan",
+          "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
+          "trust": "trusted",
+          "no_push": true,
+          "tier": 2,
+          "hardware": "B23",
+          "stage": "cryo",
+          "media_override": {
+            "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+            "post_id": "2111681468724601021",
+            "author": "TrackingTheSB",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg",
+            "fallback": true
+          },
+          "x_post": {
+            "post_id": "2111681468724601021",
+            "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+            "created_at": "2026-10-18T04:51:09.000Z",
+            "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
+            "author": {
+              "name": "Tracking The Starbase",
+              "username": "TrackingTheSB"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
+              }
+            ]
+          }
+        },
+        {
           "id": "x-2110889490336350574",
           "date": "15 Oct",
           "at": "2026-10-15",
@@ -659,52 +700,6 @@
             "default_photo": true,
             "fallback": true
           }
-        },
-        {
-          "id": "x-2111681468724601021",
-          "date": "18 Oct",
-          "at": "2026-10-18T04:51:09.000Z",
-          "text": "Booster 23 returned to Mega Bay 1 for engine installation.",
-          "x_text": "Booster 23 returned to Mega Bay 1 for engine installation.",
-          "src": "@TrackingTheSB",
-          "source": "TrackingTheSB",
-          "trust": "trusted",
-          "manual": true,
-          "backfill": "2026-10-19",
-          "flight": 16,
-          "stage": "cryo",
-          "hardware": "B23",
-          "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-          "x_post": {
-            "post_id": "2111681468724601021",
-            "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-            "created_at": "2026-10-18T04:51:09.000Z",
-            "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
-            "author": {
-              "name": "Tracking The Starbase",
-              "username": "TrackingTheSB"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
-              }
-            ]
-          },
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-            "post_id": "2111681468724601021",
-            "author": "TrackingTheSB",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
-          },
-          "tier": 2,
-          "log_text": "Booster 23 rolled back to the production site after cryo testing.",
-          "data_fix": "22 Nov reliability-b1 data fix: was a second 'completed' record for cryo_test|16|B23 (milestone {\"key\": \"cryo_test|16|B23\", \"type\": \"cryo_test\", \"flight\": 16, \"hardware\": \"B23\", \"phase\": \"completed\", \"migrated\": true}); the completion is the 16 Oct StarshipGazer cryo proof test, this is the rollback after it",
-          "time_known": false,
-          "review_source": "NASASpaceFlight.com"
         }
       ],
       "log_latest": "Both vehicles' engines are installed."
@@ -3425,6 +3420,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxp4lfk0-b04c52",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Test tank S43.1 nosecone was cut in two.",
+      "url": "https://x.com/RGVaerialphotos/status/2132928682079694869",
+      "at": "2026-12-15T20:00:00.000Z",
+      "date": "15 Dec"
+    },
+    {
       "id": "news-mxp3tdiw-3be70d",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3880,19 +3884,6 @@
       "box": "static",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxe39gnk-1a1300",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "You'll Thank Me Later departed Brownsville en route to Cape Canaveral.",
-      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
-      "at": "2026-12-08T02:37:14.000Z",
-      "date": "8 Dec",
-      "flight": 16,
-      "src": "@TrackingTheSB",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4096,6 +4087,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxe39gnk-1a1300",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "You'll Thank Me Later departed Brownsville en route to Cape Canaveral.",
+      "url": "https://x.com/TrackingTheSB/status/2130129548343656536",
+      "at": "2026-12-08T02:37:14.000Z",
+      "date": "8 Dec",
+      "flight": 16,
+      "src": "@TrackingTheSB",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxdz5z8o-fddec9",
       "kind": "news",
@@ -5155,19 +5159,12 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 1 · 13–15 Oct",
+        "label": "Round 1 · 13–18 Oct",
         "text": "Booster 23 completed cryo testing at Massey's.",
         "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
         "at": "2026-10-13",
-        "endAt": "2026-10-15",
+        "endAt": "2026-10-18",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-            "tier": 1,
-            "band": 1
-          },
           {
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
@@ -5474,43 +5471,14 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "12 Dec",
+        "sources": [],
         "text": "Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
-        "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+        "label": "12 Dec",
         "at": "2026-12-12T16:05:30.000Z",
-        "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "RoughRidersShow",
-            "outlet": "RoughRidersShow",
-            "url": "https://x.com/RoughRidersShow/status/2111682826219233549",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "ARealRocketMan",
-            "outlet": "ARealRocketMan",
-            "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
-            "tier": 2,
-            "band": 3
-          }
-        ],
+        "url": "https://x.com/VickiCocks15/status/2131782505586216966",
+        "implied": true,
         "milestoneKind": "engines_implied",
         "links": 1,
-        "implied": true,
         "cardId": "rtf-raptor-B23",
         "beatId": "beat-implied-B23",
         "beatDate": "12 Dec"
@@ -5953,25 +5921,41 @@
         }
       },
       {
-        "id": "beat-nsf-2026-10-18-spacex-flight-15-16-milestones",
-        "box": "raptor",
+        "id": "beat-2111857397866340626",
+        "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
         "date": "18 Oct",
-        "at": "2026-10-18",
-        "time_known": false,
-        "text": "Booster 23 returned to Mega Bay 1 for engine installation.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/",
-        "source": "NASASpaceFlight.com",
-        "kindEvent": "return_engines",
+        "at": "2026-10-18T16:30:14.000Z",
+        "time_known": true,
+        "text": "Booster 23 left Massey's.",
+        "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
+        "source": "@ARealRocketMan",
+        "kindEvent": "return",
         "media_override": {
-          "image": "images/booster-raptor-default.jpg",
-          "author": "StarshipGazer",
-          "post_url": "https://x.com/StarshipGazer/status/2092363913207693371",
-          "crop": "center",
-          "default_photo": true,
+          "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+          "post_id": "2111681468724601021",
+          "author": "TrackingTheSB",
+          "type": "photo",
+          "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg",
           "fallback": true
+        },
+        "x_post": {
+          "post_id": "2111681468724601021",
+          "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
+          "created_at": "2026-10-18T04:51:09.000Z",
+          "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
+          "author": {
+            "name": "Tracking The Starbase",
+            "username": "TrackingTheSB"
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
+            }
+          ]
         }
       },
       {
@@ -6176,7 +6160,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T19:51:05.994Z"
+      "shown_at": "2026-12-15T20:06:17.604Z"
     }
   ],
   "confirmed_rolls": {
