@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T18:51:04.915Z",
+  "updatedAt": "2026-12-15T19:05:48.507Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,15 @@
   },
   "feed_items": [
     {
+      "id": "flight-mxp2nlzg-e332a0",
+      "kind": "flight",
+      "title": "✅ Launch time confirmed",
+      "body": "20 Dec 21:00",
+      "at": "2026-12-15T19:05:42.412Z",
+      "date": "15 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxp1mfpc-3b8a7a",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3472,7 +3481,10 @@
       "body": "20 Dec 21:00",
       "at": "2026-12-14T19:35:25.511Z",
       "date": "14 Dec",
-      "flight": 16
+      "flight": 16,
+      "hidden": true,
+      "superseded_by": "flight-mxp2nlzg-e332a0",
+      "why": "S1 newer date replaces it"
     },
     {
       "id": "news-mxnnsv14-75e54b",
@@ -3885,16 +3897,6 @@
       "statement_key": "statement|f17|in january",
       "statement_lead": "Flight 17 estimated NET January",
       "statement_flight": 17
-    },
-    {
-      "id": "news-mxdy5ka8-0e53bb",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 was loaded onto the Starship transport barge.",
-      "url": "https://x.com/Blobifie/status/2130093559114305984",
-      "at": "2026-12-08T00:14:14.000Z",
-      "date": "8 Dec",
-      "src": "@Blobifie"
     }
   ],
   "hardware_flights": {
@@ -4098,6 +4100,16 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxdy5ka8-0e53bb",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was loaded onto the Starship transport barge.",
+      "url": "https://x.com/Blobifie/status/2130093559114305984",
+      "at": "2026-12-08T00:14:14.000Z",
+      "date": "8 Dec",
+      "src": "@Blobifie"
+    },
     {
       "id": "news-mxcw88a0-801eb8",
       "kind": "news",
@@ -6152,7 +6164,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T18:51:03.881Z"
+      "shown_at": "2026-12-15T19:05:47.432Z"
     }
   ],
   "confirmed_rolls": {
