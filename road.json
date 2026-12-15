@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "15 Dec",
-  "updatedAt": "2026-12-15T19:35:48.128Z",
+  "updatedAt": "2026-12-15T19:51:06.835Z",
   "categories": [
     {
       "id": "cryo",
@@ -3425,6 +3425,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxp3tdiw-3be70d",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "The latest version of the Starship-Super Heavy launch license was published.",
+      "url": "https://x.com/SpaceflightNow/status/2132923192842871122",
+      "at": "2026-12-15T19:38:11.000Z",
+      "date": "15 Dec",
+      "flight": 16
+    },
+    {
       "id": "flight-mxp2nlzg-e332a0",
       "kind": "flight",
       "title": "✅ Launch time confirmed",
@@ -3689,7 +3699,9 @@
       "date": "11 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@LabPadre"
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjhxneo-fa1791",
@@ -3881,22 +3893,6 @@
       "src": "@TrackingTheSB",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxdz5z8o-fddec9",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Musk said Starship could launch from Cape Canaveral sometime next month, in January, which points to Flight 17 with Booster 24.",
-      "url": "https://x.com/elonmusk/status/2130100684318290370",
-      "at": "2026-12-08T00:42:33.000Z",
-      "date": "8 Dec",
-      "flight": 17,
-      "later_flight": true,
-      "src": "@elonmusk",
-      "statement": true,
-      "statement_key": "statement|f17|in january",
-      "statement_lead": "Flight 17 estimated NET January",
-      "statement_flight": 17
     }
   ],
   "hardware_flights": {
@@ -4100,6 +4096,22 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxdz5z8o-fddec9",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Musk said Starship could launch from Cape Canaveral sometime next month, in January, which points to Flight 17 with Booster 24.",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
+      "at": "2026-12-08T00:42:33.000Z",
+      "date": "8 Dec",
+      "flight": 17,
+      "later_flight": true,
+      "src": "@elonmusk",
+      "statement": true,
+      "statement_key": "statement|f17|in january",
+      "statement_lead": "Flight 17 estimated NET January",
+      "statement_flight": 17
+    },
     {
       "id": "news-mxdy5ka8-0e53bb",
       "kind": "news",
@@ -6095,6 +6107,13 @@
   "predicted_candidates": [
     {
       "flight": 16,
+      "source": "Spaceflight Now",
+      "url": "https://x.com/SpaceflightNow/status/2132923192842871122",
+      "date": "2026-12-20",
+      "seen_at": "2026-12-15T19:38:11.000Z"
+    },
+    {
+      "flight": 16,
       "source": "X @TrackingTheSB",
       "url": "https://x.com/TrackingTheSB/status/2132219263335166180",
       "date": "2026-12-20",
@@ -6157,7 +6176,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-15T19:35:46.943Z"
+      "shown_at": "2026-12-15T19:51:05.994Z"
     }
   ],
   "confirmed_rolls": {
