@@ -4859,6 +4859,18 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "The launch license for Starship Flight 16 has been released (Flight2Starship, 15 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/Flight2Starship/status/2132919735884947672",
+      "at": "2026-12-15T19:24:27.000Z",
+      "sent_at": "2026-12-15T19:35:51.600Z",
+      "where": "mission",
+      "verdict": "silent: duplicate F16|other|15 Dec",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|15 Dec"
     }
   ]
 }
