@@ -4896,6 +4896,17 @@
       "verdict": "silent: minor other — test article (feed only)",
       "gate": "hold passed (1 run)",
       "key": "TA:S43.1|other|15 Dec"
+    },
+    {
+      "title": "🏗️ Pad activity: In progress",
+      "body": "Booster transport stand moved for B23 rollout prep.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2132966352113844699",
+      "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+      "at": "2026-12-15T22:29:41.000Z",
+      "sent_at": "2026-12-15T23:05:31.775Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 transport stand moved to ringyard.\" vs push \"Booster transport stand moved for B23 rollout prep.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
