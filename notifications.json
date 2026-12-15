@@ -4841,6 +4841,24 @@
       "gate": "not an X tracker post",
       "key": "flight|launch_date@20 Dec 21:00|15 Dec",
       "guard": "G1 (warn): identical push already sent 23.5h ago"
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Flight 16 received FAA launch licence with NET December 20 (NSF reports, 15 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+      "at": "2026-12-15T18:36:48.000Z",
+      "sent_at": "2026-12-15T19:20:48.758Z",
+      "where": "mission",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "F16|other|15 Dec",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
