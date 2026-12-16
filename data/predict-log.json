@@ -7722,6 +7722,28 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ]
+    },
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-16",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-16T02:50:36.127Z",
+      "confidence": 0.9,
+      "signals": [
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/Flight2Starship/status/2132966352113844699"
+        },
+        {
+          "kind": "spotter_ahead_of",
+          "weight": 0.2,
+          "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
+        }
+      ]
     }
   ]
 }
