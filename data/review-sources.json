@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133015053217493003",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2133015053217493003",
+      "published_utc": "2026-12-16T01:43:12.000Z",
+      "text": "Something has caught on fire at Starbase Massey's test site tonight. Starship 45 is there for cryo testing but doesn't appear to be impacted yet. 12/15/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T01:50:56.628Z",
+      "flight": 16
+    },
+    {
+      "id": "2133014191502188783",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133014191502188783",
+      "published_utc": "2026-12-16T01:39:47.000Z",
+      "text": "Its 2024, Theres a fire at masseys with a ship on the flame trench. Its 2025, Theres a fire at masseys with a ship (formerly) on the flame trench. Its 2026, Theres a fire at masseys with a ship on the flame trench.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T01:50:56.628Z",
+      "flight": 16
+    },
+    {
       "id": "2133012752356831416",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4561,37 +4583,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113132905941848427",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2113132905941848427",
-      "published_utc": "2026-10-22T04:58:39.000Z",
-      "published_uk": "2026-10-22T05:58:39+01:00",
-      "text": "Hello, Ship 43! https://t.co/HnIFkwqXxM",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
-    },
-    {
-      "id": "2113127803361378413",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2113127803361378413",
-      "published_utc": "2026-10-22T04:38:22.000Z",
-      "published_uk": "2026-10-22T05:38:22+01:00",
-      "text": "Ship 43 has left Megabay 2\n\nTrack Starbase Here: https://t.co/1mhe9Lqyzv \nJoin Our Discord Here: https://t.co/TRiUzEzgm9\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking #Starship #Starbase #SpaceX https://t.co/6RIMIed0bA",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T01:36:06.075Z"
+  "updated_at": "2026-12-16T01:50:56.628Z"
 }
