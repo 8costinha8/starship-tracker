@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T16:20:28.728Z",
+  "updatedAt": "2026-12-16T16:35:55.902Z",
   "categories": [
     {
       "id": "cryo",
@@ -2023,9 +2023,143 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "complete",
-      "latest": "Complete",
+      "status": "progress",
+      "latest": "Booster 23 scheduled to roll to the pad on December 17.",
       "history": [
+        {
+          "id": "x-2133237832953241927",
+          "date": "16 Dec",
+          "log_date": "16 Dec",
+          "at": "2026-12-16T16:28:27.000Z",
+          "text": "Booster 23 scheduled to roll to the pad on December 17.",
+          "x_text": "Booster 23 scheduled to roll to the pad on December 17.",
+          "push_text": "Booster 23 heading to pad tomorrow.",
+          "card_text": "Booster 23 scheduled to roll to the pad.",
+          "log_text": "Booster 23 scheduled to roll to the pad.",
+          "status_line": "Booster 23 heading to pad.",
+          "url": "https://x.com/VickiCocks15/status/2133237594024517986",
+          "src": "@VickiCocks15",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2133237594024517986",
+            "url": "https://x.com/VickiCocks15/status/2133237594024517986",
+            "created_at": "2026-12-16T16:27:30.000Z",
+            "text": "Booster 23 has left MB-1, staging in the Ring Yard...and guess what? She has become the first Booster to have decals! @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2133237318148370432/img/T2iS6I87oIVdH4yU.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2133237318148370432/vid/avc1/1280x720/NSaLyhlYarVewLMW.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2133237832953241927",
+            "2133237594024517986"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "tier": 2,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2133237594024517986",
+            "post_id": "2133237594024517986",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2133237318148370432/img/T2iS6I87oIVdH4yU.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2133237318148370432/vid/avc1/1280x720/NSaLyhlYarVewLMW.mp4?tag=14"
+          },
+          "cascade": {
+            "first_at": "2026-12-16T16:28:27.000Z",
+            "sources": [
+              {
+                "post_id": "2133237594024517986",
+                "author": "VickiCocks15",
+                "tier": 3,
+                "at": "2026-12-16T16:28:27.000Z"
+              }
+            ]
+          },
+          "push": {
+            "title": "🏗️ Pad activity: In progress",
+            "url": "https://x.com/VickiCocks15/status/2133237594024517986",
+            "at": "2026-12-16T16:27:30.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "@VickiCocks15"
+        },
+        {
+          "id": "x-2133237269595128219",
+          "date": "16 Dec",
+          "log_date": "16 Dec",
+          "at": "2026-12-16T16:26:13.000Z",
+          "text": "Launch Mount Service Structure moved from LM-2 toward D1 gate.",
+          "x_text": "Launch Mount Service Structure moved from LM-2 toward D1 gate.",
+          "push_text": "Service structure moved at pad.",
+          "card_text": "Service structure moved from LM-2.",
+          "log_text": "Service structure moved from LM-2.",
+          "status_line": "Pad work ongoing at LM-2.",
+          "url": "https://x.com/VickiCocks15/status/2133237269595128219",
+          "src": "@VickiCocks15",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "pad",
+          "hardware": "Pad 2",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2133237269595128219",
+            "url": "https://x.com/VickiCocks15/status/2133237269595128219",
+            "created_at": "2026-12-16T16:26:13.000Z",
+            "text": "The Launch Mount Service Structure has been moved from next to LM-2 towards the D1 gate. @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2133237129501143040/img/0N5UlWTtPi_xcEB7.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2133237129501143040/vid/avc1/1280x720/Ar3v57m_rwJLrsvh.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2133237269595128219",
+            "2133237074690183504"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2133237269595128219",
+            "post_id": "2133237269595128219",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2133237129501143040/img/0N5UlWTtPi_xcEB7.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2133237129501143040/vid/avc1/1280x720/Ar3v57m_rwJLrsvh.mp4?tag=14"
+          },
+          "tier": 2,
+          "push": {
+            "title": "🏗️ Pad activity",
+            "url": "https://x.com/VickiCocks15/status/2133237269595128219",
+            "at": "2026-12-16T16:26:13.000Z",
+            "body": "Likely pad activity.",
+            "unconfirmed": true
+          },
+          "review_source": "@VickiCocks15"
+        },
         {
           "id": "x-2132966352113844699",
           "date": "16 Dec",
@@ -2811,7 +2945,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Booster 23 rolled out."
+      "log_latest": "Booster 23 heading to pad."
     },
     {
       "id": "faa",
@@ -3587,6 +3721,26 @@
   },
   "feed_items": [
     {
+      "id": "news-mxqch88o-240cd3",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A road delay notice announced Booster 23 to the pad tomorrow.",
+      "url": "https://x.com/VickiCocks15/status/2133237832953241927",
+      "at": "2026-12-16T16:28:27.000Z",
+      "date": "16 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxqcdckw-b528a0",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "The service structure was removed from LM-2 this morning.",
+      "url": "https://x.com/VickiCocks15/status/2133237074690183504",
+      "at": "2026-12-16T16:25:26.000Z",
+      "date": "16 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxq8jao8-57863c",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3851,7 +4005,9 @@
       "date": "12 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@LabPadre"
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjnzddc-58140e",
@@ -3863,7 +4019,9 @@
       "date": "12 Dec",
       "flight": 16,
       "box": "cryo",
-      "src": "@StarbaseInfos"
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjnhd80-f12b1a",
@@ -4022,34 +4180,6 @@
       "flight": 16,
       "box": "static",
       "src": "@Flight2Starship",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxg1v674-c02bee",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 23 was rolled out to Pad 2 for a static fire.",
-      "url": "https://x.com/Flight2Starship/status/2130626932022681750",
-      "at": "2026-12-09T11:33:40.000Z",
-      "date": "9 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@Flight2Starship",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxfpxhu0-f1245b",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 23 moved out of the ringyard.",
-      "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
-      "at": "2026-12-09T05:59:33.000Z",
-      "date": "9 Dec",
-      "flight": 16,
-      "src": "@RGVaerialphotos",
-      "box": "static",
       "hidden": true,
       "why": "C1 cap"
     }
@@ -4262,6 +4392,34 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxg1v674-c02bee",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was rolled out to Pad 2 for a static fire.",
+      "url": "https://x.com/Flight2Starship/status/2130626932022681750",
+      "at": "2026-12-09T11:33:40.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxfpxhu0-f1245b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 moved out of the ringyard.",
+      "url": "https://x.com/RGVaerialphotos/status/2130542850400211252",
+      "at": "2026-12-09T05:59:33.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "src": "@RGVaerialphotos",
+      "box": "static",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxfp8hdc-f5aaac",
       "kind": "news",
@@ -5216,25 +5374,11 @@
         "endAt": "2026-10-26",
         "sources": [
           {
-            "handle": "NASASpaceflight",
-            "outlet": "NASASpaceflight",
-            "url": "https://x.com/NASASpaceflight/status/2114568166651428965",
-            "tier": 1,
-            "band": 1
-          },
-          {
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
             "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
             "tier": 1,
             "band": 1
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2114565423912108360",
-            "tier": 2,
-            "band": 2
           },
           {
             "handle": "RGVaerialphotos",
@@ -5435,20 +5579,20 @@
         "vehicleId": "B23",
         "flight": 16,
         "label": "16 Dec",
-        "text": "Booster 23 has left Mega Bay 3.",
-        "url": "https://x.com/Blobifie/status/2133224299456782722",
+        "text": "Booster 23 scheduled to roll to the pad on December 17.",
+        "url": "https://x.com/VickiCocks15/status/2133237594024517986",
         "links": 1,
         "at": "2026-12-16",
         "endAt": "2026-12-16",
         "sources": [
           {
-            "url": "https://x.com/Blobifie/status/2133224299456782722"
+            "url": "https://x.com/VickiCocks15/status/2133237594024517986"
           }
         ],
-        "sourceId": "x-2132966352113844699",
+        "sourceId": "x-2133237832953241927",
         "sourceDate": "16 Dec",
         "cardId": "rtf-pad-B23",
-        "beatId": "x-2132966352113844699",
+        "beatId": "x-2133237832953241927",
         "beatDate": "16 Dec"
       },
       {
@@ -5457,12 +5601,12 @@
         "vehicle": "Pad 2",
         "vehicleId": "PAD",
         "flight": 16,
-        "label": "5–13 Dec",
+        "label": "5–16 Dec",
         "text": "Deluge test completed at Pad 2.",
         "url": "https://x.com/VickiCocks15/status/2131315165417062601",
         "links": 1,
         "at": "2026-12-05",
-        "endAt": "2026-12-13",
+        "endAt": "2026-12-16",
         "sources": [
           {
             "url": "https://x.com/VickiCocks15/status/2131315165417062601"
@@ -6320,7 +6464,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T16:20:27.690Z"
+      "shown_at": "2026-12-16T16:35:55.244Z"
     }
   ],
   "confirmed_rolls": {
