@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133012752356831416",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133012752356831416",
+      "published_utc": "2026-12-16T01:34:04.000Z",
+      "text": "We have no confirmation of what's happening, but there appears to be some kind of fire at the Massey's test site, where Ship 45 was preparing to undergo cryo testing. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T01:36:06.075Z",
+      "flight": 16
+    },
+    {
+      "id": "2133012173375053845",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133012173375053845",
+      "published_utc": "2026-12-16T01:31:46.000Z",
+      "text": "Yo Masseys is on fire rn with Ship 45 just chilling nearby 😭😭",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T01:36:06.075Z",
+      "flight": 16
+    },
+    {
       "id": "2133008430432755720",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4569,33 +4591,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113124169768718520",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2113124169768718520",
-      "published_utc": "2026-10-22T04:23:56.000Z",
-      "published_uk": "2026-10-22T05:23:56+01:00",
-      "text": "Ship 43 has been lifted onto the cryo stand and has been moved out of Megabay 2!! https://t.co/HWt9DivfQQ https://t.co/7FWlgdyV82",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027/",
-      "published_utc": "2026-10-21T16:46:19Z",
-      "text": "\"We have had significant constructive engagement with the FAA.\"",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-16T01:20:41.860Z"
+  "updated_at": "2026-12-16T01:36:06.075Z"
 }
