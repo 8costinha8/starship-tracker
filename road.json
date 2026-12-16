@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T15:06:04.993Z",
+  "updatedAt": "2026-12-16T15:20:38.256Z",
   "categories": [
     {
       "id": "cryo",
@@ -6312,17 +6312,17 @@
       "confidence": 1,
       "signals": [
         {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/Flight2Starship/status/2133214191456498142"
+        },
+        {
           "kind": "road_delay",
           "weight": 0.3,
           "url": "https://x.com/LabPadre/status/2133212589597298737"
-        },
-        {
-          "kind": "ringwall_or_mb_exit",
-          "weight": 0.3,
-          "url": "https://x.com/Flight2Starship/status/2132966352113844699"
         }
       ],
-      "shown_at": "2026-12-16T15:06:04.119Z"
+      "shown_at": "2026-12-16T15:20:37.482Z"
     }
   ],
   "confirmed_rolls": {
