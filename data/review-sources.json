@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133212589597298737",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133212589597298737",
+      "published_utc": "2026-12-16T14:48:09.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Thursday, December 17th 2026 10:00 → 14:00 CST — Production to Pad https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T14:51:04.048Z",
+      "flight": 16
+    },
+    {
+      "id": "2133210059299541013",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133210059299541013",
+      "published_utc": "2026-12-16T14:38:05.000Z",
+      "text": "🚧 NEW · Starbase road delay Production to Pad 🕒 Dec 17, 10:00 AM → 2:00 PM CT 🌐 Dec 17, 16:00 → 20:00 UTC ⏳ Starts in 1d 1h Likely vehicle transport between the build site and the launch site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T14:51:04.048Z",
+      "flight": 16
+    },
+    {
       "id": "2133179976589418600",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4513,37 +4535,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113941533502394760",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2113941533502394760",
-      "published_utc": "2026-10-24T10:31:51.000Z",
-      "published_uk": "2026-10-24T11:31:51+01:00",
-      "text": "Ship 43 has completed its first cryogenic proof test since moving to Massey's test site a couple of days ago!!!\n\nThe ship also actuated its flaps during the test! https://t.co/IiGCZ0UiMC https://t.co/vNLKlOwWy3",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
-    },
-    {
-      "id": "2113884113765646669",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2113884113765646669",
-      "published_utc": "2026-10-24T06:43:41.000Z",
-      "published_uk": "2026-10-24T07:43:41+01:00",
-      "text": "Starship Ship 43 got quickly to work after arriving to Massey's undergoing multiple rounds of cryo testing over 10 hours during the afternoon and into the night.\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/1RseTQ9iUL",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T14:35:30.443Z"
+  "updated_at": "2026-12-16T14:51:04.048Z"
 }

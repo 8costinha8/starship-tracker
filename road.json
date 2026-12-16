@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T14:35:30.504Z",
+  "updatedAt": "2026-12-16T14:51:04.119Z",
   "categories": [
     {
       "id": "cryo",
@@ -3554,6 +3554,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxq8jao8-57863c",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A Starbase road delay from production to pad was announced.",
+      "url": "https://x.com/StarbaseInfos/status/2133210059299541013",
+      "at": "2026-12-16T14:38:05.000Z",
+      "date": "16 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxpsugkg-84a3a8",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3831,7 +3841,9 @@
       "date": "12 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@StarbaseInfos"
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjn9lwg-8d852a",
@@ -4004,20 +4016,6 @@
       "flight": 16,
       "src": "@RGVaerialphotos",
       "box": "static",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxfp8hdc-f5aaac",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starbase road delay from production to pad was cancelled.",
-      "url": "https://x.com/StarbaseInfos/status/2130537952736387091",
-      "at": "2026-12-09T05:40:06.000Z",
-      "date": "9 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@StarbaseInfos",
       "hidden": true,
       "why": "C1 cap"
     }
@@ -4230,6 +4228,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxfp8hdc-f5aaac",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from production to pad was cancelled.",
+      "url": "https://x.com/StarbaseInfos/status/2130537952736387091",
+      "at": "2026-12-09T05:40:06.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxenjgqw-4b9241",
       "kind": "news",
@@ -5208,20 +5220,6 @@
             "handle": "Blobifie",
             "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2113741703119253806",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2113884113765646669",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "_Testflight_",
-            "outlet": "_Testflight_",
-            "url": "https://x.com/_Testflight_/status/2113941533502394760",
             "tier": 2,
             "band": 3
           },
@@ -6315,7 +6313,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T14:35:29.914Z"
+      "shown_at": "2026-12-16T14:51:03.434Z"
     }
   ],
   "confirmed_rolls": {
