@@ -4907,6 +4907,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 transport stand moved to ringyard.\" vs push \"Booster transport stand moved for B23 rollout prep.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "📜 FAA licence: Confirmed",
+      "body": "FAA clears Flight 16.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2133008430432755720",
+      "url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+      "at": "2026-12-16T01:16:53.000Z",
+      "sent_at": "2026-12-16T01:36:09.026Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"FAA issued clearance for Flight 16.\" vs push \"FAA clears Flight 16.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
