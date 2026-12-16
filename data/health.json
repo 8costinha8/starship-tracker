@@ -108,8 +108,14 @@
     ]
   },
   "card_health": {
-    "open": 1,
+    "open": 2,
     "items": [
+      {
+        "card": "F16 rtf-cryo-B23",
+        "issue": "a non-event leads the card",
+        "evidence_url": "https://x.com/YouTubeify/status/2116198873345544505",
+        "first_seen": "2026-12-16T15:50:35.653Z"
+      },
       {
         "card": "S40 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
@@ -117,7 +123,7 @@
         "first_seen": "2026-12-16T07:51:08.202Z"
       }
     ],
-    "at": "2026-12-16T07:51:08.202Z"
+    "at": "2026-12-16T15:50:35.653Z"
   },
   "needs_review": {
     "size": 39,
