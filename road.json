@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T00:05:40.721Z",
+  "updatedAt": "2026-12-16T00:20:31.375Z",
   "categories": [
     {
       "id": "cryo",
@@ -6220,28 +6220,7 @@
       }
     }
   },
-  "predictions": [
-    {
-      "vehicle": "B23",
-      "card": "rtf-static-B23",
-      "step": "static_fire",
-      "text": "Static fire likely in the coming days.",
-      "confidence": 0.9,
-      "signals": [
-        {
-          "kind": "ringwall_or_mb_exit",
-          "weight": 0.3,
-          "url": "https://x.com/Flight2Starship/status/2132966352113844699"
-        },
-        {
-          "kind": "spotter_ahead_of",
-          "weight": 0.2,
-          "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
-        }
-      ],
-      "shown_at": "2026-12-16T00:05:39.984Z"
-    }
-  ],
+  "predictions": [],
   "confirmed_rolls": {
     "B23": {
       "id": "fv-b781c15a6e",

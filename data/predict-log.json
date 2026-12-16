@@ -7515,6 +7515,15 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ]
+    },
+    {
+      "type": "outcome",
+      "id": "B23|static_fire|2026-12-16",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "outcome": "hit",
+      "outcome_at": "2026-12-16T00:20:30.353Z",
+      "lag_h": 0.2
     }
   ]
 }
