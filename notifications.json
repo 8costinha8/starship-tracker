@@ -5014,6 +5014,18 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Starship Flight 16 is no longer pending regulatory approval (NSF reports, 16 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/NASASpaceflight/status/2133290871017685068",
+      "at": "2026-12-16T19:59:12.000Z",
+      "sent_at": "2026-12-16T20:06:01.799Z",
+      "where": "mission",
+      "verdict": "silent: minor other — a push went out 3.0h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "F16|other|16 Dec"
     }
   ]
 }
