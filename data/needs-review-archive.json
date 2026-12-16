@@ -54896,6 +54896,214 @@
       "msg": "summary_long F16 cryo review-2116198873345544505: Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
       "archived_at": "2026-12-16T05:50:38.815Z",
       "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-tense",
+      "item": "Feed news-mxjgtec0-794d25",
+      "values": [
+        "Propellant loading started for Booster 23 ahead of static fire test."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "prep or speculation wording: R5/R6 keep it off the lead and fold it away once the step is done"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-tense",
+      "item": "Flight Log raptor Ship 43 26 Oct",
+      "values": [
+        "Due to receive all six Raptor 3 engines at Mega Bay 2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "prep or speculation wording: R5/R6 keep it off the lead and fold it away once the step is done"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Booster 23 › 11 Dec · 20:55",
+      "values": [
+        "Fuelling started for Booster 23 ahead of static fire."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "prep or speculation wording: R5/R6 keep it off the lead and fold it away once the step is done"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "duplicate (type + item + values)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "duplicate (type + item + values)"
+    },
+    {
+      "date": "2026-12-10T06:05:31.867Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/VickiCocks15/status/2130756469276524867",
+      "values": [
+        "Booster 23 released by chopsticks at Pad 2.",
+        "Booster 23 released by chopsticks with gridfin test at pad."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 released by chopsticks with gridfin test at pad.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "superseded by a newer item on the same card"
+    },
+    {
+      "date": "2026-12-09T06:06:16.832Z",
+      "type": "render-date",
+      "item": "cryo|B23",
+      "values": [
+        "15 Oct",
+        "13–15 Oct"
+      ],
+      "sources": [],
+      "reason": "one event time on every view",
+      "kept": null,
+      "msg": "cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct",
+      "archived_at": "2026-12-16T06:05:33.470Z",
+      "archived_why": "superseded by a newer item on the same card"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "x-2133008430432755720",
+      "values": [
+        "FAA provided regulatory clearance for Flight 16."
+      ],
+      "sources": [
+        "https://x.com/SpaceflightNow/status/2133008430432755720"
+      ],
+      "reason": "card summary is 48 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 faa x-2133008430432755720: FAA provided regulatory clearance for Flight 16.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "x-2132966352113844699",
+      "values": [
+        "Booster 23 transport stand moved to ringyard."
+      ],
+      "sources": [
+        "https://x.com/Flight2Starship/status/2132966352113844699"
+      ],
+      "reason": "card summary is 45 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 pad x-2132966352113844699: Booster 23 transport stand moved to ringyard.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "x-2132966352113844699",
+      "values": [
+        "Booster transport stand moved to ringyard for B23 rollout."
+      ],
+      "sources": [
+        "https://x.com/Flight2Starship/status/2132966352113844699"
+      ],
+      "reason": "card summary is 58 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 pad x-2132966352113844699: Booster transport stand moved to ringyard for B23 rollout.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "x-2131889192523219213",
+      "values": [
+        "Booster 23 removal from launch mount completed."
+      ],
+      "sources": [
+        "https://x.com/VickiCocks15/status/2131889192523219213"
+      ],
+      "reason": "card summary is 47 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2131889192523219213: Booster 23 removal from launch mount completed.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "x-2131889192523219213",
+      "values": [
+        "Launch mount service structure lifted after B23 removal."
+      ],
+      "sources": [
+        "https://x.com/VickiCocks15/status/2131889192523219213"
+      ],
+      "reason": "card summary is 56 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 static x-2131889192523219213: Launch mount service structure lifted after B23 removal.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "raptor-implied-B23",
+      "values": [
+        "Booster 23 has all 33 Raptors installed, confirmed by its static fire."
+      ],
+      "sources": [
+        "https://x.com/VickiCocks15/status/2131782505586216966"
+      ],
+      "reason": "card summary is 70 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 raptor raptor-implied-B23: Booster 23 has all 33 Raptors installed, confirmed by its static fire.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
+    },
+    {
+      "date": "2026-12-16T06:05:33.708Z",
+      "type": "summary_long",
+      "item": "review-2116198873345544505",
+      "values": [
+        "Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed."
+      ],
+      "sources": [
+        "https://x.com/YouTubeify/status/2116198873345544505"
+      ],
+      "reason": "card summary is 117 chars (one-line limit 38); shown clamped",
+      "kept": null,
+      "msg": "summary_long F16 cryo review-2116198873345544505: Left Massey's for Mega Bay 1. No visible testing during the 28–30 Oct visit; an ambient pressure test is unconfirmed.",
+      "archived_at": "2026-12-16T06:05:33.758Z",
+      "archived_why": "summary_long self-fix: the 38-char card_text is used, not a review item"
     }
   ],
   "_about": "Append-only archive of needs-review items resolved by scripts/needs-review-drain.js (R9). Nothing is deleted: each item keeps its original fields plus archived_at and archived_why."

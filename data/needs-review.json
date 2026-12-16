@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/SpaceflightNow/status/2133008430432755720",
+      "values": [
+        "FAA licence issued for Flight 16.",
+        "FAA issued clearance for Flight 16."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log faa FAA licence 16 Dec · 01:16: \"FAA licence issued for Flight 16.\" ≠ Road card FAA licence: \"FAA issued clearance for Flight 16.\" (same post https://x.com/SpaceflightNow/status/2133008430432755720)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/VickiCocks15/status/2130756469276524867",
+      "values": [
+        "Booster 23 released by chopsticks at Pad 2.",
+        "Booster 23 deployed by chopsticks at Pad 2."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23 › 9 Dec · 20:08: \"Booster 23 deployed by chopsticks at Pad 2.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/Flight2Starship/status/2132966352113844699",
+      "values": [
+        "Booster 23 transport stand moved to ringyard.",
+        "Booster transport stand moved to ringyard for B23 rollout."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" ≠ Road card Pad activity · Booster 23: \"Booster transport stand moved to ringyard for B23 rollout.\" (same post https://x.com/Flight2Starship/status/2132966352113844699)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-shorthand",
+      "item": "Road card Pad activity · Booster 23",
+      "values": [
+        "Booster transport stand moved to ringyard for B23 rollout."
+      ],
+      "sources": [],
+      "reason": "spell it out (orbital launch mount, ship quick disconnect, Pad 2, Flight 15, Ship 42 …)",
+      "kept": null,
+      "msg": "Road card Pad activity · Booster 23: \"Booster transport stand moved to ringyard for B23 rollout.\" uses shorthand 'B23'"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-date",
+      "item": "cryo|B23",
+      "values": [
+        "15 Oct",
+        "13–18 Oct"
+      ],
+      "sources": [],
+      "reason": "one event time on every view",
+      "kept": null,
+      "msg": "cryo B23: Flight Log shows 15 Oct, Road card shows 13–18 Oct"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-tense",
+      "item": "Flight Log pad Booster 23 15 Dec",
+      "values": [
+        "Booster 23 transport stand moved to ringyard."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "render-tense",
+      "item": "Road card Pad activity · Booster 23 › 15 Dec · 22:29",
+      "values": [
+        "Booster 23 transport stand moved to ringyard."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Pad activity · Booster 23 › 15 Dec · 22:29: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-16T06:05:33.467Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-14T15:05:40.325Z",
       "type": "photo_pick",
       "card_id": "fv-c5a7b75842",
@@ -357,19 +455,6 @@
     {
       "date": "2026-12-10T06:05:31.867Z",
       "type": "render-mismatch",
-      "item": "https://x.com/VickiCocks15/status/2130756469276524867",
-      "values": [
-        "Booster 23 released by chopsticks at Pad 2.",
-        "Booster 23 released by chopsticks with gridfin test at pad."
-      ],
-      "sources": [],
-      "reason": "one wording per event on card and feed",
-      "kept": null,
-      "msg": "Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 released by chopsticks with gridfin test at pad.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)"
-    },
-    {
-      "date": "2026-12-10T06:05:31.867Z",
-      "type": "render-mismatch",
       "item": "https://x.com/Flight2Starship/status/2130626932022681750",
       "values": [
         "Booster 23 rolled out to Pad 2.",
@@ -416,19 +501,6 @@
       "reason": "spell it out (orbital launch mount, ship quick disconnect, Pad 2, Flight 15, Ship 42 …)",
       "kept": null,
       "msg": "Road card Pad activity · Launch pad › 9 Dec · 01:02: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'"
-    },
-    {
-      "date": "2026-12-09T06:06:16.832Z",
-      "type": "render-date",
-      "item": "cryo|B23",
-      "values": [
-        "15 Oct",
-        "13–15 Oct"
-      ],
-      "sources": [],
-      "reason": "one event time on every view",
-      "kept": null,
-      "msg": "cryo B23: Flight Log shows 15 Oct, Road card shows 13–15 Oct"
     },
     {
       "date": "2026-12-09T06:06:16.832Z",
