@@ -5026,6 +5026,19 @@
       "verdict": "silent: minor other — a push went out 3.0h ago (quiet window 6h)",
       "gate": "second trusted source agrees",
       "key": "F16|other|16 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A Starbase road delay from Masseys to production was announced.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxqmlzew-43f266",
+      "url": "https://x.com/StarbaseInfos/status/2133309212289605838",
+      "at": "2026-12-16T21:12:05.000Z",
+      "sent_at": "2026-12-16T21:50:53.375Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 4.7h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "starship|other|16 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
     }
   ]
 }
