@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T01:05:26.622Z",
+  "updatedAt": "2026-12-16T01:20:41.991Z",
   "categories": [
     {
       "id": "cryo",
@@ -2785,10 +2785,76 @@
       "icon": "📜",
       "name": "FAA licence",
       "color": "#2FD3B0",
-      "status": "none",
-      "latest": "No Flight 16 licence yet.",
-      "history": [],
-      "log_latest": "No Flight 16 licence yet."
+      "status": "complete",
+      "latest": "Confirmed",
+      "history": [
+        {
+          "id": "x-2133008430432755720",
+          "date": "16 Dec",
+          "log_date": "16 Dec",
+          "at": "2026-12-16T01:16:53.000Z",
+          "text": "FAA provided regulatory clearance for Flight 16.",
+          "x_text": "FAA provided regulatory clearance for Flight 16.",
+          "push_text": "FAA clears Flight 16.",
+          "card_text": "FAA issued clearance for Flight 16.",
+          "log_text": "FAA issued clearance for Flight 16.",
+          "status_line": "FAA licence issued for Flight 16.",
+          "url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+          "src": "@SpaceflightNow",
+          "trust": "trusted",
+          "x_first": true,
+          "stage": "faa",
+          "hardware": "FAA",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2133008430432755720",
+            "url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+            "created_at": "2026-12-16T01:16:53.000Z",
+            "text": "The past few days brought notable developments for SpaceX's Starship program. The first Super Heavy booster to arrive in Florida was brought to the Gigabay at the Kennedy Space Center and the FAA provided regulatory clearance for Flight 16. Watch:",
+            "author": {
+              "name": "Spaceflight Now",
+              "username": "SpaceflightNow",
+              "avatar": "https://pbs.twimg.com/profile_images/1374417148483829765/nNF5rshy_normal.jpg"
+            },
+            "media": [],
+            "link": {
+              "url": "https://www.youtube.com/watch?v=v8eZPKIg2cc&feature=youtu.be",
+              "title": "SpaceX Starship launch from Texas imminent as Florida receives its 1st Super Heavy booster",
+              "description": "SpaceX Starship program is making some big moves literally and meta...",
+              "image": "https://pbs.twimg.com/news_img/2133008434044010496/yFO6VRU8?format=jpg&name=orig"
+            }
+          },
+          "x_posts": [
+            "2133008430432755720"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+            "post_id": "2133008430432755720",
+            "author": "SpaceflightNow",
+            "type": "photo",
+            "image": "https://pbs.twimg.com/news_img/2133008434044010496/yFO6VRU8?format=jpg&name=orig"
+          },
+          "tier": 1,
+          "milestone": {
+            "key": "licence|16|FAA",
+            "type": "licence",
+            "flight": 16,
+            "hardware": "FAA",
+            "phase": "completed"
+          },
+          "complete": true,
+          "push": {
+            "title": "📜 FAA licence: Confirmed",
+            "url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+            "at": "2026-12-16T01:16:53.000Z"
+          },
+          "frameChecked": true,
+          "review_source": "Spaceflight Now"
+        }
+      ],
+      "log_latest": "FAA licence issued for Flight 16."
     },
     {
       "id": "date",
@@ -5261,13 +5327,6 @@
           {
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2111910187972096488",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
             "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
             "tier": 2,
             "band": 2
@@ -5336,6 +5395,29 @@
         "cardId": "rtf-cryo-B22",
         "beatId": "rtf-cryo-B22",
         "beatDate": ""
+      },
+      {
+        "id": "pill-FAA-faa-f16-r1",
+        "box": "faa",
+        "vehicle": "FAA licence",
+        "vehicleId": "FAA",
+        "flight": 16,
+        "label": "16 Dec",
+        "text": "FAA provided regulatory clearance for Flight 16.",
+        "url": "https://x.com/SpaceflightNow/status/2133008430432755720",
+        "links": 1,
+        "at": "2026-12-16",
+        "endAt": "2026-12-16",
+        "sources": [
+          {
+            "url": "https://x.com/SpaceflightNow/status/2133008430432755720"
+          }
+        ],
+        "sourceId": "x-2133008430432755720",
+        "sourceDate": "16 Dec",
+        "cardId": "rtf-faa-faa",
+        "beatId": "x-2133008430432755720",
+        "beatDate": "16 Dec"
       },
       {
         "id": "pill-FAA-faa-f15-r2",
@@ -6218,6 +6300,17 @@
           "https://x.com/VickiCocks15/status/2131782505586216966"
         ]
       }
+    },
+    "flight": {
+      "licence": {
+        "count": 1,
+        "dates": [
+          "2026-12-16T01:16:53.000Z"
+        ],
+        "src": [
+          "https://x.com/SpaceflightNow/status/2133008430432755720"
+        ]
+      }
     }
   },
   "predictions": [
@@ -6239,7 +6332,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T01:05:26.053Z"
+      "shown_at": "2026-12-16T01:20:40.999Z"
     }
   ],
   "confirmed_rolls": {
