@@ -8,6 +8,39 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133348151444623859",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133348151444623859",
+      "published_utc": "2026-12-16T23:46:49.000Z",
+      "text": "Starship Update with Ryan Caton (@dpoddolphinpro) ➡️https://t.co/2Br9yG371v",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T23:51:00.012Z",
+      "flight": 16
+    },
+    {
+      "id": "2133347936511947237",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133347936511947237",
+      "published_utc": "2026-12-16T23:45:58.000Z",
+      "text": "The Prod to Pad Road Delay notice has been removed from the website, leaving only the Massey's to Prod still scheduled.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T23:51:00.012Z",
+      "flight": 16
+    },
+    {
+      "id": "2133347680822952412",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+      "published_utc": "2026-12-16T23:44:57.000Z",
+      "text": "Confusing! Booster 23 has gone back into the barn...with the load spreader being lifted at the same time. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T23:51:00.012Z",
+      "flight": 16
+    },
+    {
       "id": "2133345255101698263",
       "kind": "x_post",
       "handle_or_outlet": "RGV Aerial",
@@ -4431,53 +4464,7 @@
       "fixtures": [
         4
       ]
-    },
-    {
-      "id": "2115277795823632541",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
-      "published_utc": "2026-10-28T03:01:41.000Z",
-      "published_uk": "2026-10-28T03:01:41+00:00",
-      "text": "Booster 23 has been placed on the cryogenic proof stand while its predecessor, Booster 22, is undergoing checkouts following its return to MB1 in the early A.M. yesterday.\n\nFollow Our Journey: https://t.co/7M81jpsjeo \n\n📸NSF | Starbase Live | https://t.co/CAVBNbMLAt  \n\n#Tracking ⁠#Starship #Starbase #SpaceX",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2115273757849690389",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2115273757849690389",
-      "published_utc": "2026-10-28T02:45:38.000Z",
-      "published_uk": "2026-10-28T02:45:38+00:00",
-      "text": "After being closed, then briefly stopping on the way back up, the door is now fully open, revealing Booster 23 on the cryogenic proof stand. https://t.co/lw32G47TW2",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2115133927534854275",
-      "vehicle": "S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Kisalay_",
-      "url": "https://x.com/Kisalay_/status/2115133927534854275",
-      "published_utc": "2026-10-27T17:30:00.000Z",
-      "published_uk": "2026-10-27T17:30:00+00:00",
-      "text": "Before you trust a ship to fly, you try to break it on purpose.\n\nSpaceX pulled the engines off Starship Ship 42 and rolled it back to its test site at Massey's for more cryogenic proof testing, ahead of Flight 15.\n\nNot a failure. Not a delay story. A pressure test designed to find weak spots on the ground.\n\nWhat a cryo proof test does:\n• Fill the tanks with super cold liquid\n• Pressurize them beyond anything they'll see in flight\n• Prove the welds and domes hold when the steel is at its most brittle\n\nWhy the engines come off:\nRaptors are some of the most expensive parts on the ship. Removing them protects the hardware and lets SpaceX test the tanks as a bare structure. After that, Ship 42 goes back to Mega Bay 2 to get its engines and do its own static fire.\n\nMeanwhile:\n• Booster 22 completed a full duration 33 engine static fire on October 25\n• SpaceX is targeting Flight 15 for November\n• The plan is to try catching both the booster and the ship\n\nThe fine print: SpaceX hasn't said why Ship 42 needed the extra tank test, and the Flight 15 date can still move.\n\nBreak it on the ground.\n\nSo it doesn't break in the sky.\n\nWould you rather see more tests or faster launches?",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ],
-      "expected_exclude": true
     }
   ],
-  "updated_at": "2026-12-16T23:35:49.636Z"
+  "updated_at": "2026-12-16T23:51:00.012Z"
 }

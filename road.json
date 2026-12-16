@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T23:35:49.751Z",
+  "updatedAt": "2026-12-16T23:51:00.089Z",
   "categories": [
     {
       "id": "cryo",
@@ -133,33 +133,6 @@
                 "at": "2026-10-28T05:18:28.000Z"
               }
             ]
-          }
-        },
-        {
-          "id": "review-2115277795823632541",
-          "date": "28 Oct",
-          "at": "2026-10-28T03:01:41.000Z",
-          "time_known": true,
-          "text": "Booster 23 began cryo testing at Massey's.",
-          "x_text": "Booster 23 began cryo testing at Massey's.",
-          "src": "@TrackingTheSB",
-          "source": "@TrackingTheSB",
-          "review_source": "@TrackingTheSB",
-          "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 2,
-          "hardware": "B23",
-          "stage": "cryo",
-          "media_override": {
-            "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
-            "post_id": "2110889490336350574",
-            "author": "StarshipGazer",
-            "type": "photo",
-            "image": "images/b23-cryo-starshipgazer-clean.jpg",
-            "keep_image": true,
-            "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
-            "fallback": true
           }
         },
         {
@@ -674,6 +647,68 @@
       "status": "progress",
       "latest": "Launch mount service structure lifted…",
       "history": [
+        {
+          "id": "x-2133347680822952412",
+          "date": "16 Dec",
+          "log_date": "16 Dec",
+          "at": "2026-12-16T23:44:57.000Z",
+          "text": "Booster 23 returns to the production site.",
+          "x_text": "Booster 23 returns to the production site.",
+          "push_text": "Booster 23 heads back into the barn.",
+          "card_text": "Booster 23 returned to the production site.",
+          "log_text": "Booster 23 returned to the production site.",
+          "status_line": "Booster 23 heading back to the production site.",
+          "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+          "src": "@VickiCocks15",
+          "trust": "unconfirmed",
+          "x_first": true,
+          "stage": "static",
+          "hardware": "B23",
+          "flight": 16,
+          "x_post": {
+            "post_id": "2133347680822952412",
+            "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+            "created_at": "2026-12-16T23:44:57.000Z",
+            "text": "Confusing! Booster 23 has gone back into the barn...with the load spreader being lifted at the same time. @LabPadre",
+            "author": {
+              "name": "VixXi",
+              "username": "VickiCocks15",
+              "avatar": "https://pbs.twimg.com/profile_images/1586123175779344393/KPpv2Ylg_normal.jpg"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2133347529609613313/img/FYV0Rke52E2q0J3o.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2133347529609613313/vid/avc1/1280x720/ijV0-KgIjMXdl05m.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "x_posts": [
+            "2133347680822952412"
+          ],
+          "xChecked": true,
+          "imageChecked2": true,
+          "media_override": {
+            "post_url": "https://x.com/VickiCocks15/status/2133347680822952412",
+            "post_id": "2133347680822952412",
+            "author": "VickiCocks15",
+            "type": "video",
+            "image": "https://pbs.twimg.com/amplify_video_thumb/2133347529609613313/img/FYV0Rke52E2q0J3o.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2133347529609613313/vid/avc1/1280x720/ijV0-KgIjMXdl05m.mp4?tag=14"
+          },
+          "tier": 2,
+          "display": "notify_only",
+          "push": {
+            "title": "💥 Static fires",
+            "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+            "at": "2026-12-16T23:44:57.000Z",
+            "body": "Booster 23 is likely heading back into the barn.",
+            "unconfirmed": true
+          },
+          "review_source": "@VickiCocks15"
+        },
         {
           "id": "x-2131889192523219213",
           "date": "12 Dec",
@@ -1922,73 +1957,6 @@
             "confirmed_at": "2026-12-10T02:20:46.256Z"
           },
           "text_locked": true
-        },
-        {
-          "id": "x-2130566640093864397",
-          "date": "9 Dec",
-          "log_date": "9 Dec",
-          "at": "2026-12-09T07:34:05.000Z",
-          "text": "Road closure for production to pad lifted early.",
-          "x_text": "Road closure for production to pad lifted early.",
-          "push_text": "Road delay to pad lifted early.",
-          "card_text": "Road delay to pad was lifted early.",
-          "log_text": "Road delay to pad was lifted early.",
-          "status_line": "Road delay to pad lifted early.",
-          "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-          "src": "@StarbaseInfos",
-          "trust": "unconfirmed",
-          "x_first": true,
-          "stage": "static",
-          "hardware": null,
-          "flight": 16,
-          "x_post": {
-            "post_id": "2130566640093864397",
-            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "created_at": "2026-12-09T07:34:05.000Z",
-            "text": "✅ LIFTED EARLY · Starbase road delay Production to Pad Was: Dec 8, 11:59 PM → Dec 9, 4:00 AM CT Removed from the city's list 2h 25 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
-            "author": {
-              "name": "Starbase Infos 🚀",
-              "username": "StarbaseInfos",
-              "avatar": "https://pbs.twimg.com/profile_images/1956861500074717184/xIOPqN3J_normal.jpg"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png",
-                "w": 1200,
-                "h": 675
-              }
-            ]
-          },
-          "x_posts": [
-            "2130566640093864397"
-          ],
-          "xChecked": true,
-          "imageChecked2": true,
-          "media_override": {
-            "post_url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "post_id": "2130566640093864397",
-            "author": "StarbaseInfos",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZFLEZZX0AA6vVH.png"
-          },
-          "tier": 2,
-          "milestone": {
-            "key": "rollout|16|-",
-            "type": "rollout",
-            "flight": 16,
-            "hardware": null,
-            "phase": "expected"
-          },
-          "push": {
-            "title": "💥 Static fires",
-            "url": "https://x.com/StarbaseInfos/status/2130566640093864397",
-            "at": "2026-12-09T07:34:05.000Z",
-            "body": "Likely static fire activity.",
-            "unconfirmed": true
-          },
-          "frameChecked": true,
-          "review_source": "@StarbaseInfos"
         }
       ],
       "log_latest": "Booster 23 pad work ongoing."
@@ -5289,13 +5257,6 @@
             "band": 1
           },
           {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "RGVaerialphotos",
             "outlet": "RGVaerialphotos",
             "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
@@ -6026,47 +5987,6 @@
         }
       },
       {
-        "id": "beat-2115277795823632541",
-        "box": "cryo",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "date": "28 Oct",
-        "at": "2026-10-28T03:01:41.000Z",
-        "time_known": true,
-        "text": "Booster 23 began cryo testing at Massey's.",
-        "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
-        "source": "@TrackingTheSB",
-        "kindEvent": "cryo_test",
-        "media_override": {
-          "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
-          "post_id": "2110889490336350574",
-          "author": "StarshipGazer",
-          "type": "photo",
-          "image": "images/b23-cryo-starshipgazer-clean.jpg",
-          "keep_image": true,
-          "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
-          "fallback": true
-        },
-        "x_post": {
-          "post_id": "2115312218590126505",
-          "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
-          "created_at": "2026-10-28T05:18:28.000Z",
-          "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
-          "author": {
-            "name": "RGV Aerial Photography",
-            "username": "RGVaerialphotos"
-          },
-          "media": [
-            {
-              "type": "video",
-              "poster": "https://pbs.twimg.com/amplify_video_thumb/2115312114298654720/img/45WwvTRmJ8YoB0Fq.jpg",
-              "video_url": "https://video.twimg.com/amplify_video/2115312114298654720/vid/avc1/2560x1440/2XDWZkt8oomLY6OC.mp4"
-            }
-          ]
-        }
-      },
-      {
         "id": "beat-2114757145245671915",
         "box": "cryo",
         "vehicle": "Ship 43",
@@ -6404,7 +6324,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-16T23:35:48.709Z"
+      "shown_at": "2026-12-16T23:50:59.362Z"
     }
   ],
   "confirmed_rolls": {
