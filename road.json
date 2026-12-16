@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T15:20:38.256Z",
+  "updatedAt": "2026-12-16T15:35:47.558Z",
   "categories": [
     {
       "id": "cryo",
@@ -133,6 +133,33 @@
                 "at": "2026-10-28T05:18:28.000Z"
               }
             ]
+          }
+        },
+        {
+          "id": "review-2115277795823632541",
+          "date": "28 Oct",
+          "at": "2026-10-28T03:01:41.000Z",
+          "time_known": true,
+          "text": "Booster 23 began cryo testing at Massey's.",
+          "x_text": "Booster 23 began cryo testing at Massey's.",
+          "src": "@TrackingTheSB",
+          "source": "@TrackingTheSB",
+          "review_source": "@TrackingTheSB",
+          "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+          "trust": "trusted",
+          "no_push": true,
+          "tier": 2,
+          "hardware": "B23",
+          "stage": "cryo",
+          "media_override": {
+            "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
+            "post_id": "2110889490336350574",
+            "author": "StarshipGazer",
+            "type": "photo",
+            "image": "images/b23-cryo-starshipgazer-clean.jpg",
+            "keep_image": true,
+            "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
+            "fallback": true
           }
         },
         {
@@ -342,52 +369,11 @@
           }
         },
         {
-          "id": "review-2111857397866340626",
-          "date": "18 Oct",
-          "at": "2026-10-18T16:30:14.000Z",
-          "time_known": true,
-          "text": "Booster 23 left Massey's.",
-          "x_text": "Booster 23 left Massey's.",
-          "src": "@ARealRocketMan",
-          "source": "@ARealRocketMan",
-          "review_source": "@ARealRocketMan",
-          "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 2,
-          "hardware": "B23",
-          "stage": "cryo",
-          "media_override": {
-            "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-            "post_id": "2111681468724601021",
-            "author": "TrackingTheSB",
-            "type": "photo",
-            "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg",
-            "fallback": true
-          },
-          "x_post": {
-            "post_id": "2111681468724601021",
-            "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-            "created_at": "2026-10-18T04:51:09.000Z",
-            "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
-            "author": {
-              "name": "Tracking The Starbase",
-              "username": "TrackingTheSB"
-            },
-            "media": [
-              {
-                "type": "photo",
-                "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
-              }
-            ]
-          }
-        },
-        {
           "id": "x-2110889490336350574",
           "date": "15 Oct",
           "at": "2026-10-15",
-          "text": "Booster 23 completed cryo testing at Massey's.",
-          "x_text": "Booster 23 completed cryo testing at Massey's.",
+          "text": "Booster 23 left Massey's.",
+          "x_text": "Booster 23 left Massey's.",
           "src": "@StarshipGazer",
           "source": "StarshipGazer",
           "trust": "trusted",
@@ -2037,56 +2023,63 @@
       "icon": "🏗️",
       "name": "Pad activity",
       "color": "#A88BFF",
-      "status": "progress",
-      "latest": "Booster transport stand moved to ringyard for B23 rollout.",
+      "status": "complete",
+      "latest": "Complete",
       "history": [
         {
           "id": "x-2132966352113844699",
           "date": "16 Dec",
           "log_date": "16 Dec",
-          "at": "2026-12-16T14:54:31.000Z",
-          "text": "Booster 23 has left Mega Bay 1 ahead of rollout.",
-          "x_text": "Booster 23 has left Megabay 1 ahead of rollout.",
-          "log_text": "Booster 23 left Mega Bay 1 ahead of rollout.",
-          "status_line": "Booster 23 rolling out soon.",
-          "url": "https://x.com/Flight2Starship/status/2133214191456498142",
-          "src": "@Flight2Starship",
+          "at": "2026-12-16T15:34:41.000Z",
+          "text": "Booster 23 has left Mega Bay 3.",
+          "x_text": "Booster 23 has left Megabay 3.",
+          "log_text": "Booster 23 left Mega Bay 3.",
+          "status_line": "Booster 23 rolled out.",
+          "url": "https://x.com/Blobifie/status/2133224299456782722",
+          "src": "@Blobifie",
           "trust": "trusted",
           "x_first": true,
           "stage": "pad",
           "hardware": "B23",
           "flight": 16,
           "x_post": {
-            "post_id": "2133214191456498142",
-            "url": "https://x.com/Flight2Starship/status/2133214191456498142",
-            "created_at": "2026-12-16T14:54:31.000Z",
-            "text": "T-102 hours until Starship Flight 16 Super Heavy Booster 23 has left Megabay 1 ahead of rollout and it has received ”B23” decals!! 📸Avidspace https://t.co/oalOXenOzb",
+            "post_id": "2133224299456782722",
+            "url": "https://x.com/Blobifie/status/2133224299456782722",
+            "created_at": "2026-12-16T15:34:41.000Z",
+            "text": "Booster 23 has left Megabay 3 featuring a decal for the first time confirming that this booster is, infact, Booster \"B23\" https://t.co/sDRglXTo2p",
             "author": {
-              "name": "Ship 25",
-              "username": "Flight2Starship",
-              "avatar": "https://pbs.twimg.com/profile_images/2056010843922345984/OdcJJwHy_normal.jpg"
+              "name": "Blobifi",
+              "username": "Blobifie",
+              "avatar": "https://pbs.twimg.com/profile_images/2125376058732273664/KYh6BPNX_normal.jpg"
             },
             "media": [
               {
                 "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg",
-                "w": 2048,
-                "h": 1075
+                "url": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg",
+                "w": 1989,
+                "h": 1119
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZq74TAaAAATtSN.jpg",
+                "w": 1989,
+                "h": 1119
               }
             ]
           },
           "x_posts": [
             "2132966352113844699",
-            "2133214191456498142"
+            "2133214191456498142",
+            "2133224299456782722"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/Flight2Starship/status/2133214191456498142",
-            "post_id": "2133214191456498142",
-            "author": "Flight2Starship",
+            "post_url": "https://x.com/Blobifie/status/2133224299456782722",
+            "post_id": "2133224299456782722",
+            "author": "Blobifie",
             "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg"
+            "image": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg"
           },
           "tier": 2,
           "milestone": {
@@ -2094,15 +2087,28 @@
             "type": "rollout",
             "flight": 16,
             "hardware": "B23",
-            "phase": "progress"
+            "phase": "completed"
           },
           "push": {
-            "title": "🏗️ Pad activity: In progress",
-            "url": "https://x.com/Flight2Starship/status/2132966352113844699",
-            "at": "2026-12-15T22:29:41.000Z"
+            "title": "🏗️ Pad activity: Completed",
+            "url": "https://x.com/Blobifie/status/2133224299456782722",
+            "at": "2026-12-16T15:34:41.000Z"
           },
           "review_source": "@Flight2Starship",
           "updates": [
+            {
+              "date": "16 Dec",
+              "log_date": "16 Dec",
+              "at": "2026-12-16T14:54:31.000Z",
+              "text": "Booster 23 has left Megabay 1 ahead of rollout.",
+              "push_text": "B23 leaves Megabay 1 ahead of rollout.",
+              "card_text": "Booster 23 left Mega Bay 1 ahead of rollout.",
+              "log_text": "Booster 23 left Mega Bay 1 ahead of rollout.",
+              "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+              "src": "@Flight2Starship",
+              "phase": "progress",
+              "tier": 2
+            },
             {
               "date": "15 Dec",
               "log_date": "15 Dec",
@@ -2117,8 +2123,20 @@
               "tier": 2
             }
           ],
-          "push_text": "B23 leaves Megabay 1 ahead of rollout.",
-          "card_text": "Booster 23 left Mega Bay 1 ahead of rollout."
+          "push_text": "Booster 23 leaves Megabay 3.",
+          "card_text": "Booster 23 left Mega Bay 3.",
+          "complete": true,
+          "completed_at": "2026-12-16T15:34:41.000Z",
+          "completed_src": "https://x.com/Blobifie/status/2133224299456782722",
+          "frameChecked": true,
+          "photo_alternatives": [
+            {
+              "image": "https://pbs.twimg.com/media/HZq74TAaAAATtSN.jpg",
+              "type": "photo",
+              "post_url": "https://x.com/Blobifie/status/2133224299456782722",
+              "author": "Blobifie"
+            }
+          ]
         },
         {
           "id": "x-2131934971472515204",
@@ -2793,7 +2811,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "Booster 23 rolling out soon."
+      "log_latest": "Booster 23 rolled out."
     },
     {
       "id": "faa",
@@ -5123,6 +5141,13 @@
             "band": 1
           },
           {
+            "handle": "TrackingTheSB",
+            "outlet": "TrackingTheSB",
+            "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+            "tier": 2,
+            "band": 2
+          },
+          {
             "handle": "RGVaerialphotos",
             "outlet": "RGVaerialphotos",
             "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
@@ -5186,17 +5211,10 @@
         "flight": 16,
         "label": "Round 1 · 22–26 Oct",
         "text": "Ship 43 completed two cryo proof tests at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
+        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
         "at": "2026-10-22",
         "endAt": "2026-10-26",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
-            "tier": 1,
-            "band": 1
-          },
           {
             "handle": "NASASpaceflight",
             "outlet": "NASASpaceflight",
@@ -5271,7 +5289,7 @@
         "milestoneKind": "cryo_complete",
         "links": 1,
         "cardId": "rtf-cryo-S43",
-        "beatId": "beat-nsf-2026-10-25-roberts-road-expansion-flight-16",
+        "beatId": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
         "beatDate": "23 Oct"
       },
       {
@@ -5280,19 +5298,12 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 1 · 13–18 Oct",
-        "text": "Booster 23 completed cryo testing at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
+        "label": "Round 1 · 13–15 Oct",
+        "text": "Booster 23's visit to Massey's showed no visible testing.",
+        "url": "https://x.com/StarshipGazer/status/2110889490336350574",
         "at": "2026-10-13",
-        "endAt": "2026-10-18",
+        "endAt": "2026-10-15",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
-            "tier": 1,
-            "band": 1
-          },
           {
             "handle": "NASASpaceFlight",
             "outlet": "NASASpaceFlight.com",
@@ -5315,31 +5326,17 @@
             "band": 2
           },
           {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "Blobifie",
             "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2109745968048668966",
             "tier": 2,
             "band": 3
-          },
-          {
-            "handle": "ARealRocketMan",
-            "outlet": "ARealRocketMan",
-            "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
-            "tier": 2,
-            "band": 3
           }
         ],
-        "milestoneKind": "cryo_complete",
+        "milestoneKind": null,
         "links": 1,
         "cardId": "rtf-cryo-B23",
-        "beatId": "beat-nsf-2026-10-25-roberts-road-expansion-flight-16",
+        "beatId": "beat-2110889490336350574",
         "beatDate": "15 Oct"
       },
       {
@@ -5437,15 +5434,15 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "From 16 Dec",
-        "text": "Booster 23 has left Mega Bay 1 ahead of rollout.",
-        "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+        "label": "16 Dec",
+        "text": "Booster 23 has left Mega Bay 3.",
+        "url": "https://x.com/Blobifie/status/2133224299456782722",
         "links": 1,
         "at": "2026-12-16",
         "endAt": "2026-12-16",
         "sources": [
           {
-            "url": "https://x.com/Flight2Starship/status/2133214191456498142"
+            "url": "https://x.com/Blobifie/status/2133224299456782722"
           }
         ],
         "sourceId": "x-2132966352113844699",
@@ -5923,6 +5920,47 @@
         }
       },
       {
+        "id": "beat-2115277795823632541",
+        "box": "cryo",
+        "vehicle": "Booster 23",
+        "vehicleId": "B23",
+        "flight": 16,
+        "date": "28 Oct",
+        "at": "2026-10-28T03:01:41.000Z",
+        "time_known": true,
+        "text": "Booster 23 began cryo testing at Massey's.",
+        "url": "https://x.com/TrackingTheSB/status/2115277795823632541",
+        "source": "@TrackingTheSB",
+        "kindEvent": "cryo_test",
+        "media_override": {
+          "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
+          "post_id": "2110889490336350574",
+          "author": "StarshipGazer",
+          "type": "photo",
+          "image": "images/b23-cryo-starshipgazer-clean.jpg",
+          "keep_image": true,
+          "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
+          "fallback": true
+        },
+        "x_post": {
+          "post_id": "2115312218590126505",
+          "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+          "created_at": "2026-10-28T05:18:28.000Z",
+          "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
+          "author": {
+            "name": "RGV Aerial Photography",
+            "username": "RGVaerialphotos"
+          },
+          "media": [
+            {
+              "type": "video",
+              "poster": "https://pbs.twimg.com/amplify_video_thumb/2115312114298654720/img/45WwvTRmJ8YoB0Fq.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2115312114298654720/vid/avc1/2560x1440/2XDWZkt8oomLY6OC.mp4"
+            }
+          ]
+        }
+      },
+      {
         "id": "beat-2114757145245671915",
         "box": "cryo",
         "vehicle": "Ship 43",
@@ -5987,7 +6025,7 @@
         }
       },
       {
-        "id": "beat-nsf-2026-10-25-roberts-road-expansion-flight-16",
+        "id": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
         "box": "cryo",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
@@ -5996,7 +6034,7 @@
         "at": "2026-10-23",
         "time_known": false,
         "text": "Ship 43 completed two cryo proof tests at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
+        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
         "source": "NASASpaceFlight.com",
         "kindEvent": "cryo_complete",
         "complete": true,
@@ -6067,64 +6105,24 @@
         }
       },
       {
-        "id": "beat-2111857397866340626",
-        "box": "cryo",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "date": "18 Oct",
-        "at": "2026-10-18T16:30:14.000Z",
-        "time_known": true,
-        "text": "Booster 23 left Massey's.",
-        "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
-        "source": "@ARealRocketMan",
-        "kindEvent": "return",
-        "media_override": {
-          "post_url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-          "post_id": "2111681468724601021",
-          "author": "TrackingTheSB",
-          "type": "photo",
-          "image": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg",
-          "fallback": true
-        },
-        "x_post": {
-          "post_id": "2111681468724601021",
-          "url": "https://x.com/TrackingTheSB/status/2111681468724601021",
-          "created_at": "2026-10-18T04:51:09.000Z",
-          "text": "Booster 23 has entered HWY 4 and is headed back to the production site",
-          "author": {
-            "name": "Tracking The Starbase",
-            "username": "TrackingTheSB"
-          },
-          "media": [
-            {
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/HU4y2cUbwAE6od-.jpg"
-            }
-          ]
-        }
-      },
-      {
-        "id": "beat-nsf-2026-10-25-roberts-road-expansion-flight-16",
+        "id": "beat-2110889490336350574",
         "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
         "date": "15 Oct",
-        "at": "2026-10-15",
-        "time_known": false,
-        "text": "Booster 23 completed cryo testing at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/roberts-road-expansion-flight-16/",
-        "source": "NASASpaceFlight.com",
-        "kindEvent": "cryo_complete",
-        "complete": true,
+        "at": "2026-10-15T11:59:59.999Z",
+        "time_known": true,
+        "text": "Booster 23 left Massey's.",
+        "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+        "source": "@StarshipGazer",
+        "kindEvent": "no_visible",
         "media_override": {
           "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
           "post_id": "2110889490336350574",
           "author": "StarshipGazer",
           "type": "photo",
-          "image": "https://pbs.twimg.com/media/HUtiVIybkAAu4_E.jpg",
-          "fallback": true
+          "image": "https://pbs.twimg.com/media/HUtiVIybkAAu4_E.jpg"
         },
         "x_post": {
           "post_id": "2110889490336350574",
@@ -6322,7 +6320,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T15:20:37.482Z"
+      "shown_at": "2026-12-16T15:35:46.827Z"
     }
   ],
   "confirmed_rolls": {
