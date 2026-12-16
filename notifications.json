@@ -5039,6 +5039,19 @@
       "gate": "hold passed (1 run)",
       "key": "starship|other|16 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A second cryo test attempt for Ship 45 started after a rogue fire yesterday.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxqnv89s-87ef02",
+      "url": "https://x.com/VickiCocks15/status/2133318063206346813",
+      "at": "2026-12-16T21:47:16.000Z",
+      "sent_at": "2026-12-16T22:20:38.803Z",
+      "where": "feed",
+      "verdict": "silent: minor cryo_progress — a push went out 5.2h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "S45|cryo_progress|16 Dec",
+      "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
     }
   ]
 }
