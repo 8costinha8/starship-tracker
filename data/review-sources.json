@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133027607516168244",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133027607516168244",
+      "published_utc": "2026-12-16T02:33:06.000Z",
+      "text": "Bit of an Oops at Massey's this evening. A fire broke out, with flames visible through the test cage and orange smoke billowing, but it looks to have burnt out/been extinguished relatively quickly. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T02:35:53.508Z",
+      "flight": 16
+    },
+    {
       "id": "2133015053217493003",
       "kind": "x_post",
       "handle_or_outlet": "StarshipGazer",
@@ -4568,22 +4579,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113135071335178243",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2113135071335178243",
-      "published_utc": "2026-10-22T05:07:15.000Z",
-      "published_uk": "2026-10-22T06:07:15+01:00",
-      "text": "Ship 43 has entered highway 4 and is on its way to masseys! https://t.co/KQM16AT486 https://t.co/sHV5hcFBft",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T02:20:32.144Z"
+  "updated_at": "2026-12-16T02:35:53.508Z"
 }
