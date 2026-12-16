@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133318063206346813",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133318063206346813",
+      "published_utc": "2026-12-16T21:47:16.000Z",
+      "text": "Likely a 2nd attempt at the last cryo test for Ship 45 at Massey's is underway currently after a rogue fire stopped play yesterday. Confident of \"gittin 'er done\", a new Road Delay notice is up for the Ship's return to MB-2.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T21:50:49.582Z",
+      "flight": 16
+    },
+    {
       "id": "2133309212289605838",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4474,22 +4485,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114673311045353935",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2114673311045353935",
-      "published_utc": "2026-10-26T10:59:40.000Z",
-      "published_uk": "2026-10-26T10:59:40+00:00",
-      "text": "Ship 43 has been returned to Megabay 2 ahead of hopefully getting its engines! https://t.co/oD2CBKWSGG https://t.co/glENIB3SdO",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T21:35:26.055Z"
+  "updated_at": "2026-12-16T21:50:49.582Z"
 }

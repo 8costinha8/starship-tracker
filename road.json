@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T21:35:26.112Z",
+  "updatedAt": "2026-12-16T21:50:49.646Z",
   "categories": [
     {
       "id": "cryo",
@@ -653,31 +653,6 @@
           "flight": 16,
           "complete": true,
           "implied_by": "static_fire",
-          "media_override": {
-            "image": "images/ship-raptor-default.jpg",
-            "author": "SpaceX",
-            "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-            "crop": "center",
-            "default_photo": true,
-            "fallback": true
-          }
-        },
-        {
-          "id": "review-2114673311045353935",
-          "date": "26 Oct",
-          "at": "2026-10-26T10:59:40.000Z",
-          "time_known": true,
-          "text": "Due to receive all six Raptor 3 engines at Mega Bay 2.",
-          "x_text": "Due to receive all six Raptor 3 engines at Mega Bay 2.",
-          "src": "@Blobifie",
-          "source": "@Blobifie",
-          "review_source": "@Blobifie",
-          "url": "https://x.com/Blobifie/status/2114673311045353935",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 2,
-          "hardware": "S43",
-          "stage": "raptor",
           "media_override": {
             "image": "images/ship-raptor-default.jpg",
             "author": "SpaceX",
@@ -3721,6 +3696,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxqnv89s-87ef02",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A second cryo test attempt for Ship 45 started after a rogue fire yesterday.",
+      "url": "https://x.com/VickiCocks15/status/2133318063206346813",
+      "at": "2026-12-16T21:47:16.000Z",
+      "date": "15 Dec"
+    },
+    {
       "id": "news-mxqmlzew-43f266",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4168,20 +4152,6 @@
       "box": "static",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxg5bld4-89f047",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
-      "url": "https://x.com/LabPadre/status/2130651281060417830",
-      "at": "2026-12-09T13:10:25.000Z",
-      "date": "9 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4384,6 +4354,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxg5bld4-89f047",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was lifted to the launch mount after an early morning move to the pad.",
+      "url": "https://x.com/LabPadre/status/2130651281060417830",
+      "at": "2026-12-09T13:10:25.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxg1v674-a669d7",
       "kind": "news",
@@ -5763,26 +5747,19 @@
         "beatDate": "12 Dec"
       },
       {
-        "id": "pill-S43-raptor-f16-r1",
+        "id": "pill-S43-raptor-r1",
         "box": "raptor",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "5 Dec",
+        "sources": [],
         "text": "Ship 43 has all six Raptors installed, confirmed by its static fires.",
-        "url": "https://x.com/LabPadre/status/2129006007086989559",
-        "links": 1,
+        "label": "5 Dec",
         "at": "2026-12-05T00:12:41.000Z",
-        "endAt": "2026-10-26",
-        "sources": [
-          {
-            "url": "https://x.com/Blobifie/status/2114673311045353935"
-          }
-        ],
-        "sourceId": "review-2114673311045353935",
-        "sourceDate": "26 Oct",
+        "url": "https://x.com/LabPadre/status/2129006007086989559",
         "implied": true,
         "milestoneKind": "engines_implied",
+        "links": 1,
         "cardId": "rtf-raptor-S43",
         "beatId": "beat-implied-S43",
         "beatDate": "5 Dec"
@@ -6139,28 +6116,6 @@
         }
       },
       {
-        "id": "beat-2114673311045353935",
-        "box": "raptor",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "date": "26 Oct",
-        "at": "2026-10-26T10:59:40.000Z",
-        "time_known": true,
-        "text": "Ship 43 is due to receive all six Raptors at Mega Bay 2.",
-        "url": "https://x.com/Blobifie/status/2114673311045353935",
-        "source": "@Blobifie",
-        "kindEvent": "engines_ahead",
-        "media_override": {
-          "image": "images/ship-raptor-default.jpg",
-          "author": "SpaceX",
-          "post_url": "https://x.com/SpaceX/status/1543289714022678528",
-          "crop": "center",
-          "default_photo": true,
-          "fallback": true
-        }
-      },
-      {
         "id": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
         "box": "cryo",
         "vehicle": "Ship 43",
@@ -6456,7 +6411,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T21:35:25.529Z"
+      "shown_at": "2026-12-16T21:50:48.946Z"
     }
   ],
   "confirmed_rolls": {
