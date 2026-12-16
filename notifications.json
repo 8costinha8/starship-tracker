@@ -4959,6 +4959,43 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"Booster 23 left Mega Bay 3.\" vs push \"Booster 23 leaves Megabay 3.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🏗️ Pad activity",
+      "body": "Likely pad activity.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2133237269595128219",
+      "url": "https://x.com/VickiCocks15/status/2133237269595128219",
+      "at": "2026-12-16T16:26:13.000Z",
+      "sent_at": "2026-12-16T16:35:59.309Z",
+      "where": "road",
+      "verdict": "silent: duplicate starship|pad_work|16 Dec",
+      "gate": "second trusted source agrees",
+      "key": "starship|pad_work|16 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "The service structure was removed from LM-2 this morning.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxqcdckw-b528a0",
+      "url": "https://x.com/VickiCocks15/status/2133237074690183504",
+      "at": "2026-12-16T16:25:26.000Z",
+      "sent_at": "2026-12-16T16:35:59.416Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 1.7h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|16 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🏗️ Pad activity: In progress",
+      "body": "Booster 23 heading to pad tomorrow.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2133237832953241927",
+      "url": "https://x.com/VickiCocks15/status/2133237594024517986",
+      "at": "2026-12-16T16:27:30.000Z",
+      "sent_at": "2026-12-16T16:35:59.143Z",
+      "where": "road",
+      "verdict": "silent: media-only update of a known event — stale: already pushed 9 Dec (B23 rollout)",
+      "stale": true
     }
   ]
 }
