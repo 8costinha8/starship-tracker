@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T15:05:42.945Z",
+  "updated": "2026-12-16T15:35:42.718Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1308,6 +1308,68 @@
                   "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg?name=orig",
                   "w": 2048,
                   "h": 1075
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-462b25284f",
+          "key": "B23|move|from the Mega Bay|16 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-16T15:34:41.000Z",
+          "date": "16 Dec",
+          "text": "Booster 23 left the Mega Bay.",
+          "url": "https://x.com/Blobifie/status/2133224299456782722",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2133224299456782722",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2133224299456782722",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg?name=orig",
+                "w": 1989,
+                "h": 1119
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2133224299456782722",
+          "sources": [
+            {
+              "post_id": "2133224299456782722",
+              "url": "https://x.com/Blobifie/status/2133224299456782722",
+              "src": "@Blobifie",
+              "at": "2026-12-16T15:34:41.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2133224299456782722",
+              "author": "Blobifie",
+              "at": "2026-12-16T15:34:41.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg?name=orig",
+                  "w": 1989,
+                  "h": 1119
                 }
               ]
             }
