@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133041609360966133",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133041609360966133",
+      "published_utc": "2026-12-16T03:28:44.000Z",
+      "text": "NSF's @colleenadastra captured this evening's fire at the Starbase Massey's Test Site - SpaceX has confirmed it has been extinguished and that it was unrelated to Ship 45, currently on the stand.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T03:35:53.710Z",
+      "flight": 16
+    },
+    {
       "id": "2133035340977918238",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4560,22 +4571,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113152244635861491",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2113152244635861491",
-      "published_utc": "2026-10-22T06:15:30.000Z",
-      "published_uk": "2026-10-22T07:15:30+01:00",
-      "text": "Ship 43 is rolling out to Masseys for cryogenic proof testing!!!\n\n📸NSF https://t.co/rpSQVW5076 https://t.co/mvoqOyOjCw",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T03:20:42.165Z"
+  "updated_at": "2026-12-16T03:35:53.710Z"
 }

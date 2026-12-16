@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T03:20:42.279Z",
+  "updatedAt": "2026-12-16T03:35:53.834Z",
   "categories": [
     {
       "id": "cryo",
@@ -288,19 +288,19 @@
           }
         },
         {
-          "id": "review-2113152244635861491",
+          "id": "review-nsf-2026-10-30-spacex-static-fires-flight-15",
           "date": "22 Oct",
-          "at": "2026-10-22T06:15:30.000Z",
-          "time_known": true,
-          "text": "Rolled out to Massey's for Ship 43 cryo testing (round 1).",
-          "x_text": "Rolled out to Massey's for Ship 43 cryo testing (round 1).",
-          "src": "@Flight2Starship",
-          "source": "@Flight2Starship",
-          "review_source": "@Flight2Starship",
-          "url": "https://x.com/Flight2Starship/status/2113152244635861491",
+          "at": "2026-10-22",
+          "time_known": false,
+          "text": "Ship 43 rolled out to Massey's.",
+          "x_text": "Ship 43 rolled out to Massey's.",
+          "src": "@NASASpaceFlight",
+          "source": "NASASpaceFlight.com",
+          "review_source": "NASASpaceFlight.com",
+          "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
           "trust": "trusted",
           "no_push": true,
-          "tier": 2,
+          "tier": 1,
           "hardware": "S43",
           "stage": "cryo",
           "media_override": {
@@ -326,17 +326,6 @@
                 "type": "video",
                 "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
                 "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
-              }
-            ]
-          },
-          "cascade": {
-            "first_at": "2026-10-22T06:15:30.000Z",
-            "sources": [
-              {
-                "post_id": "2113350505065836569",
-                "author": "Flight2Starship",
-                "tier": 3,
-                "at": "2026-10-22T06:15:30.000Z"
               }
             ]
           }
@@ -5189,13 +5178,6 @@
           {
             "handle": "Flight2Starship",
             "outlet": "Flight2Starship",
-            "url": "https://x.com/Flight2Starship/status/2113152244635861491",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "Flight2Starship",
-            "outlet": "Flight2Starship",
             "url": "https://x.com/Flight2Starship/status/2113734988831277242",
             "tier": 2,
             "band": 3
@@ -6016,17 +5998,17 @@
         }
       },
       {
-        "id": "beat-2113152244635861491",
+        "id": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
         "box": "cryo",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
         "date": "22 Oct",
-        "at": "2026-10-22T06:15:30.000Z",
-        "time_known": true,
+        "at": "2026-10-22",
+        "time_known": false,
         "text": "Ship 43 rolled out to Massey's.",
-        "url": "https://x.com/Flight2Starship/status/2113152244635861491",
-        "source": "@Flight2Starship",
+        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
+        "source": "NASASpaceFlight.com",
         "kindEvent": "pre_move",
         "media_override": {
           "post_url": "https://x.com/Bettybronxton/status/2113350505065836569",
@@ -6311,7 +6293,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T03:20:41.116Z"
+      "shown_at": "2026-12-16T03:35:52.700Z"
     }
   ],
   "confirmed_rolls": {
