@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133170322312450310",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133170322312450310",
+      "published_utc": "2026-12-16T12:00:11.000Z",
+      "text": "📋 Starbase today · Wed, Dec 16 🏖️ Beach: no closure listed 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16 NET Dec 20, 21:00 UTC (3:00 PM CT), T-4d 8h #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T12:06:09.427Z",
+      "flight": 16
+    },
+    {
       "id": "2133158430630195582",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4540,22 +4551,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113732225560965198",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2113732225560965198",
-      "published_utc": "2026-10-23T20:40:08.000Z",
-      "published_uk": "2026-10-23T21:40:08+01:00",
-      "text": "Ship 43 is conducting a cryogenic proof test at Massey's currently.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸NSF | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/BNVCnaVCuy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T11:50:26.455Z"
+  "updated_at": "2026-12-16T12:06:09.427Z"
 }
