@@ -4929,6 +4929,25 @@
       "where": "feed",
       "verdict": "blocked: visible body differs: \"Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1.\" vs push \"Ship 40 had one aft flap removed and a transport stand moved into Megabay 1.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A Starbase road delay from production to pad was announced.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxq8jao8-57863c",
+      "url": "https://x.com/StarbaseInfos/status/2133210059299541013",
+      "at": "2026-12-16T14:38:05.000Z",
+      "sent_at": "2026-12-16T14:51:07.880Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "starship|pad_work|16 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
