@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133178969532850685",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133178969532850685",
+      "published_utc": "2026-12-16T12:34:33.000Z",
+      "text": "Chopsticks up...possibly indicating the removal of the launch mount service structure soon. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T12:36:27.138Z",
+      "flight": 16
+    },
+    {
+      "id": "2133175527045243050",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133175527045243050",
+      "published_utc": "2026-12-16T12:20:52.000Z",
+      "text": "A Starfactory tour...showing Cabin 1, (S60.3), stacked on a payload bay (~21 seconds into the clip), though it's not the easiest thing to make out...I recommend a pause at that point. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T12:36:27.138Z",
+      "flight": 16
+    },
+    {
       "id": "2133170322312450310",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4521,37 +4543,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "2113741703119253806",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2113741703119253806",
-      "published_utc": "2026-10-23T21:17:48.000Z",
-      "published_uk": "2026-10-23T22:17:48+01:00",
-      "text": "Ship 43 ihas started its first cryo test! https://t.co/5dBXeKzumr https://t.co/DBwmctZEV2",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
-    },
-    {
-      "id": "2113734988831277242",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2113734988831277242",
-      "published_utc": "2026-10-23T20:51:07.000Z",
-      "published_uk": "2026-10-23T21:51:07+01:00",
-      "text": "Ship 43’s first cryogenic proof test is underway!!!\n\nNew road delays for a rollout of Booster 22 have been published for tomorrow morning. Something is also set to rollout to Masseys tomorrow night which could be Ship 42 or the booster thrust simulator stand.\n\n📸NSF https://t.co/joxcMkxazQ https://t.co/yxLCrUomhO",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T12:20:29.626Z"
+  "updated_at": "2026-12-16T12:36:27.138Z"
 }
