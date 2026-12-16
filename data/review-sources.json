@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133290871017685068",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133290871017685068",
+      "published_utc": "2026-12-16T19:59:12.000Z",
+      "text": "No longer \"Pending Regulatory Approval\" - Starship Flight 16 - Countdown to Launch",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T20:05:58.515Z",
+      "flight": 16
+    },
+    {
+      "id": "2133290854605353370",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133290854605353370",
+      "published_utc": "2026-12-16T19:59:09.000Z",
+      "text": "No longer \"Pending Regulatory Approval\" - Starship Flight 16 - Countdown to Launch",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T20:05:58.515Z",
+      "flight": 16
+    },
+    {
       "id": "2133251222199275728",
       "kind": "x_post",
       "handle_or_outlet": "SpaceX",
@@ -4471,37 +4493,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114641926385500379",
-      "vehicle": "S43,S42",
-      "kind": "x_post",
-      "handle_or_outlet": "colleenadastra",
-      "url": "https://x.com/colleenadastra/status/2114641926385500379",
-      "published_utc": "2026-10-26T08:54:58.000Z",
-      "published_uk": "2026-10-26T08:54:58+00:00",
-      "text": "Ship 43 coming back and Ship 42 leaving 👋\n\n@NASASpaceflight | https://t.co/tPjkWXgBZC https://t.co/TYoP1UaNjU",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
-    },
-    {
-      "id": "2114624075633160393",
-      "vehicle": "S43,S42",
-      "kind": "x_post",
-      "handle_or_outlet": "Flight2Starship",
-      "url": "https://x.com/Flight2Starship/status/2114624075633160393",
-      "published_utc": "2026-10-26T07:44:02.000Z",
-      "published_uk": "2026-10-26T07:44:02+00:00",
-      "text": "B22 was lifted to catch height and has been lowered to the transport stand for rollback and final launch preparations.\n\nS43 has rolled back for engine installation, and S42 is ready to rollout for a 6 engine static fire ahead of Flight 15 and the first ship catch attempt.\n\n📸NSF https://t.co/WSoM3hTCLS https://t.co/wMXvJmzloL",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T19:50:34.276Z"
+  "updated_at": "2026-12-16T20:05:58.515Z"
 }
