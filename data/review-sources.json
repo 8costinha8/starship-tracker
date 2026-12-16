@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133158430630195582",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133158430630195582",
+      "published_utc": "2026-12-16T11:12:56.000Z",
+      "text": "R I Pieces Ship 42! Both of her aft flaps have been removed and taken away this morning. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T11:20:40.133Z",
+      "flight": 16
+    },
+    {
       "id": "2133144083728322880",
       "kind": "x_post",
       "handle_or_outlet": "Blobifie",
@@ -4544,22 +4555,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113715340517470305",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2113715340517470305",
-      "published_utc": "2026-10-23T19:33:02.000Z",
-      "published_uk": "2026-10-23T20:33:02+01:00",
-      "text": "View of Ship 43 at Masseys test site as seen a few hours ago https://t.co/evwAtxPpGy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T11:05:31.529Z"
+  "updated_at": "2026-12-16T11:20:40.133Z"
 }
