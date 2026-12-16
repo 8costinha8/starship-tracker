@@ -4948,6 +4948,17 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🏗️ Pad activity: Completed",
+      "body": "Booster 23 leaves Megabay 3.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2132966352113844699",
+      "url": "https://x.com/Blobifie/status/2133224299456782722",
+      "at": "2026-12-16T15:34:41.000Z",
+      "sent_at": "2026-12-16T16:05:47.472Z",
+      "where": "road",
+      "verdict": "blocked: visible body differs: \"Booster 23 left Mega Bay 3.\" vs push \"Booster 23 leaves Megabay 3.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
