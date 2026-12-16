@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133099524847472986",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2133099524847472986",
+      "published_utc": "2026-12-16T07:18:52.000Z",
+      "text": "Nearing T-100 hours One of Ship 40’s aft flaps was removed. Unfortunately this is likely the start of scrapping of the vehicle. Meanwhile the Booster Transport Stand was moved into Megabay 1. 📸Avidspace https://t.co/l5pnXmITAM",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T07:21:01.751Z",
+      "flight": 16
+    },
+    {
       "id": "2133069555874558042",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4552,22 +4563,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113196842645119416",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2113196842645119416",
-      "published_utc": "2026-10-22T09:12:43.000Z",
-      "published_uk": "2026-10-22T10:12:43+01:00",
-      "text": "Starship Ship 43 has arrived to Massey's for its cryo testing campaign, 4 days after its potential flight 16 partner Booster 23 returned from its cryo campaign. \nCould this be the first Ship to fly out of the Kennedy Space Center?\n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/LJH783KUCs",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T07:05:47.079Z"
+  "updated_at": "2026-12-16T07:21:01.751Z"
 }

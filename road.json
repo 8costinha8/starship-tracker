@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T07:05:47.206Z",
+  "updatedAt": "2026-12-16T07:21:01.868Z",
   "categories": [
     {
       "id": "cryo",
@@ -3551,6 +3551,17 @@
   },
   "feed_items": [
     {
+      "id": "news-mxpsugkg-84a3a8",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1.",
+      "url": "https://x.com/Flight2Starship/status/2133099524847472986",
+      "at": "2026-12-16T07:18:52.000Z",
+      "date": "16 Dec",
+      "flight": 13,
+      "later_flight": true
+    },
+    {
       "id": "news-mxp4lfk0-b04c52",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4006,19 +4017,6 @@
       "src": "@StarbaseInfos",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxenjgqw-4b9241",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "SpaceX rolled Booster 23 to Starbase Pad 2 ahead of Flight 16.",
-      "url": "https://www.youtube.com/watch?v=uwIf2XpimLg",
-      "at": "2026-12-08T12:04:53.000Z",
-      "date": "8 Dec",
-      "flight": 16,
-      "box": "static",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4229,6 +4227,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxenjgqw-4b9241",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX rolled Booster 23 to Starbase Pad 2 ahead of Flight 16.",
+      "url": "https://www.youtube.com/watch?v=uwIf2XpimLg",
+      "at": "2026-12-08T12:04:53.000Z",
+      "date": "8 Dec",
+      "flight": 16,
+      "box": "static",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxe39gnk-1a1300",
       "kind": "news",
@@ -6315,7 +6326,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T07:05:46.013Z"
+      "shown_at": "2026-12-16T07:21:00.989Z"
     }
   ],
   "confirmed_rolls": {
