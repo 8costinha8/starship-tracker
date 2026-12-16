@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133337399673364532",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133337399673364532",
+      "published_utc": "2026-12-16T23:04:06.000Z",
+      "text": "❌ CANCELLED · Starbase road delay Production to Pad Was: Dec 17, 10:00 AM → 2:00 PM CT Removed from the city's list before the window started. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T23:06:38.456Z",
+      "flight": 16
+    },
+    {
       "id": "2133318063206346813",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4470,22 +4481,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114690454742573196",
-      "vehicle": "S43,S42",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2114690454742573196",
-      "published_utc": "2026-10-26T12:07:48.000Z",
-      "published_uk": "2026-10-26T12:07:48+00:00",
-      "text": "A \"quiet\" night at Starbase as Starship Ship 43 left Massey's and returned to Mega Bay 2, completing its cryo testing, meanwhile Ship 42 made the opposite journey leaving Mega Bay 2 and arrived to Massey's for its static fire testing. \n@NASASpaceflight | https://t.co/1bbXAEmS9g https://t.co/keuxLss2XR",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T22:50:27.573Z"
+  "updated_at": "2026-12-16T23:06:38.456Z"
 }

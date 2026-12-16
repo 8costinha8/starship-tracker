@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T22:50:27.667Z",
+  "updatedAt": "2026-12-16T23:06:38.564Z",
   "categories": [
     {
       "id": "cryo",
@@ -5385,13 +5385,6 @@
             "band": 3
           },
           {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2114690454742573196",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Blobifie",
             "outlet": "Blobifie",
             "url": "https://x.com/Blobifie/status/2115409771495133347",
@@ -6411,7 +6404,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T22:50:26.750Z"
+      "shown_at": "2026-12-16T23:06:37.503Z"
     }
   ],
   "confirmed_rolls": {
