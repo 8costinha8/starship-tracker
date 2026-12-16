@@ -103,16 +103,9 @@
     ]
   },
   "card_health": {
-    "open": 1,
-    "items": [
-      {
-        "card": "F16 rtf-static-B23",
-        "issue": "lag: a newer post from @Blobifie, 13 Dec 01:51 UK, is not on the card",
-        "evidence_url": "https://x.com/Blobifie/status/2131929979244154898",
-        "first_seen": "2026-12-13T02:20:44.046Z"
-      }
-    ],
-    "at": "2026-12-14T14:35:37.193Z"
+    "open": 0,
+    "items": [],
+    "at": "2026-12-16T02:05:37.690Z"
   },
   "needs_review": {
     "size": 33,
