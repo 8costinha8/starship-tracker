@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T10:20:43.620Z",
+  "updated": "2026-12-16T15:05:42.945Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1246,6 +1246,68 @@
                   "video_url": "https://video.twimg.com/amplify_video/2131878624446013440/vid/avc1/3840x2160/JkRv4rFMLC9796Rp.mp4",
                   "w": 3840,
                   "h": 2160
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-37401ddbdb",
+          "key": "B23|move|from Mega Bay 1|16 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-16T14:54:31.000Z",
+          "date": "16 Dec",
+          "text": "Booster 23 left Mega Bay 1.",
+          "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+          "src": "@Flight2Starship",
+          "tier": 2,
+          "post_id": "2133214191456498142",
+          "flight": 16,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+            "author": {
+              "username": "Flight2Starship"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg?name=orig",
+                "w": 2048,
+                "h": 1075
+              }
+            ]
+          },
+          "image_src": "https://x.com/Flight2Starship/status/2133214191456498142",
+          "sources": [
+            {
+              "post_id": "2133214191456498142",
+              "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+              "src": "@Flight2Starship",
+              "at": "2026-12-16T14:54:31.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Flight2Starship/status/2133214191456498142",
+              "author": "Flight2Starship",
+              "at": "2026-12-16T14:54:31.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg?name=orig",
+                  "w": 2048,
+                  "h": 1075
                 }
               ]
             }
