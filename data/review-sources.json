@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133035340977918238",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133035340977918238",
+      "published_utc": "2026-12-16T03:03:49.000Z",
+      "text": "Well...I guess the fire put a stop to S45's cryo test...not wise to have cryo flowing around with an (unintentional) on-site ignition mechanism... @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T03:05:36.400Z",
+      "flight": 16
+    },
+    {
       "id": "2133027607516168244",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4564,22 +4575,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113136772989456877",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2113136772989456877",
-      "published_utc": "2026-10-22T05:14:01.000Z",
-      "published_uk": "2026-10-22T06:14:01+01:00",
-      "text": "Ship 43 is heading out to Massey's for cryogenic proof testing https://t.co/YXsVc8j4En",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T02:50:36.798Z"
+  "updated_at": "2026-12-16T03:05:36.400Z"
 }
