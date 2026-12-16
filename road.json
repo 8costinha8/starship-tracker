@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T03:50:26.586Z",
+  "updatedAt": "2026-12-16T04:05:57.287Z",
   "categories": [
     {
       "id": "cryo",
@@ -326,6 +326,17 @@
                 "type": "video",
                 "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
                 "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
+              }
+            ]
+          },
+          "cascade": {
+            "first_at": "2026-10-22",
+            "sources": [
+              {
+                "post_id": "2113350505065836569",
+                "author": "NASASpaceFlight",
+                "tier": 2,
+                "at": "2026-10-22"
               }
             ]
           }
@@ -6293,7 +6304,7 @@
           "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T03:50:25.558Z"
+      "shown_at": "2026-12-16T04:05:56.462Z"
     }
   ],
   "confirmed_rolls": {
