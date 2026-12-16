@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T17:20:57.148Z",
+  "updatedAt": "2026-12-16T17:35:59.882Z",
   "categories": [
     {
       "id": "cryo",
@@ -5382,13 +5382,6 @@
             "band": 1
           },
           {
-            "handle": "RGVaerialphotos",
-            "outlet": "RGVaerialphotos",
-            "url": "https://x.com/RGVaerialphotos/status/2114609355538714943",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "LabPadre",
             "outlet": "LabPadre",
             "url": "https://x.com/LabPadre/status/2114757145245671915",
@@ -6465,7 +6458,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T17:20:56.145Z"
+      "shown_at": "2026-12-16T17:35:59.055Z"
     }
   ],
   "confirmed_rolls": {

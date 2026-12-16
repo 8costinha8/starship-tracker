@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133251222199275728",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceX",
+      "url": "https://x.com/SpaceX/status/2133251222199275728",
+      "published_utc": "2026-12-16T17:21:39.000Z",
+      "text": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T17:35:59.801Z",
+      "flight": 16
+    },
+    {
       "id": "2133247920220864887",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4490,22 +4501,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114609355538714943",
-      "vehicle": "S43,S42",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2114609355538714943",
-      "published_utc": "2026-10-26T06:45:32.000Z",
-      "published_uk": "2026-10-26T06:45:32+00:00",
-      "text": "Ship 43 has returned from Massey's\n\nNow it is almost Ship 42's turn to head out there. https://t.co/0VP3V2tEra",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T17:20:57.050Z"
+  "updated_at": "2026-12-16T17:35:59.801Z"
 }
