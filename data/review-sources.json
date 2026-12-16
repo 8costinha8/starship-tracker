@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133179976589418600",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133179976589418600",
+      "published_utc": "2026-12-16T12:38:33.000Z",
+      "text": "Okay, okay...I deleted previous post due to my error...this one is correct! R I Pieces Ship 40! Both of her aft flaps have been removed and taken away this morning. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T12:50:41.549Z",
+      "flight": 16
+    },
+    {
       "id": "2133178969532850685",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4532,18 +4543,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "url:https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/",
-      "kind": "article",
-      "handle_or_outlet": "SpacePolicyOnline",
-      "url": "https://spacepolicyonline.com/news/nasa-is-full-steam-ahead-on-artemis-iii-iv-and-v/",
-      "published_utc": "2026-10-23T22:39:54Z",
-      "text": "NASA officials projected confidence today in their plans to launch the Artemis III earth-orbital test flight in mid-2027 and land American astronauts on the Moon in 2028. Whether SpaceX’s Starship […]",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-16T12:36:27.138Z"
+  "updated_at": "2026-12-16T12:50:41.549Z"
 }
