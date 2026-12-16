@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133345255101698263",
+      "kind": "x_post",
+      "handle_or_outlet": "RGV Aerial",
+      "url": "https://x.com/RGVaerialphotos/status/2133345255101698263",
+      "published_utc": "2026-12-16T23:35:19.000Z",
+      "text": "Starbase Xpanded is live in 45 minutes https://t.co/f4dkvQ5K2b",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-16T23:35:49.636Z",
+      "flight": 16
+    },
+    {
       "id": "2133337399673364532",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4466,22 +4477,7 @@
         6
       ],
       "expected_exclude": true
-    },
-    {
-      "id": "2114757145245671915",
-      "vehicle": "S43,S42",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2114757145245671915",
-      "published_utc": "2026-10-26T16:32:48.000Z",
-      "published_uk": "2026-10-26T16:32:48+00:00",
-      "text": "It was a busy night last night. B22 was lifted from the pad, S42 left Megabay-2, S43 returned to the bay, following cryo testing. S42 then departed for the Massey outpost, for static fire testing, along with a barrel section and B22 returned.\n@SpaceX logistics at its best. https://t.co/j1gE923DRO",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T23:20:28.328Z"
+  "updated_at": "2026-12-16T23:35:49.636Z"
 }
