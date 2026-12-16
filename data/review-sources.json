@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133144083728322880",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133144083728322880",
+      "published_utc": "2026-12-16T10:15:56.000Z",
+      "text": "A few days ago Booster 24 was rolled off of Marmac 31 and was moved into the Florida Gigabay!! SpaceX is expected to roll Booster 24 to LC-39A in the coming days. https://t.co/uq3WlPBflL",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T10:20:46.662Z",
+      "flight": 16
+    },
+    {
       "id": "2133104324536570196",
       "kind": "x_post",
       "handle_or_outlet": "Blobifie",
@@ -4548,18 +4559,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22/",
-      "published_utc": "2026-10-22T21:52:31Z",
-      "text": "\"We need to keep our eyes on numerous required fuelings for the lander.\"",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-16T10:05:46.789Z"
+  "updated_at": "2026-12-16T10:20:46.662Z"
 }
