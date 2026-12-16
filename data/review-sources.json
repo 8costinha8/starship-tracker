@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2132989085920928209",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2132989085920928209",
+      "published_utc": "2026-12-16T00:00:01.000Z",
+      "text": "The production site.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T00:05:40.644Z",
+      "flight": 16
+    },
+    {
       "id": "2132966352113844699",
       "kind": "x_post",
       "handle_or_outlet": "Flight2Starship",
@@ -4589,22 +4600,7 @@
         1,
         3
       ]
-    },
-    {
-      "id": "2111857397866340626",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "ARealRocketMan",
-      "url": "https://x.com/ARealRocketMan/status/2111857397866340626",
-      "published_utc": "2026-10-18T16:30:14.000Z",
-      "published_uk": "2026-10-18T17:30:14+01:00",
-      "text": "Starbase -  @SpaceX Starship Flight 16's Booster 23 rolled back from Massey's to Mega Bay 1 following its cryo testing campaign.  https://t.co/k6Kp9JUX82",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        3
-      ]
     }
   ],
-  "updated_at": "2026-12-15T23:50:32.504Z"
+  "updated_at": "2026-12-16T00:05:40.644Z"
 }
