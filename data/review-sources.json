@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133247920220864887",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133247920220864887",
+      "published_utc": "2026-12-16T17:08:32.000Z",
+      "text": "Here is @NASASpaceflight's expected stream schedule for both the lead-up to Starship Flight 16 and during the mission itself. As with Flight 15, it's subject to change depending on how the mission progresses, but here's our plan.",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T17:20:57.050Z",
+      "flight": 16
+    },
+    {
       "id": "2133237832953241927",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4494,22 +4505,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114572229958574344",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "NASASpaceflight",
-      "url": "https://x.com/NASASpaceflight/status/2114572229958574344",
-      "published_utc": "2026-10-26T04:18:01.000Z",
-      "published_uk": "2026-10-26T04:18:01+00:00",
-      "text": "Ship 43 turning onto Highway 4 under the Moon. https://t.co/v0eLsgoWME https://t.co/uH8sfzGTDL",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T17:06:13.478Z"
+  "updated_at": "2026-12-16T17:20:57.050Z"
 }
