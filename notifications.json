@@ -4996,6 +4996,24 @@
       "where": "road",
       "verdict": "silent: media-only update of a known event — stale: already pushed 9 Dec (B23 rollout)",
       "stale": true
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A road delay notice announced Booster 23 to the pad tomorrow.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxqch88o-240cd3",
+      "url": "https://x.com/VickiCocks15/status/2133237832953241927",
+      "at": "2026-12-16T16:28:27.000Z",
+      "sent_at": "2026-12-16T17:06:17.902Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "B23|road_closure|16 Dec",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
