@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133309212289605838",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133309212289605838",
+      "published_utc": "2026-12-16T21:12:05.000Z",
+      "text": "🚧 NEW · Starbase road delay Masseys to Production 🕒 Dec 16, 11:59 PM → Dec 17, 4:00 AM CT 🌐 Dec 17, 05:59 → 10:00 UTC ⏳ Starts in 8h Likely vehicle transport to/from the Massey's test site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T21:20:45.619Z",
+      "flight": 16
+    },
+    {
       "id": "2133290871017685068",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4478,22 +4489,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2114670468246679804",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "_Testflight_",
-      "url": "https://x.com/_Testflight_/status/2114670468246679804",
-      "published_utc": "2026-10-26T10:48:22.000Z",
-      "published_uk": "2026-10-26T10:48:22+00:00",
-      "text": "Ship 43 has returned to the production site following its cryogenic proofing campaign!!\n\nIt will now receive all six Raptor 3 engines ahead of flight!!! https://t.co/WPKbXR7QUd https://t.co/ETGPvxfQZv",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T21:05:27.418Z"
+  "updated_at": "2026-12-16T21:20:45.619Z"
 }
