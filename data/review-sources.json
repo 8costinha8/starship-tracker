@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133069555874558042",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133069555874558042",
+      "published_utc": "2026-12-16T05:19:47.000Z",
+      "text": "Ship 40 has had one of its aft flaps removed in the Gigabay tonight. Is this the end for our dear friend Starboat??? 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T05:20:42.724Z",
+      "flight": 16
+    },
+    {
       "id": "2133041609360966133",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4556,22 +4567,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2113172169664385351",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2113172169664385351",
-      "published_utc": "2026-10-22T07:34:40.000Z",
-      "published_uk": "2026-10-22T08:34:40+01:00",
-      "text": "Ship 43 has departed Production and is on the way to the Massey outpost for initial cryo testing. https://t.co/FN4Ay428X7",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T05:05:36.718Z"
+  "updated_at": "2026-12-16T05:20:42.724Z"
 }
