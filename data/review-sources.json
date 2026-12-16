@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133214191456498142",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+      "published_utc": "2026-12-16T14:54:31.000Z",
+      "text": "T-102 hours until Starship Flight 16 Super Heavy Booster 23 has left Megabay 1 ahead of rollout and it has received ”B23” decals!! 📸Avidspace https://t.co/oalOXenOzb",
+      "tier": "2",
+      "retrieved_at": "2026-12-16T15:06:04.897Z",
+      "flight": 16
+    },
+    {
       "id": "2133212589597298737",
       "kind": "x_post",
       "handle_or_outlet": "LabPadre",
@@ -4520,22 +4531,7 @@
         1,
         5
       ]
-    },
-    {
-      "id": "2114022592189493492",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2114022592189493492",
-      "published_utc": "2026-10-24T15:53:57.000Z",
-      "published_uk": "2026-10-24T16:53:57+01:00",
-      "text": "Ship 43 completed 2 cryo proof tests yesterday! https://t.co/xuyEJPCZmv https://t.co/KCFt1x8PKy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-16T14:51:04.048Z"
+  "updated_at": "2026-12-16T15:06:04.897Z"
 }

@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T14:51:04.119Z",
+  "updatedAt": "2026-12-16T15:06:04.993Z",
   "categories": [
     {
       "id": "cryo",
@@ -2042,16 +2042,14 @@
       "history": [
         {
           "id": "x-2132966352113844699",
-          "date": "15 Dec",
-          "log_date": "15 Dec",
-          "at": "2026-12-15T22:29:41.000Z",
-          "text": "Booster transport stand moved to ringyard for B23 rollout.",
-          "x_text": "Booster transport stand moved to ringyard for B23 rollout.",
-          "push_text": "Booster transport stand moved for B23 rollout prep.",
-          "card_text": "Booster 23 transport stand moved to ringyard.",
-          "log_text": "Booster 23 transport stand moved to ringyard.",
-          "status_line": "B23 rollout prep underway.",
-          "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+          "date": "16 Dec",
+          "log_date": "16 Dec",
+          "at": "2026-12-16T14:54:31.000Z",
+          "text": "Booster 23 has left Mega Bay 1 ahead of rollout.",
+          "x_text": "Booster 23 has left Megabay 1 ahead of rollout.",
+          "log_text": "Booster 23 left Mega Bay 1 ahead of rollout.",
+          "status_line": "Booster 23 rolling out soon.",
+          "url": "https://x.com/Flight2Starship/status/2133214191456498142",
           "src": "@Flight2Starship",
           "trust": "trusted",
           "x_first": true,
@@ -2059,10 +2057,10 @@
           "hardware": "B23",
           "flight": 16,
           "x_post": {
-            "post_id": "2132966352113844699",
-            "url": "https://x.com/Flight2Starship/status/2132966352113844699",
-            "created_at": "2026-12-15T22:29:41.000Z",
-            "text": "A Booster Transport Stand has been moved to the ringyard in preparation for Booster 23 rollout!! 📸Avidspace https://t.co/oxNKHJQeAW",
+            "post_id": "2133214191456498142",
+            "url": "https://x.com/Flight2Starship/status/2133214191456498142",
+            "created_at": "2026-12-16T14:54:31.000Z",
+            "text": "T-102 hours until Starship Flight 16 Super Heavy Booster 23 has left Megabay 1 ahead of rollout and it has received ”B23” decals!! 📸Avidspace https://t.co/oalOXenOzb",
             "author": {
               "name": "Ship 25",
               "username": "Flight2Starship",
@@ -2071,23 +2069,24 @@
             "media": [
               {
                 "type": "photo",
-                "url": "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg",
-                "w": 1172,
-                "h": 1040
+                "url": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg",
+                "w": 2048,
+                "h": 1075
               }
             ]
           },
           "x_posts": [
-            "2132966352113844699"
+            "2132966352113844699",
+            "2133214191456498142"
           ],
           "xChecked": true,
           "imageChecked2": true,
           "media_override": {
-            "post_url": "https://x.com/Flight2Starship/status/2132966352113844699",
-            "post_id": "2132966352113844699",
+            "post_url": "https://x.com/Flight2Starship/status/2133214191456498142",
+            "post_id": "2133214191456498142",
             "author": "Flight2Starship",
             "type": "photo",
-            "image": "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg"
+            "image": "https://pbs.twimg.com/media/HZqy_mrWsAADtz0.jpg"
           },
           "tier": 2,
           "milestone": {
@@ -2102,8 +2101,24 @@
             "url": "https://x.com/Flight2Starship/status/2132966352113844699",
             "at": "2026-12-15T22:29:41.000Z"
           },
-          "frameChecked": true,
-          "review_source": "@Flight2Starship"
+          "review_source": "@Flight2Starship",
+          "updates": [
+            {
+              "date": "15 Dec",
+              "log_date": "15 Dec",
+              "at": "2026-12-15T22:29:41.000Z",
+              "text": "Booster transport stand moved to ringyard for B23 rollout.",
+              "push_text": "Booster transport stand moved for B23 rollout prep.",
+              "card_text": "Booster 23 transport stand moved to ringyard.",
+              "log_text": "Booster 23 transport stand moved to ringyard.",
+              "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+              "src": "@Flight2Starship",
+              "phase": "progress",
+              "tier": 2
+            }
+          ],
+          "push_text": "B23 leaves Megabay 1 ahead of rollout.",
+          "card_text": "Booster 23 left Mega Bay 1 ahead of rollout."
         },
         {
           "id": "x-2131934971472515204",
@@ -2778,7 +2793,7 @@
           "review_source": "NASASpaceFlight.com"
         }
       ],
-      "log_latest": "B23 rollout prep underway."
+      "log_latest": "Booster 23 rolling out soon."
     },
     {
       "id": "faa",
@@ -3561,7 +3576,8 @@
       "url": "https://x.com/StarbaseInfos/status/2133210059299541013",
       "at": "2026-12-16T14:38:05.000Z",
       "date": "16 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "static"
     },
     {
       "id": "news-mxpsugkg-84a3a8",
@@ -5224,13 +5240,6 @@
             "band": 3
           },
           {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2114022592189493492",
-            "tier": 2,
-            "band": 3
-          },
-          {
             "handle": "Flight2Starship",
             "outlet": "Flight2Starship",
             "url": "https://x.com/Flight2Starship/status/2114624075633160393",
@@ -5428,22 +5437,22 @@
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "15 Dec",
-        "text": "Booster transport stand moved to ringyard for B23 rollout.",
-        "url": "https://x.com/Flight2Starship/status/2132966352113844699",
+        "label": "From 16 Dec",
+        "text": "Booster 23 has left Mega Bay 1 ahead of rollout.",
+        "url": "https://x.com/Flight2Starship/status/2133214191456498142",
         "links": 1,
-        "at": "2026-12-15",
-        "endAt": "2026-12-15",
+        "at": "2026-12-16",
+        "endAt": "2026-12-16",
         "sources": [
           {
-            "url": "https://x.com/Flight2Starship/status/2132966352113844699"
+            "url": "https://x.com/Flight2Starship/status/2133214191456498142"
           }
         ],
         "sourceId": "x-2132966352113844699",
-        "sourceDate": "15 Dec",
+        "sourceDate": "16 Dec",
         "cardId": "rtf-pad-B23",
         "beatId": "x-2132966352113844699",
-        "beatDate": "15 Dec"
+        "beatDate": "16 Dec"
       },
       {
         "id": "pill-PAD-pad-f16-r1",
@@ -6299,21 +6308,21 @@
       "vehicle": "B23",
       "card": "rtf-static-B23",
       "step": "static_fire",
-      "text": "Static fire likely in the coming days.",
-      "confidence": 0.9,
+      "text": "Booster 23 is likely heading for a static fire.",
+      "confidence": 1,
       "signals": [
+        {
+          "kind": "road_delay",
+          "weight": 0.3,
+          "url": "https://x.com/LabPadre/status/2133212589597298737"
+        },
         {
           "kind": "ringwall_or_mb_exit",
           "weight": 0.3,
           "url": "https://x.com/Flight2Starship/status/2132966352113844699"
-        },
-        {
-          "kind": "spotter_ahead_of",
-          "weight": 0.2,
-          "url": "https://x.com/NASASpaceflight/status/2132491048710557711"
         }
       ],
-      "shown_at": "2026-12-16T14:51:03.434Z"
+      "shown_at": "2026-12-16T15:06:04.119Z"
     }
   ],
   "confirmed_rolls": {
