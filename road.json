@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "16 Dec",
-  "updatedAt": "2026-12-16T16:35:55.902Z",
+  "updatedAt": "2026-12-16T16:50:34.580Z",
   "categories": [
     {
       "id": "cryo",
@@ -3728,7 +3728,8 @@
       "url": "https://x.com/VickiCocks15/status/2133237832953241927",
       "at": "2026-12-16T16:28:27.000Z",
       "date": "16 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "pad"
     },
     {
       "id": "news-mxqcdckw-b528a0",
@@ -6456,7 +6457,7 @@
         {
           "kind": "ringwall_or_mb_exit",
           "weight": 0.3,
-          "url": "https://x.com/Blobifie/status/2133224299456782722"
+          "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         },
         {
           "kind": "road_delay",
@@ -6464,7 +6465,7 @@
           "url": "https://x.com/LabPadre/status/2133212589597298737"
         }
       ],
-      "shown_at": "2026-12-16T16:35:55.244Z"
+      "shown_at": "2026-12-16T16:50:33.623Z"
     }
   ],
   "confirmed_rolls": {
