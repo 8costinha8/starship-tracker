@@ -4918,6 +4918,17 @@
       "where": "road",
       "verdict": "blocked: visible body differs: \"FAA issued clearance for Flight 16.\" vs push \"FAA clears Flight 16.\"",
       "gate": "hold passed (1 run)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 40 had one aft flap removed and a transport stand moved into Megabay 1.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxpsugkg-84a3a8",
+      "url": "https://x.com/Flight2Starship/status/2133099524847472986",
+      "at": "2026-12-16T07:18:52.000Z",
+      "sent_at": "2026-12-16T07:51:12.900Z",
+      "where": "feed",
+      "verdict": "blocked: visible body differs: \"Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1.\" vs push \"Ship 40 had one aft flap removed and a transport stand moved into Megabay 1.\"",
+      "gate": "hold passed (1 run)"
     }
   ]
 }
