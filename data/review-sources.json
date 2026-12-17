@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133539573514854774",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133539573514854774",
+      "published_utc": "2026-12-17T12:27:28.000Z",
+      "text": "B24 has been moved between the chopsticks to prepare for the first ever vehicle lift at LC-39A.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T12:35:35.675Z",
+      "flight": 16
+    },
+    {
       "id": "2133532693572755676",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-29T00:01:29.655Z",
       "flight": 16
-    },
-    {
-      "id": "2126798291866107922",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2126798291866107922",
-      "published_utc": "2026-11-28T22:00:01.000Z",
-      "text": "Flight 16 🔜",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T22:01:08.134Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T12:20:47.932Z"
+  "updated_at": "2026-12-17T12:35:35.675Z"
 }
