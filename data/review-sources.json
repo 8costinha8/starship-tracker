@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133503340764070207",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133503340764070207",
+      "published_utc": "2026-12-17T10:03:29.000Z",
+      "text": "Booster 24 will perform a tanking test with no engines installed at the LC-39A pad in the coming days https://t.co/QXjSXFFV40",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T10:05:42.169Z",
+      "flight": 16
+    },
+    {
+      "id": "2133501943339438377",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133501943339438377",
+      "published_utc": "2026-12-17T09:57:56.000Z",
+      "text": "Both of Ship 40's aft flaps were removed last night along with the hinges that attached them to S40 and were driven away. https://t.co/L2lPMnYeeS",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T10:05:42.169Z",
+      "flight": 16
+    },
+    {
       "id": "2133489903916679181",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4399,29 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-30T18:00:36.643Z",
       "flight": 16
-    },
-    {
-      "id": "rss:https://www.nasaspaceflight.com/?p=116179",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-      "published_utc": "2026-11-20T19:49:06.000Z",
-      "text": "Flight 16 and Beyond With Booster 22 unable to complete the catch, SpaceX might now be looking at flying Flight 16 with Booster 23 and Ship 43 out of Starbase instead of LC-39A. Ship 43 performing catch testing before getting engines Currently, Booster 23 is slated to complete a static fire at the end of November, once Pad 2 is ready again following Flight 15. However, its partner, Ship 43, is currently slated to be ready for static fire in mid-December and ready for flight in January, although, as always, SpaceX can cut time off its past readiness timelines. If Booster 23 and Ship 43 are now flying out of Starbase, then Booster 24 and Ship 44 will likely take the honor of the first flight from LC-39A. Ship 44 went out to Massey’s seven days sooner than Ship 43, meaning SpaceX managed to cut an entire week off ship post-stacking construction work. Granted, teams haven’t done it on the same mission, but that could happen on Flight 16. 14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from space to be caught by Pad 2’s tower. Launch and Booster 22 Splashdown Following a smooth countdown, with the license received about four hours before launch, Booster 22 and Sh",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "rss:yt:video:wLkvZzn7bMs",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.youtube.com/shorts/wLkvZzn7bMs",
-      "published_utc": "2026-11-19T00:00:02.000Z",
-      "text": "POV: You're a Tower that's Catching Starship #spacex #starship #elonmusk",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T09:50:35.448Z"
+  "updated_at": "2026-12-17T10:05:42.169Z"
 }
