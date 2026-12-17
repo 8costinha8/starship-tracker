@@ -5052,6 +5052,25 @@
       "gate": "hold passed (1 run)",
       "key": "S45|cryo_progress|16 Dec",
       "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "💥 Static fires",
+      "body": "Booster 23 is likely heading back into the barn.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&entry=x-2133347680822952412",
+      "url": "https://x.com/VickiCocks15/status/2133347680822952412",
+      "at": "2026-12-16T23:44:57.000Z",
+      "sent_at": "2026-12-17T00:20:58.169Z",
+      "where": "road",
+      "verdict": "sent",
+      "gate": "hold passed (1 run)",
+      "key": "B23|other|16 Dec",
+      "guard": "G6 (warn): minor update at 00:xx UK (held for the app)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
