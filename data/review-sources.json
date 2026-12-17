@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133685404603941220",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133685404603941220",
+      "published_utc": "2026-12-17T22:06:57.000Z",
+      "text": "Oh my god fires at masseys really is a yearly thing 😭",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T22:20:38.927Z",
+      "flight": 16
+    },
+    {
       "id": "2133680362744389799",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T19:00:58.817Z",
       "flight": 16
-    },
-    {
-      "id": "2127791348816494651",
-      "kind": "x_post",
-      "handle_or_outlet": "NASASpaceflight",
-      "url": "https://x.com/NASASpaceflight/status/2127791348816494651",
-      "published_utc": "2026-12-01T15:46:04.000Z",
-      "text": "Starbase is increasing the production cadence of Ships and Boosters. Joe Kangas (@KangasSpaceroo) explores how SpaceX is meeting this key requirement.",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T16:01:31.350Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T22:05:28.117Z"
+  "updated_at": "2026-12-17T22:20:38.927Z"
 }
