@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16T15:35:42.718Z",
+  "updated": "2026-12-17T06:05:42.002Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4405,6 +4405,69 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-178b81c8ea",
+          "key": "B24|move|the Gigabay|17 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-17T05:57:42.000Z",
+          "date": "17 Dec",
+          "text": "Booster 24 headed to the Gigabay.",
+          "place": "the Gigabay",
+          "url": "https://x.com/Blobifie/status/2133441486083805438",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2133441486083805438",
+          "flight": 17,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZuBdKJbcAAMN8r.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2133441486083805438",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZuBdKJbcAAMN8r.jpg?name=orig",
+                "w": 2048,
+                "h": 1365
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2133441486083805438",
+          "sources": [
+            {
+              "post_id": "2133441486083805438",
+              "url": "https://x.com/Blobifie/status/2133441486083805438",
+              "src": "@Blobifie",
+              "at": "2026-12-17T05:57:42.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZuBdKJbcAAMN8r.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/Blobifie/status/2133441486083805438",
+              "author": "Blobifie",
+              "at": "2026-12-17T05:57:42.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZuBdKJbcAAMN8r.jpg?name=orig",
+                  "w": 2048,
+                  "h": 1365
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-13T20:11:52.000Z",
@@ -5036,6 +5099,13 @@
       "vehicle": "S40",
       "at": "2026-12-16T07:18:52.000Z",
       "text": "Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1."
+    },
+    {
+      "post_id": "2133440823085969680",
+      "url": "https://x.com/NASASpaceflight/status/2133440823085969680",
+      "vehicle": "B24",
+      "at": "2026-12-17T05:55:04.000Z",
+      "text": "Booster 24 has begun its roll from Roberts Road Gigabay to 39A for tanking tests. https://t.co/0jM1czclv9"
     }
   ]
 }
