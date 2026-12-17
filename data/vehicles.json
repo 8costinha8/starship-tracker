@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T14:05:41.292Z",
+  "updated": "2026-12-17T16:05:46.073Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4465,6 +4465,33 @@
                   "h": 1365
                 }
               ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-4fee44e633",
+          "key": "B24|move|LC-39A|17 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-17T15:38:36.000Z",
+          "date": "17 Dec",
+          "text": "Booster 24 headed to LC-39A.",
+          "place": "LC-39A",
+          "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
+          "src": "@SpaceflightNow",
+          "tier": 1,
+          "post_id": "2133587675982831774",
+          "flight": 17,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2133587675982831774",
+              "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
+              "src": "@SpaceflightNow",
+              "at": "2026-12-17T15:38:36.000Z"
             }
           ],
           "display": "notify_only"
