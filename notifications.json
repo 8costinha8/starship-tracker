@@ -5116,6 +5116,19 @@
       "gate": "hold passed (1 run)",
       "key": "S45|cryo_progress|17 Dec",
       "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from Masseys to production was lifted early.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxrc9cxc-a9b487",
+      "url": "https://x.com/StarbaseInfos/status/2133489903916679181",
+      "at": "2026-12-17T09:10:06.000Z",
+      "sent_at": "2026-12-17T09:50:38.903Z",
+      "where": "feed",
+      "verdict": "silent: minor lift — a push went out 3.5h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "starship|lift|17 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
     }
   ]
 }
