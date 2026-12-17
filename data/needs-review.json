@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "date": "2026-12-17T06:06:22.662Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/VickiCocks15/status/2133237594024517986",
+      "values": [
+        "Booster 23 scheduled to roll to the pad.",
+        "Booster 23 scheduled to roll to the pad on December 17."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log pad Booster 23 16 Dec: \"Booster 23 scheduled to roll to the pad.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 scheduled to roll to the pad on December 17.\" (same post https://x.com/VickiCocks15/status/2133237594024517986)"
+    },
+    {
+      "date": "2026-12-17T06:06:22.662Z",
+      "type": "render-tense",
+      "item": "Road card Pad activity · Launch pad › 16 Dec · 16:26",
+      "values": [
+        "Service structure moved from LM-2."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Pad activity · Launch pad › 16 Dec · 16:26: \"Service structure moved from LM-2.\" is a headline fragment (no subject article / auxiliary)"
+    },
+    {
+      "date": "2026-12-17T06:06:22.662Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-16T06:05:33.467Z",
       "type": "render-mismatch",
       "item": "https://x.com/SpaceflightNow/status/2133008430432755720",
@@ -87,16 +122,6 @@
       "reason": "full past-tense sentences on cards and feed",
       "kept": null,
       "msg": "Road card Pad activity · Booster 23 › 15 Dec · 22:29: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)"
-    },
-    {
-      "date": "2026-12-16T06:05:33.467Z",
-      "type": "missing-row",
-      "item": null,
-      "values": [],
-      "sources": [],
-      "reason": "feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
-      "kept": null,
-      "msg": "feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h"
     },
     {
       "date": "2026-12-14T15:05:40.325Z",

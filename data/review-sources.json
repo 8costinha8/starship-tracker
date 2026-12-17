@@ -8,6 +8,61 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133442521389006901",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133442521389006901",
+      "published_utc": "2026-12-17T06:01:49.000Z",
+      "text": "Booster 24 has emerged from @SpaceX's Florida Gigabay to begin its journey to LC-39A at Kennedy Space Center tonight! @NASASpaceflight is live with commentary: https://t.co/Sw5vnXBDSK",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:06:22.826Z",
+      "flight": 16
+    },
+    {
+      "id": "2133442180341809501",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133442180341809501",
+      "published_utc": "2026-12-17T06:00:27.000Z",
+      "text": "For the first time a Starship Super Heavy booster is heading to launch pad 39A at the Kennedy Space Center in Florida. Watch live: https://t.co/DE9BzOgy71",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:06:22.826Z",
+      "flight": 16
+    },
+    {
+      "id": "2133441486083805438",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133441486083805438",
+      "published_utc": "2026-12-17T05:57:42.000Z",
+      "text": "Booster 24 was raised vertical inside the Gigabay and has since begun its roll out to LC-39A for a tanking test! https://t.co/EPzyUE37IH",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:06:22.826Z",
+      "flight": 16
+    },
+    {
+      "id": "2133440823085969680",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133440823085969680",
+      "published_utc": "2026-12-17T05:55:04.000Z",
+      "text": "Booster 24 has begun its roll from Roberts Road Gigabay to 39A for tanking tests. https://t.co/0jM1czclv9",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:06:22.826Z",
+      "flight": 16
+    },
+    {
+      "id": "2133440387100574175",
+      "kind": "x_post",
+      "handle_or_outlet": "StarshipGazer",
+      "url": "https://x.com/StarshipGazer/status/2133440387100574175",
+      "published_utc": "2026-12-17T05:53:20.000Z",
+      "text": "Some views of Starship 45 at Starbase TX Massey's test site for initial cryogenic proof testing. This is expected to be the ship for Starship flight 18. 12/15/26",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:06:22.826Z",
+      "flight": 16
+    },
+    {
       "id": "2133431175238857109",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4370,84 +4425,7 @@
       "fixtures": [
         4
       ]
-    },
-    {
-      "id": "2116093506200453375",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2116093506200453375",
-      "published_utc": "2026-10-30T09:03:01.000Z",
-      "published_uk": "2026-10-30T09:03:01+00:00",
-      "text": "Booster 23 has returned to Megabay 1 from the Massey outpost. https://t.co/FfMiIt65IY",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2116083266931270039",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "ENNEPS",
-      "url": "https://x.com/ENNEPS/status/2116083266931270039",
-      "published_utc": "2026-10-30T08:22:20.000Z",
-      "published_uk": "2026-10-30T08:22:20+00:00",
-      "text": "Starship Booster 23 is back home in Mega Bay 1 after rolling back from Massey's, two days after it rolled for some unknown testing. With that the busy testing week that saw various flight hardware roll between the various Starbase facilities for testing.\n@NASASpaceflight | https://t.co/RxPTBtuyLj",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2116057236825166183",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2116057236825166183",
-      "published_utc": "2026-10-30T06:38:54.000Z",
-      "published_uk": "2026-10-30T06:38:54+00:00",
-      "text": "Booster 23 has returned to the build site after having done seemingly nothing at Masseys.\n\nit likely underwent further thrust ram testing or something https://t.co/7eVobKSigx https://t.co/dFr31oxzHy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2116033100098752617",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
-      "published_utc": "2026-10-30T05:02:59.000Z",
-      "published_uk": "2026-10-30T05:02:59+00:00",
-      "text": "Booster 23 has entered Highway 4 and is on its way back to the production site.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk\n\n📸@NASASpaceflight | Starbase Live | https://t.co/PX4wBcpee0\n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/e3tfwUtTjH",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "nsf-2026-10-30-spacex-static-fires-flight-15",
-      "vehicle": "B23,S43,S42",
-      "kind": "article",
-      "handle_or_outlet": "NASASpaceFlight.com",
-      "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-      "published_utc": "2026-10-30",
-      "published_uk": "2026-10-30",
-      "text": "Title: SpaceX Completes Three Static Fires in Three Days for Flight 15\nAuthor: Ryan Weber\nDate: October 30, 2026\nOutlet: NASASpaceFlight.com\nURL: https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/\n\nIn eight days, SpaceX completed all engine testing for Flight 15, some cryo-proof and catch testing for Flight 16, and lifted the top deck deluge plates onto Pad 1’s Launch Mount. This past week has been one of the busiest in Starship program history.\n\nFlight 16\n\nProgress toward Flight 16 has been strong this past week. Ship 43 rolled out to Massey’s on Oct. 22 and completed both cryo-proof tests on Oct. 23. The ship then rolled back to Mega Bay 2 on Oct. 26 to be swapped to a transport stand.\n\nOnce on the transport stand, the team rolled Ship 43 out to Pad 2 for ship catch testing. This entailed lifting Ship 43 to catch height, then lowering it to bring in the Ship Quick Disconnect (SQD). Once in line, SpaceX hooked up the SQD plate to the ship to test safing procedures for when they eventually catch a ship.\n\nAfter all of that testing, Ship 43 was rolled back to Mega Bay 2 on Oct. 27 and placed on the back left work stand. Ship 43 will now receive its engines installed before heading back out for its static fire campaign.\n\nBooster 23 rolled back out to Massey’s on Oct. 27, but after spending over two full days at the cryo station, the booster did no visible testing. It could’ve done an ambient pressure test, but there were no noticeable vents to show either way. Booster 23 then rolled back to Mega Bay 1 early on Oct. 30.\n\nShip 42 was rolled out to Massey’s during the late-night to early-morning hours of the 26th; during that night, there were multiple closures, and SpaceX rolled Ship 43 back from Massey’s, Ship 42 out to Massey’s, and Booster 22 back from the Launch Site. So, three separate vehicle rolls in about seven hours.\n\nOnce at Massey’s, Ship 42 completed a single-engine header tank static fire on Oct. 26 to simulate an in-space deorbit burn. To simulate this, SpaceX loads the ship with the required propellant; once the propellant load is finished, teams let it sit in the tanks and warm to the desired temperature before completing a static fire.\n\nThen, on Oct. 27, Ship 42 completed a 60-second six-engine static fire, the normal duration for Block 3 ships. With this engine testing completed, Ship 42 rolled back to Mega Bay 2 and found a full house on Oct. 29 for final flight preparations and inspections.\n",
-      "tier": "1",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4,
-        5,
-        6
-      ]
     }
   ],
-  "updated_at": "2026-12-17T05:50:27.704Z"
+  "updated_at": "2026-12-17T06:06:22.826Z"
 }

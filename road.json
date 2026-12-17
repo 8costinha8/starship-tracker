@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T05:50:27.758Z",
+  "updatedAt": "2026-12-17T06:06:22.881Z",
   "categories": [
     {
       "id": "cryo",
@@ -288,65 +288,11 @@
           }
         },
         {
-          "id": "review-nsf-2026-10-30-spacex-static-fires-flight-15",
-          "date": "22 Oct",
-          "at": "2026-10-22",
-          "time_known": false,
-          "text": "Ship 43 rolled out to Massey's.",
-          "x_text": "Ship 43 rolled out to Massey's.",
-          "src": "@NASASpaceFlight",
-          "source": "NASASpaceFlight.com",
-          "review_source": "NASASpaceFlight.com",
-          "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-          "trust": "trusted",
-          "no_push": true,
-          "tier": 1,
-          "hardware": "S43",
-          "stage": "cryo",
-          "media_override": {
-            "post_url": "https://x.com/Bettybronxton/status/2113350505065836569",
-            "post_id": "2113350505065836569",
-            "author": "Bettybronxton",
-            "type": "video",
-            "image": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
-            "crop": "top",
-            "fallback": true
-          },
-          "x_post": {
-            "post_id": "2113350505065836569",
-            "url": "https://x.com/Bettybronxton/status/2113350505065836569",
-            "created_at": "2026-10-22T19:23:19.000Z",
-            "text": "Ship 43 has departed Production and is on the way to the Massey outpost for initial cryo testing.\n\nvia @LabPadre https://t.co/9BLp1JFu0D",
-            "author": {
-              "name": "Paper",
-              "username": "Bettybronxton"
-            },
-            "media": [
-              {
-                "type": "video",
-                "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
-                "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
-              }
-            ]
-          },
-          "cascade": {
-            "first_at": "2026-10-22",
-            "sources": [
-              {
-                "post_id": "2113350505065836569",
-                "author": "NASASpaceFlight",
-                "tier": 2,
-                "at": "2026-10-22"
-              }
-            ]
-          }
-        },
-        {
           "id": "x-2110889490336350574",
           "date": "15 Oct",
           "at": "2026-10-15",
-          "text": "Booster 23 left Massey's.",
-          "x_text": "Booster 23 left Massey's.",
+          "text": "Booster 23 began cryo testing at Massey's.",
+          "x_text": "Booster 23 began cryo testing at Massey's.",
           "src": "@StarshipGazer",
           "source": "StarshipGazer",
           "trust": "trusted",
@@ -3671,7 +3617,8 @@
       "url": "https://x.com/efraser77/status/2133389499774509545",
       "at": "2026-12-17T02:31:07.000Z",
       "date": "17 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@efraser77"
     },
     {
       "id": "news-mxqnv89s-87ef02",
@@ -3680,7 +3627,8 @@
       "body": "A second cryo test attempt for Ship 45 started after a rogue fire yesterday.",
       "url": "https://x.com/VickiCocks15/status/2133318063206346813",
       "at": "2026-12-16T21:47:16.000Z",
-      "date": "15 Dec"
+      "date": "15 Dec",
+      "src": "@VickiCocks15"
     },
     {
       "id": "news-mxqmlzew-43f266",
@@ -3691,7 +3639,8 @@
       "at": "2026-12-16T21:12:05.000Z",
       "date": "16 Dec",
       "flight": 16,
-      "box": "cryo"
+      "box": "cryo",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxqch88o-240cd3",
@@ -3702,7 +3651,8 @@
       "at": "2026-12-16T16:28:27.000Z",
       "date": "16 Dec",
       "flight": 16,
-      "box": "pad"
+      "box": "pad",
+      "src": "@VickiCocks15"
     },
     {
       "id": "news-mxqcdckw-b528a0",
@@ -3712,7 +3662,8 @@
       "url": "https://x.com/VickiCocks15/status/2133237074690183504",
       "at": "2026-12-16T16:25:26.000Z",
       "date": "16 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@VickiCocks15"
     },
     {
       "id": "news-mxq8jao8-57863c",
@@ -3723,7 +3674,8 @@
       "at": "2026-12-16T14:38:05.000Z",
       "date": "16 Dec",
       "flight": 16,
-      "box": "static"
+      "box": "static",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxpsugkg-84a3a8",
@@ -3734,7 +3686,8 @@
       "at": "2026-12-16T07:18:52.000Z",
       "date": "16 Dec",
       "flight": 13,
-      "later_flight": true
+      "later_flight": true,
+      "src": "@Flight2Starship"
     },
     {
       "id": "news-mxp4lfk0-b04c52",
@@ -4222,42 +4175,43 @@
     "https://pbs.twimg.com/amplify_video_thumb/2131889046469107712/img/9PETsHN5FNM1Oyn3.jpg": "images/cache/amplify_video_thumb_2131889046469107712_img_9PETsHN5FNM1Oyn3.jpg",
     "https://pbs.twimg.com/amplify_video_thumb/2131934813116567552/img/WIbJUcA1RasFE_kU.jpg": "images/cache/amplify_video_thumb_2131934813116567552_img_WIbJUcA1RasFE_kU.jpg",
     "https://pbs.twimg.com/media/HZnRlnhXwAEOXvC.jpg": "images/cache/media_HZnRlnhXwAEOXvC.jpg",
-    "https://pbs.twimg.com/news_img/2133008434044010496/yFO6VRU8?format=jpg&name=orig": "images/cache/news_img_2133008434044010496_yFO6VRU8_format_jpg_name_orig.jpg"
+    "https://pbs.twimg.com/news_img/2133008434044010496/yFO6VRU8?format=jpg&name=orig": "images/cache/news_img_2133008434044010496_yFO6VRU8_format_jpg_name_orig.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2133347529609613313/img/FYV0Rke52E2q0J3o.jpg": "images/cache/amplify_video_thumb_2133347529609613313_img_FYV0Rke52E2q0J3o.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2133237318148370432/img/T2iS6I87oIVdH4yU.jpg": "images/cache/amplify_video_thumb_2133237318148370432_img_T2iS6I87oIVdH4yU.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2133237129501143040/img/0N5UlWTtPi_xcEB7.jpg": "images/cache/amplify_video_thumb_2133237129501143040_img_0N5UlWTtPi_xcEB7.jpg",
+    "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg": "images/cache/media_HZq73QHbAAA-ZVy.jpg"
   },
   "self_check": {
-    "at": "2026-12-16T06:05:32.687Z",
-    "fixes": 6,
-    "flags": 20,
+    "at": "2026-12-17T06:06:21.941Z",
+    "fixes": 11,
+    "flags": 17,
     "counts": {
-      "source-badge": 4,
-      "image-cache": 2
+      "source-badge": 7,
+      "image-cache": 4
     },
     "judge_calls": 0,
     "flagged": [
       "[missing-row] feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[missing-row] feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mxfpxhu0-f1245b \"Booster 23 moved out of the ringyard.\" (B23) is on no card and no same-vehicle card follows within 12 h",
       "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Pad activity · Launch pad › 16 Dec · 16:26: \"Service structure moved from LM-2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Booster 23 › 15 Dec · 22:29: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Flight Log raptor Ship 43 26 Oct: \"Due to receive all six Raptor 3 engines at Mega Bay 2.\" has no verb (fragment)",
       "[render-tense] Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
       "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
-      "[render-date] cryo B23: Flight Log shows 15 Oct, Road card shows 13–18 Oct",
-      "[render-shorthand] Road card Pad activity · Booster 23: \"Booster transport stand moved to ringyard for B23 rollout.\" uses shorthand 'B23'",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
       "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)",
-      "[render-mismatch] Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" ≠ Road card Pad activity · Booster 23: \"Booster transport stand moved to ringyard for B23 rollout.\" (same post https://x.com/Flight2Starship/status/2132966352113844699)",
+      "[render-mismatch] Flight Log pad Booster 23 16 Dec: \"Booster 23 scheduled to roll to the pad.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 scheduled to roll to the pad on December 17.\" (same post https://x.com/VickiCocks15/status/2133237594024517986)",
       "[render-mismatch] Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23 › 9 Dec · 20:08: \"Booster 23 deployed by chopsticks at Pad 2.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)",
       "[render-mismatch] Flight Log faa FAA licence 16 Dec · 01:16: \"FAA licence issued for Flight 16.\" ≠ Road card FAA licence: \"FAA issued clearance for Flight 16.\" (same post https://x.com/SpaceflightNow/status/2133008430432755720)"
     ],
     "render": {
       "status": "failed",
-      "failures": 17
+      "failures": 15
     }
   },
   "mission_updates": {
@@ -5250,23 +5204,30 @@
     "base": "live-production-road+extra-sources",
     "pills": [
       {
-        "id": "pill-B23-cryo-r2",
+        "id": "pill-B23-cryo-r1",
         "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
-        "label": "Round 2 · 28–30 Oct",
-        "text": "Booster 23's second visit to Massey's showed no visible testing.",
+        "label": "Round 1 · 13–30 Oct",
+        "text": "Booster 23's visit to Massey's showed no visible testing.",
         "url": "https://x.com/YouTubeify/status/2116198873345544505",
-        "at": "2026-10-28",
+        "at": "2026-10-13",
         "endAt": "2026-10-30",
         "sources": [
           {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-            "tier": 1,
-            "band": 1
+            "handle": "StarshipGazer",
+            "outlet": "StarshipGazer",
+            "url": "https://x.com/StarshipGazer/status/2109929503925625050",
+            "tier": 2,
+            "band": 2
+          },
+          {
+            "handle": "StarshipGazer",
+            "outlet": "StarshipGazer",
+            "url": "https://x.com/StarshipGazer/status/2110889490336350574",
+            "tier": 2,
+            "band": 2
           },
           {
             "handle": "RGVaerialphotos",
@@ -5276,30 +5237,9 @@
             "band": 2
           },
           {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "LabPadre",
-            "outlet": "LabPadre",
-            "url": "https://x.com/LabPadre/status/2116093506200453375",
-            "tier": 2,
-            "band": 2
-          },
-          {
             "handle": "Blobifie",
             "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2116057236825166183",
-            "tier": 2,
-            "band": 3
-          },
-          {
-            "handle": "ENNEPS",
-            "outlet": "ENNEPS",
-            "url": "https://x.com/ENNEPS/status/2116083266931270039",
+            "url": "https://x.com/Blobifie/status/2109745968048668966",
             "tier": 2,
             "band": 3
           },
@@ -5323,19 +5263,12 @@
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
-        "label": "Round 1 · 22–26 Oct",
-        "text": "Ship 43 completed two cryo proof tests at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-        "at": "2026-10-22",
+        "label": "Round 1 · 23–26 Oct",
+        "text": "Ship 43 completed cryo testing at Massey's.",
+        "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+        "at": "2026-10-23",
         "endAt": "2026-10-26",
         "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-            "tier": 1,
-            "band": 1
-          },
           {
             "handle": "LabPadre",
             "outlet": "LabPadre",
@@ -5361,55 +5294,8 @@
         "milestoneKind": "cryo_complete",
         "links": 1,
         "cardId": "rtf-cryo-S43",
-        "beatId": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
+        "beatId": "beat-watch?v=_XSaGohrCR4",
         "beatDate": "23 Oct"
-      },
-      {
-        "id": "pill-B23-cryo-r1",
-        "box": "cryo",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "label": "Round 1 · 13–15 Oct",
-        "text": "Booster 23's visit to Massey's showed no visible testing.",
-        "url": "https://x.com/StarshipGazer/status/2110889490336350574",
-        "at": "2026-10-13",
-        "endAt": "2026-10-15",
-        "sources": [
-          {
-            "handle": "NASASpaceFlight",
-            "outlet": "NASASpaceFlight.com",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-            "tier": 1,
-            "band": 1
-          },
-          {
-            "handle": "StarshipGazer",
-            "outlet": "StarshipGazer",
-            "url": "https://x.com/StarshipGazer/status/2109929503925625050",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "StarshipGazer",
-            "outlet": "StarshipGazer",
-            "url": "https://x.com/StarshipGazer/status/2110889490336350574",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "Blobifie",
-            "outlet": "Blobifie",
-            "url": "https://x.com/Blobifie/status/2109745968048668966",
-            "tier": 2,
-            "band": 3
-          }
-        ],
-        "milestoneKind": null,
-        "links": 1,
-        "cardId": "rtf-cryo-B23",
-        "beatId": "beat-2110889490336350574",
-        "beatDate": "15 Oct"
       },
       {
         "id": "pill-S42-cryo-f15-r1",
@@ -5944,47 +5830,6 @@
         }
       },
       {
-        "id": "beat-2115312218590126505",
-        "box": "cryo",
-        "vehicle": "Booster 23",
-        "vehicleId": "B23",
-        "flight": 16,
-        "date": "28 Oct",
-        "at": "2026-10-28T05:18:28.000Z",
-        "time_known": true,
-        "text": "Booster 23 rolled out to Massey's.",
-        "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
-        "source": "@RGVaerialphotos",
-        "kindEvent": "pre_move",
-        "media_override": {
-          "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
-          "post_id": "2110889490336350574",
-          "author": "StarshipGazer",
-          "type": "photo",
-          "image": "images/b23-cryo-starshipgazer-clean.jpg",
-          "keep_image": true,
-          "note": "Manual (Bernardo, 24 Nov): B23 frosting mid-cryo, photo by @StarshipGazer; same source photo as the 15 Oct card.",
-          "fallback": true
-        },
-        "x_post": {
-          "post_id": "2115312218590126505",
-          "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
-          "created_at": "2026-10-28T05:18:28.000Z",
-          "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
-          "author": {
-            "name": "RGV Aerial Photography",
-            "username": "RGVaerialphotos"
-          },
-          "media": [
-            {
-              "type": "video",
-              "poster": "https://pbs.twimg.com/amplify_video_thumb/2115312114298654720/img/45WwvTRmJ8YoB0Fq.jpg",
-              "video_url": "https://video.twimg.com/amplify_video/2115312114298654720/vid/avc1/2560x1440/2XDWZkt8oomLY6OC.mp4"
-            }
-          ]
-        }
-      },
-      {
         "id": "beat-2114757145245671915",
         "box": "cryo",
         "vehicle": "Ship 43",
@@ -6027,7 +5872,7 @@
         }
       },
       {
-        "id": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
+        "id": "beat-watch?v=_XSaGohrCR4",
         "box": "cryo",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
@@ -6035,9 +5880,9 @@
         "date": "23 Oct",
         "at": "2026-10-23",
         "time_known": false,
-        "text": "Ship 43 completed two cryo proof tests at Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-        "source": "NASASpaceFlight.com",
+        "text": "Ship 43 completed cryo testing at Massey's.",
+        "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+        "source": "NSF",
         "kindEvent": "cryo_complete",
         "complete": true,
         "media_override": {
@@ -6067,46 +5912,6 @@
         }
       },
       {
-        "id": "beat-nsf-2026-10-30-spacex-static-fires-flight-15",
-        "box": "cryo",
-        "vehicle": "Ship 43",
-        "vehicleId": "S43",
-        "flight": 16,
-        "date": "22 Oct",
-        "at": "2026-10-22",
-        "time_known": false,
-        "text": "Ship 43 rolled out to Massey's.",
-        "url": "https://www.nasaspaceflight.com/2026/10/spacex-static-fires-flight-15/",
-        "source": "NASASpaceFlight.com",
-        "kindEvent": "pre_move",
-        "media_override": {
-          "post_url": "https://x.com/Bettybronxton/status/2113350505065836569",
-          "post_id": "2113350505065836569",
-          "author": "Bettybronxton",
-          "type": "video",
-          "image": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
-          "crop": "top",
-          "fallback": true
-        },
-        "x_post": {
-          "post_id": "2113350505065836569",
-          "url": "https://x.com/Bettybronxton/status/2113350505065836569",
-          "created_at": "2026-10-22T19:23:19.000Z",
-          "text": "Ship 43 has departed Production and is on the way to the Massey outpost for initial cryo testing.\n\nvia @LabPadre https://t.co/9BLp1JFu0D",
-          "author": {
-            "name": "Paper",
-            "username": "Bettybronxton"
-          },
-          "media": [
-            {
-              "type": "video",
-              "poster": "https://pbs.twimg.com/amplify_video_thumb/2113350470194302976/img/ikUTmqE7ByY6tWFo.jpg",
-              "video_url": "https://video.twimg.com/amplify_video/2113350470194302976/vid/avc1/1280x720/_q4UnQcFRPREGJIA.mp4"
-            }
-          ]
-        }
-      },
-      {
         "id": "beat-2110889490336350574",
         "box": "cryo",
         "vehicle": "Booster 23",
@@ -6115,10 +5920,10 @@
         "date": "15 Oct",
         "at": "2026-10-15T11:59:59.999Z",
         "time_known": true,
-        "text": "Booster 23 left Massey's.",
+        "text": "Booster 23 began cryo testing at Massey's.",
         "url": "https://x.com/StarshipGazer/status/2110889490336350574",
         "source": "@StarshipGazer",
-        "kindEvent": "no_visible",
+        "kindEvent": "cryo_test",
         "media_override": {
           "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
           "post_id": "2110889490336350574",
@@ -6315,7 +6120,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T05:50:27.190Z"
+      "shown_at": "2026-12-17T06:06:21.428Z"
     }
   ],
   "confirmed_rolls": {
