@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T09:20:54.847Z",
+  "updatedAt": "2026-12-17T09:35:34.392Z",
   "categories": [
     {
       "id": "cryo",
@@ -3617,7 +3617,8 @@
       "url": "https://x.com/StarbaseInfos/status/2133489903916679181",
       "at": "2026-12-17T09:10:06.000Z",
       "date": "17 Dec",
-      "flight": 16
+      "flight": 16,
+      "box": "cryo"
     },
     {
       "id": "news-mxr6o86o-73dedc",
@@ -6150,7 +6151,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T09:20:54.026Z"
+      "shown_at": "2026-12-17T09:35:33.703Z"
     }
   ],
   "confirmed_rolls": {
