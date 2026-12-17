@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133621700361351345",
+      "kind": "x_post",
+      "handle_or_outlet": "CSI_Starbase",
+      "url": "https://x.com/CSI_Starbase/status/2133621700361351345",
+      "published_utc": "2026-12-17T17:53:48.000Z",
+      "text": "It’s wild that this is technically 4-5 years in the making! It’s awesome to finally see Starship operations beginning at the Cape. Booster 24 will be used to certify all of the launch site systems before receiving its engines and continuing its pre-flight testing campaign. https://t.co/XcRzGS8nT4",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T18:05:49.510Z",
+      "flight": 16
+    },
+    {
       "id": "2133620207138586924",
       "kind": "x_post",
       "handle_or_outlet": "SpaceX",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T01:45:47.099Z",
       "flight": 16
-    },
-    {
-      "id": "2127428543982518703",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127428543982518703",
-      "published_utc": "2026-11-30T15:44:25.000Z",
-      "text": "Starbase flyover livestream https://t.co/wz74JRNLlA",
-      "tier": "2",
-      "retrieved_at": "2026-11-30T15:45:37.812Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T17:50:53.412Z"
+  "updated_at": "2026-12-17T18:05:49.510Z"
 }
