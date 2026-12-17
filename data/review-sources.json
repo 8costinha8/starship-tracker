@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133389499774509545",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133389499774509545",
+      "published_utc": "2026-12-17T02:31:07.000Z",
+      "text": "After a trench-only deluge the other day (the first since it was fixed), @SpaceX performed a full deluge at Starbase's Pad 2 this evening, which included both launch and catch cycles. Here's a 4box of replays. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T02:35:56.410Z",
+      "flight": 16
+    },
+    {
       "id": "2133348151444623859",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4449,22 +4460,7 @@
         4,
         5
       ]
-    },
-    {
-      "id": "2115312218590126505",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
-      "published_utc": "2026-10-28T05:18:28.000Z",
-      "published_uk": "2026-10-28T05:18:28+00:00",
-      "text": "Booster 23 is headed to Massey's once again. https://t.co/sg3BiV4C8C",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
     }
   ],
-  "updated_at": "2026-12-17T02:20:25.648Z"
+  "updated_at": "2026-12-17T02:35:56.410Z"
 }

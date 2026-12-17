@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T02:20:25.699Z",
+  "updatedAt": "2026-12-17T02:35:56.510Z",
   "categories": [
     {
       "id": "cryo",
@@ -3664,6 +3664,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxqy09h4-45b11c",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX performed a full deluge at Pad 2 this evening.",
+      "url": "https://x.com/efraser77/status/2133389499774509545",
+      "at": "2026-12-17T02:31:07.000Z",
+      "date": "17 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxqnv89s-87ef02",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3945,7 +3955,9 @@
       "date": "12 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@StarbaseInfos"
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxjrhdmw-4a06cd",
@@ -4105,19 +4117,6 @@
       "date": "10 Dec",
       "flight": 16,
       "src": "@Flight2Starship",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxg69wpc-2afec8",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "SpaceX conducted a static fire of Booster 23.",
-      "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
-      "at": "2026-12-09T13:37:06.000Z",
-      "date": "9 Dec",
-      "flight": 16,
-      "box": "static",
       "hidden": true,
       "why": "C1 cap"
     }
@@ -4322,6 +4321,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxg69wpc-2afec8",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "SpaceX conducted a static fire of Booster 23.",
+      "url": "https://www.youtube.com/watch?v=eTd0sdXRFqQ",
+      "at": "2026-12-09T13:37:06.000Z",
+      "date": "9 Dec",
+      "flight": 16,
+      "box": "static",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxg5bld4-89f047",
       "kind": "news",
@@ -6317,7 +6329,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T02:20:25.160Z"
+      "shown_at": "2026-12-17T02:35:55.512Z"
     }
   ],
   "confirmed_rolls": {
