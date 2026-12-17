@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133472882248605892",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133472882248605892",
+      "published_utc": "2026-12-17T08:02:27.000Z",
+      "text": "Booster 24 is now rolling past NASA's VAB, The home of what was once the largest american rocket ever build and what is still the largest, most powerfull rocket to ever launch out of florida. But in a few short months, that record will finally be broken by this very booster. https://t.co/SRggkCwdcx",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T08:05:54.533Z",
+      "flight": 16
+    },
+    {
+      "id": "2133471679833833575",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133471679833833575",
+      "published_utc": "2026-12-17T07:57:41.000Z",
+      "text": "SpaceX's Super Heavy booster, B24, pausing in front of NASA's Vehicle Assembly Building as it makes its way out to Launch Complex 39A. Inside is the Space Launch System rocket for the Artemis 3 mission, which will roll to LC-39B NET Dec. 28. Watch live: https://t.co/yNz9fuLMRY",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T08:05:54.533Z",
+      "flight": 16
+    },
+    {
       "id": "2133466067062166007",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4399,29 +4421,7 @@
       "tier": "unconfirmed",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://spacepolicyonline.com/news/spacex-catches-a-starship/",
-      "kind": "article",
-      "handle_or_outlet": "SpacePolicyOnline",
-      "url": "https://spacepolicyonline.com/news/spacex-catches-a-starship/",
-      "published_utc": "2026-11-14T21:53:18Z",
-      "text": "SpaceX’s 15th Starship Integrated Flight Test (IFT-15) returned to Earth today and was “caught” back at the launch tower after orbiting Earth 14 times. It’s a milestone achievement for the […]",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-      "published_utc": "2026-11-14T00:49:13Z",
-      "text": "One way or another, the company will get some more data on Saturday.",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T07:50:52.713Z"
+  "updated_at": "2026-12-17T08:05:54.533Z"
 }
