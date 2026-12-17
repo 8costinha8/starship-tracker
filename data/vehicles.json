@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T06:05:42.002Z",
+  "updated": "2026-12-17T06:35:35.881Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4842,6 +4842,68 @@
             "title": "❄️ Ship 45 · cryo test started",
             "at": "2026-12-15T01:32:50.000Z"
           }
+        },
+        {
+          "id": "fv-4c2b7c1f0a",
+          "key": "S45|move|from Massey's|17 Dec",
+          "vehicle": "S45",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-17T06:33:42.000Z",
+          "date": "17 Dec",
+          "text": "Ship 45 left Massey's.",
+          "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+          "src": "@RGVaerialphotos",
+          "tier": 2,
+          "post_id": "2133450546455654812",
+          "flight": null,
+          "image": {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZuJ9jRacAAzi0B.jpg?name=orig",
+            "score": 3.1
+          },
+          "x_post": {
+            "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+            "author": {
+              "username": "RGVaerialphotos"
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HZuJ9jRacAAzi0B.jpg?name=orig",
+                "w": 3838,
+                "h": 2158
+              }
+            ]
+          },
+          "image_src": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+          "sources": [
+            {
+              "post_id": "2133450546455654812",
+              "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+              "src": "@RGVaerialphotos",
+              "at": "2026-12-17T06:33:42.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZuJ9jRacAAzi0B.jpg?name=orig",
+              "score": 3.1,
+              "post_url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+              "author": "RGVaerialphotos",
+              "at": "2026-12-17T06:33:42.000Z",
+              "media": [
+                {
+                  "type": "photo",
+                  "url": "https://pbs.twimg.com/media/HZuJ9jRacAAzi0B.jpg?name=orig",
+                  "w": 3838,
+                  "h": 2158
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-15T01:32:50.000Z"
