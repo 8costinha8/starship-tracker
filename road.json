@@ -4,8 +4,8 @@
     "B23",
     "S43"
   ],
-  "updated": "16 Dec",
-  "updatedAt": "2026-12-16T23:51:00.089Z",
+  "updated": "17 Dec",
+  "updatedAt": "2026-12-17T00:05:55.128Z",
   "categories": [
     {
       "id": "cryo",
@@ -6257,13 +6257,6 @@
       "url": "https://x.com/StarshipGazer/status/2131513138533015928",
       "date": "2026-12-20",
       "seen_at": "2026-12-11T22:15:08.000Z"
-    },
-    {
-      "flight": 16,
-      "source": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-      "date": "2026-12-16",
-      "seen_at": "2026-12-04T21:08:03.000Z"
     }
   ],
   "milestones": {
@@ -6324,7 +6317,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-16T23:50:59.362Z"
+      "shown_at": "2026-12-17T00:05:54.337Z"
     }
   ],
   "confirmed_rolls": {
