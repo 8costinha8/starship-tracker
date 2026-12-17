@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133592187376136210",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133592187376136210",
+      "published_utc": "2026-12-17T15:56:32.000Z",
+      "text": "And for the first time, a flight booster is sitting on Starship's 39A pad. https://t.co/2y8guyWyeQ https://t.co/GsvlQB34Jt",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T16:06:02.430Z",
+      "flight": 16
+    },
+    {
       "id": "2133588901768184310",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:45:57.725Z",
       "flight": 16
-    },
-    {
-      "id": "2127240799611945345",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2127240799611945345",
-      "published_utc": "2026-11-30T03:18:23.000Z",
-      "text": "Kinda crazy that a post about our weekly article not being posted could be taken as Starbase physically being gone! I love our community!",
-      "tier": "2",
-      "retrieved_at": "2026-11-30T03:30:51.963Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T15:50:52.261Z"
+  "updated_at": "2026-12-17T16:06:02.430Z"
 }
