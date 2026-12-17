@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133489903916679181",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133489903916679181",
+      "published_utc": "2026-12-17T09:10:06.000Z",
+      "text": "✅ LIFTED EARLY · Starbase road delay Masseys to Production Was: Dec 16, 11:59 PM → Dec 17, 4:00 AM CT Removed from the city's list 49 min before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T09:20:54.771Z",
+      "flight": 16
+    },
+    {
+      "id": "2133489867342672247",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133489867342672247",
+      "published_utc": "2026-12-17T09:09:57.000Z",
+      "text": "Nearing the end of its journey out to pad 39A, SpaceX's Super Heavy booster, B24, passed by the American flag and the Falcon crew access tower from our camera's vantage point at the Kennedy Space Center Press Site. Watch live: https://t.co/yNz9fuLMRY",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T09:20:54.771Z",
+      "flight": 16
+    },
+    {
       "id": "2133483229642420250",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4399,29 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "rss:yt:video:SDsn-m-koms",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.youtube.com/shorts/SDsn-m-koms",
-      "published_utc": "2026-11-18T18:11:08.000Z",
-      "text": "POV: You're Riding on Starship During The Catch #spacex #starship #elonmusk",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/",
-      "published_utc": "2026-11-16T19:46:08Z",
-      "text": "All estimates of human spaceflight on Starship should be taken with a gigantic grain of salt.",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T09:05:35.421Z"
+  "updated_at": "2026-12-17T09:20:54.771Z"
 }

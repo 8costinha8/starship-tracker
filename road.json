@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T09:05:35.483Z",
+  "updatedAt": "2026-12-17T09:20:54.847Z",
   "categories": [
     {
       "id": "cryo",
@@ -3610,6 +3610,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxrc9cxc-a9b487",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from Masseys to production was lifted early.",
+      "url": "https://x.com/StarbaseInfos/status/2133489903916679181",
+      "at": "2026-12-17T09:10:06.000Z",
+      "date": "17 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxr6o86o-73dedc",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3882,7 +3892,9 @@
       "at": "2026-12-13T19:31:33.000Z",
       "date": "13 Dec",
       "flight": 16,
-      "src": "@SpaceX"
+      "src": "@SpaceX",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxlxibjs-0442b8",
@@ -4048,19 +4060,6 @@
       "flight": 16,
       "box": "static",
       "src": "@StarbaseInfos",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxiy7whc-128b0b",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "NOTAM was set to start on December 20th after last night's deluge test.",
-      "url": "https://x.com/Flight2Starship/status/2131362083425984689",
-      "at": "2026-12-11T12:14:54.000Z",
-      "date": "10 Dec",
-      "flight": 16,
-      "src": "@Flight2Starship",
       "hidden": true,
       "why": "C1 cap"
     }
@@ -4266,6 +4265,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxiy7whc-128b0b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "NOTAM was set to start on December 20th after last night's deluge test.",
+      "url": "https://x.com/Flight2Starship/status/2131362083425984689",
+      "at": "2026-12-11T12:14:54.000Z",
+      "date": "10 Dec",
+      "flight": 16,
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxihfy74-e06de7",
       "kind": "news",
@@ -6138,7 +6150,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T09:05:34.790Z"
+      "shown_at": "2026-12-17T09:20:54.026Z"
     }
   ],
   "confirmed_rolls": {
