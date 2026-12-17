@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133680362744389799",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133680362744389799",
+      "published_utc": "2026-12-17T21:46:54.000Z",
+      "text": "At Kennedy Space Center, a PA announcement confirms that SpaceX plans to test B24 Friday. \"Wet dress rehearsal of Starship Super Heavy booster is scheduled for tomorrow at Launch Complex 39a, 0700 hours to 1900 hours local.\" 🎥: https://t.co/MzeTxmvuth | @NASASpaceflight",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T21:50:55.392Z",
+      "flight": 16
+    },
+    {
+      "id": "2133679332790788130",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133679332790788130",
+      "published_utc": "2026-12-17T21:42:49.000Z",
+      "text": "The Pez loader box, laden with Starlink satellites, leaves Starfactory and heads over to MB-2 and Ship 43. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T21:50:55.392Z",
+      "flight": 16
+    },
+    {
       "id": "2133662258052116789",
       "kind": "x_post",
       "handle_or_outlet": "Flight2Starship",
@@ -4384,29 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T16:01:31.350Z",
       "flight": 16
-    },
-    {
-      "id": "rss:https://www.nasaspaceflight.com/?p=116291",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-      "published_utc": "2026-12-01T15:44:49.000Z",
-      "text": "Ship 40 took 61 days; Ship 41, 39 days; Ship 42, 40 days; and Ship 43, 36 days. Ship 41 and Booster 21 lift off on Flight 14 (Credit: Max Evans for NSF) With only 16 days between the quickest and slowest vehicles, Ship 43 is expected to take around 46 days from its cryogenic rollback to its engine testing rollout. Booster 22 at Massey’s (Credit: Ceaser G for NSF) Booster 23 was built over 43 days between Aug. The newest ships are being stacked in under three weeks, while booster build times have dropped from almost three months to just over a month. For ships, the nosecones and barrels roll into Megabay 2, where each section is stacked in turn to create the full ship. For Super Heavy, all barrel sections roll to Megabay 1, where the liquid methane and liquid oxygen tanks are stacked separately before being joined. The first is the nosecone stacked on the payload bay section, which is made up of three rings, each roughly 1.8 meters tall. Before the four-ring aft dome and thrust section (AX:4) is added, the downcomer that carries methane from the methane tank down to the Raptor engines is installed. Once the ship is stacked onto AX:4, the aft flaps are installed ahead of rollout to M",
-      "tier": "trusted",
-      "retrieved_at": "2026-12-01T15:45:47.231Z",
-      "flight": 16
-    },
-    {
-      "id": "2127769697638846641",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2127769697638846641",
-      "published_utc": "2026-12-01T14:20:02.000Z",
-      "text": "brown olm🥀🥀",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T14:30:36.638Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T21:35:36.733Z"
+  "updated_at": "2026-12-17T21:50:55.392Z"
 }
