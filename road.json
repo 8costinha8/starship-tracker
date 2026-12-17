@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T06:21:12.750Z",
+  "updatedAt": "2026-12-17T06:36:10.642Z",
   "categories": [
     {
       "id": "cryo",
@@ -3610,6 +3610,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxr6o86o-73dedc",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Ship 45 left Massey's after its cryogenic testing campaign.",
+      "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+      "at": "2026-12-17T06:33:42.000Z",
+      "date": "17 Dec"
+    },
+    {
       "id": "news-mxr5sb9k-110138",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4054,20 +4063,6 @@
       "src": "@Flight2Starship",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxihfy74-e06de7",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.",
-      "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
-      "at": "2026-12-11T04:25:16.000Z",
-      "date": "11 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@NASASpaceflight",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4271,6 +4266,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxihfy74-e06de7",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.",
+      "url": "https://x.com/NASASpaceflight/status/2131243899498705207",
+      "at": "2026-12-11T04:25:16.000Z",
+      "date": "11 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxhogtq8-1a0391",
       "kind": "news",
@@ -6129,7 +6138,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T06:21:11.843Z"
+      "shown_at": "2026-12-17T06:36:09.961Z"
     }
   ],
   "confirmed_rolls": {

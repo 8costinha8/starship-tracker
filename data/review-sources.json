@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133450546455654812",
+      "kind": "x_post",
+      "handle_or_outlet": "RGVaerialphotos",
+      "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+      "published_utc": "2026-12-17T06:33:42.000Z",
+      "text": "Ship 45 is leaving Massey's after its cryogenic testing campaign.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:36:10.580Z",
+      "flight": 16
+    },
+    {
       "id": "2133444299857523200",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4410,18 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/10/analysts-find-looming-launch-crisis-is-more-severe-than-anticipated/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/10/analysts-find-looming-launch-crisis-is-more-severe-than-anticipated/",
-      "published_utc": "2026-10-30T16:12:59Z",
-      "text": "There's no evidence that Starship will launch traditional satellites, either.",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T06:21:12.673Z"
+  "updated_at": "2026-12-17T06:36:10.580Z"
 }
