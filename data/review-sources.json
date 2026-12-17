@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133532693572755676",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133532693572755676",
+      "published_utc": "2026-12-17T12:00:07.000Z",
+      "text": "📋 Starbase today · Thu, Dec 17 🏖️ Beach: no closure listed 🚧 Road: no delays listed ✈️ Space-ops TFR: none ⚓ Marine hazard area: none 🚀 Next launch: Starship Flight 16 NET Dec 20, 21:00 UTC (3:00 PM CT), T-3d 8h #Starbase #Starship",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T12:05:59.350Z",
+      "flight": 16
+    },
+    {
       "id": "2133529829811114051",
       "kind": "x_post",
       "handle_or_outlet": "LabPadre",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-28T22:01:08.134Z",
       "flight": 16
-    },
-    {
-      "id": "2126775393306968158",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2126775393306968158",
-      "published_utc": "2026-11-28T20:29:01.000Z",
-      "text": "Work continues on Pad 1",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T20:30:36.118Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T11:50:41.543Z"
+  "updated_at": "2026-12-17T12:05:59.350Z"
 }
