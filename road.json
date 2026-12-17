@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T15:35:52.449Z",
+  "updatedAt": "2026-12-17T15:50:52.330Z",
   "categories": [
     {
       "id": "cryo",
@@ -3610,6 +3610,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxrq4z1c-80cb7c",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was lifted onto the Pad 39A launch mount.",
+      "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
+      "at": "2026-12-17T15:38:36.000Z",
+      "date": "17 Dec"
+    },
+    {
       "id": "news-mxrc9cxc-a9b487",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4049,20 +4058,6 @@
       "src": "@NASASpaceflight",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjdu5zs-e6bbba",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Boca Chica Beach closure was announced for December 12.",
-      "url": "https://x.com/StarbaseInfos/status/2131472115664564707",
-      "at": "2026-12-11T19:32:07.000Z",
-      "date": "11 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@StarbaseInfos",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4266,6 +4261,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxjdu5zs-e6bbba",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Boca Chica Beach closure was announced for December 12.",
+      "url": "https://x.com/StarbaseInfos/status/2131472115664564707",
+      "at": "2026-12-11T19:32:07.000Z",
+      "date": "11 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxiy7whc-128b0b",
       "kind": "news",
@@ -6142,7 +6151,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T15:35:51.785Z"
+      "shown_at": "2026-12-17T15:50:51.572Z"
     }
   ],
   "confirmed_rolls": {

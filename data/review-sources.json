@@ -8,6 +8,50 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133588901768184310",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133588901768184310",
+      "published_utc": "2026-12-17T15:43:29.000Z",
+      "text": "The Starship Launch Mount at historic Pad 39-A is about to be occupied for the first time ever...by Booster 24, with all 3 grid fins now installed. From Apollo to Starship...and on to Mars. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T15:50:52.261Z",
+      "flight": 16
+    },
+    {
+      "id": "2133588616852963695",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133588616852963695",
+      "published_utc": "2026-12-17T15:42:21.000Z",
+      "text": "The lift of B24 onto the 39A starship launch mount is in progress on our Cape Cam.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T15:50:52.261Z",
+      "flight": 16
+    },
+    {
+      "id": "2133587675982831774",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
+      "published_utc": "2026-12-17T15:38:36.000Z",
+      "text": ".@SpaceX is now lifting Booster 24 onto the launch mount at Launch Complex 39A, becoming the first Super Heavy booster to be stacked here. Watch live: https://t.co/tm2wZQn8Lb",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T15:50:52.261Z",
+      "flight": 16
+    },
+    {
+      "id": "2133587425553195128",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133587425553195128",
+      "published_utc": "2026-12-17T15:37:37.000Z",
+      "text": "Booster 24 is being lifted atop 39A's Orbital Launch Mount. https://t.co/HSumkyMfYU",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T15:50:52.261Z",
+      "flight": 16
+    },
+    {
       "id": "2133562142721012153",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4362,51 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T03:30:51.963Z",
       "flight": 16
-    },
-    {
-      "id": "2127116115243585810",
-      "kind": "x_post",
-      "handle_or_outlet": "CSI_Starbase",
-      "url": "https://x.com/CSI_Starbase/status/2127116115243585810",
-      "published_utc": "2026-11-29T19:02:56.000Z",
-      "text": "What its like traveling down to Starbase to view a Starship Launch in person! ✂️: @DeffGeff",
-      "tier": "2",
-      "retrieved_at": "2026-11-29T19:16:00.297Z",
-      "flight": 16
-    },
-    {
-      "id": "2127112400318918668",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2127112400318918668",
-      "published_utc": "2026-11-29T18:48:10.000Z",
-      "text": "Due to the lack of activity around Starbase with the Holliday week, there will not be a Starbase This Week.",
-      "tier": "2",
-      "retrieved_at": "2026-11-29T19:00:41.765Z",
-      "flight": 16
-    },
-    {
-      "id": "2127101198343819280",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127101198343819280",
-      "published_utc": "2026-11-29T18:03:39.000Z",
-      "text": "Starbase Weekly is live now",
-      "tier": "2",
-      "retrieved_at": "2026-11-29T18:15:38.609Z",
-      "flight": 16
-    },
-    {
-      "id": "2126965267834232855",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2126965267834232855",
-      "published_utc": "2026-11-29T09:03:31.000Z",
-      "text": "Starship Launching less times in 2026 than it did in 2025 despite 2025 having 3 failed launches and its test site being nuked. Ariane 6 launched 50% more than starship did in 2026 after people were genuinely saying starship would launch 25 times in 2025. https://t.co/odBcWevs5w",
-      "tier": "2",
-      "retrieved_at": "2026-11-29T09:16:02.471Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T15:35:52.393Z"
+  "updated_at": "2026-12-17T15:50:52.261Z"
 }
