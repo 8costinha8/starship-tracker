@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133466067062166007",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133466067062166007",
+      "published_utc": "2026-12-17T07:35:22.000Z",
+      "text": "Views of SpaceX's Booster 24 as it rolls north on the Kennedy Parkway at @NASAKennedy. Watch live: https://t.co/yNz9fuLf2q 📹: @ABernNYC for Spaceflight Now",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T07:50:52.713Z",
+      "flight": 16
+    },
+    {
       "id": "2133464187888402680",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4410,18 +4421,7 @@
       "tier": "unconfirmed",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://spacepolicyonline.com/news/starship-ift-15-is-in-orbit-will-it-be-caught-when-it-returns-to-earth/",
-      "kind": "article",
-      "handle_or_outlet": "SpacePolicyOnline",
-      "url": "https://spacepolicyonline.com/news/starship-ift-15-is-in-orbit-will-it-be-caught-when-it-returns-to-earth/",
-      "published_utc": "2026-11-13T23:54:54Z",
-      "text": "SpaceX launched the 15th Starship Integrated Flight Test (IFT-15) early this evening from Starbase, Texas. Plans to bring the first stage Booster back to the launch tower for a “catch” […]",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T07:35:41.271Z"
+  "updated_at": "2026-12-17T07:50:52.713Z"
 }
