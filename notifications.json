@@ -5084,6 +5084,25 @@
       "gate": "hold passed (1 run)",
       "key": "starship|pad_work|17 Dec",
       "guard": "G6 (warn): minor update at 03:xx UK (held for the app)"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 was rolled at KSC and Ship 45 at Starbase right now.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxr5sb9k-110138",
+      "url": "https://x.com/NASASpaceflight/status/2133444299857523200",
+      "at": "2026-12-17T06:08:53.000Z",
+      "sent_at": "2026-12-17T06:21:16.472Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "B24|other|17 Dec",
+      "guard": "G4 (warn): B24/S45 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
