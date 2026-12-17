@@ -58,9 +58,9 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-17T17:35:32.813Z",
-    "ok": true,
-    "error": null,
+    "at": "2026-12-17T23:50:45.321Z",
+    "ok": false,
+    "error": "X search HTTP 402",
     "gaps": 0,
     "items": []
   },
