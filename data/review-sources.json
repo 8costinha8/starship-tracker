@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133651809944457726",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133651809944457726",
+      "published_utc": "2026-12-17T19:53:27.000Z",
+      "text": "Relativity Space has installed LC-16's 544-metric-ton launch mount and deluge ring at Cape Canaveral, while moving ahead with plans for a second pad, LC-16B, and new KSC facilities. Overview by Eleanor Day (@elliedayxo).",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T20:05:39.277Z",
+      "flight": 16
+    },
+    {
       "id": "2133621700361351345",
       "kind": "x_post",
       "handle_or_outlet": "CSI_Starbase",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T07:15:48.610Z",
       "flight": 16
-    },
-    {
-      "id": "2127577639468913136",
-      "kind": "x_post",
-      "handle_or_outlet": "efraser77",
-      "url": "https://x.com/efraser77/status/2127577639468913136",
-      "published_utc": "2026-12-01T01:36:52.000Z",
-      "text": "Today at the Cape, the Starship tower at Launch Complex 39A did some testing that looked an awful lot like it was simulating lifting a booster onto the mount. 🎥: https://t.co/MzeTxmvuth | @NASASpaceflight",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T01:45:47.099Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T19:50:42.774Z"
+  "updated_at": "2026-12-17T20:05:39.277Z"
 }
