@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133460711636447320",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133460711636447320",
+      "published_utc": "2026-12-17T07:14:06.000Z",
+      "text": "🚧 NEW · Starbase road delay Masseys to Production 🕒 Dec 16, 11:59 PM → Dec 17, 4:00 AM CT 🌐 Dec 17, 05:59 → 10:00 UTC ⏳ In progress, ends in 2h 45 Likely vehicle transport to/from the Massey's test site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T07:20:48.016Z",
+      "flight": 16
+    },
+    {
       "id": "2133456246820745463",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4410,18 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/11/rocket-report-starship-set-for-historic-test-flight-a-century-of-electron/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/11/rocket-report-starship-set-for-historic-test-flight-a-century-of-electron/",
-      "published_utc": "2026-11-13T12:00:40Z",
-      "text": "\"You can simplify it as a big tank feeding engines.\"",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T07:05:48.138Z"
+  "updated_at": "2026-12-17T07:20:48.016Z"
 }

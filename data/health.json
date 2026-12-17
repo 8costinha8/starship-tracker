@@ -127,13 +127,13 @@
         "first_seen": "2026-12-17T06:21:11.858Z"
       },
       {
-        "card": "S40 (unmapped post)",
+        "card": "B24 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/Flight2Starship/status/2133099524847472986",
-        "first_seen": "2026-12-16T07:51:08.202Z"
+        "evidence_url": "https://x.com/SpaceflightNow/status/2133456246820745463",
+        "first_seen": "2026-12-17T07:20:47.346Z"
       }
     ],
-    "at": "2026-12-17T06:36:09.973Z"
+    "at": "2026-12-17T07:20:47.346Z"
   },
   "needs_review": {
     "size": 41,
