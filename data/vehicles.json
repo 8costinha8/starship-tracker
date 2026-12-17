@@ -5024,18 +5024,18 @@
   },
   "unmapped": [
     {
-      "post_id": "2133099524847472986",
-      "url": "https://x.com/Flight2Starship/status/2133099524847472986",
-      "vehicle": "S40",
-      "at": "2026-12-16T07:18:52.000Z",
-      "text": "Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1."
-    },
-    {
       "post_id": "2133431175238857109",
       "url": "https://x.com/SpaceflightNow/status/2133431175238857109",
       "vehicle": "B24",
       "at": "2026-12-17T05:16:44.000Z",
       "text": "Overnight, SpaceX is set to roll Booster 24 out from the Gigabay at the Kennedy Space Center to Launch Complex 39A. This is the first Super Heavy booster to int"
+    },
+    {
+      "post_id": "2133099524847472986",
+      "url": "https://x.com/Flight2Starship/status/2133099524847472986",
+      "vehicle": "S40",
+      "at": "2026-12-16T07:18:52.000Z",
+      "text": "Ship 40 had one aft flap removed and a transport stand moved into Mega Bay 1."
     }
   ]
 }
