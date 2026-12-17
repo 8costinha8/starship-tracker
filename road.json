@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T17:20:36.117Z",
+  "updatedAt": "2026-12-17T17:35:54.946Z",
   "categories": [
     {
       "id": "cryo",
@@ -3610,6 +3610,16 @@
   },
   "feed_items": [
     {
+      "id": "news-mxrtw1ow-9bcac0",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A new launch advisory was issued for Starship Flight 16.",
+      "url": "https://x.com/LabPadre/status/2133614105659424803",
+      "at": "2026-12-17T17:23:38.000Z",
+      "date": "17 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxrq4z1c-80cb7c",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3841,7 +3851,9 @@
       "at": "2026-12-14T19:07:23.000Z",
       "date": "14 Dec",
       "flight": 16,
-      "src": "@efraser77"
+      "src": "@efraser77",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxmurnps-14c1cd",
@@ -4044,20 +4056,6 @@
       "src": "@NASASpaceflight",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjgtec0-794d25",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Propellant loading started for Booster 23 ahead of static fire test.",
-      "url": "https://x.com/NASASpaceflight/status/2131493097678999605",
-      "at": "2026-12-11T20:55:30.000Z",
-      "date": "11 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@NASASpaceflight",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4233,6 +4231,14 @@
         "src": "@NASASpaceflight",
         "url": "https://x.com/NASASpaceflight/status/2133290871017685068",
         "post_id": "2133290871017685068"
+      },
+      {
+        "topic": "licence",
+        "line": "Flight 16 has a launch advisory for December 20 (FAA, 17 Dec).",
+        "at": "2026-12-17T17:23:38.000Z",
+        "src": "@LabPadre",
+        "url": "https://x.com/LabPadre/status/2133614105659424803",
+        "post_id": "2133614105659424803"
       }
     ]
   },
@@ -4261,6 +4267,20 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxjgtec0-794d25",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Propellant loading started for Booster 23 ahead of static fire test.",
+      "url": "https://x.com/NASASpaceflight/status/2131493097678999605",
+      "at": "2026-12-11T20:55:30.000Z",
+      "date": "11 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxjdu5zs-e6bbba",
       "kind": "news",
@@ -6151,7 +6171,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T17:20:35.090Z"
+      "shown_at": "2026-12-17T17:35:53.960Z"
     }
   ],
   "confirmed_rolls": {

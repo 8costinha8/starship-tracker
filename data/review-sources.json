@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133614105659424803",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133614105659424803",
+      "published_utc": "2026-12-17T17:23:38.000Z",
+      "text": "🚀 New launch advisory for SPACEX STARSHIP FLIGHT-16 — STARBASE, TX Dec 20, 15:00 CST – Dec 20, 16:55 CST https://t.co/S6x5XDOuLt",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T17:35:54.853Z",
+      "flight": 16
+    },
+    {
       "id": "2133611615090000320",
       "kind": "x_post",
       "handle_or_outlet": "VickiCocks15",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T07:15:40.924Z",
       "flight": 16
-    },
-    {
-      "id": "2127261126232859054",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127261126232859054",
-      "published_utc": "2026-11-30T04:39:09.000Z",
-      "text": "Flyover tomorrow at 9:45 AM Texas time. Patreon members can join us in Show and Tell later that night",
-      "tier": "2",
-      "retrieved_at": "2026-11-30T04:45:57.725Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T17:20:36.024Z"
+  "updated_at": "2026-12-17T17:35:54.853Z"
 }
