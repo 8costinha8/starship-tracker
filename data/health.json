@@ -1,11 +1,11 @@
 {
   "scripts": {
     "check-flights": {
-      "at": "2026-12-17T07:40:22.091Z",
+      "at": "2026-12-17T08:40:22.481Z",
       "status": "ok",
       "error": null,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-17T07:40:22.091Z"
+      "last_ok": "2026-12-17T08:40:22.481Z"
     },
     "check-road": {
       "at": "2026-12-17T06:36:16.213Z",
@@ -15,7 +15,7 @@
       "last_ok": "2026-12-17T06:36:16.213Z"
     }
   },
-  "updated": "2026-12-17T07:40:22.091Z",
+  "updated": "2026-12-17T08:40:22.481Z",
   "status": "ok",
   "consecutive_failures": 0,
   "alert": false,
@@ -23,7 +23,7 @@
     "at": "2026-12-06T17:15:29.317Z",
     "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)"
   },
-  "committed_at": "2026-12-17T07:40:22.091Z",
+  "committed_at": "2026-12-17T08:40:22.481Z",
   "render_check": {
     "at": "2026-12-17T06:06:21.941Z",
     "status": "failed",
