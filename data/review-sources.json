@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133483229642420250",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133483229642420250",
+      "published_utc": "2026-12-17T08:43:34.000Z",
+      "text": "SpaceX's Booster 24, a 72-meter-tall first stage, rolls by NASA's Vehicle Assembly Building on its way to Launch Complex 39A. Watch live: https://t.co/yNz9fuLf2q",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T08:50:34.426Z",
+      "flight": 16
+    },
+    {
       "id": "2133474299461976431",
       "kind": "x_post",
       "handle_or_outlet": "LabPadre",
@@ -4410,18 +4421,7 @@
       "tier": "unconfirmed",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "rss:yt:video:7JDRHVi0YYI",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.youtube.com/shorts/7JDRHVi0YYI",
-      "published_utc": "2026-11-15T19:51:29.000Z",
-      "text": "CLOSE UP: SpaceX Catches Starship! #spacex #starship #elonmusk",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T08:35:24.875Z"
+  "updated_at": "2026-12-17T08:50:34.426Z"
 }
