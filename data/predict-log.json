@@ -9614,6 +9614,15 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ]
+    },
+    {
+      "type": "outcome",
+      "id": "B23|static_fire|2026-12-17",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "outcome": "hit",
+      "outcome_at": "2026-12-17T00:20:53.598Z",
+      "lag_h": 0.2
     }
   ]
 }
