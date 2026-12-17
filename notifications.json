@@ -5129,6 +5129,25 @@
       "gate": "hold passed (1 run)",
       "key": "starship|lift|17 Dec",
       "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 24 was lifted onto the Pad 39A launch mount.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxrq4z1c-80cb7c",
+      "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
+      "at": "2026-12-17T15:38:36.000Z",
+      "sent_at": "2026-12-17T15:50:55.810Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "second trusted source agrees",
+      "key": "B24|lift|17 Dec",
+      "guard": "G4 (warn): B24 is not Flight 16 hardware (B23, S43)",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
     }
   ]
 }
