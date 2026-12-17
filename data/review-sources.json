@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133444299857523200",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133444299857523200",
+      "published_utc": "2026-12-17T06:08:53.000Z",
+      "text": "SpaceX right now: Rolling Booster 24 at KSC. Rolling Ship 45 at Starbase. About to launch Falcon 9 from Vandenberg.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:21:12.673Z",
+      "flight": 16
+    },
+    {
       "id": "2133442521389006901",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4410,22 +4421,7 @@
       "tier": "unconfirmed",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "2116198873345544505",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "YouTubeify",
-      "url": "https://x.com/YouTubeify/status/2116198873345544505",
-      "published_utc": "2026-10-30T16:01:43.000Z",
-      "published_uk": "2026-10-30T16:01:43+00:00",
-      "text": "More Starship hardware on the move! 🔥 Booster 23 rolled back into Mega Bay 1 at Starbase overnight after two days out at the Massey's test site. The Flight 15 pair has finished testing, and the next vehicles are right behind them. 🚀 @SpaceX \n\n🎥: @LabPadre https://t.co/PgOGTuDIPr",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
     }
   ],
-  "updated_at": "2026-12-17T06:06:22.826Z"
+  "updated_at": "2026-12-17T06:21:12.673Z"
 }

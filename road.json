@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T06:06:22.881Z",
+  "updatedAt": "2026-12-17T06:21:12.750Z",
   "categories": [
     {
       "id": "cryo",
@@ -3610,6 +3610,15 @@
   },
   "feed_items": [
     {
+      "id": "news-mxr5sb9k-110138",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was rolled at KSC and Ship 45 at Starbase right now.",
+      "url": "https://x.com/NASASpaceflight/status/2133444299857523200",
+      "at": "2026-12-17T06:08:53.000Z",
+      "date": "17 Dec"
+    },
+    {
       "id": "news-mxqy09h4-45b11c",
       "kind": "news",
       "title": "🚀 Starship",
@@ -4059,19 +4068,6 @@
       "src": "@NASASpaceflight",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxhogtq8-1a0391",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "A NOTAM for a Hawaii contingency splashdown was posted for Flight 16.",
-      "url": "https://x.com/Flight2Starship/status/2131039771380404533",
-      "at": "2026-12-10T14:54:08.000Z",
-      "date": "10 Dec",
-      "flight": 16,
-      "src": "@Flight2Starship",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4275,6 +4271,19 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxhogtq8-1a0391",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A NOTAM for a Hawaii contingency splashdown was posted for Flight 16.",
+      "url": "https://x.com/Flight2Starship/status/2131039771380404533",
+      "at": "2026-12-10T14:54:08.000Z",
+      "date": "10 Dec",
+      "flight": 16,
+      "src": "@Flight2Starship",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxg69wpc-2afec8",
       "kind": "news",
@@ -6120,7 +6129,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T06:06:21.428Z"
+      "shown_at": "2026-12-17T06:21:11.843Z"
     }
   ],
   "confirmed_rolls": {
