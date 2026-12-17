@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133510277006057843",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133510277006057843",
+      "published_utc": "2026-12-17T10:31:03.000Z",
+      "text": "SpaceX's Booster 24 has arrived at the Starship launch tower at Launch Complex 39A. https://t.co/yNz9fuLf2q",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T10:36:02.477Z",
+      "flight": 16
+    },
+    {
       "id": "2133504926366241172",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -984,6 +995,17 @@
       "text": "Some breezy weather down at Starbase tonight but we had a successful flyover today. Some pics will be posted here soon. Patreon and Youtube members get to attend the Show and Tell stream covering todays images tomorow at 4 PM CST.",
       "tier": "2",
       "retrieved_at": "2026-12-14T06:21:17.227Z",
+      "flight": 16
+    },
+    {
+      "id": "rss:yt:video:a4ELHye_mP0",
+      "kind": "article",
+      "handle_or_outlet": "NSF",
+      "url": "https://www.youtube.com/watch?v=a4ELHye_mP0",
+      "published_utc": "2026-12-14T05:49:22.000Z",
+      "text": "This is the first time Starship will have rolled to the historic pad, ahead of Flight 17.",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-17T10:36:02.477Z",
       "flight": 16
     },
     {
@@ -4399,29 +4421,7 @@
         1
       ],
       "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists only Cryogenic Proof Test #1 on Thu Oct 15."
-    },
-    {
-      "id": "rss:https://www.nasaspaceflight.com/?p=116301",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-      "published_utc": "2026-11-26T22:40:55.000Z",
-      "text": "license of this scale. That launch, and the Starship flight rate that follows it, will show whether Starmind can move from licence to reality.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "rss:yt:video:pgrkIAcQQB8",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.youtube.com/shorts/pgrkIAcQQB8",
-      "published_utc": "2026-11-26T01:38:00.000Z",
-      "text": "SpaceX Is Approved To Launch 1 MILLION Satellites? 😳 #spacex #starship #elonmusk",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T10:20:33.384Z"
+  "updated_at": "2026-12-17T10:36:02.477Z"
 }
