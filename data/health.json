@@ -117,19 +117,19 @@
         "first_seen": "2026-12-16T15:50:35.653Z"
       },
       {
-        "card": "S40 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/Flight2Starship/status/2133099524847472986",
-        "first_seen": "2026-12-16T07:51:08.202Z"
-      },
-      {
         "card": "B24 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/SpaceflightNow/status/2133431175238857109",
         "first_seen": "2026-12-17T05:35:30.774Z"
+      },
+      {
+        "card": "S40 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/Flight2Starship/status/2133099524847472986",
+        "first_seen": "2026-12-16T07:51:08.202Z"
       }
     ],
-    "at": "2026-12-17T05:35:30.774Z"
+    "at": "2026-12-17T05:50:27.198Z"
   },
   "needs_review": {
     "size": 39,
