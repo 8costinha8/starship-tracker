@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133611615090000320",
+      "kind": "x_post",
+      "handle_or_outlet": "VickiCocks15",
+      "url": "https://x.com/VickiCocks15/status/2133611615090000320",
+      "published_utc": "2026-12-17T17:13:44.000Z",
+      "text": "Booster 24 has been lifted to the launch mount at 39A and released by the stabiliser pins. @LabPadre",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T17:20:36.024Z",
+      "flight": 16
+    },
+    {
       "id": "2133592187376136210",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-30T04:45:57.725Z",
       "flight": 16
-    },
-    {
-      "id": "2127258988366745606",
-      "kind": "x_post",
-      "handle_or_outlet": "efraser77",
-      "url": "https://x.com/efraser77/status/2127258988366745606",
-      "published_utc": "2026-11-30T04:30:40.000Z",
-      "text": "The unmistakable shape of SpaceX's You'll Thank Me Later barge is visible off the coast of Starbase as it makes it way into the Port of Brownsville after traveling from Florida. 🎥: https://t.co/U5mmqMAp4x | @NASASpaceflight",
-      "tier": "2",
-      "retrieved_at": "2026-11-30T04:45:57.725Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T17:05:28.429Z"
+  "updated_at": "2026-12-17T17:20:36.024Z"
 }
