@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133456246820745463",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133456246820745463",
+      "published_utc": "2026-12-17T06:56:21.000Z",
+      "text": "SpaceX's Gigabay once again in the frame, this time much further in the background as Booster 24 continues to make its way towards Launch Complex 39A. Watch live: https://t.co/yNz9fuLf2q",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T07:05:48.138Z",
+      "flight": 16
+    },
+    {
       "id": "2133454170237624684",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4410,18 +4421,7 @@
       "tier": "unconfirmed",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/",
-      "published_utc": "2026-11-13T04:24:28Z",
-      "text": "After 14 full-stack flights, SpaceX is set to attempt something no one in spaceflight history… com.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T06:51:10.996Z"
+  "updated_at": "2026-12-17T07:05:48.138Z"
 }
