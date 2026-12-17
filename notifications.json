@@ -5103,6 +5103,19 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Ship 45 left Massey's after its cryogenic testing campaign.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxr6o86o-73dedc",
+      "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
+      "at": "2026-12-17T06:33:42.000Z",
+      "sent_at": "2026-12-17T07:05:52.038Z",
+      "where": "feed",
+      "verdict": "silent: minor cryo_progress — a push went out 0.7h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "S45|cryo_progress|17 Dec",
+      "guard": "G4 (warn): S45 is not Flight 16 hardware (B23, S43)"
     }
   ]
 }
