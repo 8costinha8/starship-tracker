@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133529829811114051",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133529829811114051",
+      "published_utc": "2026-12-17T11:48:45.000Z",
+      "text": "B24 parked near the launch mount at 39-A",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T11:50:41.543Z",
+      "flight": 16
+    },
+    {
+      "id": "2133529061037351291",
+      "kind": "x_post",
+      "handle_or_outlet": "Blobifie",
+      "url": "https://x.com/Blobifie/status/2133529061037351291",
+      "published_utc": "2026-12-17T11:45:41.000Z",
+      "text": "Booster 24 has arrived at LC-39A and has been positioned beside the pad ahead of its tanking test tomorrow! https://t.co/FXvOFS1201",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T11:50:41.543Z",
+      "flight": 16
+    },
+    {
       "id": "2133513749981978824",
       "kind": "x_post",
       "handle_or_outlet": "LabPadre",
@@ -4384,39 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-11-28T20:30:36.118Z",
       "flight": 16
-    },
-    {
-      "id": "nextspaceflight-s42-hardware-80",
-      "vehicle": "S42",
-      "kind": "article",
-      "handle_or_outlet": "Next Spaceflight",
-      "url": "https://nextspaceflight.com/starship/hardware/80/",
-      "published_utc": null,
-      "published_uk": null,
-      "text": "Title: Ship 42\nOutlet: Next Spaceflight\nURL: https://nextspaceflight.com/starship/hardware/80/\n\nShip 42 is a v3 Starship upper-stage. Ship 42 flew on Starship Flight 15, during which it became the first Ship to be caught by the tower.\n\nCryogenic Proof Test #3\nCryostation, Massey Outpost, Texas, USA\nFri Oct 9, 2026\nShip 42 conducted a cryogenic proof test to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #2\nCryostation, Massey Outpost, Texas, USA\nFri Sep 4, 2026\nShip 42 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nThu Sep 3, 2026\nShip 42 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        6
-      ],
-      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists Cryogenic Proof Test #1 on Thu Sep 3 and #2 on Fri Sep 4, each saying 'a pair of cryogenic proof tests within the same window', plus #3 on Fri Oct 9."
-    },
-    {
-      "id": "nextspaceflight-s43-hardware-84",
-      "vehicle": "S43",
-      "kind": "article",
-      "handle_or_outlet": "Next Spaceflight",
-      "url": "https://www.nextspaceflight.com/starship/hardware/84/",
-      "published_utc": null,
-      "published_uk": null,
-      "text": "Title: Ship 43\nOutlet: Next Spaceflight\nURL: https://www.nextspaceflight.com/starship/hardware/84/\n\nShip 43 is a v3 Starship upper-stage. Ship 43 is expected to fly on Flight 16.\n\nCryogenic Proof Test #2\nCryostation, Massey Outpost, Texas, USA\nSat Oct 24, 2026\nShip 43 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nFri Oct 23, 2026\nShip 43 conducted a pair of cryogenic proof tests within the same window to verify the structural integrity of the vehicle.\n",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ],
-      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists Cryogenic Proof Test #1 on Fri Oct 23 and #2 on Sat Oct 24, each saying 'a pair of cryogenic proof tests within the same window'. NSF and @Blobifie date both tests to Oct 23."
     }
   ],
-  "updated_at": "2026-12-17T11:35:33.936Z"
+  "updated_at": "2026-12-17T11:50:41.543Z"
 }
