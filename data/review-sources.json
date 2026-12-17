@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133454170237624684",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133454170237624684",
+      "published_utc": "2026-12-17T06:48:06.000Z",
+      "text": "✅ LIFTED EARLY · Starbase road delay Masseys to Production Was: Dec 16, 11:59 PM → Dec 17, 4:00 AM CT Removed from the city's list 3h 11 before the scheduled end. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:51:10.996Z",
+      "flight": 16
+    },
+    {
+      "id": "2133451496339525647",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133451496339525647",
+      "published_utc": "2026-12-17T06:37:28.000Z",
+      "text": "Booster 24 is making good speed out of Roberts Road. https://t.co/0jM1czbNFB",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T06:51:10.996Z",
+      "flight": 16
+    },
+    {
       "id": "2133450546455654812",
       "kind": "x_post",
       "handle_or_outlet": "RGVaerialphotos",
@@ -4399,29 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
-      "published_utc": "2026-11-09T22:37:05Z",
-      "text": "Seven rockets from four countries are set to launch this week. Starship is set to… com.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
-    },
-    {
-      "id": "url:https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/",
-      "kind": "article",
-      "handle_or_outlet": "NSF",
-      "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/",
-      "published_utc": "2026-11-06T15:31:51Z",
-      "text": "Booster 22 and Ship 42 are in final checkouts for a no-earlier-than 13 November launch… com.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T06:36:10.580Z"
+  "updated_at": "2026-12-17T06:51:10.996Z"
 }
