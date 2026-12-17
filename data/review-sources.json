@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133513749981978824",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133513749981978824",
+      "published_utc": "2026-12-17T10:44:51.000Z",
+      "text": "Super Heavy Booster 24 has arrived at 39A.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T10:50:54.019Z",
+      "flight": 16
+    },
+    {
       "id": "2133510277006057843",
       "kind": "x_post",
       "handle_or_outlet": "SpaceflightNow",
@@ -4405,23 +4416,7 @@
         5
       ],
       "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists Cryogenic Proof Test #1 on Fri Oct 23 and #2 on Sat Oct 24, each saying 'a pair of cryogenic proof tests within the same window'. NSF and @Blobifie date both tests to Oct 23."
-    },
-    {
-      "id": "nextspaceflight-b23-hardware-83",
-      "vehicle": "B23",
-      "kind": "article",
-      "handle_or_outlet": "Next Spaceflight",
-      "url": "https://nextspaceflight.com/starship/hardware/83/",
-      "published_utc": null,
-      "published_uk": null,
-      "text": "Title: Booster 23\nOutlet: Next Spaceflight\nURL: https://nextspaceflight.com/starship/hardware/83/\n\nBooster 23 is a v3 Super-Heavy booster. Booster 23 is expected to fly on Flight 16.\n\nCryogenic Proof Test #1\nCryostation, Massey Outpost, Texas, USA\nThu Oct 15, 2026\nBooster 23 conducted a cryogenic proof test to verify the structural integrity of the vehicle.\n",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        1
-      ],
-      "page_note": "Hardware timeline page; no article dateline. Retrieved 2026-11-28. Lists only Cryogenic Proof Test #1 on Thu Oct 15."
     }
   ],
-  "updated_at": "2026-12-17T10:36:02.477Z"
+  "updated_at": "2026-12-17T10:50:54.019Z"
 }
