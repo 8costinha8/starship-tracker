@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133474299461976431",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133474299461976431",
+      "published_utc": "2026-12-17T08:08:05.000Z",
+      "text": "Booster 24 is upright and rolling through Kennedy Space Center on its way to LC-39A ahead of testing.",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T08:20:56.343Z",
+      "flight": 16
+    },
+    {
       "id": "2133472882248605892",
       "kind": "x_post",
       "handle_or_outlet": "Blobifie",
@@ -4410,18 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-      "kind": "article",
-      "handle_or_outlet": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-      "published_utc": "2026-11-15T00:40:59Z",
-      "text": "It felt like stepping into the future.",
-      "tier": "unconfirmed",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T08:05:54.533Z"
+  "updated_at": "2026-12-17T08:20:56.343Z"
 }
