@@ -1151,6 +1151,42 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2133441486083805438": {
+     "id": "2133441486083805438",
+     "url": "https://x.com/Blobifie/status/2133441486083805438",
+     "author": "Blobifie",
+     "at": "2026-12-17T05:57:42.000Z",
+     "text": "Booster 24 was raised vertical inside the Gigabay and has since begun its roll out to LC-39A for a tanking test! https://t.co/EPzyUE37IH",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZuBdKJbcAAMN8r.jpg",
+       "w": 2048,
+       "h": 1365
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZuBfbkaQAA-_BK.jpg",
+       "w": 2048,
+       "h": 1365
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZuBlV6aYAAjUey.jpg",
+       "w": 2048,
+       "h": 1365
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZuBoNxbYAAlzO6.jpg",
+       "w": 1989,
+       "h": 1119
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   }
