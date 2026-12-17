@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133431175238857109",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133431175238857109",
+      "published_utc": "2026-12-17T05:16:44.000Z",
+      "text": "Overnight, SpaceX is set to roll Booster 24 out from the Gigabay at the Kennedy Space Center to Launch Complex 39A. This is the first Super Heavy booster to integrate into Starship pad systems in Florida. Watch live:",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T05:21:12.447Z",
+      "flight": 16
+    },
+    {
       "id": "2133406108320457173",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4436,22 +4447,7 @@
         5,
         6
       ]
-    },
-    {
-      "id": "2115409771495133347",
-      "vehicle": "S43",
-      "kind": "x_post",
-      "handle_or_outlet": "Blobifie",
-      "url": "https://x.com/Blobifie/status/2115409771495133347",
-      "published_utc": "2026-10-28T11:46:06.000Z",
-      "published_uk": "2026-10-28T11:46:06+00:00",
-      "text": "Ship 43 has returned to Megabay 2 where it will hopefully get it engines and not be sent back to masseys like S42 (without engines) https://t.co/Y8mrO3PBJr https://t.co/cqUrEFahH0",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-17T05:05:39.095Z"
+  "updated_at": "2026-12-17T05:21:12.447Z"
 }
