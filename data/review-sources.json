@@ -8,6 +8,50 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133662258052116789",
+      "kind": "x_post",
+      "handle_or_outlet": "Flight2Starship",
+      "url": "https://x.com/Flight2Starship/status/2133662258052116789",
+      "published_utc": "2026-12-17T20:34:58.000Z",
+      "text": "T-72 hours Road delays have been posted for rollouts of Booster 23 and Ship 43 ahead of Flight 16 on Sunday!!! https://t.co/wuuR1nQ68a",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T20:36:07.609Z",
+      "flight": 16
+    },
+    {
+      "id": "2133661873610313934",
+      "kind": "x_post",
+      "handle_or_outlet": "LabPadre",
+      "url": "https://x.com/LabPadre/status/2133661873610313934",
+      "published_utc": "2026-12-17T20:33:26.000Z",
+      "text": "🐢 New road delay — Texas State Highway 4 Friday, December 18th 2026 01:00 → 04:00 CST — Production to Pad Friday, December 18th 2026 12:00 → 16:00 CST — Production to Pad https://t.co/EdhpP2tCps",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T20:36:07.609Z",
+      "flight": 16
+    },
+    {
+      "id": "2133661032530784751",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133661032530784751",
+      "published_utc": "2026-12-17T20:30:06.000Z",
+      "text": "🚧 NEW · Starbase road delay Production to Pad 🕒 Dec 18, 1:00 AM → 4:00 AM CT 🌐 Dec 18, 07:00 → 10:00 UTC ⏳ Starts in 10h Likely vehicle transport between the build site and the launch site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T20:36:07.609Z",
+      "flight": 16
+    },
+    {
+      "id": "2133660528681586783",
+      "kind": "x_post",
+      "handle_or_outlet": "StarbaseInfos",
+      "url": "https://x.com/StarbaseInfos/status/2133660528681586783",
+      "published_utc": "2026-12-17T20:28:06.000Z",
+      "text": "🚧 NEW · Starbase road delay Production to Pad 🕒 Dec 18, 12:00 PM → 4:00 PM CT 🌐 Dec 18, 18:00 → 22:00 UTC ⏳ Starts in 21h Likely vehicle transport between the build site and the launch site. Source: City of Starbase #Starbase #SpaceX",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T20:36:07.609Z",
+      "flight": 16
+    },
+    {
       "id": "2133651809944457726",
       "kind": "x_post",
       "handle_or_outlet": "NASASpaceflight",
@@ -4362,51 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T14:30:36.638Z",
       "flight": 16
-    },
-    {
-      "id": "2127749556045742392",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127749556045742392",
-      "published_utc": "2026-12-01T13:00:00.000Z",
-      "text": "A look at Pad 1 Making good progress!",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T13:01:06.300Z",
-      "flight": 16
-    },
-    {
-      "id": "2127719361771151668",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127719361771151668",
-      "published_utc": "2026-12-01T11:00:01.000Z",
-      "text": "The Massey's test site",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T11:00:59.676Z",
-      "flight": 16
-    },
-    {
-      "id": "2127674068723741064",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127674068723741064",
-      "published_utc": "2026-12-01T08:00:02.000Z",
-      "text": "Megabay 1 update 1. Booster 24 is sitting in the center stand after its cryo campaign and Booster 23 on the left with a tarp for painting the aft section. 2. Booster 25's LOX tank in the front left turn table which was completed before Thanksgiving. 3. Booster 25's CH4 tank. It is hard to tell if it got the final barrel section for it, but seeing as the LOX landing tank stand isn't close by for the final joining of the two tanks, you could assume they are still waiting on the F3:4.",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T08:01:00.190Z",
-      "flight": 16
-    },
-    {
-      "id": "2127661923651223640",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127661923651223640",
-      "published_utc": "2026-12-01T07:11:47.000Z",
-      "text": "We had another successful flyover today. Patreon members get to listen to a replay of the Show and Tell stream covering todays images.",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T07:15:48.610Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T20:20:39.513Z"
+  "updated_at": "2026-12-17T20:36:07.609Z"
 }
