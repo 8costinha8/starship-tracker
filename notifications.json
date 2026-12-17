@@ -5071,6 +5071,19 @@
         "failure": 0,
         "removed": 0
       }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "SpaceX performed a full deluge at Pad 2 this evening.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxqy09h4-45b11c",
+      "url": "https://x.com/efraser77/status/2133389499774509545",
+      "at": "2026-12-17T02:31:07.000Z",
+      "sent_at": "2026-12-17T03:05:35.532Z",
+      "where": "feed",
+      "verdict": "silent: minor pad_work — a push went out 2.7h ago (quiet window 6h)",
+      "gate": "hold passed (1 run)",
+      "key": "starship|pad_work|17 Dec",
+      "guard": "G6 (warn): minor update at 03:xx UK (held for the app)"
     }
   ]
 }
