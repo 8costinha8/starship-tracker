@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T06:35:35.881Z",
+  "updated": "2026-12-17T14:05:41.292Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -4883,6 +4883,12 @@
               "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
               "src": "@RGVaerialphotos",
               "at": "2026-12-17T06:33:42.000Z"
+            },
+            {
+              "post_id": "2133561401335570456",
+              "url": "https://x.com/VickiCocks15/status/2133561401335570456",
+              "src": "@VickiCocks15",
+              "at": "2026-12-17T13:54:12.000Z"
             }
           ],
           "candidates": [
@@ -4899,6 +4905,24 @@
                   "url": "https://pbs.twimg.com/media/HZuJ9jRacAAzi0B.jpg?name=orig",
                   "w": 3838,
                   "h": 2158
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2133561277297356801/img/8zkMmgcdb7mctnF4.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2133561277297356801/vid/avc1/1280x720/_7BY31DzUKjekxsO.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/VickiCocks15/status/2133561401335570456",
+              "author": "VickiCocks15",
+              "at": "2026-12-17T13:54:12.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2133561277297356801/img/8zkMmgcdb7mctnF4.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2133561277297356801/vid/avc1/1280x720/_7BY31DzUKjekxsO.mp4?tag=14",
+                  "w": 1280,
+                  "h": 720
                 }
               ]
             }
