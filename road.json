@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T03:35:38.792Z",
+  "updatedAt": "2026-12-17T03:51:03.483Z",
   "categories": [
     {
       "id": "cryo",
@@ -5278,13 +5278,6 @@
           {
             "handle": "TrackingTheSB",
             "outlet": "TrackingTheSB",
-            "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
-            "tier": 2,
-            "band": 2
-          },
-          {
-            "handle": "TrackingTheSB",
-            "outlet": "TrackingTheSB",
             "url": "https://x.com/TrackingTheSB/status/2116033100098752617",
             "tier": 2,
             "band": 2
@@ -5958,17 +5951,17 @@
         }
       },
       {
-        "id": "beat-2115315741709001123",
+        "id": "beat-2115312218590126505",
         "box": "cryo",
         "vehicle": "Booster 23",
         "vehicleId": "B23",
         "flight": 16,
         "date": "28 Oct",
-        "at": "2026-10-28T05:32:28.000Z",
+        "at": "2026-10-28T05:18:28.000Z",
         "time_known": true,
         "text": "Booster 23 rolled out to Massey's.",
-        "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
-        "source": "@TrackingTheSB",
+        "url": "https://x.com/RGVaerialphotos/status/2115312218590126505",
+        "source": "@RGVaerialphotos",
         "kindEvent": "pre_move",
         "media_override": {
           "post_url": "https://x.com/StarshipGazer/status/2110889490336350574",
@@ -6329,7 +6322,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T03:35:37.707Z"
+      "shown_at": "2026-12-17T03:51:02.489Z"
     }
   ],
   "confirmed_rolls": {

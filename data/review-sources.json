@@ -8,6 +8,28 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133406108320457173",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133406108320457173",
+      "published_utc": "2026-12-17T03:37:07.000Z",
+      "text": "SpaceX rolls First Starship Booster to Launch Complex-39A",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T03:51:03.379Z",
+      "flight": 16
+    },
+    {
+      "id": "2133406087277691204",
+      "kind": "x_post",
+      "handle_or_outlet": "NASASpaceflight",
+      "url": "https://x.com/NASASpaceflight/status/2133406087277691204",
+      "published_utc": "2026-12-17T03:37:02.000Z",
+      "text": "SpaceX rolls First Starship Booster to Launch Complex-39A",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T03:51:03.379Z",
+      "flight": 16
+    },
+    {
       "id": "2133389499774509545",
       "kind": "x_post",
       "handle_or_outlet": "efraser77",
@@ -4429,38 +4451,7 @@
       "fixtures": [
         5
       ]
-    },
-    {
-      "id": "2115353615561064723",
-      "vehicle": "B23",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2115353615561064723",
-      "published_utc": "2026-10-28T08:02:57.000Z",
-      "published_uk": "2026-10-28T08:02:57+00:00",
-      "text": "Booster 23 has arrived at Massy's. \n\nFollow Our Journey: https://t.co/b1ZNQAwPwk  \n\n 📷NSF | Starbase Live | https://t.co/PX4wBcpee0 \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/YcjrKsf9w0",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4
-      ]
-    },
-    {
-      "id": "2115315741709001123",
-      "vehicle": "B23,S43",
-      "kind": "x_post",
-      "handle_or_outlet": "TrackingTheSB",
-      "url": "https://x.com/TrackingTheSB/status/2115315741709001123",
-      "published_utc": "2026-10-28T05:32:28.000Z",
-      "published_uk": "2026-10-28T05:32:28+00:00",
-      "text": "Ship 43 has entered Megabay 2. Booster 23 left on its way to Massey's shortly after.\n\nFollow Our Journey: https://t.co/UqJI1NQiUk \n\n📷NSF | Starbase Live | https://t.co/PX4wBcpee0  \n\n#Tracking ⁠#Starship #Starbase #SpaceX https://t.co/V7yd5XDEWy",
-      "tier": "2",
-      "retrieved_at": "2026-11-28T12:36:20Z",
-      "fixtures": [
-        4,
-        5
-      ]
     }
   ],
-  "updated_at": "2026-12-17T03:35:38.667Z"
+  "updated_at": "2026-12-17T03:51:03.379Z"
 }
