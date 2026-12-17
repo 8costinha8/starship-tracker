@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133464187888402680",
+      "kind": "x_post",
+      "handle_or_outlet": "efraser77",
+      "url": "https://x.com/efraser77/status/2133464187888402680",
+      "published_utc": "2026-12-17T07:27:54.000Z",
+      "text": "Booster 24 is almost at the Kennedy Space Center Press Site and the VAB. We should get some great looks as it goes by... @NASASpaceflight coverage continues at https://t.co/Sw5vnXBDSK",
+      "tier": "2",
+      "retrieved_at": "2026-12-17T07:35:41.271Z",
+      "flight": 16
+    },
+    {
       "id": "2133460711636447320",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -4410,18 +4421,7 @@
       "tier": "trusted",
       "retrieved_at": "2026-11-28T18:15:29.467Z",
       "flight": 16
-    },
-    {
-      "id": "url:https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
-      "kind": "article",
-      "handle_or_outlet": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
-      "published_utc": "2026-11-13T19:15:11Z",
-      "text": "Liftoff of the integrated Starship vehicle from Starbase in Texas is scheduled during a 75-minute launch window that opens at 4:45 p.m. CST (5:45 p.m. EST / 2245 UTC) on Friday, Nov. 13.",
-      "tier": "trusted",
-      "retrieved_at": "2026-11-28T18:15:29.467Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-17T07:20:48.016Z"
+  "updated_at": "2026-12-17T07:35:41.271Z"
 }
