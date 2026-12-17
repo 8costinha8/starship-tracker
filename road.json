@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "17 Dec",
-  "updatedAt": "2026-12-17T10:05:42.262Z",
+  "updatedAt": "2026-12-17T10:20:33.456Z",
   "categories": [
     {
       "id": "cryo",
@@ -5295,8 +5295,8 @@
         "vehicleId": "S43",
         "flight": 16,
         "label": "Round 1 · 23–26 Oct",
-        "text": "Ship 43 completed cryo testing at Massey's.",
-        "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
+        "text": "Ship 43 is at Massey's.",
+        "url": "https://x.com/LabPadre/status/2114757145245671915",
         "at": "2026-10-23",
         "endAt": "2026-10-26",
         "sources": [
@@ -5313,20 +5313,13 @@
             "url": "https://x.com/Blobifie/status/2113741703119253806",
             "tier": 2,
             "band": 3
-          },
-          {
-            "handle": "NSF",
-            "outlet": "NSF",
-            "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
-            "tier": 2,
-            "band": 3
           }
         ],
-        "milestoneKind": "cryo_complete",
+        "milestoneKind": null,
         "links": 1,
         "cardId": "rtf-cryo-S43",
-        "beatId": "beat-watch?v=_XSaGohrCR4",
-        "beatDate": "23 Oct"
+        "beatId": "beat-2114757145245671915",
+        "beatDate": "26 Oct"
       },
       {
         "id": "pill-S42-cryo-f15-r1",
@@ -5903,27 +5896,25 @@
         }
       },
       {
-        "id": "beat-watch?v=_XSaGohrCR4",
+        "id": "beat-2113741703119253806",
         "box": "cryo",
         "vehicle": "Ship 43",
         "vehicleId": "S43",
         "flight": 16,
         "date": "23 Oct",
-        "at": "2026-10-23",
-        "time_known": false,
-        "text": "Ship 43 completed cryo testing at Massey's.",
-        "url": "https://www.youtube.com/watch?v=_XSaGohrCR4",
-        "source": "NSF",
-        "kindEvent": "cryo_complete",
-        "complete": true,
+        "at": "2026-10-23T21:17:48.000Z",
+        "time_known": true,
+        "text": "Ship 43 began cryo testing at Massey's.",
+        "url": "https://x.com/Blobifie/status/2113741703119253806",
+        "source": "@Blobifie",
+        "kindEvent": "cryo_test",
         "media_override": {
           "post_url": "https://x.com/Blobifie/status/2113741703119253806",
           "post_id": "2113741703119253806",
           "author": "Blobifie",
           "type": "photo",
           "image": "https://pbs.twimg.com/media/HVWEyTyaQAA-KCA.jpg",
-          "crop": "top",
-          "fallback": true
+          "crop": "top"
         },
         "x_post": {
           "post_id": "2113741703119253806",
@@ -6151,7 +6142,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-17T10:05:41.243Z"
+      "shown_at": "2026-12-17T10:20:32.563Z"
     }
   ],
   "confirmed_rolls": {
