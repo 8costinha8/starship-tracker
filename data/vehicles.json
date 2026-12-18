@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T16:05:46.073Z",
+  "updated": "2026-12-18T14:06:28.264Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1372,6 +1372,32 @@
                   "h": 1119
                 }
               ]
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-45ab6ad5fe",
+          "key": "B23|move|from Mega Bay 1|18 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-18T05:37:36.000Z",
+          "date": "18 Dec",
+          "text": "Booster 23 left Mega Bay 1.",
+          "url": "https://x.com/TrackingTheSB/status/2133798817757909283",
+          "src": "@TrackingTheSB",
+          "tier": 2,
+          "post_id": "2133798817757909283",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2133798817757909283",
+              "url": "https://x.com/TrackingTheSB/status/2133798817757909283",
+              "src": "@TrackingTheSB",
+              "at": "2026-12-18T05:37:36.000Z"
             }
           ],
           "display": "notify_only"
@@ -4495,6 +4521,73 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-e8ecb7115a",
+          "key": "B24|move|LC-39A|18 Dec",
+          "vehicle": "B24",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-18T04:02:02.000Z",
+          "date": "18 Dec",
+          "text": "Booster 24 headed to LC-39A.",
+          "place": "LC-39A",
+          "url": "https://x.com/Blobifie/status/2133774764376518723",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2133774764376518723",
+          "flight": 17,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2133774594427539458/img/9VRtbRvYn_R4lnSB.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2133774594427539458/vid/avc1/1280x720/PVNntiItIuBlj4_w.mp4?tag=14",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/Blobifie/status/2133774764376518723",
+            "author": {
+              "username": "Blobifie"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2133774594427539458/img/9VRtbRvYn_R4lnSB.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2133774594427539458/vid/avc1/1280x720/PVNntiItIuBlj4_w.mp4?tag=14",
+                "w": 1920,
+                "h": 1080
+              }
+            ]
+          },
+          "image_src": "https://x.com/Blobifie/status/2133774764376518723",
+          "sources": [
+            {
+              "post_id": "2133774764376518723",
+              "url": "https://x.com/Blobifie/status/2133774764376518723",
+              "src": "@Blobifie",
+              "at": "2026-12-18T04:02:02.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2133774594427539458/img/9VRtbRvYn_R4lnSB.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2133774594427539458/vid/avc1/1280x720/PVNntiItIuBlj4_w.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/Blobifie/status/2133774764376518723",
+              "author": "Blobifie",
+              "at": "2026-12-18T04:02:02.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2133774594427539458/img/9VRtbRvYn_R4lnSB.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2133774594427539458/vid/avc1/1280x720/PVNntiItIuBlj4_w.mp4?tag=14",
+                  "w": 1920,
+                  "h": 1080
+                }
+              ]
+            }
+          ],
+          "display": "notify_only"
         }
       ],
       "state_at": "2026-12-13T20:11:52.000Z",
@@ -4723,6 +4816,72 @@
             }
           ],
           "display": "notify_only"
+        },
+        {
+          "id": "fv-7ef79410bf",
+          "key": "B26|build|-|18 Dec",
+          "vehicle": "B26",
+          "type": "build",
+          "milestone": false,
+          "at": "2026-12-18T13:26:30.000Z",
+          "date": "18 Dec",
+          "text": "The transfer tube for Booster 26 appeared in the ring yard in the wee small hours of and has been lifted into MB-1 for install.",
+          "url": "https://x.com/VickiCocks15/status/2133916816934076696",
+          "src": "@VickiCocks15",
+          "tier": 2,
+          "post_id": "2133916816934076696",
+          "flight": null,
+          "image": {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2133916526180741121/img/SVuwBU1mYI5Jbe62.jpg",
+            "video_url": "https://video.twimg.com/amplify_video/2133916526180741121/vid/avc1/1280x720/c77RrkZrYlM_Ibba.mp4?tag=14",
+            "score": 2
+          },
+          "x_post": {
+            "url": "https://x.com/VickiCocks15/status/2133916816934076696",
+            "author": {
+              "username": "VickiCocks15"
+            },
+            "media": [
+              {
+                "type": "video",
+                "poster": "https://pbs.twimg.com/amplify_video_thumb/2133916526180741121/img/SVuwBU1mYI5Jbe62.jpg",
+                "video_url": "https://video.twimg.com/amplify_video/2133916526180741121/vid/avc1/1280x720/c77RrkZrYlM_Ibba.mp4?tag=14",
+                "w": 1280,
+                "h": 720
+              }
+            ]
+          },
+          "image_src": "https://x.com/VickiCocks15/status/2133916816934076696",
+          "sources": [
+            {
+              "post_id": "2133916816934076696",
+              "url": "https://x.com/VickiCocks15/status/2133916816934076696",
+              "src": "@VickiCocks15",
+              "at": "2026-12-18T13:26:30.000Z"
+            }
+          ],
+          "candidates": [
+            {
+              "type": "video",
+              "url": "https://pbs.twimg.com/amplify_video_thumb/2133916526180741121/img/SVuwBU1mYI5Jbe62.jpg",
+              "video_url": "https://video.twimg.com/amplify_video/2133916526180741121/vid/avc1/1280x720/c77RrkZrYlM_Ibba.mp4?tag=14",
+              "score": 2,
+              "post_url": "https://x.com/VickiCocks15/status/2133916816934076696",
+              "author": "VickiCocks15",
+              "at": "2026-12-18T13:26:30.000Z",
+              "media": [
+                {
+                  "type": "video",
+                  "poster": "https://pbs.twimg.com/amplify_video_thumb/2133916526180741121/img/SVuwBU1mYI5Jbe62.jpg",
+                  "video_url": "https://video.twimg.com/amplify_video/2133916526180741121/vid/avc1/1280x720/c77RrkZrYlM_Ibba.mp4?tag=14",
+                  "w": 1280,
+                  "h": 720
+                }
+              ]
+            }
+          ],
+          "display": "card"
         }
       ]
     },
@@ -5266,6 +5425,34 @@
       "vehicle": "S43",
       "at": "2026-12-17T21:42:49.000Z",
       "text": "The Pez loader box, laden with Starlink satellites, leaves Starfactory and heads over to MB-2 and Ship 43. @LabPadre"
+    },
+    {
+      "post_id": "2133818953021411358",
+      "url": "https://x.com/Flight2Starship/status/2133818953021411358",
+      "vehicle": "B23",
+      "at": "2026-12-18T06:57:37.000Z",
+      "text": "Beach closures for Starship Flight 16 have been posted. Booster 23 has also left Megabay 1 and is rolling to the launch site!! https://t.co/ih9nANNr7J"
+    },
+    {
+      "post_id": "2133824464697618463",
+      "url": "https://x.com/LabPadre/status/2133824464697618463",
+      "vehicle": "B23",
+      "at": "2026-12-18T07:19:31.000Z",
+      "text": "Rollout of Booster 23 to the Launch Site is under way."
+    },
+    {
+      "post_id": "2133916480332857682",
+      "url": "https://x.com/VickiCocks15/status/2133916480332857682",
+      "vehicle": "B23",
+      "at": "2026-12-18T13:25:09.000Z",
+      "text": "Booster 23 has been rolled to Pad-2 at the Launch Complex over night. @LabPadre"
+    },
+    {
+      "post_id": "2133918197300789523",
+      "url": "https://x.com/Blobifie/status/2133918197300789523",
+      "vehicle": "B23",
+      "at": "2026-12-18T13:31:59.000Z",
+      "text": "Booster 23 has arrived at the launch site and was lifted onto Pad-2. With Booster 24 also on the LC-39A launch mount, this marks the first time in the history o"
     }
   ]
 }
