@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "18 Dec",
-  "updatedAt": "2026-12-18T00:05:36.442Z",
+  "updatedAt": "2026-12-18T00:20:41.850Z",
   "categories": [
     {
       "id": "cryo",
@@ -6152,28 +6152,7 @@
       }
     }
   },
-  "predictions": [
-    {
-      "vehicle": "B23",
-      "card": "rtf-static-B23",
-      "step": "static_fire",
-      "text": "Booster 23 is likely heading for a static fire.",
-      "confidence": 1,
-      "signals": [
-        {
-          "kind": "road_delay",
-          "weight": 0.3,
-          "url": "https://x.com/LabPadre/status/2133661873610313934"
-        },
-        {
-          "kind": "ringwall_or_mb_exit",
-          "weight": 0.3,
-          "url": "https://x.com/VickiCocks15/status/2133237594024517986"
-        }
-      ],
-      "shown_at": "2026-12-18T00:05:35.565Z"
-    }
-  ],
+  "predictions": [],
   "confirmed_rolls": {
     "B23": {
       "id": "fv-b781c15a6e",
