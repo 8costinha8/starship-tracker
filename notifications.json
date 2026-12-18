@@ -5160,6 +5160,34 @@
       "verdict": "silent: minor other — a push went out 2.2h ago (quiet window 6h)",
       "gate": "hold passed (1 run)",
       "key": "F16|other|17 Dec"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 was lifted onto Pad 2.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxt11ztk-2645e8",
+      "url": "https://x.com/Blobifie/status/2133918197300789523",
+      "at": "2026-12-18T13:31:59.000Z",
+      "sent_at": "2026-12-18T14:08:38.235Z",
+      "where": "feed",
+      "verdict": "sent",
+      "gate": "post already older than the hold",
+      "key": "B23|lift|18 Dec",
+      "delivery": {
+        "tokens": 7,
+        "success": 7,
+        "failure": 0,
+        "removed": 0
+      }
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Booster 23 was rolled out to the launch site.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxsnqzzs-bd38a0",
+      "url": "https://x.com/LabPadre/status/2133824464697618463",
+      "at": "2026-12-18T07:19:31.000Z",
+      "sent_at": "2026-12-18T14:08:38.080Z",
+      "where": "feed",
+      "verdict": "silent: source post older than 6h (6.8h)"
     }
   ]
 }
