@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "date": "2026-12-18T06:05:35.813Z",
+      "type": "render-mismatch",
+      "item": "https://x.com/Blobifie/status/2113741703119253806",
+      "values": [
+        "Cryo proof testing completed at Massey's. NASASpaceflight reports two tests that day. SpaceX has not said what the result was.",
+        "Ship 43 began cryo testing at Massey's."
+      ],
+      "sources": [],
+      "reason": "one wording per event on card and feed",
+      "kept": null,
+      "msg": "Flight Log cryo Ship 43 23 Oct: \"Cryo proof testing completed at Massey's. NASASpaceflight reports two tests that day. SpaceX has not said what the result was.\" ≠ Road card Cryo tests · Ship 43: \"Ship 43 began cryo testing at Massey's.\" (same post https://x.com/Blobifie/status/2113741703119253806)"
+    },
+    {
+      "date": "2026-12-18T06:05:35.813Z",
+      "type": "render-tense",
+      "item": "Road card Static fires · Booster 23 › 11 Dec · 17:57",
+      "values": [
+        "Road closure at LBJ ahead of static fire."
+      ],
+      "sources": [],
+      "reason": "full past-tense sentences on cards and feed",
+      "kept": null,
+      "msg": "Road card Static fires · Booster 23 › 11 Dec · 17:57: \"Road closure at LBJ ahead of static fire.\" has no verb (fragment)"
+    },
+    {
+      "date": "2026-12-18T06:05:35.813Z",
+      "type": "missing-row",
+      "item": null,
+      "values": [],
+      "sources": [],
+      "reason": "feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
+      "kept": null,
+      "msg": "feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h"
+    },
+    {
       "date": "2026-12-17T06:06:22.662Z",
       "type": "render-mismatch",
       "item": "https://x.com/VickiCocks15/status/2133237594024517986",
@@ -24,16 +59,6 @@
       "reason": "full past-tense sentences on cards and feed",
       "kept": null,
       "msg": "Road card Pad activity · Launch pad › 16 Dec · 16:26: \"Service structure moved from LM-2.\" is a headline fragment (no subject article / auxiliary)"
-    },
-    {
-      "date": "2026-12-17T06:06:22.662Z",
-      "type": "missing-row",
-      "item": null,
-      "values": [],
-      "sources": [],
-      "reason": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
-      "kept": null,
-      "msg": "feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h"
     },
     {
       "date": "2026-12-16T06:05:33.467Z",

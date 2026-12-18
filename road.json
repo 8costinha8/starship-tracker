@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "18 Dec",
-  "updatedAt": "2026-12-18T05:50:35.710Z",
+  "updatedAt": "2026-12-18T06:05:36.304Z",
   "categories": [
     {
       "id": "cryo",
@@ -3617,7 +3617,8 @@
       "url": "https://x.com/LabPadre/status/2133614105659424803",
       "at": "2026-12-17T17:23:38.000Z",
       "date": "17 Dec",
-      "flight": 16
+      "flight": 16,
+      "src": "@LabPadre"
     },
     {
       "id": "news-mxrq4z1c-80cb7c",
@@ -3626,7 +3627,8 @@
       "body": "Booster 24 was lifted onto the Pad 39A launch mount.",
       "url": "https://x.com/SpaceflightNow/status/2133587675982831774",
       "at": "2026-12-17T15:38:36.000Z",
-      "date": "17 Dec"
+      "date": "17 Dec",
+      "src": "@SpaceflightNow"
     },
     {
       "id": "news-mxrc9cxc-a9b487",
@@ -3637,7 +3639,8 @@
       "at": "2026-12-17T09:10:06.000Z",
       "date": "17 Dec",
       "flight": 16,
-      "box": "cryo"
+      "box": "cryo",
+      "src": "@StarbaseInfos"
     },
     {
       "id": "news-mxr6o86o-73dedc",
@@ -3646,7 +3649,8 @@
       "body": "Ship 45 left Massey's after its cryogenic testing campaign.",
       "url": "https://x.com/RGVaerialphotos/status/2133450546455654812",
       "at": "2026-12-17T06:33:42.000Z",
-      "date": "17 Dec"
+      "date": "17 Dec",
+      "src": "@RGVaerialphotos"
     },
     {
       "id": "news-mxr5sb9k-110138",
@@ -3655,7 +3659,8 @@
       "body": "Booster 24 was rolled at KSC and Ship 45 at Starbase right now.",
       "url": "https://x.com/NASASpaceflight/status/2133444299857523200",
       "at": "2026-12-17T06:08:53.000Z",
-      "date": "17 Dec"
+      "date": "17 Dec",
+      "src": "@NASASpaceflight"
     },
     {
       "id": "news-mxqy09h4-45b11c",
@@ -4166,18 +4171,16 @@
     "https://pbs.twimg.com/media/HZq73QHbAAA-ZVy.jpg": "images/cache/media_HZq73QHbAAA-ZVy.jpg"
   },
   "self_check": {
-    "at": "2026-12-17T06:06:21.941Z",
-    "fixes": 11,
-    "flags": 17,
+    "at": "2026-12-18T06:05:35.322Z",
+    "fixes": 5,
+    "flags": 15,
     "counts": {
-      "source-badge": 7,
-      "image-cache": 4
+      "source-badge": 5
     },
     "judge_calls": 0,
     "flagged": [
       "[missing-row] feed news-mxjhxneo-fa1791 \"Booster 23 completed a static fire test.\" (B23) is on no card and no same-vehicle card follows within 12 h",
-      "[missing-row] feed news-mxihfy74-e06de7 \"Pad 2 deluge system returned to action for Booster 23 static fire as early as Friday.\" (B23) is on no card and no same-vehicle card follows within 12 h",
-      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 17:57: \"Road closure at LBJ ahead of static fire.\" has no verb (fragment)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 16 Dec · 16:26: \"Service structure moved from LM-2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
@@ -4185,9 +4188,8 @@
       "[render-tense] Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
+      "[render-mismatch] Flight Log cryo Ship 43 23 Oct: \"Cryo proof testing completed at Massey's. NASASpaceflight reports two tests that day. SpaceX has not said what the result was.\" ≠ Road card Cryo tests · Ship 43: \"Ship 43 began cryo testing at Massey's.\" (same post https://x.com/Blobifie/status/2113741703119253806)",
       "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)",
       "[render-mismatch] Flight Log pad Booster 23 16 Dec: \"Booster 23 scheduled to roll to the pad.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 scheduled to roll to the pad on December 17.\" (same post https://x.com/VickiCocks15/status/2133237594024517986)",
       "[render-mismatch] Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23 › 9 Dec · 20:08: \"Booster 23 deployed by chopsticks at Pad 2.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)",
@@ -4195,7 +4197,7 @@
     ],
     "render": {
       "status": "failed",
-      "failures": 15
+      "failures": 14
     }
   },
   "mission_updates": {
@@ -6171,7 +6173,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-18T05:50:34.814Z"
+      "shown_at": "2026-12-18T06:05:34.898Z"
     }
   ],
   "confirmed_rolls": {

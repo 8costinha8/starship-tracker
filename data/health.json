@@ -25,11 +25,11 @@
   },
   "committed_at": "2026-12-18T05:55:21.849Z",
   "render_check": {
-    "at": "2026-12-17T06:06:21.941Z",
+    "at": "2026-12-18T06:05:35.322Z",
     "status": "failed",
-    "failures": 15,
+    "failures": 14,
     "items": [
-      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 20:55: \"Fuelling started for Booster 23 ahead of static fire.\" is a headline fragment (no subject article / auxiliary)",
+      "[render-tense] Road card Static fires · Booster 23 › 11 Dec · 17:57: \"Road closure at LBJ ahead of static fire.\" has no verb (fragment)",
       "[render-tense] Road card Pad activity · Launch pad: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 16 Dec · 16:26: \"Service structure moved from LM-2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Road card Pad activity · Launch pad › 13 Dec · 02:11: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
@@ -37,9 +37,8 @@
       "[render-tense] Flight Log pad Booster 23 15 Dec: \"Booster 23 transport stand moved to ringyard.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 13 Dec: \"Mobile service platform lifted into Pad 2.\" is a headline fragment (no subject article / auxiliary)",
       "[render-tense] Flight Log pad Launch pad 11 Dec: \"Deluge test completed at Pad 2.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-tense] Feed news-mxjgtec0-794d25: \"Propellant loading started for Booster 23 ahead of static fire test.\" is a headline fragment (no subject article / auxiliary)",
-      "[render-date] cryo S43: Flight Log shows 24 Oct, Road card shows 22–26 Oct",
       "[render-shorthand] Flight Log pad Launch pad 9 Dec: \"Pad 2 SQD test completed.\" uses shorthand 'SQD'",
+      "[render-mismatch] Flight Log cryo Ship 43 23 Oct: \"Cryo proof testing completed at Massey's. NASASpaceflight reports two tests that day. SpaceX has not said what the result was.\" ≠ Road card Cryo tests · Ship 43: \"Ship 43 began cryo testing at Massey's.\" (same post https://x.com/Blobifie/status/2113741703119253806)",
       "[render-mismatch] Flight Log pad Ship 43 27 Oct: \"The chopsticks lifted Ship 43 to the top of the tower.\" ≠ Road card Pad activity · Ship 43 › 27 Oct · 00:42: \"Ship 43 lifted on the chopsticks at Pad 2.\" (same post https://x.com/Blobifie/status/2114880263264346277)",
       "[render-mismatch] Flight Log pad Booster 23 16 Dec: \"Booster 23 scheduled to roll to the pad.\" ≠ Road card Pad activity · Booster 23: \"Booster 23 scheduled to roll to the pad on December 17.\" (same post https://x.com/VickiCocks15/status/2133237594024517986)",
       "[render-mismatch] Flight Log pad Booster 23 9 Dec: \"Booster 23 released by chopsticks at Pad 2.\" ≠ Road card Pad activity · Booster 23 › 9 Dec · 20:08: \"Booster 23 deployed by chopsticks at Pad 2.\" (same post https://x.com/VickiCocks15/status/2130756469276524867)",
@@ -58,7 +57,7 @@
   "missed_runs_24h": 0,
   "alert_reasons": [],
   "coverage": {
-    "at": "2026-12-17T23:50:45.321Z",
+    "at": "2026-12-18T06:05:19.496Z",
     "ok": false,
     "error": "X search HTTP 402",
     "gaps": 0,
@@ -106,19 +105,13 @@
     ]
   },
   "card_health": {
-    "open": 9,
+    "open": 8,
     "items": [
       {
         "card": "F16 rtf-cryo-B23",
         "issue": "a non-event leads the card",
         "evidence_url": "https://x.com/YouTubeify/status/2116198873345544505",
         "first_seen": "2026-12-16T15:50:35.653Z"
-      },
-      {
-        "card": "B24 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/NASASpaceflight/status/2133440823085969680",
-        "first_seen": "2026-12-17T06:21:11.858Z"
       },
       {
         "card": "B24 (unmapped post)",
@@ -163,16 +156,16 @@
         "first_seen": "2026-12-17T22:05:27.612Z"
       }
     ],
-    "at": "2026-12-18T05:20:20.803Z"
+    "at": "2026-12-18T06:05:34.922Z"
   },
   "needs_review": {
-    "size": 41,
+    "size": 43,
     "cap": 10,
     "over": true,
     "top": [
       "photo_candidate (12)",
-      "render-tense (8)",
-      "render-mismatch (6)"
+      "render-tense (9)",
+      "render-mismatch (7)"
     ]
   }
 }
