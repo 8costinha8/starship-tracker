@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "2133929825031303173",
+      "kind": "x_post",
+      "handle_or_outlet": "SpaceflightNow",
+      "url": "https://x.com/SpaceflightNow/status/2133929825031303173",
+      "published_utc": "2026-12-18T14:18:11.000Z",
+      "text": "Today, SpaceX is preparing to fuel its Super Heavy booster at Launch Complex 39A. This is the first time that cryogenic propellant will flow through the pad infrastructure onto Starship hardware in Florida. Watch live:",
+      "tier": "2",
+      "retrieved_at": "2026-12-18T14:21:17.405Z",
+      "flight": 16
+    },
+    {
       "id": "2133919484616327534",
       "kind": "x_post",
       "handle_or_outlet": "StarbaseInfos",
@@ -346,6 +357,17 @@
       "text": "20 from Starbase using Booster 23, which completed a full-duration static fire Dec. SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center’s Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. Super Heavy Booster 24 began to roll out from SpaceX’s hulking, all-black Gigabay processing hangar just after 12:35 a.m. SpaceX shipped booster 24 , the first stage of what is now the most powerful rocket ever flown, from its Starbase facility in South Texas to Florida’s Space Coast without its 33 Raptor engines, and the visit to the pad is for ground tests only ahead of a tentatively scheduled launch in early 2027. “The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday” SpaceX said in a post on X following the successful rollout operation. 7, the pad’s mechanical “chopstick” arms lifted the booster ",
       "tier": "trusted",
       "retrieved_at": "2026-12-18T02:20:52.846Z",
+      "flight": 16
+    },
+    {
+      "id": "2133743674165182500",
+      "kind": "x_post",
+      "handle_or_outlet": "@elonmusk",
+      "url": "https://x.com/elonmusk/status/2133743674165182500",
+      "published_utc": "2026-12-18T01:58:29.000Z",
+      "text": "Starship Super Heavy on the new launchpad at the Cape in Florida",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-18T14:21:17.405Z",
       "flight": 16
     },
     {
@@ -4384,29 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-05T00:31:50.289Z",
       "flight": 16
-    },
-    {
-      "id": "2129006007086989559",
-      "kind": "x_post",
-      "handle_or_outlet": "LabPadre",
-      "url": "https://x.com/LabPadre/status/2129006007086989559",
-      "published_utc": "2026-12-05T00:12:41.000Z",
-      "text": "Single engine static fire of Ship 43 complete",
-      "tier": "2",
-      "retrieved_at": "2026-12-05T00:15:39.211Z",
-      "flight": 16
-    },
-    {
-      "id": "2129005592698384886",
-      "kind": "x_post",
-      "handle_or_outlet": "NASASpaceflight",
-      "url": "https://x.com/NASASpaceflight/status/2129005592698384886",
-      "published_utc": "2026-12-05T00:11:02.000Z",
-      "text": "Starship Flight 16: Ship 43 single-engine static fire test at Massey's. Six-engine test on Saturday. https://t.co/VBQA1b7I3r",
-      "tier": "2",
-      "retrieved_at": "2026-12-05T00:15:39.211Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-18T14:08:34.315Z"
+  "updated_at": "2026-12-18T14:21:17.405Z"
 }

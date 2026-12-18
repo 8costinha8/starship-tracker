@@ -105,7 +105,7 @@
     ]
   },
   "card_health": {
-    "open": 2,
+    "open": 6,
     "items": [
       {
         "card": "F16 rtf-cryo-B23",
@@ -118,9 +118,33 @@
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/VickiCocks15/status/2133679332790788130",
         "first_seen": "2026-12-17T22:05:27.612Z"
+      },
+      {
+        "card": "B23 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/Flight2Starship/status/2133818953021411358",
+        "first_seen": "2026-12-18T14:21:16.885Z"
+      },
+      {
+        "card": "B23 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/LabPadre/status/2133824464697618463",
+        "first_seen": "2026-12-18T14:21:16.885Z"
+      },
+      {
+        "card": "B23 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/VickiCocks15/status/2133916480332857682",
+        "first_seen": "2026-12-18T14:21:16.885Z"
+      },
+      {
+        "card": "B23 (unmapped post)",
+        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
+        "evidence_url": "https://x.com/Blobifie/status/2133918197300789523",
+        "first_seen": "2026-12-18T14:21:16.885Z"
       }
     ],
-    "at": "2026-12-18T10:50:31.080Z"
+    "at": "2026-12-18T14:21:16.885Z"
   },
   "needs_review": {
     "size": 43,

@@ -12932,6 +12932,28 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ]
+    },
+    {
+      "type": "shown",
+      "id": "B23|static_fire|2026-12-18",
+      "vehicle": "B23",
+      "step": "static_fire",
+      "kind": "booster",
+      "prev": "engines_installed",
+      "shown_at": "2026-12-18T14:21:16.872Z",
+      "confidence": 1,
+      "signals": [
+        {
+          "kind": "road_delay",
+          "weight": 0.3,
+          "url": "https://x.com/StarbaseInfos/status/2133837697386946712"
+        },
+        {
+          "kind": "ringwall_or_mb_exit",
+          "weight": 0.3,
+          "url": "https://x.com/Blobifie/status/2133823746221994411"
+        }
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "18 Dec",
-  "updatedAt": "2026-12-18T14:08:34.404Z",
+  "updatedAt": "2026-12-18T14:21:17.454Z",
   "categories": [
     {
       "id": "cryo",
@@ -632,7 +632,8 @@
             ]
           },
           "x_posts": [
-            "2133347680822952412"
+            "2133347680822952412",
+            "2133790223305990298"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -1958,7 +1959,16 @@
             "2133237594024517986",
             "2133918197300789523",
             "2133917740293628098",
-            "2133916480332857682"
+            "2133916480332857682",
+            "2133883254092738914",
+            "2133837697386946712",
+            "2133824464697618463",
+            "2133823746221994411",
+            "2133822094496407848",
+            "2133818953021411358",
+            "2133815551357067485",
+            "2133806305504862583",
+            "2133798817757909283"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -3620,6 +3630,37 @@
       "url": "https://x.com/Blobifie/status/2133918197300789523",
       "at": "2026-12-18T13:31:59.000Z",
       "date": "18 Dec",
+      "flight": 16,
+      "box": "pad"
+    },
+    {
+      "id": "news-mxsxydaw-2d8f7a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 21 December.",
+      "url": "https://x.com/StarbaseInfos/status/2133896353281429789",
+      "at": "2026-12-18T12:05:11.000Z",
+      "date": "18 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxsxybrc-79b9d3",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 22 December.",
+      "url": "https://x.com/StarbaseInfos/status/2133896348210470929",
+      "at": "2026-12-18T12:05:09.000Z",
+      "date": "18 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxsxyazk-2d8f7a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 21 December.",
+      "url": "https://x.com/StarbaseInfos/status/2133896343290523902",
+      "at": "2026-12-18T12:05:08.000Z",
+      "date": "18 Dec",
       "flight": 16
     },
     {
@@ -3629,6 +3670,17 @@
       "body": "Booster 23 was rolled out to the launch site.",
       "url": "https://x.com/LabPadre/status/2133824464697618463",
       "at": "2026-12-18T07:19:31.000Z",
+      "date": "18 Dec",
+      "flight": 16,
+      "box": "pad"
+    },
+    {
+      "id": "news-mxsmyu3s-9ff180",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Beach closures for Starship Flight 16 were posted.",
+      "url": "https://x.com/Flight2Starship/status/2133818953021411358",
+      "at": "2026-12-18T06:57:37.000Z",
       "date": "18 Dec",
       "flight": 16
     },
@@ -3751,7 +3803,9 @@
       "date": "16 Dec",
       "flight": 16,
       "box": "static",
-      "src": "@StarbaseInfos"
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxpsugkg-84a3a8",
@@ -3784,7 +3838,9 @@
       "at": "2026-12-15T19:38:11.000Z",
       "date": "15 Dec",
       "flight": 16,
-      "src": "@SpaceflightNow"
+      "src": "@SpaceflightNow",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "flight-mxp2nlzg-e332a0",
@@ -3804,7 +3860,9 @@
       "at": "2026-12-15T18:36:48.000Z",
       "date": "15 Dec",
       "flight": 16,
-      "src": "@NASASpaceflight"
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxoo4zmg-298992",
@@ -3815,7 +3873,9 @@
       "at": "2026-12-15T12:19:19.000Z",
       "date": "15 Dec",
       "flight": 16,
-      "src": "@SpaceNews_Inc"
+      "src": "@SpaceNews_Inc",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "news-mxo11lu8-bc4c64",
@@ -4009,57 +4069,6 @@
       "src": "@StarbaseInfos",
       "hidden": true,
       "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjo6uns-bce69b",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Road delays on Texas State Highway 4 were announced.",
-      "url": "https://x.com/LabPadre/status/2131545044947452084",
-      "at": "2026-12-12T00:21:55.000Z",
-      "date": "12 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjnzddc-58140e",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Starbase road delay from production to Masseys was announced.",
-      "url": "https://x.com/StarbaseInfos/status/2131543579914850380",
-      "at": "2026-12-12T00:16:06.000Z",
-      "date": "12 Dec",
-      "flight": 16,
-      "box": "cryo",
-      "src": "@StarbaseInfos",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjnhd80-f12b1a",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Boca Chica beach closure was cancelled.",
-      "url": "https://x.com/StarbaseInfos/status/2131540057177653700",
-      "at": "2026-12-12T00:02:06.000Z",
-      "date": "12 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@StarbaseInfos",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjn9lwg-8d852a",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 24 was delivered to the KSC turn basin.",
-      "url": "https://www.youtube.com/watch?v=MKdsEyM6diY",
-      "at": "2026-12-11T23:56:04.000Z",
-      "date": "11 Dec"
     }
   ],
   "hardware_flights": {
@@ -4211,14 +4220,6 @@
       },
       {
         "topic": "catch",
-        "line": "SpaceX plans minor changes to recover both stages on next flight (SpaceX, 15 Dec).",
-        "at": "2026-12-15T12:19:19.000Z",
-        "src": "@SpaceNews_Inc",
-        "url": "https://x.com/SpaceNews_Inc/status/2132812749780459991",
-        "post_id": "2132812749780459991"
-      },
-      {
-        "topic": "catch",
         "line": "More NOTAMs and NOTMARs published for Flight 16 launch and catch attempt (LabPadre, 15 Dec).",
         "at": "2026-12-15T13:40:36.000Z",
         "src": "@LabPadre",
@@ -4240,6 +4241,14 @@
         "src": "@LabPadre",
         "url": "https://x.com/LabPadre/status/2133614105659424803",
         "post_id": "2133614105659424803"
+      },
+      {
+        "topic": "landing",
+        "line": "Flight 16 reentry advisory issued for December 21 (LabPadre, 17 Dec).",
+        "at": "2026-12-17T22:36:43.000Z",
+        "src": "@LabPadre",
+        "url": "https://x.com/LabPadre/status/2133692898784809223",
+        "post_id": "2133692898784809223"
       }
     ]
   },
@@ -4268,6 +4277,57 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxjo6uns-bce69b",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Road delays on Texas State Highway 4 were announced.",
+      "url": "https://x.com/LabPadre/status/2131545044947452084",
+      "at": "2026-12-12T00:21:55.000Z",
+      "date": "12 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxjnzddc-58140e",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Starbase road delay from production to Masseys was announced.",
+      "url": "https://x.com/StarbaseInfos/status/2131543579914850380",
+      "at": "2026-12-12T00:16:06.000Z",
+      "date": "12 Dec",
+      "flight": 16,
+      "box": "cryo",
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxjnhd80-f12b1a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Boca Chica beach closure was cancelled.",
+      "url": "https://x.com/StarbaseInfos/status/2131540057177653700",
+      "at": "2026-12-12T00:02:06.000Z",
+      "date": "12 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxjn9lwg-8d852a",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 24 was delivered to the KSC turn basin.",
+      "url": "https://www.youtube.com/watch?v=MKdsEyM6diY",
+      "at": "2026-12-11T23:56:04.000Z",
+      "date": "11 Dec"
+    },
     {
       "id": "news-mxjiha74-4c758d",
       "kind": "news",
@@ -6192,15 +6252,15 @@
         {
           "kind": "road_delay",
           "weight": 0.3,
-          "url": "https://x.com/LabPadre/status/2133661873610313934"
+          "url": "https://x.com/StarbaseInfos/status/2133837697386946712"
         },
         {
           "kind": "ringwall_or_mb_exit",
           "weight": 0.3,
-          "url": "https://x.com/VickiCocks15/status/2133237594024517986"
+          "url": "https://x.com/Blobifie/status/2133823746221994411"
         }
       ],
-      "shown_at": "2026-12-18T14:08:33.432Z"
+      "shown_at": "2026-12-18T14:21:16.872Z"
     }
   ],
   "confirmed_rolls": {
