@@ -105,19 +105,13 @@
     ]
   },
   "card_health": {
-    "open": 5,
+    "open": 4,
     "items": [
       {
         "card": "F16 rtf-cryo-B23",
         "issue": "a non-event leads the card",
         "evidence_url": "https://x.com/YouTubeify/status/2116198873345544505",
         "first_seen": "2026-12-16T15:50:35.653Z"
-      },
-      {
-        "card": "B24 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/SpaceflightNow/status/2133489867342672247",
-        "first_seen": "2026-12-17T09:35:33.714Z"
       },
       {
         "card": "B24 (unmapped post)",
@@ -138,7 +132,7 @@
         "first_seen": "2026-12-17T22:05:27.612Z"
       }
     ],
-    "at": "2026-12-18T08:50:28.972Z"
+    "at": "2026-12-18T09:20:33.389Z"
   },
   "needs_review": {
     "size": 43,
