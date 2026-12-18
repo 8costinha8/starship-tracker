@@ -5,7 +5,7 @@
     "S43"
   ],
   "updated": "18 Dec",
-  "updatedAt": "2026-12-18T13:50:33.869Z",
+  "updatedAt": "2026-12-18T14:08:34.404Z",
   "categories": [
     {
       "id": "cryo",
@@ -1955,7 +1955,10 @@
           },
           "x_posts": [
             "2133237832953241927",
-            "2133237594024517986"
+            "2133237594024517986",
+            "2133918197300789523",
+            "2133917740293628098",
+            "2133916480332857682"
           ],
           "xChecked": true,
           "imageChecked2": true,
@@ -3610,6 +3613,26 @@
   },
   "feed_items": [
     {
+      "id": "news-mxt11ztk-2645e8",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was lifted onto Pad 2.",
+      "url": "https://x.com/Blobifie/status/2133918197300789523",
+      "at": "2026-12-18T13:31:59.000Z",
+      "date": "18 Dec",
+      "flight": 16
+    },
+    {
+      "id": "news-mxsnqzzs-bd38a0",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 was rolled out to the launch site.",
+      "url": "https://x.com/LabPadre/status/2133824464697618463",
+      "at": "2026-12-18T07:19:31.000Z",
+      "date": "18 Dec",
+      "flight": 16
+    },
+    {
       "id": "news-mxrtw1ow-9bcac0",
       "kind": "news",
       "title": "🚀 Starship",
@@ -3813,7 +3836,9 @@
       "at": "2026-12-14T21:51:12.000Z",
       "date": "14 Dec",
       "flight": 16,
-      "src": "@StarshipGazer"
+      "src": "@StarshipGazer",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "flight-mxno9z5z-e332a0",
@@ -3836,7 +3861,9 @@
       "at": "2026-12-14T19:22:07.000Z",
       "date": "14 Dec",
       "flight": 16,
-      "src": "@StarbaseInfos"
+      "src": "@StarbaseInfos",
+      "hidden": true,
+      "why": "C1 cap"
     },
     {
       "id": "flight-mxnnqq8i-bdb62a",
@@ -4033,34 +4060,6 @@
       "url": "https://www.youtube.com/watch?v=MKdsEyM6diY",
       "at": "2026-12-11T23:56:04.000Z",
       "date": "11 Dec"
-    },
-    {
-      "id": "news-mxjiha74-4c758d",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 26 conducted a static fire at Pad 2 ahead of Flight 16.",
-      "url": "https://x.com/LabPadre/status/2131504816329253139",
-      "at": "2026-12-11T21:42:04.000Z",
-      "date": "11 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@LabPadre",
-      "hidden": true,
-      "why": "C1 cap"
-    },
-    {
-      "id": "news-mxjhxneo-fa1791",
-      "kind": "news",
-      "title": "🚀 Starship",
-      "body": "Booster 23 completed a static fire test.",
-      "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
-      "at": "2026-12-11T21:26:48.000Z",
-      "date": "11 Dec",
-      "flight": 16,
-      "box": "static",
-      "src": "@NASASpaceflight",
-      "hidden": true,
-      "why": "C1 cap"
     }
   ],
   "hardware_flights": {
@@ -4269,6 +4268,34 @@
     }
   ],
   "feed_archive": [
+    {
+      "id": "news-mxjiha74-4c758d",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 26 conducted a static fire at Pad 2 ahead of Flight 16.",
+      "url": "https://x.com/LabPadre/status/2131504816329253139",
+      "at": "2026-12-11T21:42:04.000Z",
+      "date": "11 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@LabPadre",
+      "hidden": true,
+      "why": "C1 cap"
+    },
+    {
+      "id": "news-mxjhxneo-fa1791",
+      "kind": "news",
+      "title": "🚀 Starship",
+      "body": "Booster 23 completed a static fire test.",
+      "url": "https://x.com/NASASpaceflight/status/2131500974233534973",
+      "at": "2026-12-11T21:26:48.000Z",
+      "date": "11 Dec",
+      "flight": 16,
+      "box": "static",
+      "src": "@NASASpaceflight",
+      "hidden": true,
+      "why": "C1 cap"
+    },
     {
       "id": "news-mxjgtec0-794d25",
       "kind": "news",
@@ -6173,7 +6200,7 @@
           "url": "https://x.com/VickiCocks15/status/2133237594024517986"
         }
       ],
-      "shown_at": "2026-12-18T13:50:32.994Z"
+      "shown_at": "2026-12-18T14:08:33.432Z"
     }
   ],
   "confirmed_rolls": {
