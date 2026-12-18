@@ -5188,6 +5188,68 @@
       "sent_at": "2026-12-18T14:08:38.080Z",
       "where": "feed",
       "verdict": "silent: source post older than 6h (6.8h)"
+    },
+    {
+      "title": "Flight 16 update",
+      "body": "Flight 16 reentry advisory issued for December 21 (LabPadre, 17 Dec).",
+      "link": "https://8costinha8.github.io/starship-tracker/?flight=16",
+      "url": "https://x.com/LabPadre/status/2133692898784809223",
+      "at": "2026-12-17T22:36:43.000Z",
+      "sent_at": "2026-12-18T14:21:20.562Z",
+      "where": "mission",
+      "verdict": "silent: minor other — a push went out 0.2h ago (quiet window 6h)",
+      "gate": "post already older than the hold",
+      "key": "F16|other|17 Dec",
+      "guard": "G2 (warn): source post is 15.7h old"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 21 December.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxsxyazk-2d8f7a",
+      "url": "https://x.com/StarbaseInfos/status/2133896343290523902",
+      "at": "2026-12-18T12:05:08.000Z",
+      "sent_at": "2026-12-18T14:21:20.668Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 0.2h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|18 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 22 December.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxsxybrc-79b9d3",
+      "url": "https://x.com/StarbaseInfos/status/2133896348210470929",
+      "at": "2026-12-18T12:05:09.000Z",
+      "sent_at": "2026-12-18T14:21:20.775Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 0.2h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|18 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "A new Starbase airspace restriction was issued for 21 December.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxsxydaw-2d8f7a",
+      "url": "https://x.com/StarbaseInfos/status/2133896353281429789",
+      "at": "2026-12-18T12:05:11.000Z",
+      "sent_at": "2026-12-18T14:21:20.875Z",
+      "where": "feed",
+      "verdict": "silent: minor other — a push went out 0.2h ago (quiet window 6h)",
+      "gate": "second trusted source agrees",
+      "key": "starship|other|18 Dec",
+      "guard": "G7 (warn): not a milestone and not about this flight's hardware"
+    },
+    {
+      "title": "🚀 Starship",
+      "body": "Beach closures for Starship Flight 16 were posted.",
+      "link": "https://8costinha8.github.io/starship-tracker/?feed=1&item=news-mxsmyu3s-9ff180",
+      "url": "https://x.com/Flight2Starship/status/2133818953021411358",
+      "at": "2026-12-18T06:57:37.000Z",
+      "sent_at": "2026-12-18T14:21:20.368Z",
+      "where": "feed",
+      "verdict": "silent: source post older than 6h (7.4h)"
     }
   ]
 }
