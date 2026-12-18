@@ -8,22 +8,22 @@
       "last_ok": "2026-12-18T05:10:18.234Z"
     },
     "check-road": {
-      "at": "2026-12-18T05:10:20.637Z",
-      "status": "ok",
-      "error": null,
-      "consecutive_failures": 0,
+      "at": "2026-12-18T05:20:25.004Z",
+      "status": "failed",
+      "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)",
+      "consecutive_failures": 1,
       "last_ok": "2026-12-18T05:10:20.637Z"
     }
   },
-  "updated": "2026-12-18T05:10:20.637Z",
-  "status": "ok",
-  "consecutive_failures": 0,
+  "updated": "2026-12-18T05:20:25.004Z",
+  "status": "failed",
+  "consecutive_failures": 1,
   "alert": false,
   "last_error": {
-    "at": "2026-12-18T05:05:36.567Z",
+    "at": "2026-12-18T05:20:25.004Z",
     "error": "watchdog: X read failed: HTTP 402 — the checker is blind to X (check the X API plan / bearer token)"
   },
-  "committed_at": "2026-12-18T05:10:20.637Z",
+  "committed_at": "2026-12-18T05:20:25.004Z",
   "render_check": {
     "at": "2026-12-17T06:06:21.941Z",
     "status": "failed",
