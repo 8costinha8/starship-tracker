@@ -8,6 +8,17 @@
   "flight": 16,
   "sources": [
     {
+      "id": "rss:https://spaceflightnow.com/?p=75219",
+      "kind": "article",
+      "handle_or_outlet": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "published_utc": "2026-12-18T02:17:01.000Z",
+      "text": "20 from Starbase using Booster 23, which completed a full-duration static fire Dec. SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center’s Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. Super Heavy Booster 24 began to roll out from SpaceX’s hulking, all-black Gigabay processing hangar just after 12:35 a.m. SpaceX shipped booster 24 , the first stage of what is now the most powerful rocket ever flown, from its Starbase facility in South Texas to Florida’s Space Coast without its 33 Raptor engines, and the visit to the pad is for ground tests only ahead of a tentatively scheduled launch in early 2027. “The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday” SpaceX said in a post on X following the successful rollout operation. 7, the pad’s mechanical “chopstick” arms lifted the booster ",
+      "tier": "trusted",
+      "retrieved_at": "2026-12-18T02:20:52.846Z",
+      "flight": 16
+    },
+    {
       "id": "2133685404603941220",
       "kind": "x_post",
       "handle_or_outlet": "Blobifie",
@@ -4395,18 +4406,7 @@
       "tier": "2",
       "retrieved_at": "2026-12-01T22:00:51.071Z",
       "flight": 16
-    },
-    {
-      "id": "2127840154819711300",
-      "kind": "x_post",
-      "handle_or_outlet": "RGVaerialphotos",
-      "url": "https://x.com/RGVaerialphotos/status/2127840154819711300",
-      "published_utc": "2026-12-01T19:00:00.000Z",
-      "text": "Pad 1 OLM and flame diverter at Sanchez",
-      "tier": "2",
-      "retrieved_at": "2026-12-01T19:00:58.817Z",
-      "flight": 16
     }
   ],
-  "updated_at": "2026-12-18T02:05:32.939Z"
+  "updated_at": "2026-12-18T02:20:52.846Z"
 }
