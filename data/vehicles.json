@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T14:06:28.264Z",
+  "updated": "2026-12-18T14:20:53.971Z",
   "vehicles": {
     "B7": {
       "id": "B7",
@@ -1398,6 +1398,33 @@
               "url": "https://x.com/TrackingTheSB/status/2133798817757909283",
               "src": "@TrackingTheSB",
               "at": "2026-12-18T05:37:36.000Z"
+            }
+          ],
+          "display": "notify_only"
+        },
+        {
+          "id": "fv-676fd5f1db",
+          "key": "B23|move|Pad 2|18 Dec",
+          "vehicle": "B23",
+          "type": "move",
+          "milestone": false,
+          "at": "2026-12-18T13:31:59.000Z",
+          "date": "18 Dec",
+          "text": "Booster 23 headed to Pad 2.",
+          "place": "Pad 2",
+          "url": "https://x.com/Blobifie/status/2133918197300789523",
+          "src": "@Blobifie",
+          "tier": 2,
+          "post_id": "2133918197300789523",
+          "flight": 16,
+          "image": null,
+          "x_post": null,
+          "sources": [
+            {
+              "post_id": "2133918197300789523",
+              "url": "https://x.com/Blobifie/status/2133918197300789523",
+              "src": "@Blobifie",
+              "at": "2026-12-18T13:31:59.000Z"
             }
           ],
           "display": "notify_only"
