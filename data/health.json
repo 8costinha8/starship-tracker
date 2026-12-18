@@ -105,7 +105,7 @@
     ]
   },
   "card_health": {
-    "open": 3,
+    "open": 2,
     "items": [
       {
         "card": "F16 rtf-cryo-B23",
@@ -114,19 +114,13 @@
         "first_seen": "2026-12-16T15:50:35.653Z"
       },
       {
-        "card": "B24 (unmapped post)",
-        "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
-        "evidence_url": "https://x.com/LabPadre/status/2133513749981978824",
-        "first_seen": "2026-12-17T11:05:27.421Z"
-      },
-      {
         "card": "S43 (unmapped post)",
         "issue": "vocabulary gap: a post named a tracked vehicle but produced nothing",
         "evidence_url": "https://x.com/VickiCocks15/status/2133679332790788130",
         "first_seen": "2026-12-17T22:05:27.612Z"
       }
     ],
-    "at": "2026-12-18T10:35:46.121Z"
+    "at": "2026-12-18T10:50:31.080Z"
   },
   "needs_review": {
     "size": 43,
