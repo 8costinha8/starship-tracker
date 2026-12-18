@@ -936,6 +936,43 @@
      "beats": [
       "rollout"
      ]
+    },
+    "2133916480332857682": {
+     "id": "2133916480332857682",
+     "url": "https://x.com/VickiCocks15/status/2133916480332857682",
+     "author": "VickiCocks15",
+     "at": "2026-12-18T13:25:09.000Z",
+     "text": "Booster 23 has been rolled to Pad-2 at the Launch Complex over night. @LabPadre",
+     "media": [
+      {
+       "type": "video",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2133915911811694593/img/jCGypFlYf7PODyqT.jpg",
+       "video_url": "https://video.twimg.com/amplify_video/2133915911811694593/vid/avc1/1280x720/xb1wb0dq2tTNsywK.mp4?tag=14",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
+    },
+    "2133824464697618463": {
+     "id": "2133824464697618463",
+     "url": "https://x.com/LabPadre/status/2133824464697618463",
+     "author": "LabPadre",
+     "at": "2026-12-18T07:19:31.000Z",
+     "text": "Rollout of Booster 23 to the Launch Site is under way.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZzeCxlW8AAQIUo.jpg",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "beats": [
+      "rollout"
+     ]
     }
    }
   },
